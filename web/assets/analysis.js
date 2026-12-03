@@ -32,21 +32,38 @@ function history(filings, id) {
   }).join("")}</div>`;
 }
 
-function compositeBanner(measures, filing) {
-  const byId = Object.fromEntries((filing.ai_analysis?.measures || []).map((m) => [m.measure_id, m]));
+export function latestScoredFiling(doc) {
+  if (!doc?.filings?.length) return null;
+  return doc.filings.find((f) => f.ai_analysis?.measures?.some((m) => m.status === "scored"))
+    || doc.filings[0];
+}
+
+export function compositeSummary(measures, filing) {
+  const byId = Object.fromEntries((filing?.ai_analysis?.measures || []).map((m) => [m.measure_id, m]));
   const enabled = measures.filter((d) => d.enabled || byId[d.id]);
-  const scored = enabled
+  const scoredItems = enabled
     .map((d) => ({ def: d, res: byId[d.id] }))
     .filter((x) => x.res?.status === "scored");
-  if (!scored.length) return "";
+  const avg = scoredItems.length
+    ? scoredItems.reduce((s, x) => s + x.res.score, 0) / scoredItems.length
+    : null;
+  return {
+    avg,
+    scoredCount: scoredItems.length,
+    totalCount: enabled.length,
+    scoredItems,
+    strong: scoredItems.filter((x) => x.res.score >= 7).length,
+    mid: scoredItems.filter((x) => x.res.score >= 5 && x.res.score <= 6).length,
+    risk: scoredItems.filter((x) => x.res.score <= 4).length,
+  };
+}
 
-  const avg = scored.reduce((s, x) => s + x.res.score, 0) / scored.length;
-  const strong = scored.filter((x) => x.res.score >= 7).length;
-  const mid = scored.filter((x) => x.res.score >= 5 && x.res.score <= 6).length;
-  const risk = scored.filter((x) => x.res.score <= 4).length;
-  const pct = (n) => ((n / scored.length) * 100).toFixed(1);
+export function compositeBanner(measures, filing) {
+  const sum = compositeSummary(measures, filing);
+  if (!sum.scoredItems.length) return "";
+  const pct = (n) => ((n / sum.scoredItems.length) * 100).toFixed(1);
 
-  const sparks = scored.map((x) => {
+  const sparks = sum.scoredItems.map((x) => {
     const h = Math.max(6, Math.round((x.res.score / 10) * 32));
     const color = x.res.score >= 7 ? "var(--accent-2)" : x.res.score >= 5 ? "var(--accent)" : "var(--warning)";
     return `<div class="spark-item" title="${esc(x.def.name)}: ${x.res.score}/10">
@@ -57,26 +74,157 @@ function compositeBanner(measures, filing) {
 
   return `<div class="card ai-banner">
     <div class="composite-box">
-      <div class="composite-ring"><div><b>${avg.toFixed(1)}</b><small>/ 10</small></div></div>
+      <div class="composite-ring"><div><b>${sum.avg.toFixed(1)}</b><small>/ 10</small></div></div>
       <div>
         <div class="small muted">Composite AI Score</div>
-        <h3 style="margin-top:2px">${scored.length} of ${enabled.length} measures scored</h3>
+        <h3 style="margin-top:2px">${sum.scoredCount} of ${sum.totalCount} measures scored</h3>
         <div class="small muted" style="margin-top:2px">FY${filing.fiscal_year} · ${esc(filing.ai_analysis?.model || "verified")}</div>
       </div>
     </div>
     <div class="breakdown-wrap">
       <div class="breakdown-top">
-        <span><b>Strong (7–10):</b> ${strong}</span>
-        <span><b>Moderate (5–6):</b> ${mid}</span>
-        <span><b>Watch / Risk (0–4):</b> ${risk}</span>
+        <span><b>Strong (7–10):</b> ${sum.strong}</span>
+        <span><b>Moderate (5–6):</b> ${sum.mid}</span>
+        <span><b>Watch / Risk (0–4):</b> ${sum.risk}</span>
       </div>
       <div class="band-bar" aria-label="Score distribution">
-        ${strong ? `<div class="band-seg-strong" style="width:${pct(strong)}%"></div>` : ""}
-        ${mid ? `<div class="band-seg-mid" style="width:${pct(mid)}%"></div>` : ""}
-        ${risk ? `<div class="band-seg-risk" style="width:${pct(risk)}%"></div>` : ""}
+        ${sum.strong ? `<div class="band-seg-strong" style="width:${pct(sum.strong)}%"></div>` : ""}
+        ${sum.mid ? `<div class="band-seg-mid" style="width:${pct(sum.mid)}%"></div>` : ""}
+        ${sum.risk ? `<div class="band-seg-risk" style="width:${pct(sum.risk)}%"></div>` : ""}
       </div>
       <div class="spark-row">${sparks}</div>
     </div>
+  </div>`;
+}
+
+export function renderOverviewHighlights(container, doc, measures, filing, { onJumpAi } = {}) {
+  bindDrawerEvents();
+  const sum = compositeSummary(measures, filing);
+  if (!sum.scoredItems.length) {
+    container.innerHTML = "";
+    return;
+  }
+  const strengths = sum.scoredItems.slice().sort((a, b) => b.res.score - a.res.score).slice(0, 3);
+  const risks = sum.scoredItems.slice().sort((a, b) => a.res.score - b.res.score).slice(0, 3);
+
+  const rowHtml = (x) => `<button type="button" class="mini-measure" data-hl-mid="${esc(x.def.id)}">
+    <div class="mini-measure-top"><b>${esc(x.def.name)}</b>${scoreChip(x.res.status, x.res.score)}</div>
+    <span class="small muted">${esc(x.res.summary)}</span>
+  </button>`;
+
+  container.innerHTML = `<div class="highlights-grid">
+    <section class="card card-pad" style="display:grid;gap:10px;align-content:start">
+      <div class="dim-top"><h3>Top strengths</h3><button type="button" class="sort-btn small" style="color:var(--accent-text)" data-jump-ai>See all ${sum.scoredCount} →</button></div>
+      ${strengths.map(rowHtml).join("")}
+    </section>
+    <section class="card card-pad" style="display:grid;gap:10px;align-content:start">
+      <div class="dim-top"><h3>Key watchlist risks</h3><button type="button" class="sort-btn small" style="color:var(--accent-text)" data-jump-ai>See all ${sum.scoredCount} →</button></div>
+      ${risks.map(rowHtml).join("")}
+    </section>
+  </div>`;
+
+  const byId = Object.fromEntries(sum.scoredItems.map((x) => [x.def.id, x]));
+  container.querySelectorAll("[data-jump-ai]").forEach((b) =>
+    b.addEventListener("click", () => onJumpAi && onJumpAi()));
+  container.querySelectorAll("[data-hl-mid]").forEach((btn) => btn.addEventListener("click", () => {
+    const item = byId[btn.dataset.hlMid];
+    if (item?.res?.evidence?.[0]) {
+      openQuoteDrawer(doc.company.ticker, filing, item.def.name, item.res, item.res.evidence[0]);
+    } else if (onJumpAi) {
+      onJumpAi();
+    }
+  }));
+}
+
+export function bindUnscoredActions(container, ticker, apiStatus) {
+  const btn = container.querySelector("[data-queue-ticker]");
+  const out = container.querySelector("[data-queue-status]");
+  const emailWrap = container.querySelector("[data-queue-email-wrap]");
+  const emailForm = container.querySelector("[data-queue-email-form]");
+  if (!btn || !out) return;
+
+  const runQueue = async (contactEmail = null) => {
+    btn.disabled = true;
+    out.textContent = `Caching & queuing ${ticker} latest 10-K…`;
+    try {
+      const payload = contactEmail ? { ticker, contact_email: contactEmail } : { ticker };
+      const res = await fetch("/api/tickers/queue", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const task = await res.json();
+      if (!res.ok) throw new Error(task.error || `HTTP ${res.status}`);
+      for (let i = 0; i < 90; i++) {
+        await new Promise((r) => setTimeout(r, 2000));
+        const tRes = await fetch(`/api/tasks/${encodeURIComponent(task.task_id)}`);
+        const t = await tRes.json();
+        if (t.status === "done") {
+          const p = t.result.plan || {};
+          out.innerHTML = `<span style="color:var(--good-text)"><b>Queued ${esc(ticker)} FY${t.result.fiscal_year}:</b> ${p.measures_queued || 0} measures added to queue (${p.already_queued || 0} already queued). Run <code>glaza score next</code> or <code>/schedule</code> in Antigravity to score at $0 API cost.</span>`;
+          btn.disabled = false;
+          return;
+        }
+        if (t.status === "error") throw new Error(t.error);
+        out.textContent = `Downloading & parsing ${ticker} 10-K… (${(i + 1) * 2}s)`;
+      }
+      throw new Error("Timed out waiting for background queue task.");
+    } catch (err) {
+      if (String(err.message).includes("contact email") && emailWrap) {
+        emailWrap.hidden = false;
+        out.textContent = "Enter your SEC contact email above once to download the 10-K from EDGAR.";
+      } else {
+        out.innerHTML = `<span class="form-error">${esc(err.message)}</span>`;
+      }
+      btn.disabled = false;
+    }
+  };
+
+  btn.addEventListener("click", () => {
+    if (apiStatus && !apiStatus.sec_email_configured && emailWrap) {
+      // Try cached-first POST cleanly; backend only fails if HTML isn't cached yet
+      runQueue();
+      return;
+    }
+    runQueue();
+  });
+
+  emailForm?.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const email = emailForm.querySelector("input")?.value.trim();
+    if (email) {
+      if (emailWrap) emailWrap.hidden = true;
+      runQueue(email);
+    }
+  });
+}
+
+export function unscoredCardHtml(ticker, apiStatus) {
+  const localBlock = apiStatus
+    ? `<div class="co-actions" style="margin-top:4px">
+        <button type="button" class="btn primary sm" data-queue-ticker>Download &amp; queue ${esc(ticker)} for AI scoring</button>
+        <a class="btn sm" href="measures.html">Open Measures Lab</a>
+      </div>
+      <div data-queue-email-wrap hidden style="margin-top:8px">
+        <form data-queue-email-form style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+          <input type="email" required placeholder="you@example.com"
+            style="padding:5px 9px;border:1px solid var(--border-strong);border-radius:7px;background:var(--surface);min-width:220px">
+          <button type="submit" class="btn primary sm">Save email &amp; download</button>
+        </form>
+      </div>
+      <div class="small muted" data-queue-status aria-live="polite"></div>`
+    : `<p class="small muted">Run <code>glaza filings --tickers ${esc(ticker)}</code>, <code>glaza parse --tickers ${esc(ticker)}</code>, and <code>glaza score plan --tickers ${esc(ticker)}</code> locally to score this 10-K.</p>`;
+
+  return `<div class="card card-pad" style="display:grid;gap:8px;margin-bottom:16px">
+    <div class="dim-top">
+      <div>
+        <div class="small muted">Qualitative 10-K AI Analysis</div>
+        <h3 style="margin-top:2px">${esc(ticker)} is not scored yet</h3>
+      </div>
+      <span class="badge">Not scored yet</span>
+    </div>
+    <p class="small muted">XBRL financials and accounting consistency checks are complete. Qualitative AI scoring runs on demand via Antigravity Queue ($0 API) or Gemini API.</p>
+    ${localBlock}
   </div>`;
 }
 
@@ -194,10 +342,11 @@ function bindDrawerEvents() {
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
 }
 
-export function renderAnalysis(el, doc, measures) {
+export function renderAnalysis(el, doc, measures, { ticker = "", apiStatus = null } = {}) {
   bindDrawerEvents();
   if (!doc || !doc.filings.length || !measures.length) {
-    el.innerHTML = `<div class="card card-pad muted">No AI analysis has been exported yet.</div>`;
+    el.innerHTML = unscoredCardHtml(ticker || doc?.company?.ticker || "", apiStatus);
+    bindUnscoredActions(el, ticker || doc?.company?.ticker || "", apiStatus);
     return;
   }
   const hasAI = (f) => f.ai_analysis?.measures.some((m) => m.status === "scored");
@@ -206,11 +355,12 @@ export function renderAnalysis(el, doc, measures) {
 
   const draw = () => {
     const byId = Object.fromEntries((current.ai_analysis?.measures || []).map((m) => [m.measure_id, m]));
+    const banner = compositeBanner(measures, current);
     el.innerHTML = `<div class="toolbar"><div class="seg" role="group" aria-label="Fiscal year">
         ${[...doc.filings].reverse().map((f) => `<button type="button" data-fy="${f.fiscal_year}"
           aria-pressed="${f === current}">FY${f.fiscal_year}</button>`).join("")}</div>
       <span class="ai-label">Quote-verified AI</span></div>
-      ${compositeBanner(measures, current)}
+      ${banner || unscoredCardHtml(doc.company.ticker, apiStatus)}
       <p class="small muted" style="margin-bottom:12px">${esc(provenance(current))}
         Scores run from 0 to 10: <b>10 = most favorable / lowest risk</b>.</p>
       ${current.amendments.length ? `<div class="notice warn" style="margin-bottom:12px">This
@@ -218,6 +368,8 @@ export function renderAnalysis(el, doc, measures) {
         target="_blank" rel="noopener">10-K/A filed ${esc(fmtDate(a.filing_date))}</a>`).join(", ")}).
         The scores use the original filing.</div>` : ""}
       <div class="grid grid-3">${cards(doc, measures, current)}</div>`;
+
+    if (!banner) bindUnscoredActions(el, doc.company.ticker, apiStatus);
 
     el.querySelectorAll("[data-fy]").forEach((b) => b.addEventListener("click", () => {
       current = doc.filings.find((f) => f.fiscal_year === Number(b.dataset.fy));

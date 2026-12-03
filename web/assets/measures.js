@@ -20,14 +20,21 @@ async function call(path, body) {
   return data;
 }
 
+const RUNNERS = {
+  antigravity_scheduled: "Antigravity Queue ($0 API)",
+  gemini_api: "Gemini API",
+  openai_compatible: "OpenAI-compatible",
+};
+
 function statusTiles() {
   const c = api.coverage;
-  const total = (c.scored || 0) + (c.not_disclosed || 0) + (c.needs_review || 0) + (c.pending || 0);
+  const totalCos = api.companies_total ?? api.tickers?.length ?? 0;
+  const scoredCos = api.companies_scored ?? 0;
   const tiles = [
-    ["Scored", c.scored || 0, `of ${total} measures`],
+    ["Scored companies", `${scoredCos} of ${totalCos}`, `${c.scored || 0} measures scored`],
     ["Not disclosed", c.not_disclosed || 0, "decided by rule or by AI"],
     ["Needs review", c.needs_review || 0, "failed evidence check twice"],
-    ["Waiting", c.pending || 0, `${api.jobs_waiting} jobs in queue · runner: ${api.runner}`],
+    ["Waiting queue", api.jobs_waiting, `${c.pending || 0} pending · ${RUNNERS[api.runner] || api.runner}`],
   ];
   $("status").innerHTML = tiles.map(([l, v, s]) => `<div class="card stat">
     <span class="stat-label">${l}</span><span class="stat-value">${v}</span>

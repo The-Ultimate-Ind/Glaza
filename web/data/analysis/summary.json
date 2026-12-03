@@ -64,6 +64,257 @@
       ]
     }
   },
+  "ABBV": {
+    "fiscal_year": 2025,
+    "measures": {}
+  },
+  "AMD": {
+    "fiscal_year": 2025,
+    "measures": {}
+  },
+  "AMZN": {
+    "fiscal_year": 2025,
+    "measures": {
+      "cyber_risk": [
+        "scored",
+        8
+      ],
+      "esg_commitment": [
+        "scored",
+        5
+      ],
+      "climate_risk": [
+        "scored",
+        5
+      ],
+      "mdna_tone": [
+        "scored",
+        8
+      ],
+      "strategic_clarity": [
+        "scored",
+        8
+      ],
+      "competitive_position": [
+        "scored",
+        7
+      ],
+      "customer_concentration": [
+        "not_disclosed",
+        null
+      ],
+      "supply_chain_risk": [
+        "scored",
+        4
+      ],
+      "legal_regulatory_risk": [
+        "scored",
+        3
+      ],
+      "innovation": [
+        "scored",
+        9
+      ],
+      "financial_health": [
+        "scored",
+        8
+      ],
+      "debt_refinancing_risk": [
+        "scored",
+        6
+      ],
+      "geopolitical_exposure": [
+        "scored",
+        3
+      ],
+      "human_capital": [
+        "scored",
+        5
+      ],
+      "governance_controls": [
+        "scored",
+        8
+      ]
+    }
+  },
+  "AVGO": {
+    "fiscal_year": 2025,
+    "measures": {}
+  },
+  "BRK-B": {
+    "fiscal_year": 2025,
+    "measures": {}
+  },
+  "COST": {
+    "fiscal_year": 2026,
+    "measures": {}
+  },
+  "CSCO": {
+    "fiscal_year": 2026,
+    "measures": {}
+  },
+  "CVX": {
+    "fiscal_year": 2025,
+    "measures": {}
+  },
+  "GOOGL": {
+    "fiscal_year": 2025,
+    "measures": {
+      "cyber_risk": [
+        "scored",
+        9
+      ],
+      "esg_commitment": [
+        "scored",
+        6
+      ],
+      "climate_risk": [
+        "scored",
+        5
+      ],
+      "mdna_tone": [
+        "scored",
+        8
+      ],
+      "strategic_clarity": [
+        "scored",
+        9
+      ],
+      "competitive_position": [
+        "scored",
+        7
+      ],
+      "customer_concentration": [
+        "not_disclosed",
+        null
+      ],
+      "supply_chain_risk": [
+        "scored",
+        4
+      ],
+      "legal_regulatory_risk": [
+        "scored",
+        2
+      ],
+      "innovation": [
+        "scored",
+        10
+      ],
+      "financial_health": [
+        "scored",
+        9
+      ],
+      "debt_refinancing_risk": [
+        "scored",
+        7
+      ],
+      "geopolitical_exposure": [
+        "scored",
+        5
+      ],
+      "human_capital": [
+        "scored",
+        7
+      ],
+      "governance_controls": [
+        "scored",
+        7
+      ]
+    }
+  },
+  "JNJ": {
+    "fiscal_year": 2025,
+    "measures": {}
+  },
+  "JPM": {
+    "fiscal_year": 2025,
+    "measures": {}
+  },
+  "KO": {
+    "fiscal_year": 2025,
+    "measures": {}
+  },
+  "LLY": {
+    "fiscal_year": 2025,
+    "measures": {}
+  },
+  "MA": {
+    "fiscal_year": 2025,
+    "measures": {}
+  },
+  "META": {
+    "fiscal_year": 2025,
+    "measures": {}
+  },
+  "MSFT": {
+    "fiscal_year": 2026,
+    "measures": {
+      "cyber_risk": [
+        "scored",
+        7
+      ],
+      "esg_commitment": [
+        "scored",
+        7
+      ],
+      "climate_risk": [
+        "scored",
+        5
+      ],
+      "mdna_tone": [
+        "scored",
+        8
+      ],
+      "strategic_clarity": [
+        "scored",
+        8
+      ],
+      "competitive_position": [
+        "scored",
+        7
+      ],
+      "customer_concentration": [
+        "not_disclosed",
+        null
+      ],
+      "supply_chain_risk": [
+        "scored",
+        4
+      ],
+      "legal_regulatory_risk": [
+        "scored",
+        3
+      ],
+      "innovation": [
+        "scored",
+        9
+      ],
+      "financial_health": [
+        "scored",
+        9
+      ],
+      "debt_refinancing_risk": [
+        "scored",
+        7
+      ],
+      "geopolitical_exposure": [
+        "scored",
+        4
+      ],
+      "human_capital": [
+        "scored",
+        7
+      ],
+      "governance_controls": [
+        "scored",
+        8
+      ]
+    }
+  },
+  "MU": {
+    "fiscal_year": 2026,
+    "measures": {}
+  },
   "NVDA": {
     "fiscal_year": 2026,
     "measures": {
@@ -128,5 +379,29 @@
         8
       ]
     }
+  },
+  "PG": {
+    "fiscal_year": 2026,
+    "measures": {}
+  },
+  "PLTR": {
+    "fiscal_year": 2025,
+    "measures": {}
+  },
+  "TSLA": {
+    "fiscal_year": 2025,
+    "measures": {}
+  },
+  "V": {
+    "fiscal_year": 2026,
+    "measures": {}
+  },
+  "WMT": {
+    "fiscal_year": 2026,
+    "measures": {}
+  },
+  "XOM": {
+    "fiscal_year": 2025,
+    "measures": {}
   }
 }

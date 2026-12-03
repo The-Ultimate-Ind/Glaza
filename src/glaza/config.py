@@ -163,6 +163,34 @@ def save_universe_tickers(tickers: list[str], path: Path | None = None) -> list[
     return cleaned
 
 
+def save_sec_contact_email(email: str, config_path: Path | None = None) -> str:
+    """Persist SEC User-Agent contact email into git-ignored ``config.local.yaml``."""
+    cleaned = email.strip()
+    if not cleaned or "@" not in cleaned or "." not in cleaned.split("@", 1)[1] or any(
+        c.isspace() for c in cleaned
+    ):
+        raise ValueError("Enter a valid contact email address (e.g. you@example.com).")
+    base_path = config_path or (ROOT / "config.yaml")
+    local_path = base_path.with_name("config.local.yaml")
+    data = (
+        yaml.safe_load(local_path.read_text(encoding="utf-8")) or {}
+        if local_path.exists()
+        else {}
+    )
+    if not isinstance(data, dict):
+        data = {}
+    sec_section = data.setdefault("sec", {})
+    if not isinstance(sec_section, dict):
+        sec_section = {}
+        data["sec"] = sec_section
+    sec_section["contact_email"] = cleaned
+    tmp = local_path.with_suffix(".yaml.part")
+    tmp.write_text(yaml.safe_dump(data, sort_keys=False, allow_unicode=True), encoding="utf-8")
+    tmp.replace(local_path)
+    load_config(base_path)
+    return cleaned
+
+
 def load_tag_map(path: Path | None = None) -> dict[str, Concept]:
     path = path or ROOT / "xbrl_tag_map.yaml"
     raw = yaml.safe_load(path.read_text(encoding="utf-8"))

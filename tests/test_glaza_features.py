@@ -9,7 +9,13 @@ import duckdb
 import pytest
 
 from glaza import cache, cli, llm_runner, reports
-from glaza.config import AiSettings, LlmSettings, load_config, save_universe_tickers
+from glaza.config import (
+    AiSettings,
+    LlmSettings,
+    load_config,
+    save_sec_contact_email,
+    save_universe_tickers,
+)
 from glaza.jobs import Paths, plan, sections_for, write_json
 from glaza.measures import load_measures
 from glaza.server import get_task, spawn_background_task
@@ -348,3 +354,71 @@ def test_background_task_manager_and_cli_parser():
     assert ap.parse_args(["cache"]).cmd == "cache"
     assert ap.parse_args(["add", "NFLX"]).ticker == "NFLX"
     assert ap.parse_args(["query", "SELECT 1"]).sql == "SELECT 1"
+
+
+def test_save_sec_contact_email_writes_local_config_and_rejects_bad_email(
+    tmp_path: Path, monkeypatch
+):
+    monkeypatch.delenv("SEC_CONTACT_EMAIL", raising=False)
+    from glaza.config import ROOT
+
+    cfg_path = tmp_path / "config.yaml"
+    cfg_path.write_text((ROOT / "config.yaml").read_text(encoding="utf-8"), encoding="utf-8")
+
+    with pytest.raises(ValueError):
+        save_sec_contact_email("not-an-email", config_path=cfg_path)
+
+    saved = save_sec_contact_email("analyst@example.com", config_path=cfg_path)
+    assert saved == "analyst@example.com"
+    loaded = load_config(cfg_path)
+    assert loaded.sec.contact_email == "analyst@example.com"
+    assert loaded.sec.user_agent().endswith("analyst@example.com")
+
+
+def test_queue_ticker_for_scoring_reuses_cached_filings(tmp_path: Path):
+    cfg = load_config()
+    cfg.paths.raw = tmp_path / "raw"
+    cfg.paths.processed = tmp_path / "processed"
+    cfg.paths.web_data = tmp_path / "web_data"
+    paths = Paths(tmp_path / "scoring", tmp_path / "filings", tmp_path / "cards")
+    write_json(
+        paths.cards / "TST.json",
+        {
+            "identity": {"name": "Test Co", "filings_cik": 1, "sector": None},
+            "financials": [],
+        },
+    )
+    folder = paths.filings / "TST" / "2026"
+    folder.mkdir(parents=True)
+    (folder / "doc.htm").write_bytes(_filing_html(2026))
+    write_json(
+        folder / "meta.json",
+        {
+            "ticker": "TST",
+            "cik": 1,
+            "fiscal_year": 2026,
+            "form": "10-K",
+            "accession_number": "0000000001-26-000001",
+            "filing_date": "2026-02-01",
+            "report_date": "2026-01-31",
+            "source_url": "https://www.sec.gov/x.htm",
+            "document": "doc.htm",
+            "bytes": 100,
+            "sha256": "abc123",
+            "amendments": [],
+        },
+    )
+    res = cache.queue_ticker_for_scoring(
+        "TST",
+        cfg,
+        client=None,
+        paths=paths,
+        latest_only=True,
+        output_dir=tmp_path / "out",
+        web_analysis_dir=tmp_path / "web_data" / "analysis",
+    )
+    assert res["ticker"] == "TST"
+    assert res["fiscal_year"] == 2026
+    assert res["filings_reused_from_cache"] == 1
+    assert res["plan"]["jobs_created"] == 1
+    assert (tmp_path / "web_data" / "analysis" / "TST.json").exists()

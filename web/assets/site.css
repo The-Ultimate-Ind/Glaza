@@ -208,15 +208,24 @@ main { padding: 32px 0 64px; }
 @media (max-width: 640px) { .card-pad { padding: 16px; } }
 
 .grid { display: grid; gap: 16px; }
+.grid-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1080px) { .grid-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 960px) { .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 860px) { .grid-2, .grid-3 { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 520px) { .grid-5 { grid-template-columns: minmax(0, 1fr); } }
 
 /* ------------------------------------------------------------ stat tiles */
 
 .stat { padding: 18px 20px; display: grid; gap: 4px; align-content: start; }
+.stat-btn {
+  text-align: left; cursor: pointer; width: 100%;
+  border-color: color-mix(in srgb, var(--accent) 28%, var(--border));
+  transition: transform 0.12s, border-color 0.12s;
+}
+.stat-btn:hover { transform: translateY(-1px); border-color: var(--accent); }
 .stat-label { font-size: 13px; color: var(--text-2); font-weight: 540; }
 .stat-value { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 .stat-sub { font-size: 13px; color: var(--text-2); }
@@ -541,12 +550,54 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--surface-2);
   .step { flex: none; }
 }
 @media (max-width: 520px) {
-  .brand-name { display: none; }
-  .nav { gap: 0; }
-  .nav a { font-size: 12px; padding: 6px 6px; }
+  .site-header .container { gap: 6px; padding: 0 12px; height: 54px; }
+  .brand-name, .brand small { display: none; }
+  .brand-mark { width: 28px; height: 28px; flex: none; }
+  .nav { gap: 1px; min-width: 0; }
+  .nav a { font-size: 11.5px; padding: 4px 5px; white-space: nowrap; }
+  .icon-btn { width: 32px; height: 32px; flex: none; }
   .stat-value { font-size: 22px; }
   table.data th, table.data td { padding: 9px 10px; }
 }
+
+/* ----------------------------------------------------- company tabs & highlights */
+
+.tab-bar {
+  position: sticky; top: 60px; z-index: 15;
+  display: flex; gap: 6px; flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch;
+  padding: 10px 0; margin: 22px 0 4px;
+  background: color-mix(in srgb, var(--page) 92%, transparent);
+  backdrop-filter: saturate(150%) blur(10px);
+  -webkit-backdrop-filter: saturate(150%) blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+.tab-btn {
+  display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; flex: none;
+  padding: 7px 14px; border-radius: 999px; border: 1px solid var(--border-strong);
+  background: var(--surface); color: var(--text-2); font-size: 13px; font-weight: 580; cursor: pointer;
+}
+.tab-btn:hover { color: var(--text); background: var(--surface-2); }
+.tab-btn[aria-selected="true"] {
+  background: var(--accent-grad); color: #fff; border-color: transparent;
+}
+.tab-count {
+  font-family: var(--mono); font-size: 11px; padding: 1px 6px; border-radius: 999px;
+  background: rgba(15, 23, 42, 0.08); color: inherit;
+}
+.tab-btn[aria-selected="true"] .tab-count { background: rgba(255, 255, 255, 0.22); }
+@media (max-width: 520px) { .tab-bar { top: 54px; } }
+
+.highlights-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 18px; }
+@media (max-width: 860px) { .highlights-grid { grid-template-columns: minmax(0, 1fr); } }
+.mini-measure {
+  width: 100%; text-align: left; border: 1px solid var(--border); background: var(--surface-2);
+  border-radius: 10px; padding: 10px 12px; display: grid; gap: 4px; cursor: pointer;
+  transition: border-color 0.12s, background 0.12s;
+}
+.mini-measure:hover { border-color: var(--accent); background: var(--accent-wash); }
+.mini-measure-top { display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+
+#ticker-input:not(:placeholder-shown) { text-transform: uppercase; }
 
 /* ------------------------------------------------------------ V2: AI measures */
 
@@ -572,7 +623,7 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--surface-2);
   :root:where(:not([data-theme="light"])) [data-band="4"],
   :root:where(:not([data-theme="light"])) [data-band="5"] { color: #f8fafc; }
 }
-.hist { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 2px; }
+.hist { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(34px, 48px); justify-content: start; gap: 4px; }
 .hist-cell {
   display: grid; justify-items: center; padding: 3px 0; border-radius: 4px; font-size: 12px;
   font-family: var(--mono); font-variant-numeric: tabular-nums;

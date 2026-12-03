@@ -8,6 +8,18 @@ import { loadMeasures, loadSummary } from "./analysis.js";
 
 renderShell("home");
 
+const state = { sort: "revenue", dir: -1, query: "", type: "all" };
+let index, summary = {}, measures = [];
+
+function aiStats(c) {
+  const got = summary[c.ticker]?.measures || {};
+  const on = measures.filter((m) => m.enabled);
+  const scored = on.filter((m) => got[m.id]?.[0] === "scored");
+  if (!scored.length) return { avg: null, scored, on };
+  const avg = scored.reduce((s, m) => s + got[m.id][1], 0) / scored.length;
+  return { avg, scored, on };
+}
+
 const COLUMNS = [
   { id: "name", label: "Company", get: (c) => displayName(c.name), type: "text" },
   { id: "period_end", label: "Fiscal year", get: (c) => c.period_end, type: "text" },
@@ -18,10 +30,8 @@ const COLUMNS = [
   { id: "roe", label: "ROE", get: (c) => c.roe, type: "num", fmt: fmtPct },
   { id: "free_cash_flow", label: "Free cash flow", get: (c) => c.free_cash_flow, type: "num",
     fmt: fmtMoney },
+  { id: "ai_score", label: "AI score", get: (c) => aiStats(c).avg, type: "num" },
 ];
-
-const state = { sort: "revenue", dir: -1, query: "", type: "all" };
-let index, summary = {}, measures = [];
 
 function statTiles(idx) {
   const n = idx.companies.length;
@@ -43,14 +53,13 @@ function statTiles(idx) {
 }
 
 function scorePills(c) {
+  const { avg, scored, on } = aiStats(c);
+  if (avg == null) return `<span class="badge">Not scored yet</span>`;
   const got = summary[c.ticker]?.measures || {};
-  const on = measures.filter((m) => m.enabled);
-  const scored = on.filter((m) => got[m.id]?.[0] === "scored");
-  if (!scored.length) return `<span class="badge">Pending</span>`;
-  const avg = (scored.reduce((s, m) => s + got[m.id][1], 0) / scored.length).toFixed(1);
+  const label = avg.toFixed(1);
   const rows = scored.map((m) => ({ key: m.name, value: `${got[m.id][1]} / 10` }));
-  return `<span class="badge emerald" ${tipAttr({ title: `AI average ${avg}/10 (10 = most favorable)`, rows })}>
-    ${avg}/10 · ${scored.length}/${on.length}</span>`;
+  return `<span class="badge emerald" ${tipAttr({ title: `AI average ${label}/10 (10 = most favorable)`, rows })}>
+    ${label}/10 · ${scored.length}/${on.length}</span>`;
 }
 
 function cell(c, col) {
@@ -65,8 +74,10 @@ function renderTable() {
   let rows = index.companies.filter((c) =>
     (!q || [c.ticker, c.name, displayName(c.name), c.sector, c.sic_description]
       .some((s) => (s || "").toLowerCase().includes(q))) &&
-    (state.type === "all" || (state.type === "standard"
-      ? c.statement_type === "standard" : c.statement_type !== "standard")));
+    (state.type === "all"
+      || (state.type === "scored" && aiStats(c).avg != null)
+      || (state.type === "standard" && c.statement_type === "standard")
+      || (state.type === "flagged" && c.statement_type !== "standard")));
 
   const col = COLUMNS.find((x) => x.id === state.sort);
   rows = rows.slice().sort((a, b) => {
@@ -81,10 +92,10 @@ function renderTable() {
     const sorted = c.id === state.sort;
     const aria = sorted ? `aria-sort="${state.dir > 0 ? "ascending" : "descending"}"` : "";
     const arrow = sorted ? (state.dir > 0 ? "▲" : "▼") : "▼";
-    return `<th class="${c.type === "num" ? "r" : ""}" ${aria}>
+    return `<th class="${c.type === "num" && c.id !== "ai_score" ? "r" : ""}" ${aria}>
       <button class="sort-btn" data-sort="${c.id}">${esc(c.label)}
         <span class="arrow" aria-hidden="true">${arrow}</span></button></th>`;
-  }).join("") + `<th>AI score</th>`;
+  }).join("");
 
   const body = rows.map((c) => {
     const flag = statementLabel(c.statement_type);
@@ -94,7 +105,7 @@ function renderTable() {
         ${flag ? `<span class="badge flag">${flag}</span>` : ""}
         <br><span class="small muted">${esc(c.sector || "")}</span></span></div></td>
       <td>FY${c.latest_fiscal_year}<br><span class="small muted">${esc(fmtDate(c.period_end))}</span></td>
-      ${COLUMNS.slice(2).map((col) => `<td class="r">${cell(c, col)}</td>`).join("")}
+      ${COLUMNS.slice(2, -1).map((cdef) => `<td class="r">${cell(c, cdef)}</td>`).join("")}
       <td>${scorePills(c)}</td></tr>`;
   }).join("");
 
@@ -127,24 +138,108 @@ async function setupLocalFeatures() {
 
   const actions = document.getElementById("local-actions");
   const badge = document.getElementById("cache-badge");
+  const updateBtn = document.getElementById("open-check-updates");
+  const updateBanner = document.getElementById("home-update-banner");
   const modal = document.getElementById("ticker-modal");
   const openBtn = document.getElementById("open-add-ticker");
   const closeBtn = document.getElementById("close-add-ticker");
   const cancelBtn = document.getElementById("cancel-add-ticker");
   const form = document.getElementById("add-ticker-form");
   const input = document.getElementById("ticker-input");
+  const emailWrap = document.getElementById("sec-email-wrap");
+  const emailInput = document.getElementById("sec-email-input");
+  const emailSaved = document.getElementById("sec-email-saved");
+  const emailDisplay = document.getElementById("sec-email-display");
+  const editEmailBtn = document.getElementById("edit-sec-email");
   const statusEl = document.getElementById("add-ticker-status");
   const submitBtn = document.getElementById("submit-add-ticker");
+
+  const syncEmailUi = () => {
+    const hasEmail = Boolean(status.sec_email_configured);
+    emailWrap.hidden = hasEmail;
+    emailInput.required = !hasEmail;
+    emailSaved.hidden = !hasEmail;
+    if (hasEmail) emailDisplay.textContent = status.sec_contact_email || "configured";
+  };
 
   if (status.cache) {
     badge.textContent = `${status.cache.filings_cached} filings cached (${status.cache.disk_mb} MB)`;
   }
+  syncEmailUi();
   actions.hidden = false;
+
+  editEmailBtn.addEventListener("click", () => {
+    emailSaved.hidden = true;
+    emailWrap.hidden = false;
+    emailInput.value = status.sec_contact_email || "";
+    emailInput.required = true;
+    emailInput.focus();
+  });
+
+  const runUpdateCheck = async (contactEmail = null) => {
+    updateBtn.disabled = true;
+    updateBanner.hidden = false;
+    updateBanner.innerHTML = "<span>Checking SEC EDGAR for new 10-Ks and 10-K/A amendments…</span>";
+    try {
+      const payload = contactEmail ? { contact_email: contactEmail } : {};
+      const res = await fetch("/api/updates", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const task = await res.json();
+      if (!res.ok) throw new Error(task.error || `HTTP ${res.status}`);
+      if (contactEmail) {
+        status.sec_email_configured = true;
+        status.sec_contact_email = contactEmail;
+        syncEmailUi();
+      }
+      for (let i = 0; i < 120; i++) {
+        await new Promise((r) => setTimeout(r, 2000));
+        const tRes = await fetch(`/api/tasks/${encodeURIComponent(task.task_id)}`);
+        const t = await tRes.json();
+        if (t.status === "done") {
+          const r = t.result;
+          updateBanner.innerHTML = `<span><strong>EDGAR check complete:</strong> ${r.skipped.length} up to date, ${r.found.length} new, ${r.downloaded.length} downloaded, ${r.failed.length} failed.</span>`;
+          [index, summary, measures] = await Promise.all([loadIndex(), loadSummary(), loadMeasures()]);
+          statTiles(index);
+          renderTable();
+          updateBtn.disabled = false;
+          return;
+        }
+        if (t.status === "error") throw new Error(t.error);
+        updateBanner.innerHTML = `<span>Checking SEC EDGAR… (${(i + 1) * 2}s)</span>`;
+      }
+      throw new Error("Update check timed out.");
+    } catch (err) {
+      updateBanner.innerHTML = `<span class="form-error">${esc(err.message)}</span>`;
+      updateBtn.disabled = false;
+    }
+  };
+
+  updateBtn.addEventListener("click", () => {
+    if (!status.sec_email_configured) {
+      updateBanner.hidden = false;
+      updateBanner.innerHTML = `<form id="inline-sec-form" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;width:100%">
+        <span><strong>SEC Contact Email required once:</strong></span>
+        <input type="email" required placeholder="you@example.com" id="inline-sec-email"
+          style="padding:5px 9px;border:1px solid var(--border-strong);border-radius:7px;background:var(--surface);min-width:210px">
+        <button class="btn primary sm" type="submit">Save &amp; check updates</button>
+      </form>`;
+      document.getElementById("inline-sec-form").addEventListener("submit", (ev) => {
+        ev.preventDefault();
+        runUpdateCheck(document.getElementById("inline-sec-email").value.trim());
+      });
+      return;
+    }
+    runUpdateCheck();
+  });
 
   const closeModal = () => { modal.hidden = true; };
   openBtn.addEventListener("click", () => {
     statusEl.textContent = "";
     input.value = "";
+    syncEmailUi();
     modal.hidden = false;
     input.focus();
   });
@@ -155,17 +250,24 @@ async function setupLocalFeatures() {
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     const ticker = input.value.trim().toUpperCase();
+    const contactEmail = !emailWrap.hidden ? emailInput.value.trim() : null;
     if (!ticker) return;
     submitBtn.disabled = true;
     statusEl.textContent = `Queuing ${ticker}…`;
     try {
+      const payload = contactEmail ? { ticker, contact_email: contactEmail } : { ticker };
       const res = await fetch("/api/tickers/add", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ticker }),
+        body: JSON.stringify(payload),
       });
       const task = await res.json();
       if (!res.ok) throw new Error(task.error || `HTTP ${res.status}`);
+      if (contactEmail) {
+        status.sec_email_configured = true;
+        status.sec_contact_email = contactEmail;
+        syncEmailUi();
+      }
 
       for (let i = 0; i < 90; i++) {
         await new Promise((r) => setTimeout(r, 2000));

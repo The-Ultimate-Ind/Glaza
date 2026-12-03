@@ -5,21 +5,22 @@ from __future__ import annotations
 import argparse
 import functools
 import json
+import os
 import threading
 import uuid
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Any
 
-from .cache import add_ticker, cache_status, remove_ticker
-from .config import ROOT, load_config
+from .cache import add_ticker, cache_status, queue_ticker_for_scoring, remove_ticker
+from .config import ROOT, load_config, save_sec_contact_email
 from .fetch import SecClient
-from .filings import filing_dir
-from .jobs import Paths, list_jobs, now
+from .filings import filing_dir, stored_filings
+from .jobs import Paths, list_jobs, now, read_json
 from .llm_runner import spent
 from .measure_lab import LabError, activate, as_json, draft, start_test, test_status
 from .measures import SECTION_IDS, load_measures, set_enabled
-from .output import coverage, write_web_measures
+from .output import OUTPUT, coverage, write_web_measures
 from .sections import load_sections
 from .updates import check_for_new_filings
 
@@ -108,12 +109,29 @@ class Handler(SimpleHTTPRequestHandler):
         cfg, paths = load_config(), Paths()
         try:
             if self.path == "/api/status":
+                sec_email = os.environ.get("SEC_CONTACT_EMAIL") or cfg.sec.contact_email
+                scored_cos = 0
+                for t in cfg.universe.tickers:
+                    p = OUTPUT / f"{t}.json"
+                    if not p.exists():
+                        continue
+                    doc = read_json(p)
+                    if any(
+                        m.get("status") == "scored"
+                        for f in doc.get("filings", [])
+                        for m in ((f.get("ai_analysis") or {}).get("measures") or [])
+                    ):
+                        scored_cos += 1
                 self.reply(
                     {
                         "runner": cfg.llm.runner,
                         "scoring_model": cfg.ai.scoring_model or cfg.ai.api_model,
                         "jobs_waiting": len(list_jobs(paths)),
                         "coverage": coverage(cfg.universe.tickers),
+                        "companies_total": len(cfg.universe.tickers),
+                        "companies_scored": scored_cos,
+                        "sec_email_configured": bool(sec_email),
+                        "sec_contact_email": sec_email,
                         "api_spent_usd": spent(paths),
                         "api_budget_usd": cfg.ai.max_api_usd,
                         "tickers": cfg.universe.tickers,
@@ -195,6 +213,13 @@ class Handler(SimpleHTTPRequestHandler):
             return
         cfg, paths = load_config(), Paths()
         try:
+            if self.path == "/api/settings/sec-email":
+                saved = save_sec_contact_email(str(body.get("email") or ""))
+                self.reply({"sec_email_configured": True, "sec_contact_email": saved})
+                return
+            if body.get("contact_email"):
+                save_sec_contact_email(str(body["contact_email"]))
+                cfg = load_config()
             if self.path == "/api/updates":
                 client = SecClient(
                     cfg.paths.raw,
@@ -222,6 +247,28 @@ class Handler(SimpleHTTPRequestHandler):
                 task = spawn_background_task(
                     f"add_{ticker}",
                     lambda: add_ticker(ticker, cfg, client, paths),
+                )
+                self.reply(task, 202)
+                return
+            if self.path == "/api/tickers/queue":
+                ticker = str(body.get("ticker") or "").strip().upper()
+                if not ticker:
+                    raise LabError("Ticker is required.")
+                has_cached = bool(stored_filings(ticker, paths.filings))
+                client = (
+                    None
+                    if has_cached
+                    else SecClient(
+                        cfg.paths.raw,
+                        cfg.sec.user_agent(),
+                        cfg.sec.max_requests_per_second,
+                        cfg.sec.timeout_seconds,
+                        cfg.sec.retries,
+                    )
+                )
+                task = spawn_background_task(
+                    f"queue_{ticker}",
+                    lambda: queue_ticker_for_scoring(ticker, cfg, client, paths),
                 )
                 self.reply(task, 202)
                 return

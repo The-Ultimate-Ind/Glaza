@@ -6,5 +6,1336 @@
     "name": "BERKSHIRE HATHAWAY INC",
     "sector": "Finance"
   },
-  "filings": []
+  "filings": [
+    {
+      "fiscal_year": 2025,
+      "accession_number": "0001193125-26-083899",
+      "filing_date": "2026-03-02",
+      "period_end": "2025-12-31",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+      "amendments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "period_start": "2025-01-01",
+        "period_end": "2025-12-31",
+        "line_items": {
+          "revenue": {
+            "value": 371444000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Revenues",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "cost_of_revenue": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurers report claims and benefits, not cost of revenue."
+          },
+          "gross_profit": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurers have no gross profit line."
+          },
+          "operating_income": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "net_income": {
+            "value": 66968000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetIncomeLoss",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "eps_basic": {
+            "value": null,
+            "unit": "USD/shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "eps_diluted": {
+            "value": null,
+            "unit": "USD/shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "weighted_diluted_shares": {
+            "value": null,
+            "unit": "shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "total_assets": {
+            "value": 1222176000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Assets",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "current_assets": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurer balance sheets are not split into current and noncurrent."
+          },
+          "total_liabilities": {
+            "value": 502473000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Liabilities",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "current_liabilities": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurer balance sheets are not split into current and noncurrent."
+          },
+          "equity": {
+            "value": 717419000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquity",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "equity_incl_nci": {
+            "value": 719703000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "cash": {
+            "value": 52569000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "long_term_debt": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "short_term_debt": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "total_debt": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "No debt tag reported for this period."
+          },
+          "operating_cash_flow": {
+            "value": 45969000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "capex": {
+            "value": 20927000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "shares_outstanding": {
+            "value": null,
+            "unit": "shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          }
+        },
+        "ratios": {
+          "gross_margin": {
+            "value": null,
+            "unit": "ratio",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurers have no gross profit line."
+          },
+          "operating_margin": {
+            "value": null,
+            "unit": "ratio",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "Input not available: operating income."
+          },
+          "net_margin": {
+            "value": 0.18029097252883342,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "roe": {
+            "value": 0.09799332302692372,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average shareholders' equity."
+          },
+          "roa": {
+            "value": 0.05636901808332039,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average total assets."
+          },
+          "debt_to_equity": {
+            "value": null,
+            "unit": "ratio",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "Input not available: total debt."
+          },
+          "current_ratio": {
+            "value": null,
+            "unit": "ratio",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurer balance sheets are not split into current and noncurrent."
+          },
+          "free_cash_flow": {
+            "value": 25042000000.0,
+            "unit": "USD",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Operating cash flow minus capital expenditure."
+          },
+          "revenue_yoy": {
+            "value": 2.9615031513108292e-05,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_income_yoy": {
+            "value": -0.24750828698241478,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          }
+        }
+      },
+      "ai_analysis": null
+    },
+    {
+      "fiscal_year": 2024,
+      "accession_number": "0000950170-25-025210",
+      "filing_date": "2025-02-24",
+      "period_end": "2024-12-31",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017025025210/brka-20241231.htm",
+      "amendments": [],
+      "financials": {
+        "fiscal_year": 2024,
+        "period_start": "2024-01-01",
+        "period_end": "2024-12-31",
+        "line_items": {
+          "revenue": {
+            "value": 371433000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Revenues",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "cost_of_revenue": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurers report claims and benefits, not cost of revenue."
+          },
+          "gross_profit": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurers have no gross profit line."
+          },
+          "operating_income": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "net_income": {
+            "value": 88995000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetIncomeLoss",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "eps_basic": {
+            "value": null,
+            "unit": "USD/shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "eps_diluted": {
+            "value": null,
+            "unit": "USD/shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "weighted_diluted_shares": {
+            "value": null,
+            "unit": "shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "total_assets": {
+            "value": 1153881000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Assets",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "current_assets": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurer balance sheets are not split into current and noncurrent."
+          },
+          "total_liabilities": {
+            "value": 502226000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Liabilities",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "current_liabilities": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurer balance sheets are not split into current and noncurrent."
+          },
+          "equity": {
+            "value": 649368000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquity",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "equity_incl_nci": {
+            "value": 651655000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "cash": {
+            "value": 48376000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "long_term_debt": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "short_term_debt": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "total_debt": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "No debt tag reported for this period."
+          },
+          "operating_cash_flow": {
+            "value": 30592000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "capex": {
+            "value": 18976000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "shares_outstanding": {
+            "value": null,
+            "unit": "shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          }
+        },
+        "ratios": {
+          "gross_margin": {
+            "value": null,
+            "unit": "ratio",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurers have no gross profit line."
+          },
+          "operating_margin": {
+            "value": null,
+            "unit": "ratio",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "Input not available: operating income."
+          },
+          "net_margin": {
+            "value": 0.23959906631882466,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "roe": {
+            "value": 0.1470212887222554,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average shareholders' equity."
+          },
+          "roa": {
+            "value": 0.0800365490797753,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average total assets."
+          },
+          "debt_to_equity": {
+            "value": null,
+            "unit": "ratio",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "Input not available: total debt."
+          },
+          "current_ratio": {
+            "value": null,
+            "unit": "ratio",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurer balance sheets are not split into current and noncurrent."
+          },
+          "free_cash_flow": {
+            "value": 11616000000.0,
+            "unit": "USD",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Operating cash flow minus capital expenditure."
+          },
+          "revenue_yoy": {
+            "value": 0.01907090062060668,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_income_yoy": {
+            "value": -0.07511717572721699,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          }
+        }
+      },
+      "ai_analysis": null
+    },
+    {
+      "fiscal_year": 2023,
+      "accession_number": "0000950170-24-019719",
+      "filing_date": "2024-02-26",
+      "period_end": "2023-12-31",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017024019719/brka-20231231.htm",
+      "amendments": [],
+      "financials": {
+        "fiscal_year": 2023,
+        "period_start": "2023-01-01",
+        "period_end": "2023-12-31",
+        "line_items": {
+          "revenue": {
+            "value": 364482000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Revenues",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "cost_of_revenue": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurers report claims and benefits, not cost of revenue."
+          },
+          "gross_profit": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurers have no gross profit line."
+          },
+          "operating_income": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "net_income": {
+            "value": 96223000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetIncomeLoss",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "eps_basic": {
+            "value": null,
+            "unit": "USD/shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "eps_diluted": {
+            "value": null,
+            "unit": "USD/shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "weighted_diluted_shares": {
+            "value": null,
+            "unit": "shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "total_assets": {
+            "value": 1069978000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Assets",
+            "source_accession": "0000950170-25-025210",
+            "note": null
+          },
+          "current_assets": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurer balance sheets are not split into current and noncurrent."
+          },
+          "total_liabilities": {
+            "value": 499208000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Liabilities",
+            "source_accession": "0000950170-25-025210",
+            "note": null
+          },
+          "current_liabilities": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurer balance sheets are not split into current and noncurrent."
+          },
+          "equity": {
+            "value": 561273000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquity",
+            "source_accession": "0000950170-25-025210",
+            "note": null
+          },
+          "equity_incl_nci": {
+            "value": 567509000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "cash": {
+            "value": 38643000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "long_term_debt": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "short_term_debt": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "total_debt": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "No debt tag reported for this period."
+          },
+          "operating_cash_flow": {
+            "value": 49196000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "capex": {
+            "value": 19409000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "shares_outstanding": {
+            "value": null,
+            "unit": "shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          }
+        },
+        "ratios": {
+          "gross_margin": {
+            "value": null,
+            "unit": "ratio",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurers have no gross profit line."
+          },
+          "operating_margin": {
+            "value": null,
+            "unit": "ratio",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "Input not available: operating income."
+          },
+          "net_margin": {
+            "value": 0.2639993195823113,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "roe": {
+            "value": 0.1859926142629195,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average shareholders' equity."
+          },
+          "roa": {
+            "value": 0.09534378726572908,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average total assets."
+          },
+          "debt_to_equity": {
+            "value": null,
+            "unit": "ratio",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "Input not available: total debt."
+          },
+          "current_ratio": {
+            "value": null,
+            "unit": "ratio",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurer balance sheets are not split into current and noncurrent."
+          },
+          "free_cash_flow": {
+            "value": 29787000000.0,
+            "unit": "USD",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Operating cash flow minus capital expenditure."
+          },
+          "revenue_yoy": {
+            "value": 0.20681411827031315,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_income_yoy": {
+            "value": null,
+            "unit": "ratio",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Prior-year net income is zero or negative, so growth is not meaningful."
+          }
+        }
+      },
+      "ai_analysis": null
+    },
+    {
+      "fiscal_year": 2022,
+      "accession_number": "0000950170-23-004451",
+      "filing_date": "2023-02-27",
+      "period_end": "2022-12-31",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017023004451/brka-20221231.htm",
+      "amendments": [],
+      "financials": {
+        "fiscal_year": 2022,
+        "period_start": "2022-01-01",
+        "period_end": "2022-12-31",
+        "line_items": {
+          "revenue": {
+            "value": 302020000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Revenues",
+            "source_accession": "0000950170-25-025210",
+            "note": null
+          },
+          "cost_of_revenue": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurers report claims and benefits, not cost of revenue."
+          },
+          "gross_profit": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurers have no gross profit line."
+          },
+          "operating_income": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "net_income": {
+            "value": -22759000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetIncomeLoss",
+            "source_accession": "0000950170-25-025210",
+            "note": null
+          },
+          "eps_basic": {
+            "value": null,
+            "unit": "USD/shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "eps_diluted": {
+            "value": null,
+            "unit": "USD/shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "weighted_diluted_shares": {
+            "value": null,
+            "unit": "shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "total_assets": {
+            "value": 948465000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Assets",
+            "source_accession": "0000950170-25-025210",
+            "note": null
+          },
+          "current_assets": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurer balance sheets are not split into current and noncurrent."
+          },
+          "total_liabilities": {
+            "value": 466784000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Liabilities",
+            "source_accession": "0000950170-24-019719",
+            "note": null
+          },
+          "current_liabilities": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurer balance sheets are not split into current and noncurrent."
+          },
+          "equity": {
+            "value": 473424000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquity",
+            "source_accession": "0000950170-24-019719",
+            "note": null
+          },
+          "equity_incl_nci": {
+            "value": 481681000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "cash": {
+            "value": 36399000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+            "source_accession": "0001193125-26-083899",
+            "note": null
+          },
+          "long_term_debt": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "short_term_debt": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "total_debt": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "No debt tag reported for this period."
+          },
+          "operating_cash_flow": {
+            "value": 37350000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "source_accession": "0000950170-25-025210",
+            "note": null
+          },
+          "capex": {
+            "value": 15464000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "source_accession": "0000950170-25-025210",
+            "note": null
+          },
+          "shares_outstanding": {
+            "value": null,
+            "unit": "shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          }
+        },
+        "ratios": {
+          "gross_margin": {
+            "value": null,
+            "unit": "ratio",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurers have no gross profit line."
+          },
+          "operating_margin": {
+            "value": null,
+            "unit": "ratio",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "Input not available: operating income."
+          },
+          "net_margin": {
+            "value": -0.07535593669293424,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "roe": {
+            "value": -0.046464813504787046,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average shareholders' equity."
+          },
+          "roa": {
+            "value": -0.023858232264225808,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average total assets."
+          },
+          "debt_to_equity": {
+            "value": null,
+            "unit": "ratio",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "Input not available: total debt."
+          },
+          "current_ratio": {
+            "value": null,
+            "unit": "ratio",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurer balance sheets are not split into current and noncurrent."
+          },
+          "free_cash_flow": {
+            "value": 21886000000.0,
+            "unit": "USD",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Operating cash flow minus capital expenditure."
+          },
+          "revenue_yoy": {
+            "value": 0.09354237196082327,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_income_yoy": {
+            "value": -1.2530549162191311,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          }
+        }
+      },
+      "ai_analysis": null
+    },
+    {
+      "fiscal_year": 2021,
+      "accession_number": "0001564590-22-007322",
+      "filing_date": "2022-02-28",
+      "period_end": "2021-12-31",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000156459022007322/brka-10k_20211231.htm",
+      "amendments": [],
+      "financials": {
+        "fiscal_year": 2021,
+        "period_start": "2021-01-01",
+        "period_end": "2021-12-31",
+        "line_items": {
+          "revenue": {
+            "value": 276185000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Revenues",
+            "source_accession": "0000950170-24-019719",
+            "note": null
+          },
+          "cost_of_revenue": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurers report claims and benefits, not cost of revenue."
+          },
+          "gross_profit": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurers have no gross profit line."
+          },
+          "operating_income": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "net_income": {
+            "value": 89937000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetIncomeLoss",
+            "source_accession": "0000950170-24-019719",
+            "note": null
+          },
+          "eps_basic": {
+            "value": null,
+            "unit": "USD/shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "eps_diluted": {
+            "value": null,
+            "unit": "USD/shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "weighted_diluted_shares": {
+            "value": null,
+            "unit": "shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "total_assets": {
+            "value": 959388000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Assets",
+            "source_accession": "0000950170-24-019719",
+            "note": null
+          },
+          "current_assets": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurer balance sheets are not split into current and noncurrent."
+          },
+          "total_liabilities": {
+            "value": 448485000000.0,
+            "unit": "USD",
+            "status": "derived",
+            "tag": null,
+            "source_accession": null,
+            "note": "Not reported; derived as total liabilities and equity minus total equity (includes any temporary equity)."
+          },
+          "current_liabilities": {
+            "value": null,
+            "unit": "USD",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurer balance sheets are not split into current and noncurrent."
+          },
+          "equity": {
+            "value": 506199000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquity",
+            "source_accession": "0000950170-23-004451",
+            "note": null
+          },
+          "equity_incl_nci": {
+            "value": 510299000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+            "source_accession": "0000950170-25-025210",
+            "note": null
+          },
+          "cash": {
+            "value": 88706000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+            "source_accession": "0000950170-25-025210",
+            "note": null
+          },
+          "long_term_debt": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "short_term_debt": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "total_debt": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "No debt tag reported for this period."
+          },
+          "operating_cash_flow": {
+            "value": 39427000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "source_accession": "0000950170-24-019719",
+            "note": null
+          },
+          "capex": {
+            "value": 13276000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "source_accession": "0000950170-24-019719",
+            "note": null
+          },
+          "shares_outstanding": {
+            "value": null,
+            "unit": "shares",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          }
+        },
+        "ratios": {
+          "gross_margin": {
+            "value": null,
+            "unit": "ratio",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurers have no gross profit line."
+          },
+          "operating_margin": {
+            "value": null,
+            "unit": "ratio",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "Input not available: operating income."
+          },
+          "net_margin": {
+            "value": 0.3256404221807846,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "roe": {
+            "value": 0.18946809597593334,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average shareholders' equity."
+          },
+          "roa": {
+            "value": 0.09812466962010608,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average total assets."
+          },
+          "debt_to_equity": {
+            "value": null,
+            "unit": "ratio",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "Input not available: total debt."
+          },
+          "current_ratio": {
+            "value": null,
+            "unit": "ratio",
+            "status": "not_meaningful",
+            "tag": null,
+            "source_accession": null,
+            "note": "Insurer balance sheets are not split into current and noncurrent."
+          },
+          "free_cash_flow": {
+            "value": 26151000000.0,
+            "unit": "USD",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Operating cash flow minus capital expenditure."
+          },
+          "revenue_yoy": {
+            "value": 0.12462792013975132,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_income_yoy": {
+            "value": 1.115119587968298,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          }
+        }
+      },
+      "ai_analysis": null
+    }
+  ]
 }

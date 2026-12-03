@@ -224,3 +224,73 @@ def remove_ticker(
         "cache_preserved": not purged,
         "purged": purged,
     }
+
+
+def queue_ticker_for_scoring(
+    ticker: str,
+    cfg: Config,
+    client: SecClient | None,
+    paths: Paths,
+    latest_only: bool = True,
+    output_dir: Path | None = None,
+    web_analysis_dir: Path | None = None,
+) -> dict[str, Any]:
+    """Ensure a ticker's latest 10-K is cached, parsed, and queued for AI scoring."""
+    ticker = ticker.strip().upper()
+    if not ticker:
+        raise ValueError("Ticker cannot be empty.")
+
+    existing = stored_filings(ticker, paths.filings)
+    downloaded = 0
+    reused = len(existing)
+    if not existing:
+        if client is None:
+            raise ValueError(
+                f"No cached 10-K HTML found for {ticker}; SEC client is required to download it."
+            )
+        company = next(
+            (c for c in resolve_universe(client, cfg.universe) if c.ticker.upper() == ticker),
+            None,
+        )
+        if company is None:
+            raise ValueError(f"Ticker {ticker} was not found in configured universe.")
+        n_years = cfg.universe.n_fiscal_years
+        sub = client.submissions(company.filings_cik, min_10k=n_years + 1)
+        facts = client.companyfacts(company.filings_cik)
+        tenks = annual_filings(sub, company.filings_cik, n_years)
+        if not tenks:
+            raise ValueError(f"No 10-K filings found on SEC EDGAR for {ticker}.")
+        labels = fiscal_year_labels(facts_to_frame(facts, load_tag_map()))
+        targets = [max(tenks, key=lambda f: f["report_date"])] if latest_only else tenks
+        downloaded = 0
+        reused = 0
+        for f in targets:
+            end = pd.Timestamp(f["report_date"])
+            near = [e for e in labels if abs((e - end).days) <= 7]
+            fy = labels[near[0]].fiscal_year if near else fallback_fiscal_year(end)
+            meta, is_new = store_filing(
+                client, ticker, company.filings_cik, fy, f, sub, paths.filings
+            )
+            downloaded += int(is_new)
+            reused += int(not is_new)
+            sections_for(meta, paths)
+        existing = stored_filings(ticker, paths.filings)
+    else:
+        targets = [existing[0]] if latest_only else existing
+        for meta in targets:
+            sections_for(meta, paths)
+
+    latest_fy = existing[0]["fiscal_year"]
+    years = [latest_fy] if latest_only else [m["fiscal_year"] for m in existing]
+    queued = plan([ticker], cfg.ai, paths, years=years)
+    out_dir = output_dir or (ROOT / "output")
+    web_ana = web_analysis_dir or (cfg.paths.web_data / "analysis")
+    build_output(ticker, paths, output_dir=out_dir, web_dir=web_ana)
+    write_web_measures(web_ana)
+    return {
+        "ticker": ticker,
+        "fiscal_year": latest_fy,
+        "filings_downloaded": downloaded,
+        "filings_reused_from_cache": reused,
+        "plan": queued,
+    }

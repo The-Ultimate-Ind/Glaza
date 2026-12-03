@@ -21,9 +21,11 @@
         </div>
         <div class="head-actions" id="local-actions" hidden>
           <span class="badge cache-badge" id="cache-badge"></span>
+          <button class="btn" id="open-check-updates" type="button">Check EDGAR updates</button>
           <button class="btn primary" id="open-add-ticker" type="button">+ Add ticker</button>
         </div>
       </div>
+      <div class="notice" id="home-update-banner" hidden aria-live="polite"></div>
     </div>
 
     <div class="grid grid-4" id="stats"></div>
@@ -37,8 +39,9 @@
         <label class="visually-hidden" for="search">Search companies</label>
         <input id="search" class="search" type="search" placeholder="Search by name, ticker or sector"
           autocomplete="off">
-        <div class="seg" role="group" aria-label="Statement type" id="type-filter">
+        <div class="seg" role="group" aria-label="Company filter" id="type-filter">
           <button type="button" data-type="all" aria-pressed="true">All</button>
+          <button type="button" data-type="scored" aria-pressed="false">Scored only</button>
           <button type="button" data-type="standard" aria-pressed="false">Standard</button>
           <button type="button" data-type="flagged" aria-pressed="false">Banks &amp; insurers</button>
         </div>
@@ -65,8 +68,18 @@
       <form id="add-ticker-form" class="form" style="margin-top:14px">
         <label>Ticker symbol
           <input id="ticker-input" name="ticker" required maxlength="10" placeholder="e.g. NFLX"
-            autocomplete="off" style="text-transform:uppercase">
+            autocomplete="off">
         </label>
+        <div id="sec-email-wrap">
+          <label>SEC Contact Email <span class="small muted">(required by SEC EDGAR User-Agent policy; saved locally)</span>
+            <input id="sec-email-input" name="contact_email" type="email" placeholder="you@example.com"
+              autocomplete="email">
+          </label>
+        </div>
+        <div id="sec-email-saved" class="small muted" hidden>
+          SEC Contact Email: <b id="sec-email-display"></b>
+          <button type="button" class="sort-btn" id="edit-sec-email" style="margin-left:8px;color:var(--accent-text)">Change</button>
+        </div>
         <div class="co-actions">
           <button class="btn primary" id="submit-add-ticker" type="submit">Add &amp; cache</button>
           <button class="btn" id="cancel-add-ticker" type="button">Cancel</button>

@@ -241,8 +241,16 @@ export function metricTip(label, fy, metric) {
   return { title: `${label} · FY${fy}`, rows, note: metric.note || undefined };
 }
 
-export function showError(container, err) {
+export function showError(container, err, { ticker } = {}) {
+  const is404 = /\b404\b/.test(err?.message || "");
+  if (ticker && is404) {
+    container.innerHTML = `<div class="card card-pad" style="display:grid;gap:10px;max-width:560px">
+      <h2>Ticker <code>${esc(ticker.toUpperCase())}</code> is not in Glaza yet</h2>
+      <p class="muted">It isn’t part of the current exported universe. You can return to the company directory or add it via the <b>+ Add ticker</b> button on the home page when running locally.</p>
+      <div><a class="btn primary sm" href="index.html">← Back to all companies</a></div>
+    </div>`;
+    return;
+  }
   container.innerHTML = `<div class="card error">Could not load the data: ${esc(err.message)}.
-    Serve the <code>web/</code> folder via <code>glaza serve</code> or HTTP after running
-    <code>glaza export</code>.</div>`;
+    <div style="margin-top:8px"><a class="btn sm" href="index.html">← Back to all companies</a></div></div>`;
 }

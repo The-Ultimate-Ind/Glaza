@@ -6,5 +6,1336 @@
     "name": "COCA COLA CO",
     "sector": "Manufacturing"
   },
-  "filings": []
+  "filings": [
+    {
+      "fiscal_year": 2025,
+      "accession_number": "0001628280-26-010047",
+      "filing_date": "2026-02-20",
+      "period_end": "2025-12-31",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm",
+      "amendments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "period_start": "2025-01-01",
+        "period_end": "2025-12-31",
+        "line_items": {
+          "revenue": {
+            "value": 47941000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Revenues",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "cost_of_revenue": {
+            "value": 18397000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CostOfGoodsAndServicesSold",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "gross_profit": {
+            "value": 29544000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "GrossProfit",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "operating_income": {
+            "value": 13762000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "OperatingIncomeLoss",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "net_income": {
+            "value": 13107000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetIncomeLoss",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "eps_basic": {
+            "value": 3.05,
+            "unit": "USD/shares",
+            "status": "reported",
+            "tag": "EarningsPerShareBasic",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "eps_diluted": {
+            "value": 3.04,
+            "unit": "USD/shares",
+            "status": "reported",
+            "tag": "EarningsPerShareDiluted",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "weighted_diluted_shares": {
+            "value": 4313000000.0,
+            "unit": "shares",
+            "status": "reported",
+            "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "total_assets": {
+            "value": 104816000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Assets",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "current_assets": {
+            "value": 31044000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "AssetsCurrent",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "total_liabilities": {
+            "value": 70541000000.0,
+            "unit": "USD",
+            "status": "derived",
+            "tag": null,
+            "source_accession": null,
+            "note": "Not reported; derived as total liabilities and equity minus total equity (includes any temporary equity)."
+          },
+          "current_liabilities": {
+            "value": 21281000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "LiabilitiesCurrent",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "equity": {
+            "value": 32169000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquity",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "equity_incl_nci": {
+            "value": 34275000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "cash": {
+            "value": 10270000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "long_term_debt": {
+            "value": 43941000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "short_term_debt": {
+            "value": 1495000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CommercialPaper",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "total_debt": {
+            "value": 45436000000.0,
+            "unit": "USD",
+            "status": "derived",
+            "tag": null,
+            "source_accession": null,
+            "note": "Long-term debt incl. current portion + CommercialPaper."
+          },
+          "operating_cash_flow": {
+            "value": 7408000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "capex": {
+            "value": 2112000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "shares_outstanding": {
+            "value": 4300723069.0,
+            "unit": "shares",
+            "status": "reported",
+            "tag": "dei:EntityCommonStockSharesOutstanding",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          }
+        },
+        "ratios": {
+          "gross_margin": {
+            "value": 0.6162574831563797,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "operating_margin": {
+            "value": 0.28706117936630443,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_margin": {
+            "value": 0.2733985523873094,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "roe": {
+            "value": 0.45969311705392374,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average shareholders' equity."
+          },
+          "roa": {
+            "value": 0.12764589876561244,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average total assets."
+          },
+          "debt_to_equity": {
+            "value": 1.4124156796916285,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "current_ratio": {
+            "value": 1.4587660354306657,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "free_cash_flow": {
+            "value": 5296000000.0,
+            "unit": "USD",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Operating cash flow minus capital expenditure."
+          },
+          "revenue_yoy": {
+            "value": 0.018699135164998548,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_income_yoy": {
+            "value": 0.2329037719875835,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          }
+        }
+      },
+      "ai_analysis": null
+    },
+    {
+      "fiscal_year": 2024,
+      "accession_number": "0000021344-25-000011",
+      "filing_date": "2025-02-20",
+      "period_end": "2024-12-31",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm",
+      "amendments": [],
+      "financials": {
+        "fiscal_year": 2024,
+        "period_start": "2024-01-01",
+        "period_end": "2024-12-31",
+        "line_items": {
+          "revenue": {
+            "value": 47061000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Revenues",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "cost_of_revenue": {
+            "value": 18324000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CostOfGoodsAndServicesSold",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "gross_profit": {
+            "value": 28737000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "GrossProfit",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "operating_income": {
+            "value": 9992000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "OperatingIncomeLoss",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "net_income": {
+            "value": 10631000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetIncomeLoss",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "eps_basic": {
+            "value": 2.47,
+            "unit": "USD/shares",
+            "status": "reported",
+            "tag": "EarningsPerShareBasic",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "eps_diluted": {
+            "value": 2.46,
+            "unit": "USD/shares",
+            "status": "reported",
+            "tag": "EarningsPerShareDiluted",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "weighted_diluted_shares": {
+            "value": 4320000000.0,
+            "unit": "shares",
+            "status": "reported",
+            "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "total_assets": {
+            "value": 100549000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Assets",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "current_assets": {
+            "value": 25997000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "AssetsCurrent",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "total_liabilities": {
+            "value": 74177000000.0,
+            "unit": "USD",
+            "status": "derived",
+            "tag": null,
+            "source_accession": null,
+            "note": "Not reported; derived as total liabilities and equity minus total equity (includes any temporary equity)."
+          },
+          "current_liabilities": {
+            "value": 25249000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "LiabilitiesCurrent",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "equity": {
+            "value": 24856000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquity",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "equity_incl_nci": {
+            "value": 26372000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "cash": {
+            "value": 10828000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "long_term_debt": {
+            "value": 43023000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "short_term_debt": {
+            "value": 1139000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CommercialPaper",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "total_debt": {
+            "value": 44162000000.0,
+            "unit": "USD",
+            "status": "derived",
+            "tag": null,
+            "source_accession": null,
+            "note": "Long-term debt incl. current portion + CommercialPaper."
+          },
+          "operating_cash_flow": {
+            "value": 6805000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "capex": {
+            "value": 2064000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "shares_outstanding": {
+            "value": 4301000395.0,
+            "unit": "shares",
+            "status": "reported",
+            "tag": "dei:EntityCommonStockSharesOutstanding",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          }
+        },
+        "ratios": {
+          "gross_margin": {
+            "value": 0.6106330082233696,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "operating_margin": {
+            "value": 0.21232018019166612,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_margin": {
+            "value": 0.22589830220352308,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "roe": {
+            "value": 0.4185680256708073,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average shareholders' equity."
+          },
+          "roa": {
+            "value": 0.10724734176704397,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average total assets."
+          },
+          "debt_to_equity": {
+            "value": 1.7767138719021565,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "current_ratio": {
+            "value": 1.0296249356410154,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "free_cash_flow": {
+            "value": 4741000000.0,
+            "unit": "USD",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Operating cash flow minus capital expenditure."
+          },
+          "revenue_yoy": {
+            "value": 0.028565808453905772,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_income_yoy": {
+            "value": -0.007746873249953379,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          }
+        }
+      },
+      "ai_analysis": null
+    },
+    {
+      "fiscal_year": 2023,
+      "accession_number": "0000021344-24-000009",
+      "filing_date": "2024-02-20",
+      "period_end": "2023-12-31",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000009/ko-20231231.htm",
+      "amendments": [],
+      "financials": {
+        "fiscal_year": 2023,
+        "period_start": "2023-01-01",
+        "period_end": "2023-12-31",
+        "line_items": {
+          "revenue": {
+            "value": 45754000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Revenues",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "cost_of_revenue": {
+            "value": 18520000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CostOfGoodsAndServicesSold",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "gross_profit": {
+            "value": 27234000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "GrossProfit",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "operating_income": {
+            "value": 11311000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "OperatingIncomeLoss",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "net_income": {
+            "value": 10714000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetIncomeLoss",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "eps_basic": {
+            "value": 2.48,
+            "unit": "USD/shares",
+            "status": "reported",
+            "tag": "EarningsPerShareBasic",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "eps_diluted": {
+            "value": 2.47,
+            "unit": "USD/shares",
+            "status": "reported",
+            "tag": "EarningsPerShareDiluted",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "weighted_diluted_shares": {
+            "value": 4339000000.0,
+            "unit": "shares",
+            "status": "reported",
+            "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "total_assets": {
+            "value": 97703000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Assets",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          },
+          "current_assets": {
+            "value": 26732000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "AssetsCurrent",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          },
+          "total_liabilities": {
+            "value": 70223000000.0,
+            "unit": "USD",
+            "status": "derived",
+            "tag": null,
+            "source_accession": null,
+            "note": "Not reported; derived as total liabilities and equity minus total equity (includes any temporary equity)."
+          },
+          "current_liabilities": {
+            "value": 23571000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "LiabilitiesCurrent",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          },
+          "equity": {
+            "value": 25941000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquity",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          },
+          "equity_incl_nci": {
+            "value": 27480000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          },
+          "cash": {
+            "value": 9366000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "long_term_debt": {
+            "value": 37507000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "LongTermDebt",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "short_term_debt": {
+            "value": 4209000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CommercialPaper",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          },
+          "total_debt": {
+            "value": 41716000000.0,
+            "unit": "USD",
+            "status": "derived",
+            "tag": null,
+            "source_accession": null,
+            "note": "Long-term debt incl. current portion + CommercialPaper."
+          },
+          "operating_cash_flow": {
+            "value": 11599000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "capex": {
+            "value": 1852000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "source_accession": "0001628280-26-010047",
+            "note": null
+          },
+          "shares_outstanding": {
+            "value": 4312456168.0,
+            "unit": "shares",
+            "status": "reported",
+            "tag": "dei:EntityCommonStockSharesOutstanding",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          }
+        },
+        "ratios": {
+          "gross_margin": {
+            "value": 0.5952266468505486,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "operating_margin": {
+            "value": 0.24721335839489444,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_margin": {
+            "value": 0.23416531887922368,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "roe": {
+            "value": 0.4281660871997762,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average shareholders' equity."
+          },
+          "roa": {
+            "value": 0.11250301891151177,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average total assets."
+          },
+          "debt_to_equity": {
+            "value": 1.6081107127712886,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "current_ratio": {
+            "value": 1.1341054685842773,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "free_cash_flow": {
+            "value": 9747000000.0,
+            "unit": "USD",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Operating cash flow minus capital expenditure."
+          },
+          "revenue_yoy": {
+            "value": 0.06394753976374301,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_income_yoy": {
+            "value": 0.12282540347935433,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          }
+        }
+      },
+      "ai_analysis": null
+    },
+    {
+      "fiscal_year": 2022,
+      "accession_number": "0000021344-23-000011",
+      "filing_date": "2023-02-21",
+      "period_end": "2022-12-31",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/21344/000002134423000011/ko-20221231.htm",
+      "amendments": [],
+      "financials": {
+        "fiscal_year": 2022,
+        "period_start": "2022-01-01",
+        "period_end": "2022-12-31",
+        "line_items": {
+          "revenue": {
+            "value": 43004000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Revenues",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          },
+          "cost_of_revenue": {
+            "value": 18000000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CostOfGoodsAndServicesSold",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          },
+          "gross_profit": {
+            "value": 25004000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "GrossProfit",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          },
+          "operating_income": {
+            "value": 10909000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "OperatingIncomeLoss",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          },
+          "net_income": {
+            "value": 9542000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetIncomeLoss",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          },
+          "eps_basic": {
+            "value": 2.2,
+            "unit": "USD/shares",
+            "status": "reported",
+            "tag": "EarningsPerShareBasic",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          },
+          "eps_diluted": {
+            "value": 2.19,
+            "unit": "USD/shares",
+            "status": "reported",
+            "tag": "EarningsPerShareDiluted",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          },
+          "weighted_diluted_shares": {
+            "value": 4350000000.0,
+            "unit": "shares",
+            "status": "reported",
+            "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          },
+          "total_assets": {
+            "value": 92763000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Assets",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "current_assets": {
+            "value": 22591000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "AssetsCurrent",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "total_liabilities": {
+            "value": 66937000000.0,
+            "unit": "USD",
+            "status": "derived",
+            "tag": null,
+            "source_accession": null,
+            "note": "Not reported; derived as total liabilities and equity minus total equity (includes any temporary equity)."
+          },
+          "current_liabilities": {
+            "value": 19724000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "LiabilitiesCurrent",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "equity": {
+            "value": 24105000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquity",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "equity_incl_nci": {
+            "value": 25826000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "cash": {
+            "value": 9519000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          },
+          "long_term_debt": {
+            "value": 36776000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "LongTermDebt",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "short_term_debt": {
+            "value": 2373000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "ShortTermBorrowings",
+            "source_accession": "0000021344-23-000011",
+            "note": null
+          },
+          "total_debt": {
+            "value": 39149000000.0,
+            "unit": "USD",
+            "status": "derived",
+            "tag": null,
+            "source_accession": null,
+            "note": "Long-term debt incl. current portion + ShortTermBorrowings."
+          },
+          "operating_cash_flow": {
+            "value": 11018000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          },
+          "capex": {
+            "value": 1484000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "source_accession": "0000021344-25-000011",
+            "note": null
+          },
+          "shares_outstanding": {
+            "value": 4326691783.0,
+            "unit": "shares",
+            "status": "reported",
+            "tag": "dei:EntityCommonStockSharesOutstanding",
+            "source_accession": "0000021344-23-000011",
+            "note": null
+          }
+        },
+        "ratios": {
+          "gross_margin": {
+            "value": 0.5814342851827737,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "operating_margin": {
+            "value": 0.2536740768300623,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_margin": {
+            "value": 0.2218863361547763,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "roe": {
+            "value": 0.4051460597826087,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average shareholders' equity."
+          },
+          "roa": {
+            "value": 0.10198966422078165,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average total assets."
+          },
+          "debt_to_equity": {
+            "value": 1.6241028832192492,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "current_ratio": {
+            "value": 1.1453559115798013,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "free_cash_flow": {
+            "value": 9534000000.0,
+            "unit": "USD",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Operating cash flow minus capital expenditure."
+          },
+          "revenue_yoy": {
+            "value": 0.11250808433579107,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_income_yoy": {
+            "value": -0.02343670044007773,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          }
+        }
+      },
+      "ai_analysis": null
+    },
+    {
+      "fiscal_year": 2021,
+      "accession_number": "0000021344-22-000009",
+      "filing_date": "2022-02-22",
+      "period_end": "2021-12-31",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/21344/000002134422000009/ko-20211231.htm",
+      "amendments": [],
+      "financials": {
+        "fiscal_year": 2021,
+        "period_start": "2021-01-01",
+        "period_end": "2021-12-31",
+        "line_items": {
+          "revenue": {
+            "value": 38655000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Revenues",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "cost_of_revenue": {
+            "value": 15357000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CostOfGoodsAndServicesSold",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "gross_profit": {
+            "value": 23298000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "GrossProfit",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "operating_income": {
+            "value": 10308000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "OperatingIncomeLoss",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "net_income": {
+            "value": 9771000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetIncomeLoss",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "eps_basic": {
+            "value": 2.26,
+            "unit": "USD/shares",
+            "status": "reported",
+            "tag": "EarningsPerShareBasic",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "eps_diluted": {
+            "value": 2.25,
+            "unit": "USD/shares",
+            "status": "reported",
+            "tag": "EarningsPerShareDiluted",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "weighted_diluted_shares": {
+            "value": 4340000000.0,
+            "unit": "shares",
+            "status": "reported",
+            "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "total_assets": {
+            "value": 94354000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Assets",
+            "source_accession": "0000021344-23-000011",
+            "note": null
+          },
+          "current_assets": {
+            "value": 22545000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "AssetsCurrent",
+            "source_accession": "0000021344-23-000011",
+            "note": null
+          },
+          "total_liabilities": {
+            "value": 69494000000.0,
+            "unit": "USD",
+            "status": "derived",
+            "tag": null,
+            "source_accession": null,
+            "note": "Not reported; derived as total liabilities and equity minus total equity (includes any temporary equity)."
+          },
+          "current_liabilities": {
+            "value": 19950000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "LiabilitiesCurrent",
+            "source_accession": "0000021344-23-000011",
+            "note": null
+          },
+          "equity": {
+            "value": 22999000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquity",
+            "source_accession": "0000021344-23-000011",
+            "note": null
+          },
+          "equity_incl_nci": {
+            "value": 24860000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+            "source_accession": "0000021344-23-000011",
+            "note": null
+          },
+          "cash": {
+            "value": 9684000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "long_term_debt": {
+            "value": 39454000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "LongTermDebt",
+            "source_accession": "0000021344-23-000011",
+            "note": null
+          },
+          "short_term_debt": {
+            "value": 3307000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "ShortTermBorrowings",
+            "source_accession": "0000021344-23-000011",
+            "note": null
+          },
+          "total_debt": {
+            "value": 42761000000.0,
+            "unit": "USD",
+            "status": "derived",
+            "tag": null,
+            "source_accession": null,
+            "note": "Long-term debt incl. current portion + ShortTermBorrowings."
+          },
+          "operating_cash_flow": {
+            "value": 12625000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "capex": {
+            "value": 1367000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "source_accession": "0000021344-24-000009",
+            "note": null
+          },
+          "shares_outstanding": {
+            "value": 4335473308.0,
+            "unit": "shares",
+            "status": "reported",
+            "tag": "dei:EntityCommonStockSharesOutstanding",
+            "source_accession": "0000021344-22-000009",
+            "note": null
+          }
+        },
+        "ratios": {
+          "gross_margin": {
+            "value": 0.6027163368257664,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "operating_margin": {
+            "value": 0.26666666666666666,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_margin": {
+            "value": 0.2527745440434614,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "roe": {
+            "value": 0.46200765993664,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average shareholders' equity."
+          },
+          "roa": {
+            "value": 0.10758051197357556,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average total assets."
+          },
+          "debt_to_equity": {
+            "value": 1.8592547502065306,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "current_ratio": {
+            "value": 1.130075187969925,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "free_cash_flow": {
+            "value": 11258000000.0,
+            "unit": "USD",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Operating cash flow minus capital expenditure."
+          },
+          "revenue_yoy": {
+            "value": 0.17086690494941537,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_income_yoy": {
+            "value": 0.26126242416419254,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          }
+        }
+      },
+      "ai_analysis": null
+    }
+  ]
 }

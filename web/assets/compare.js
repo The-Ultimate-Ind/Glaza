@@ -119,8 +119,19 @@ async function render() {
 function aiRows(chosen) {
   const head = `<tr class="group"><td colspan="${chosen.length + 1}">AI measures, latest fiscal year
     (0 to 10, 10 = most favorable / lowest risk)</td></tr>`;
-  return head + measures.filter((m) => m.enabled).map((m) => `<tr><td>${esc(m.name)}</td>${chosen.map((c) => {
-    const r = analyses.get(c.t)?.filings[0]?.ai_analysis?.measures.find((x) => x.measure_id === m.id);
+  const on = measures.filter((m) => m.enabled);
+  const comp = `<tr><td><b>Composite AI Score</b></td>${chosen.map((c) => {
+    const filing = analyses.get(c.t)?.filings?.find((f) => f.ai_analysis?.measures?.some((m) => m.status === "scored"))
+      || analyses.get(c.t)?.filings?.[0];
+    const scored = (filing?.ai_analysis?.measures || []).filter((m) => m.status === "scored");
+    if (!scored.length) return `<td class="r"><span class="badge">Not scored yet</span></td>`;
+    const avg = (scored.reduce((s, m) => s + m.score, 0) / scored.length).toFixed(1);
+    return `<td class="r"><span class="badge emerald">${avg}/10 · ${scored.length}/${on.length}</span></td>`;
+  }).join("")}</tr>`;
+  return head + comp + on.map((m) => `<tr><td>${esc(m.name)}</td>${chosen.map((c) => {
+    const filing = analyses.get(c.t)?.filings?.find((f) => f.ai_analysis?.measures?.some((x) => x.status === "scored"))
+      || analyses.get(c.t)?.filings?.[0];
+    const r = filing?.ai_analysis?.measures.find((x) => x.measure_id === m.id);
     return `<td class="r">${scoreChip(r?.status || "pending", r?.score)}</td>`;
   }).join("")}</tr>`).join("");
 }

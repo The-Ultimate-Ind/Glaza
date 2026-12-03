@@ -4,7 +4,11 @@ import {
   bindTips, cellText, displayName, esc, fmtDate, fmtMoney, fmtPct, loadCard, loadIndex,
   metricTip, renderShell, showError, statementLabel, tipAttr,
 } from "./app.js";
-import { loadAnalysis, loadMeasures, renderAnalysis, sectionName } from "./analysis.js";
+import {
+  bindUnscoredActions, compositeBanner, compositeSummary, latestScoredFiling,
+  loadAnalysis, loadMeasures, renderAnalysis, renderOverviewHighlights, sectionName,
+  unscoredCardHtml,
+} from "./analysis.js";
 import { columnChart, legendHTML, lineChart } from "./charts.js";
 
 renderShell("home");
@@ -170,12 +174,21 @@ function header(card, latest) {
     ${notes.map((n) => `<div class="notice warn" style="margin-top:16px">${esc(n)}</div>`).join("")}`;
 }
 
-function kpis(latest, prev) {
+function kpis(latest, prev, comp, scoredFy) {
   const li = latest.line_items, ra = latest.ratios;
   const tile = (label, value, d) => `<div class="card stat">
     <span class="stat-label">${label}</span><span class="stat-value">${value}</span>${d}</div>`;
   const fcfText = ra.free_cash_flow.status === "not_meaningful" ? "n/m" : fmtMoney(ra.free_cash_flow.value);
-  return `<div class="grid grid-4" style="margin-top:28px">
+  const aiVal = comp.avg != null ? `${comp.avg.toFixed(1)}<small style="font-size:15px;font-weight:500;color:var(--text-2)">/10</small>` : "—";
+  const aiSub = comp.avg != null
+    ? `<span class="delta up">${comp.scoredCount}/${comp.totalCount} scored · FY${scoredFy} →</span>`
+    : `<span class="delta na">Not scored yet · Click to view →</span>`;
+  return `<div class="grid grid-5" style="margin-top:24px">
+    <button class="card stat stat-btn" id="kpi-ai-score" type="button">
+      <span class="stat-label">Composite AI score</span>
+      <span class="stat-value">${aiVal}</span>
+      ${aiSub}
+    </button>
     ${tile("Revenue", fmtMoney(li.revenue.value), delta(val(latest, "revenue"), val(prev, "revenue")))}
     ${tile("Net income", fmtMoney(li.net_income.value), delta(val(latest, "net_income"), val(prev, "net_income")))}
     ${tile("Net margin", fmtPct(ra.net_margin.value), delta(val(latest, "net_margin"), val(prev, "net_margin"), "pp"))}
@@ -281,46 +294,104 @@ function filings(card) {
 
 async function main() {
   const app = document.getElementById("app");
-  const ticker = new URLSearchParams(location.search).get("t") || "AAPL";
-  let index, card, analysis, measures;
+  const ticker = (new URLSearchParams(location.search).get("t") || "AAPL").toUpperCase();
+  let index, card, analysis, measures, apiStatus;
   try {
-    [index, card, analysis, measures] = await Promise.all(
-      [loadIndex(), loadCard(ticker), loadAnalysis(ticker), loadMeasures()]);
+    [index, card, analysis, measures, apiStatus] = await Promise.all([
+      loadIndex(),
+      loadCard(ticker),
+      loadAnalysis(ticker),
+      loadMeasures(),
+      fetch("/api/status", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+    ]);
   } catch (err) {
-    showError(app, err);
+    showError(app, err, { ticker });
     return;
   }
   const labels = Object.fromEntries(index.metrics.map((m) => [m.id, m.label]));
   const years = card.financials;
   const latest = years.at(-1), prev = years.at(-2);
+  const scoredFiling = latestScoredFiling(analysis);
+  const comp = compositeSummary(measures, scoredFiling);
   document.title = `${displayName(card.identity.name)} (${card.identity.ticker}) · Glaza`;
 
   const charts = chartCards(years);
+  const bannerHtml = comp.scoredItems.length
+    ? compositeBanner(measures, scoredFiling)
+    : unscoredCardHtml(card.identity.ticker, apiStatus);
+  const aiSub = comp.scoredItems.length
+    ? "Click any verified quote to open its surrounding 10-K context."
+    : "Qualitative scoring runs locally or via scheduled queue — XBRL data is ready.";
+  const aiCountLabel = comp.scoredItems.length ? `${comp.scoredCount}/${comp.totalCount}` : "0";
+
   app.innerHTML = `
     ${header(card, latest)}
-    ${kpis(latest, prev)}
-    <section class="section">
-      <div class="section-head"><h2>${years.length}-year trends</h2>
+    ${kpis(latest, prev, comp, scoredFiling?.fiscal_year ?? latest.fiscal_year)}
+    <nav class="tab-bar" role="tablist" aria-label="Company sections">
+      <button type="button" class="tab-btn" role="tab" data-tab="overview" aria-selected="true">Overview</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="ai" aria-selected="false">AI Scores <span class="tab-count">${aiCountLabel}</span></button>
+      <button type="button" class="tab-btn" role="tab" data-tab="financials" aria-selected="false">Financials</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="checks" aria-selected="false">Filings &amp; Checks</button>
+    </nav>
+
+    <section class="section" data-panel="overview" style="margin-top:20px">
+      ${bannerHtml}
+      <div id="overview-highlights"></div>
+      <div class="section-head" style="margin-top:24px"><h2>${years.length}-year trends</h2>
         <p>Computed from XBRL facts. Hover a chart for exact values.</p></div>
       ${charts.html}
     </section>
-    <section class="section">
+
+    <section class="section" data-panel="ai" hidden style="margin-top:20px">
+      <div class="section-head"><h2>AI analysis of the 10-K text</h2>
+        <p>${aiSub}</p></div>
+      <div id="analysis"></div>
+    </section>
+
+    <section class="section" data-panel="financials" hidden style="margin-top:20px">
       <div class="section-head"><h2>Financial statements</h2>
         <p>Annual values from 10-K filings; restated figures use the newest filing.</p></div>
       ${statements(years, labels)}
     </section>
-    <section class="section">
-      <div class="section-head"><h2>AI analysis of the 10-K text</h2>
-        <p>Click any verified quote to open its surrounding 10-K context.</p></div>
-      <div id="analysis"></div>
-    </section>
-    <section class="section grid grid-2">
+
+    <section class="section grid grid-2" data-panel="checks" hidden style="margin-top:20px">
       <div><div class="section-head"><h2>Data checks</h2></div>${checks(card)}</div>
       <div><div class="section-head"><h2>Source filings</h2></div>${filings(card)}</div>
     </section>`;
+
+  const TABS = new Set(["overview", "ai", "financials", "checks"]);
+  const activateTab = (tab, updateHash = true) => {
+    const next = TABS.has(tab) ? tab : "overview";
+    app.querySelectorAll("[data-tab]").forEach((b) =>
+      b.setAttribute("aria-selected", String(b.dataset.tab === next)));
+    app.querySelectorAll("[data-panel]").forEach((p) => { p.hidden = p.dataset.panel !== next; });
+    if (updateHash) history.replaceState(null, "", `#${next}`);
+  };
+
+  const initialTab = (location.hash || "#overview").replace("#", "");
+  activateTab(initialTab, false);
+
   drawCharts(charts);
-  renderAnalysis(document.getElementById("analysis"), analysis, measures);
+  if (comp.scoredItems.length) {
+    renderOverviewHighlights(
+      document.getElementById("overview-highlights"),
+      analysis,
+      measures,
+      scoredFiling,
+      { onJumpAi: () => activateTab("ai") },
+    );
+  } else {
+    bindUnscoredActions(app.querySelector('[data-panel="overview"]'), card.identity.ticker, apiStatus);
+  }
+  renderAnalysis(document.getElementById("analysis"), analysis, measures, {
+    ticker: card.identity.ticker,
+    apiStatus,
+  });
   bindTips(app);
+
+  app.querySelectorAll("[data-tab]").forEach((b) =>
+    b.addEventListener("click", () => activateTab(b.dataset.tab)));
+  document.getElementById("kpi-ai-score")?.addEventListener("click", () => activateTab("ai"));
 
   document.getElementById("export-md")?.addEventListener("click", () => {
     downloadBlob(`${card.identity.ticker}_glaza_dossier.md`,
