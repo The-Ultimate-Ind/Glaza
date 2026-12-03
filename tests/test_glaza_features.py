@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from types import SimpleNamespace
 
 import duckdb
 import pytest
@@ -350,10 +351,114 @@ def test_background_task_manager_and_cli_parser():
             break
     assert cur["status"] == "done" and cur["result"] == {"ok": True}
 
+    def prog_fn(report):
+        report("Step 2: doing work")
+        return {"stepped": True}
+
+    t2 = spawn_background_task("unit_prog", prog_fn)
+    for _ in range(50):
+        cur2 = get_task(t2["task_id"])
+        if cur2["status"] == "done":
+            break
+    assert cur2["status"] == "done" and cur2["result"] == {"stepped": True}
+
     ap = cli.build_parser()
     assert ap.parse_args(["cache"]).cmd == "cache"
     assert ap.parse_args(["add", "NFLX"]).ticker == "NFLX"
     assert ap.parse_args(["query", "SELECT 1"]).sql == "SELECT 1"
+
+
+def test_add_ticker_progress_and_latest_only_queue(tmp_path: Path, monkeypatch):
+    from glaza.config import ROOT
+
+    cfg_path = tmp_path / "config.yaml"
+    cfg_path.write_text((ROOT / "config.yaml").read_text(encoding="utf-8"), encoding="utf-8")
+    save_universe_tickers([], cfg_path)
+    cfg = load_config(cfg_path)
+    cfg.paths.raw = tmp_path / "raw" / "sec"
+    cfg.paths.processed = tmp_path / "processed"
+    cfg.paths.web_data = tmp_path / "web_data"
+    cfg.paths.schema_dir = tmp_path / "schema"
+    paths = Paths(tmp_path / "scoring", tmp_path / "filings", cfg.paths.web_data / "companies")
+
+    class FakeClient:
+        offline = False
+
+        def ticker_map(self, refresh=False):
+            return {"TST": {"cik_str": 1, "ticker": "TST", "title": "Test Co"}}
+
+        def submissions(self, cik, min_10k=6, refresh=False):
+            return {"cik": 1, "sic": "3571", "name": "Test Co", "tickers": ["TST"]}
+
+        def companyfacts(self, cik, refresh=False):
+            return {"facts": {}}
+
+    monkeypatch.setattr(
+        cache,
+        "resolve_universe",
+        lambda c, u: [SimpleNamespace(ticker="TST", cik=1, filings_cik=1)],
+    )
+    monkeypatch.setattr(cache, "extract_all", lambda c, client=None: None)
+    monkeypatch.setattr(cache, "export_all", lambda *a, **k: None)
+    monkeypatch.setattr(
+        cache,
+        "annual_filings",
+        lambda sub, cik, n: [
+            {"report_date": "2024-12-31", "accession_number": "0000000001-25-000001"},
+            {"report_date": "2025-12-31", "accession_number": "0000000001-26-000001"},
+        ],
+    )
+    monkeypatch.setattr(cache, "facts_to_frame", lambda f, tm: None)
+    monkeypatch.setattr(cache, "fiscal_year_labels", lambda df: {})
+
+    def fake_store(client, ticker, cik, fy, f, sub, filings_dir):
+        folder = filings_dir / ticker / str(fy)
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / "doc.htm").write_bytes(_filing_html(fy))
+        meta = {
+            "ticker": ticker,
+            "cik": cik,
+            "fiscal_year": fy,
+            "form": "10-K",
+            "accession_number": f["accession_number"],
+            "filing_date": f"{fy + 1}-02-01",
+            "report_date": f["report_date"],
+            "source_url": "https://www.sec.gov/x.htm",
+            "document": "doc.htm",
+            "bytes": 100,
+            "sha256": f"sha{fy}",
+            "amendments": [],
+        }
+        write_json(folder / "meta.json", meta)
+        return meta, True
+
+    monkeypatch.setattr(cache, "store_filing", fake_store)
+    monkeypatch.setattr(
+        cache,
+        "build_output",
+        lambda t, p, output_dir=None, web_dir=None: write_json(web_dir / f"{t}.json", {}),
+    )
+    monkeypatch.setattr(cache, "write_web_measures", lambda *a, **k: None)
+
+    events = []
+    res = cache.add_ticker(
+        "TST",
+        cfg,
+        FakeClient(),
+        paths,
+        config_path=cfg_path,
+        latest_only_plan=True,
+        auto_score=True,
+        progress=events.append,
+        output_dir=tmp_path / "out",
+        web_analysis_dir=tmp_path / "web_data" / "analysis",
+    )
+    assert res["latest_fiscal_year"] == 2025
+    assert res["filings_downloaded"] == 2
+    assert res["auto_scored"] is False
+    assert res["plan"]["jobs_created"] == 1
+    assert any("Downloading & parsing TST FY2025" in m for m in events)
+    assert any("Queuing TST FY2025" in m for m in events)
 
 
 def test_save_sec_contact_email_writes_local_config_and_rejects_bad_email(

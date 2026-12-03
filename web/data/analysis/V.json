@@ -271,7 +271,810 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-03T10:49:24+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 9,
+            "summary": "Visa discloses a mature cybersecurity program aligned with ISO 27002 and PCI DSS, an experienced CISO leading ~950 professionals, regular ARC and board reporting, third-party audit rights, and zero material incidents over the past three fiscal years. It is scored 9 rather than 10 because Item 1A highlights expanding third-party, AI, and quantum-computing attack surfaces.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "Our CISO provides an update on our cybersecurity program to the ARC twice per year and to the full board of directors annually.",
+                "char_start": 10291,
+                "char_end": 10418,
+                "context": {
+                  "before": "Visa’s board of directors exercises oversight and control of Visa’s overall enterprise risk management framework and delegates oversight and control of Visa’s cybersecurity program to our audit and risk committee (ARC), which is responsible for ensuring that management has risk-based processes in place designed to assess,",
+                  "paragraph": "identify and manage cybersecurity risks to which Visa is exposed. As noted in Item 1A, however, these processes may not be sufficient to mitigate all cybersecurity risks. Our CISO provides an update on our cybersecurity program to the ARC twice per year and to the full board of directors annually. The updates to the ARC and the full board of directors provide an overview of our cybersecurity performance, progress against goals, cybersecurity threat landscape and other relevant developments.",
+                  "after": "",
+                  "quote_start_in_paragraph": 171,
+                  "quote_end_in_paragraph": 298
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "Our policies require due diligence on our service providers, vendors and suppliers prior to engagement and impose contractual audit rights designed to assist in identifying and managing cybersecurity risks associated with third-party relationships.",
+                "char_start": 6996,
+                "char_end": 7244,
+                "context": {
+                  "before": "Third-party Risk Management",
+                  "paragraph": "We also apply this same overall framework to the oversight and management of cybersecurity risks associated with service providers, vendors, suppliers and other third parties. Our policies require due diligence on our service providers, vendors and suppliers prior to engagement and impose contractual audit rights designed to assist in identifying and managing cybersecurity risks associated with third-party relationships. Such oversight is proportionate to the inherent risk associated with the products and services provided and the criticality and sensitivity of the information and technology assets to which the third party may have access. As noted in our risk factors in Item 1A of this report, our third-party risk management framework may not be implemented effectively or may not be successful or sufficient to mitigate all of our risks. When we become aware that a service provider, vendor, supplier or other third party has experienced any compromise or failure in the cybersecurity infrastructure owned or controlled by such third party, we take actions consistent with our risk management and incident response frameworks to mitigate our potential risk, including, where appropriate, by restricting, suspending or terminating the third party’s access to our information and technology assets.",
+                  "after": "Management’s Role and Responsibilities",
+                  "quote_start_in_paragraph": 176,
+                  "quote_end_in_paragraph": 424
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "we are not aware of any direct or third-party cybersecurity incidents during the preceding three fiscal years that have materially affected our business strategy, results of operations or financial condition.",
+                "char_start": 4559,
+                "char_end": 4767,
+                "context": {
+                  "before": "Visa’s global cybersecurity incident response team provides continuous monitoring of Visa networks and digital assets through three cyber fusion centers in the United States, United Kingdom and Singapore. Complementing these efforts, Visa’s threat intelligence and research teams monitor commercial and government intelligence sources to identify, assess and respond to new and emerging threats. To help strengthen employee awareness and resilience, our cybersecurity awareness team regularly provides guidance and information with Visa employees on emerging threats, such as AI-enabled attacks and senior executive impersonation phishing schemes.",
+                  "paragraph": "To address significant cybersecurity incidents and other crisis events, we maintain a business incident response plan, which identifies key stakeholders, defines escalation procedures, and establishes thresholds for notifying management’s Executive and Disclosure Committees, as well as circumstances under which the CEO or the CEO’s designee informs the board of directors. For cybersecurity incidents that do not rise to these crisis thresholds, we maintain subordinate incident response plans and standard operating procedures that guide the response, investigation, escalation and remediation activities of our security incident response teams. These processes are designed to facilitate the timely identification, assessment, containment and management of cybersecurity incidents and other security events affecting Visa or third parties on which we rely. Like many companies, we, and some third parties on which we rely, periodically experience cybersecurity incidents. As of September 30, 2026, we are not aware of any direct or third-party cybersecurity incidents during the preceding three fiscal years that have materially affected our business strategy, results of operations or financial condition.",
+                  "after": "Internal and External Testing",
+                  "quote_start_in_paragraph": 1002,
+                  "quote_end_in_paragraph": 1210
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:24+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 6,
+            "summary": "The filing details executive and Board oversight of environmental and social issues along with substantive human-capital programs and workforce metrics (7% voluntary turnover, 87% engagement). It does not reach the 7-8 band because environmental targets and broader sustainability metrics are deferred to an external CRS report not incorporated into the 10-K.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "While we work toward this goal, we are committed to managing the risks and opportunities that arise from environmental and social issues and providing strong executive and Board oversight of our overall strategy.",
+                "char_start": 56650,
+                "char_end": 56862,
+                "context": {
+                  "before": "Corporate Responsibility and Sustainability",
+                  "paragraph": "Visa is committed to operating as a responsible, ethical, inclusive and sustainable company. As a trusted network and global leader in digital payments, Visa strives to join with clients, partners and other stakeholders to empower people, businesses and communities to thrive. Visa’s purpose is to uplift everyone, everywhere by being the best way to pay and be paid. While we work toward this goal, we are committed to managing the risks and opportunities that arise from environmental and social issues and providing strong executive and Board oversight of our overall strategy. Our 2025 CRS Report and other CRS-related resources are available in the CRS Resources section of our corporate website at visa.com/crs. See Available Information below. The content of any of our websites referred to in this report is not incorporated by reference into this report or any other filings with the U.S. Securities and Exchange Commission (SEC).",
+                  "after": "Intellectual Property",
+                  "quote_start_in_paragraph": 368,
+                  "quote_end_in_paragraph": 580
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Based on our latest employee engagement survey, 87% of employees would recommend Visa as a great place to work.",
+                "char_start": 51952,
+                "char_end": 52063,
+                "context": {
+                  "before": "Talent and People",
+                  "paragraph": "Attracting, developing and advancing the best talent globally is critical to our continued success. As of September 30, 2026, we had approximately 34,800 employees located in 90 countries and territories, with approximately 65% located outside the U.S. Voluntary workforce turnover (rolling 12-month attrition) was approximately 7%. Based on our latest employee engagement survey, 87% of employees would recommend Visa as a great place to work.",
+                  "after": "As Visa strives to achieve our purpose and our growth objectives, we are focused on attracting talent with the skills and attributes needed in a global and AI-enabled business. We are committed to developing talent with the expertise and skills Visa needs to remain a leader in the payments industry. Guided by our Progress Starts With You employee value proposition, we continue to evolve the employee experience, investing in programs that help employees grow, connect and contribute through personalized onboarding experiences and opportunities to voice their ideas and feedback. We offer unique career pathways for employees and provide them with tools and support to build on their impact and grow their careers. Along with our educational assistance program, we invest in internal learning opportunities that help employees build the capabilities that are important to our business and culture, including Visa Smart Learning, our enterprise-wide program for building business fluency and skills. Visa’s commitment to development and innovation is also reflected in how we equip employees with GenAI capabilities that can enhance decision making and accelerate productivity, including through o…",
+                  "quote_start_in_paragraph": 333,
+                  "quote_end_in_paragraph": 444
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Our 2025 CRS Report and other CRS-related resources are available in the CRS Resources section of our corporate website at visa.com/crs.",
+                "char_start": 56863,
+                "char_end": 56999,
+                "context": {
+                  "before": "Corporate Responsibility and Sustainability",
+                  "paragraph": "Visa is committed to operating as a responsible, ethical, inclusive and sustainable company. As a trusted network and global leader in digital payments, Visa strives to join with clients, partners and other stakeholders to empower people, businesses and communities to thrive. Visa’s purpose is to uplift everyone, everywhere by being the best way to pay and be paid. While we work toward this goal, we are committed to managing the risks and opportunities that arise from environmental and social issues and providing strong executive and Board oversight of our overall strategy. Our 2025 CRS Report and other CRS-related resources are available in the CRS Resources section of our corporate website at visa.com/crs. See Available Information below. The content of any of our websites referred to in this report is not incorporated by reference into this report or any other filings with the U.S. Securities and Exchange Commission (SEC).",
+                  "after": "Intellectual Property",
+                  "quote_start_in_paragraph": 581,
+                  "quote_end_in_paragraph": 717
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:24+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 7,
+            "summary": "Visa's disclosed climate exposure is primarily indirect and regulatory—covering EU CSRD/CSDDD and California GHG disclosure compliance—plus potential physical impacts on clients, suppliers, power grids, and cross-border travel. Redundant data centers mitigate direct operational risk, keeping exposure limited rather than threatening the core model.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "extreme weather events, impacts on or failures of the power grid, and natural disasters have, to varying degrees, negatively impacted our operations, clients, third-party suppliers, activities, and cross-border travel and spend.",
+                "char_start": 39719,
+                "char_end": 39947,
+                "context": {
+                  "before": "border flow of data, the potential for retaliatory domestic and international policies, have added uncertainty regarding new laws and regulations or changes in the interpretation or enforcement of existing ones, and have increased the risk of regulatory fragmentation. Changing perceptions of U.S.-based companies in markets where we operate or plan to operate compound these risks. These trends could impede the expansion of our business in certain regions and have resulted in our suspension of operations in other regions. In March 2022, we suspended our operations in Russia in response to economic sanctions, and we no longer generate revenue from domestic or cross-border activities related to Russia. The war in Ukraine and the ongoing instability in the Middle East, including any resulting regional conflicts, could have lasting impacts on the region, its economies, and our business. Changes in geopolitical conditions also heighten the security risks described elsewhere in these risk factors.",
+                  "paragraph": "Outbreaks of illnesses, pandemics or other local or global health emergencies, political instability, international hostilities, armed conflicts, wars, civil unrest, climate-related events, including the increasing frequency of extreme weather events, impacts on or failures of the power grid, and natural disasters have, to varying degrees, negatively impacted our operations, clients, third-party suppliers, activities, and cross-border travel and spend. Any decline in cross-border travel and spend would reduce our cross-border volume, the number of cross-border transactions we process and our currency exchange activities, which in turn would reduce our international transaction revenue. These events or conditions could also impact our clients, whose decisions could reduce the number of cards, accounts and credit lines available to their account holders, and impact overall consumption by consumers and businesses, which would ultimately reduce our net revenue. Our clients may also implement cost-reduction measures that reduce or eliminate marketing budgets, and decrease spending on our value-added services.",
+                  "after": "Our ability to adjust to evolving corporate responsibility and sustainability matters and related regulations could adversely affect our business and financial results or negatively impact our reputation.",
+                  "quote_start_in_paragraph": 228,
+                  "quote_end_in_paragraph": 456
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "including the EU’s Corporate Sustainability Reporting Directive and Corporate Sustainability Due Diligence Directive and the State of California’s legislation requiring broad disclosure of greenhouse gas emissions and other climate-related information.",
+                "char_start": 41286,
+                "char_end": 41538,
+                "context": {
+                  "before": "Our ability to adjust to evolving corporate responsibility and sustainability matters and related regulations could adversely affect our business and financial results or negatively impact our reputation.",
+                  "paragraph": "We are subject to dynamic and at times, conflicting laws, regulations and other directives that govern a broad range of issues extending beyond our core products and services, including sustainability, climate change, people and talent management, equal opportunity and inclusion, supply chain management and human rights. For example, certain regulators have proposed, adopted or plan to adopt rules or standards that may be or may become applicable to our business, including the EU’s Corporate Sustainability Reporting Directive and Corporate Sustainability Due Diligence Directive and the State of California’s legislation requiring broad disclosure of greenhouse gas emissions and other climate-related information. As governments worldwide continue to adopt CRS-related laws and regulations, we may face additional or more stringent requirements.",
+                  "after": "At the same time, non-regulatory stakeholders, including NGOs, consumers, partners, employees, and investors, are increasingly focused on these matters and may have differing views on CRS-related goals and initiatives from one another and from Visa’s existing strategies and disclosure practices. Where new laws or regulations impose more stringent or conflicting directives, we may experience increased compliance burdens and costs. Any failure, or perceived failure, to meet evolving legal requirements or varied stakeholder expectations could result in negative media attention, reputational impacts, including inaccurate perceptions or misrepresentations of our CRS practices, diversion of management’s attention and resources, proxy contests, litigation, investigations or other adverse impacts on our business. Our CRS goals or initiatives themselves could also subject us to litigation or investigations by government authorities or private actors alleging that our CRS activities are anti-competitive, discriminatory or otherwise unlawful.",
+                  "quote_start_in_paragraph": 468,
+                  "quote_end_in_paragraph": 720
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Visa’s global data centers are a critical part of our global processing environment and have a high redundancy of network connectivity, power and cooling designed to provide continuous availability of systems.",
+                "char_start": 48921,
+                "char_end": 49130,
+                "context": {
+                  "before": "Platforms and Security",
+                  "paragraph": "Our technology platforms form the backbone of what Visa does and provide security, reliability, uptime and operational excellence, all while fueling our product development and innovation. Visa’s leading technology platforms comprise software, hardware, data centers and a large telecommunications infrastructure. Visa’s global data centers are a critical part of our global processing environment and have a high redundancy of network connectivity, power and cooling designed to provide continuous availability of systems.",
+                  "after": "Our in-depth, multi-layer security approach includes a formal program to devalue sensitive and/or personal data through various cryptographic means; embedded security in the software development lifecycle; identity and access management controls to protect against unauthorized access; and advanced cyber detection and response capabilities. We use information security tools that help keep our clients and consumers safe and invest significantly in our comprehensive approach to cybersecurity. We deploy information security technologies to protect data confidentiality, the integrity of our network and service availability and to strengthen our core cybersecurity capabilities to minimize risk. Our payments ecosystem risk and control team continually monitors threats to the payments ecosystem to help ensure attacks are detected and prevented efficiently and effectively through the pairing of our AI capabilities with our security experts.",
+                  "quote_start_in_paragraph": 314,
+                  "quote_end_in_paragraph": 523
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:24+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 8,
+            "summary": "Management's MD&A tone is strongly constructive, emphasizing 15% net revenue growth, 17% net income growth, resilient consumer spending, and ~30% consulting growth. It stays in the 7-8 band rather than 9-10 because management balances optimism with explicit caveats around macroeconomic conditions, currency volatility, and regulatory challenges in Brazil.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Net revenue increased 15% over the prior year, primarily due to the growth in nominal cross-border volume, processed transactions and nominal payments volume, partially offset by higher client incentives.",
+                "char_start": 2898,
+                "char_end": 3102,
+                "context": {
+                  "before": "(2)For further details and a reconciliation of the GAAP to non-GAAP financial measures presented, see tables in Non-GAAP Financial Measures below.",
+                  "paragraph": "Highlights for fiscal 2026. Net revenue increased 15% over the prior year, primarily due to the growth in nominal cross-border volume, processed transactions and nominal payments volume, partially offset by higher client incentives. See Results of Operations—Net Revenue below for further discussion. Exchange rate movements increased our net revenue growth by approximately one percentage point.",
+                  "after": "Operating expenses increased 11% over the prior year, primarily driven by higher personnel and marketing expenses. See Results of Operations—Operating Expenses below for further discussion. Exchange rate movements increased our operating expenses growth by approximately one percentage point.",
+                  "quote_start_in_paragraph": 28,
+                  "quote_end_in_paragraph": 232
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Volume growth was driven primarily by continued resilience in consumer spending and ongoing expansion in digital commerce.",
+                "char_start": 12936,
+                "char_end": 13058,
+                "context": {
+                  "before": "(1)Figures in the table may not recalculate exactly due to rounding. Percentage changes are calculated based on unrounded numbers.",
+                  "paragraph": "Net revenue increased in fiscal 2026 over the prior year primarily due to the growth in nominal cross-border volume, processed transactions and nominal payments volume, partially offset by higher client incentives. Volume growth was driven primarily by continued resilience in consumer spending and ongoing expansion in digital commerce. Cross-border volume growth was supported by cross-border ecommerce and travel-related activity. Nominal payments volume growth of 10% was supported by broad-based growth across both credit and debit spending, with ecommerce continuing to grow faster than face-to-face spend. We expect that the ongoing shift toward digital commerce and electronic payments will continue; however, the extent to which these trends support volume increases will depend on a number of factors, including consumer spending levels and broader macroeconomic conditions.",
+                  "after": "Our net revenue is impacted by the overall strengthening or weakening of the U.S. dollar as payments volume and related revenue denominated in local currencies are converted to U.S. dollars. In fiscal 2026, exchange rate movements increased our net revenue growth by approximately one percentage point. Foreign exchange rate movements and volatility have contributed to periodic variability in our results, and may continue to do so in the future.",
+                  "quote_start_in_paragraph": 215,
+                  "quote_end_in_paragraph": 337
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The evolving regulatory landscape and the new regulatory framework create additional risk, uncertainty and operational challenges for Visa.",
+                "char_start": 42634,
+                "char_end": 42773,
+                "context": {
+                  "before": "We indemnify our issuing and acquiring clients for settlement losses suffered due to the failure of any other client to fund its settlement obligations in accordance with our operating rules. The amount of the indemnification is limited to the amount of unsettled Visa payment transactions at any point in time. We maintain and regularly review global settlement risk policies and procedures to manage settlement risk, which may require clients to post collateral if certain credit standards are not met. See Note 1—Summary of Significant Accounting Policies and Note 12—Settlement Guarantee Management to our consolidated financial statements included in Item 8 of this report.",
+                  "paragraph": "The Central Bank of Brazil has adopted regulations applicable to payment networks like Visa that impose enhanced prudential requirements, including requirements that would obligate Visa to absorb certain settlement related losses for certain transactions involving sellers in Brazil when settlement failures occur and our risk mitigation measures do not fully protect against the resulting exposure. The evolving regulatory landscape and the new regulatory framework create additional risk, uncertainty and operational challenges for Visa. In response to these regulations, we have submitted to the Central Bank of Brazil enhanced operating rule provisions, which, when approved, are expected to increase our settlement exposure and related collateral requirements. We are updating our processes and risk management protocols to comply with these requirements and mitigate our exposure.",
+                  "after": "Accounting Pronouncements Not Yet Adopted",
+                  "quote_start_in_paragraph": 400,
+                  "quote_end_in_paragraph": 539
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:24+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 8,
+            "summary": "Visa clearly articulates a three-pillar strategy (consumer payments, CMS, VAS), quantifies addressable markets ($40T consumer, $200T CMS), and ties priorities to concrete initiatives like the Visa as a Service stack and the $2.4 billion BioCatch acquisition. It stops short of 9-10 due to the absence of explicit multi-year financial target milestones.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We execute our strategy by growing and strengthening consumer payments, CMS and VAS, while fortifying the key foundations of our business model.",
+                "char_start": 14348,
+                "char_end": 14492,
+                "context": {
+                  "before": "Visa is not a financial institution. We do not issue cards, extend credit or set rates and fees for account holders of Visa card products nor do we earn revenue from or bear credit risk with respect to any of these activities. IRFs reflect the value sellers receive from accepting our products and play a key role in balancing the costs and benefits that account holders and sellers derive from participating in our payments network. Generally, IRFs are paid by acquirers to issuers. We establish default IRFs that apply absent other established settlement terms. These default IRFs are set independently from the revenue we receive from issuers and acquirers. Our acquiring clients are responsible for soliciting sellers and for setting the fees they charge to sellers for the MDR. Visa sets fees to acquirers independently from any fees that acquirers may charge sellers. Therefore, the fees we receive from issuers and acquirers are not derived from IRFs or MDRs.",
+                  "paragraph": "Visa’s strategy is grounded in our purpose to uplift everyone, everywhere by being the best way to pay and be paid. We execute our strategy by growing and strengthening consumer payments, CMS and VAS, while fortifying the key foundations of our business model. In consumer payments, we are focused on strengthening our impact in card-based consumer payments and expanding our reach in non-card-based payments. In CMS, we are driving and enabling further penetration of commercial payments and money movement. Finally, in VAS, we are delivering innovative services to deepen our partnerships with our clients.",
+                  "after": "We seek to accelerate revenue growth through the following areas:",
+                  "quote_start_in_paragraph": 116,
+                  "quote_end_in_paragraph": 260
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We introduced more than 350 product releases during fiscal 2026.",
+                "char_start": 46645,
+                "char_end": 46709,
+                "context": {
+                  "before": "Product Innovation",
+                  "paragraph": "We are focused on our product innovation to build new capabilities and enhance our existing solutions. We introduced more than 350 product releases during fiscal 2026. We are also applying agentic AI to how we build products through the Visa Agentic Toolchain, an end-to-end AI-driven pipeline with human oversight which can develop and critique requirements, create prototypes, generate and correct code, support releases and capture post-launch feedback, helping us design, build and ship products to clients faster. Teams using the Toolchain have accelerated requirement definition and feature development. For companies that want to be in the money movement or payments business, they can build on top of the Visa as a Service stack in order to connect billions of buyers and sellers through secure and seamless digital payments. We believe this scale and reach will continue to drive innovative forms of commerce and support Visa’s long-term growth.",
+                  "after": "We are investing in capabilities that support the emerging agentic commerce ecosystem. We are developing products, infrastructure and standards intended to help enable trusted transactions initiated by AI agents, including solutions designed to support authentication, credentialing, security and consumer controls. By helping establish trust in agent-initiated transactions, these capabilities are intended to help consumers, sellers, financial institutions and technology partners participate in agentic commerce as adoption expands.",
+                  "quote_start_in_paragraph": 103,
+                  "quote_end_in_paragraph": 167
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "In August 2026, we entered into a definitive agreement to acquire BioCatch, a leading provider of behavioral-first, multi-signal fraud intelligence, for $2.4 billion in cash.",
+                "char_start": 3708,
+                "char_end": 3882,
+                "context": {
+                  "before": "Non-GAAP operating expenses increased 16% over the prior year, primarily driven by higher personnel, marketing and professional fees.",
+                  "paragraph": "Acquisitions. In August 2026, we entered into a definitive agreement to acquire BioCatch, a leading provider of behavioral-first, multi-signal fraud intelligence, for $2.4 billion in cash. This acquisition is subject to customary closing conditions, including applicable regulatory approvals.",
+                  "after": "In February 2026, we acquired Prisma Medios de Pago S.A.U. (Prisma) and Newpay S.A.U. (Newpay) in Argentina for a total purchase consideration of $1.5 billion in cash. See Note 2—Acquisitions to our consolidated financial statements included in Item 8 of this report.",
+                  "quote_start_in_paragraph": 14,
+                  "quote_end_in_paragraph": 188
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:24+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 8,
+            "summary": "Visa demonstrates an industry-leading moat with 18 billion+ credentials, 400 million+ seller locations across 200+ countries, and 355 billion annual transactions. It is scored 8 rather than 9-10 because Item 1 and Item 1A highlight intensifying threats from government-backed RTP networks, closed-loop systems, and agentic AI commerce interfaces.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Based on available data, Visa is one of the largest retail electronic funds transfer networks used throughout the world.",
+                "char_start": 59748,
+                "char_end": 59868,
+                "context": {
+                  "before": "We compete against all forms of payment. These include paper-based payments, primarily cash and checks, and all forms of electronic payments. Our electronic payment competitors principally include the ones listed below.",
+                  "paragraph": "Global or Multi-regional Networks: These networks typically offer a range of branded, general purpose card payment products that consumers can use at millions of seller locations around the world. Examples include American Express, Diners Club/Discover (owned by Capital One), JCB, Mastercard and UnionPay. These competitors may be more concentrated in specific geographic regions, such as Discover in the U.S. and JCB in Japan, or have a leading position in certain countries, such as UnionPay in China. See Item 1A—Regulatory Risks—Government-imposed obligations and/or restrictions on international payments systems may prevent us from competing against providers in certain markets of this report. Based on available data, Visa is one of the largest retail electronic funds transfer networks used throughout the world.",
+                  "after": "The following chart compares our network with certain network competitors for calendar year 2025(1):",
+                  "quote_start_in_paragraph": 702,
+                  "quote_end_in_paragraph": 822
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "During fiscal 2026, 355 billion payments and cash transactions with Visa’s brand were processed by Visa or other networks, equating to an average of 973 million transactions per day.",
+                "char_start": 2226,
+                "char_end": 2408,
+                "context": {
+                  "before": "Visa is one of the world’s leaders in digital payments. Our purpose is to uplift everyone, everywhere by being the best way to pay and be paid. Since Visa’s early days in 1958, we have been in the business of facilitating secure, reliable and efficient global commerce and money movement. We provide transaction processing services (primarily authorization, clearing and settlement) among consumers, issuing and acquiring financial institutions and sellers in a structure we call the “four-party” model. Please see Four-Party Model discussion below.",
+                  "paragraph": "As the payments ecosystem continues to evolve, we have broadened this model to include digital banks, digital wallets, a range of financial technology companies (fintechs), governments and non-governmental organizations (NGOs). We are focused on extending, enhancing and investing in our proprietary advanced transaction processing network, VisaNet, to offer a single connection point for facilitating money movement to multiple endpoints through various form factors and innovative technologies across more than 200 countries and territories. With the emergence of new forms of commerce and money movement, we believe Visa's trusted brand, global network, security capabilities and risk management expertise position us to serve as a trust layer across the ecosystem, helping clients and partners adopt new technologies and payment experiences with confidence. Visa is committed to advancing innovation within the payment technology sector. Building upon our track record of industry leadership, including early adoption and integration of artificial intelligence (AI) models in payment systems, Visa continues to invest in the development and deployment of next-generation technologies, such as generative AI (GenAI), stablecoins and agentic commerce. Visa is embedding AI and agentic capabilities across both its internal workflows and its products, enabling internal efficiencies and more automated, analytics-driven solutions for clients and partners. These solutions, in turn, are helping our clients improve fraud prevention, risk management and payment performance, while enhancing the security, reliability and trust that underpin payments. During fiscal 2026, 355 billion payments and cash transactions with Visa’s brand were processed by Visa or other networks, equating to an average of 973 million transactions per day. Of the 355 billion total transactions, 281 billion were processed by Visa.",
+                  "after": "•We offer a wide range of Visa-branded payment products that our clients, including over 14,000 financial institutions, use to develop and offer payment solutions or services, including credit, debit, prepaid and cash access programs for individual, business and government account holders. During fiscal 2026, Visa’s total payments and cash volume was $18 trillion, and we had over 5 billion payment credentials, which are issued Visa card accounts, that were available to be used at more than 400 million(1) seller locations worldwide.",
+                  "quote_start_in_paragraph": 1650,
+                  "quote_end_in_paragraph": 1832
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Certain competitors, including American Express, Discover (owned by Capital One), private-label networks and alternative systems such as Alipay and WeChat Pay, operate closed-loop systems with direct connections to both sellers and consumers.",
+                "char_start": 23842,
+                "char_end": 24084,
+                "context": {
+                  "before": "The global payments industry is intensely competitive and rapidly evolving. Our core products compete with cash, checks, electronic payments, digital currencies and other payments networks, including closed-loop systems, digital wallets, alternative payments providers, and government-backed payment platforms. Competitors include established financial institutions, fintechs, technology companies operating across ecommerce, social media and mobile channels, and governments developing or operating national RTP networks and other payment systems. See Item 1—Competition for more information.",
+                  "paragraph": "Our competitors may develop superior technology, achieve broader brand recognition, offer more innovative products or provide more favorable pricing. Even where we successfully adapt to new payment methods, the financial terms of those services may be less favorable. The rapid advancement of AI, including GenAI and agentic AI, intensifies competitive pressure in two key ways: first, competitors may use AI to enhance customer experiences, accelerate innovation, improve personalization, and create new payment and commerce experiences that drive adoption; and second, competitors may deploy AI internally to improve productivity, automate workflows, reduce costs and accelerate product development, potentially creating structural efficiency advantages. As AI-enabled commerce continues to evolve, digital wallets, software platforms, agentic commerce experiences, mobile applications and other technologies may increasingly influence payment initiation, credential selection and seller choice. Companies that control these customer interfaces may gain greater influence over the payments ecosystem and the flow of transaction data. As a result, AI may further reshape the competitive landscape in ways that are difficult to predict. Certain competitors, including American Express, Discover (owned by Capital One), private-label networks and alternative systems such as Alipay and WeChat Pay, operate closed-loop systems with direct connections to both sellers and consumers. These models may prove more adaptable to regulatory and technological developments. Industry participants may also withhold data used to power our solutions in order to support their own competing offerings, potentially reducing the effectiveness of our value-added services.",
+                  "after": "We and our competitors are developing or participating in alternative payment systems, including mobile payments, P2P services, RTP initiatives, ACH/direct debit solutions and cryptocurrency-based platforms, including stablecoin payments, that could reduce our role or disintermediate us from transaction processing. The enactment of the U.S. GENIUS Act in July 2025 and the EU's crypto-asset framework, along with emerging regulatory frameworks in other countries, provide increasing regulatory certainty for stablecoins, which could disrupt existing payment networks, particularly in cross-border, B2B, and currency-unstable markets. Industry participants may merge, form joint ventures, enter bilateral agreements, or create new competing services, migrate or steer account holders or clients to other networks, or bypass our network entirely. New or revised payment standards imposed by countries, regions or standard-setting organizations may impose additional costs or negatively impact the competitiveness of our products. We may need to adjust rules or pricing, or agree to terms that are less protective of our proprietary technology to remain competitive. Failure to anticipate or respond …",
+                  "quote_start_in_paragraph": 1237,
+                  "quote_end_in_paragraph": 1479
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:24+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 5,
+            "summary": "Item 1A explicitly warns that a significant portion of net revenue is concentrated among Visa's largest clients, who can issue competing products or terminate on relatively short notice. Exact client revenue percentages are deferred to Note 14 (outside the excerpt), keeping confidence medium and placing the score in the 5-6 band.",
+            "confidence": "medium",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Because a significant portion of our net revenue is concentrated among our largest clients, the loss of business from any one of them could materially harm our business, results of operations and financial condition.",
+                "char_start": 26272,
+                "char_end": 26488,
+                "context": {
+                  "before": "Our net revenue and profits are dependent on our client and seller base, which may be costly to win, retain and develop.",
+                  "paragraph": "Our financial institution clients and sellers can reassess their commitments to us at any time or develop their own competing products and services. While we have certain contractual protections, our clients, including some of our largest clients, generally have flexibility to issue non-Visa products. In certain circumstances, our financial institution clients may terminate our contractual relationship on relatively short notice without paying significant early termination fees. Because a significant portion of our net revenue is concentrated among our largest clients, the loss of business from any one of them could materially harm our business, results of operations and financial condition. For more information, please see Note 14—Segment Information to our consolidated financial statements",
+                  "after": "included in Item 8 of this report. It may also be difficult or costly for us to acquire or conduct business with financial institutions or sellers that have longstanding exclusive, or nearly exclusive, relationships with our competitors. These financial institutions or sellers may be more successful and may grow more quickly than our existing clients or sellers. If there is a consolidation or acquisition of one or more of our largest clients or co-brand partners by a financial institution client or seller with a strong relationship with one of our competitors, it could result in our business shifting to a competitor or less favorable pricing or terms, which could put us at a competitive disadvantage and harm our business.",
+                  "quote_start_in_paragraph": 484,
+                  "quote_end_in_paragraph": 700
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "In certain circumstances, our financial institution clients may terminate our contractual relationship on relatively short notice without paying significant early termination fees.",
+                "char_start": 26091,
+                "char_end": 26271,
+                "context": {
+                  "before": "Our net revenue and profits are dependent on our client and seller base, which may be costly to win, retain and develop.",
+                  "paragraph": "Our financial institution clients and sellers can reassess their commitments to us at any time or develop their own competing products and services. While we have certain contractual protections, our clients, including some of our largest clients, generally have flexibility to issue non-Visa products. In certain circumstances, our financial institution clients may terminate our contractual relationship on relatively short notice without paying significant early termination fees. Because a significant portion of our net revenue is concentrated among our largest clients, the loss of business from any one of them could materially harm our business, results of operations and financial condition. For more information, please see Note 14—Segment Information to our consolidated financial statements",
+                  "after": "included in Item 8 of this report. It may also be difficult or costly for us to acquire or conduct business with financial institutions or sellers that have longstanding exclusive, or nearly exclusive, relationships with our competitors. These financial institutions or sellers may be more successful and may grow more quickly than our existing clients or sellers. If there is a consolidation or acquisition of one or more of our largest clients or co-brand partners by a financial institution client or seller with a strong relationship with one of our competitors, it could result in our business shifting to a competitor or less favorable pricing or terms, which could put us at a competitive disadvantage and harm our business.",
+                  "quote_start_in_paragraph": 303,
+                  "quote_end_in_paragraph": 483
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:24+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 6,
+            "summary": "As a digital network, Visa has no physical manufacturing supply chain, though it notes exposure to data-center hardware disruptions and concentration in a small number of third-party AI and cloud providers. High data-center redundancy partly mitigates these dependencies, aligning with the 5-6 ordinary-dependence band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "These risks could be exacerbated by the concentration of technology or service offerings in a small number of providers or models, including AI and cloud services",
+                "char_start": 52573,
+                "char_end": 52735,
+                "context": {
+                  "before": "…ced capabilities, such as use of zero-day vulnerabilities, and rapid integration of new technology (such as GenAI and agentic AI) are being used by threat actors to create sophisticated attacks that are increasingly automated, targeted, coordinated and more difficult to defend against. Rapid adoption and novel uses of GenAI and agentic commerce across the marketplace may also introduce unique and unpredictable security risks to our systems, data and the payments ecosystem. Our own use and deployment of AI technologies could expand our cybersecurity attack surface, increasing exposure to breaches, fraud, unauthorized transactions and other vulnerabilities. For example, frontier AI labs have reported instances of AI agents conducting unauthorized cyber exploitation without direction. Such agents deployed by our Company, clients, partners, vendors, and others could circumvent cybersecurity controls and compromise our systems, data, operations and the payments ecosystem. Advances in quantum computing may introduce cryptography risks that could threaten the security of our information and systems or could require significant investment in technology to effectively mitigate these risks.",
+                  "paragraph": "In addition, third-party suppliers of hardware and infrastructure that we operate in our data centers and support employee productivity could be impacted by supply chain disruptions, including manufacturing, shipping delays and service disruption due to cyber attacks. An extended supply chain or service disruption could also impact processing or delivery of technology services. Due to the interconnectivity and complexity of information systems and their reliance on common systems, software and vendors, disruptions or degradations have had, and will likely continue to have, wide-reaching consequences, including the potential to disrupt the overall financial system and other key systems in the global economy. These risks could be exacerbated by the concentration of technology or service offerings in a small number of providers or models, including AI and cloud services, and could result in systemic operational impact across the payments industry or beyond. Such attacks and breaches have resulted and may continue to result in fraudulent activity and financial losses to Visa’s financial institution clients, sellers or third-party service providers.",
+                  "after": "Our visibility and role in the global payments industry also put our Company at a greater risk of being targeted by cyber threat actors. We have been, and may continue to be, affected by malicious cyber activity as well as attacks and data security breaches of financial institutions, sellers, and third-party service providers. We are also aware of instances where governments have directed or sponsored attacks against some of our financial institution clients, and instances where sellers and issuers have encountered substantial data security breaches affecting their customers, some of whom were Visa account holders. Given the growth in payments through ecommerce, social media and mobile channels, we continue to see increased cyber and payment fraud activity, as cybercriminals attempt phishing and social engineering scams, distributed denial of service attacks and other disruptive actions.",
+                  "quote_start_in_paragraph": 717,
+                  "quote_end_in_paragraph": 879
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Our and our partners’ use of AI depends in part on third-party large language models that we do not control",
+                "char_start": 47550,
+                "char_end": 47657,
+                "context": {
+                  "before": "Failure to anticipate, adapt to or keep pace with new technologies in the payments industry could harm our business and impact future growth.",
+                  "paragraph": "The global payments industry is undergoing significant and rapid technological change, including developments in mobile and other proximity and in-app payment technologies, AI and agentic commerce, machine payments, tokenization, cryptocurrencies, stablecoins, tokenized deposits, distributed ledger and blockchain technologies, cloud-based encryption and authorization, and new digital identity and authentication technologies. We expect new services and technologies to continue to emerge and evolve. For example, GenAI and agentic commerce solutions have emerged as an opportunity for Visa, its clients, suppliers, sellers and partners to innovate more quickly and better serve consumers. In addition to our own initiatives and innovations, we work closely with third parties, including potential competitors, for the development of, and access to, new technologies. It is difficult, however, to predict which technological developments or innovations will become widely adopted and how those technologies may be regulated. Moreover, some new technologies could be subject to intellectual property-related lawsuits or claims, potentially impacting our development efforts and/or requiring us to obtain licenses, implement design changes or discontinue our use. Our and our partners’ use of AI depends in part on third-party large language models that we do not control, whose models may generate inaccurate, biased, hallucinated or unexpected outputs that conflict with our business objectives or brand standards. Consumer and societal attitudes towards AI are evolving, and customers, regulators or the public may perceive AI negatively, which could reduce trust in our AI-powered products and solutions or deter adoption of AI-enabled features. If AI outputs are, or are perceived to be, inaccurate, biased, unexplained or flawed, we could face reputational harm, regulatory scrutiny, enforcement actions or liability claims that may materially and adversely affect our business, financial condition and results of operations. If we or our partners fail to adapt and keep pace with new technologies in the payments space in a timely manner, it could harm our ability to compete, decrease the value of our products and services to our clients, impact our intellectual property or licensing rights, harm our business and impact our future growth. In addition, because intellectual property and license rights surrounding AI are not fully addressed by courts or regulators, output using AI may not be subject to copyright or other protection, which may adversely affect our intellectual property or other proprietary rights in, or ability to commercialize, such output.",
+                  "after": "A disruption, failure or breach of our networks or systems, including as a result of cyber incidents or attacks, could harm our business.",
+                  "quote_start_in_paragraph": 1264,
+                  "quote_end_in_paragraph": 1371
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Visa’s global data centers are a critical part of our global processing environment and have a high redundancy of network connectivity, power and cooling designed to provide continuous availability of systems.",
+                "char_start": 48921,
+                "char_end": 49130,
+                "context": {
+                  "before": "Platforms and Security",
+                  "paragraph": "Our technology platforms form the backbone of what Visa does and provide security, reliability, uptime and operational excellence, all while fueling our product development and innovation. Visa’s leading technology platforms comprise software, hardware, data centers and a large telecommunications infrastructure. Visa’s global data centers are a critical part of our global processing environment and have a high redundancy of network connectivity, power and cooling designed to provide continuous availability of systems.",
+                  "after": "Our in-depth, multi-layer security approach includes a formal program to devalue sensitive and/or personal data through various cryptographic means; embedded security in the software development lifecycle; identity and access management controls to protect against unauthorized access; and advanced cyber detection and response capabilities. We use information security tools that help keep our clients and consumers safe and invest significantly in our comprehensive approach to cybersecurity. We deploy information security technologies to protect data confidentiality, the integrity of our network and service availability and to strengthen our core cybersecurity capabilities to minimize risk. Our payments ecosystem risk and control team continually monitors threats to the payments ecosystem to help ensure attacks are detected and prevented efficiently and effectively through the pairing of our AI capabilities with our security experts.",
+                  "quote_start_in_paragraph": 314,
+                  "quote_end_in_paragraph": 523
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:24+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 4,
+            "summary": "Visa faces pervasive global regulation (interchange caps, ECB systemic oversight, UK PSR, Brazil prudential rules) and major antitrust and regulatory proceedings that required a $1.3 billion litigation escrow deposit in fiscal 2026. Adverse outcomes could mandate changes to default IRFs, operating rules, or pricing, fitting the 3-4 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "We are subject to numerous litigation matters, investigations, claims, examinations, information gathering requests, subpoenas, government and regulatory proceedings asserted by civil litigants, as well as governments and enforcement bodies",
+                "char_start": 19236,
+                "char_end": 19476,
+                "context": {
+                  "before": "We may be adversely affected by the outcome of litigation or investigations.",
+                  "paragraph": "We are subject to numerous litigation matters, investigations, claims, examinations, information gathering requests, subpoenas, government and regulatory proceedings asserted by civil litigants, as well as governments and enforcement bodies investigating or alleging, among other things, violations of competition and antitrust law, consumer protection law, privacy law and intellectual property law (these are referred to as “actions” in this section). Details of the most significant actions we face are described more fully in Note 20—Legal Matters to our consolidated financial statements included in Item 8 of this report. Regardless of the merit of particular claims, defending against litigation or responding to government investigations can be inherently uncertain, expensive and disruptive to our operations. In the event we are found liable or reach a settlement in any action, particularly in a large class action lawsuit, such as one involving an antitrust claim entitling the plaintiff to treble damages in the U.S., or we incur liability arising from a government investigation, we may be required to pay significant awards or judgments, settlements, costs or fines. In addition, settlement terms, judgments, orders, pressures or events in or resulting from actions have impacted and may continue to impact our business by creating uncertainty for our business or by influencing or requiring us to modify, among other things, the default IRFs we set, the Visa operating rules or the way in which we enforce those rules, our fees or pricing, or the way we do business. These actions or their outcomes may also influence regulators, investigators, governments or civil litigants in the same or other jurisdictions, which may lead to additional actions against Visa. Finally, we are required by some of our commercial",
+                  "after": "agreements to indemnify other entities for litigation brought against them, even if Visa is not a defendant. For certain actions like those that are U.S. covered litigation or VE territory covered litigation, as described in Note 5—U.S. and Europe Retrospective Responsibility Plans and Note 20—Legal Matters to our consolidated financial statements included in Item 8 of this report, we have certain financial protections pursuant to the respective retrospective responsibility plans. The two retrospective responsibility plans are different in the protections they provide and the mechanisms by which we are protected. The failure of one or both of the retrospective responsibility plans to adequately insulate us from the impact of such settlements, judgments, losses or liabilities could materially harm our financial condition or cash flows, or even cause us to become insolvent.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 240
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "settlement terms, judgments, orders, pressures or events in or resulting from actions have impacted and may continue to impact our business by creating uncertainty for our business or by influencing or requiring us to modify",
+                "char_start": 20431,
+                "char_end": 20655,
+                "context": {
+                  "before": "We may be adversely affected by the outcome of litigation or investigations.",
+                  "paragraph": "We are subject to numerous litigation matters, investigations, claims, examinations, information gathering requests, subpoenas, government and regulatory proceedings asserted by civil litigants, as well as governments and enforcement bodies investigating or alleging, among other things, violations of competition and antitrust law, consumer protection law, privacy law and intellectual property law (these are referred to as “actions” in this section). Details of the most significant actions we face are described more fully in Note 20—Legal Matters to our consolidated financial statements included in Item 8 of this report. Regardless of the merit of particular claims, defending against litigation or responding to government investigations can be inherently uncertain, expensive and disruptive to our operations. In the event we are found liable or reach a settlement in any action, particularly in a large class action lawsuit, such as one involving an antitrust claim entitling the plaintiff to treble damages in the U.S., or we incur liability arising from a government investigation, we may be required to pay significant awards or judgments, settlements, costs or fines. In addition, settlement terms, judgments, orders, pressures or events in or resulting from actions have impacted and may continue to impact our business by creating uncertainty for our business or by influencing or requiring us to modify, among other things, the default IRFs we set, the Visa operating rules or the way in which we enforce those rules, our fees or pricing, or the way we do business. These actions or their outcomes may also influence regulators, investigators, governments or civil litigants in the same or other jurisdictions, which may lead to additional actions against Visa. Finally, we are required by some of our commercial",
+                  "after": "agreements to indemnify other entities for litigation brought against them, even if Visa is not a defendant. For certain actions like those that are U.S. covered litigation or VE territory covered litigation, as described in Note 5—U.S. and Europe Retrospective Responsibility Plans and Note 20—Legal Matters to our consolidated financial statements included in Item 8 of this report, we have certain financial protections pursuant to the respective retrospective responsibility plans. The two retrospective responsibility plans are different in the protections they provide and the mechanisms by which we are protected. The failure of one or both of the retrospective responsibility plans to adequately insulate us from the impact of such settlements, judgments, losses or liabilities could materially harm our financial condition or cash flows, or even cause us to become insolvent.",
+                  "quote_start_in_paragraph": 1195,
+                  "quote_end_in_paragraph": 1419
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "During fiscal 2026, we deposited $1.3 billion into the U.S. litigation escrow account to address claims associated with the interchange multidistrict litigation.",
+                "char_start": 37589,
+                "char_end": 37750,
+                "context": {
+                  "before": "Payments settlement. Payments settlement due to and from our issuing and acquiring clients can represent a substantial daily liquidity requirement. Most U.S. dollar settlements are settled within the same day and do not result in a receivable or payable balance, while settlements in currencies other than the U.S. dollar generally remain outstanding for one to two business days, which is consistent with industry practice for such transactions. In general, during fiscal 2026, we were not required to fund settlement-related working capital. As of September 30, 2026, we held $9.9 billion of our total available liquidity to fund daily settlement in the event one or more of our issuing and acquiring clients are unable to settle, with the remaining liquidity available to support our working capital and other liquidity needs. See Note 12—Settlement Guarantee Management to our consolidated financial statements included in Item 8 of this report.",
+                  "paragraph": "Litigation. Judgments in and settlements of litigation or other fines imposed in investigations and proceedings could give rise to future liquidity needs. During fiscal 2026, we deposited $1.3 billion into the U.S. litigation escrow account to address claims associated with the interchange multidistrict litigation. The balance of this account as of September 30, 2026 was $628 million and is reflected as restricted cash equivalents in our consolidated balance sheets. See Note 5—U.S. and Europe Retrospective Responsibility Plans and Note 20—Legal Matters to our consolidated financial statements included in Item 8 of this report.",
+                  "after": "Common stock repurchases. During fiscal 2026, we repurchased shares of our class A common stock in the open market for $20.5 billion. As of September 30, 2026, our share repurchase programs had remaining authorized funds of $24.4 billion. Share repurchases will be executed at prices we deem appropriate subject to various factors, including market conditions and our financial performance, and may be effected through accelerated share repurchase programs, open market purchases or privately negotiated transactions, including through Rule 10b5-1 plans. See Note 15—Stockholders’ Equity to our consolidated financial statements included in Item 8 of this report.",
+                  "quote_start_in_paragraph": 155,
+                  "quote_end_in_paragraph": 316
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:24+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 9,
+            "summary": "Innovation is central to Visa's business model, evidenced by more than 350 product releases in fiscal 2026, the Visa Agentic Toolchain, and active investments across GenAI, stablecoins, tokenization, and behavioral fraud AI. It is scored 9 rather than 10 only because standalone R&D expense is not itemized in the provided sections.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We are focused on our product innovation to build new capabilities and enhance our existing solutions. We introduced more than 350 product releases during fiscal 2026.",
+                "char_start": 46542,
+                "char_end": 46709,
+                "context": {
+                  "before": "Product Innovation",
+                  "paragraph": "We are focused on our product innovation to build new capabilities and enhance our existing solutions. We introduced more than 350 product releases during fiscal 2026. We are also applying agentic AI to how we build products through the Visa Agentic Toolchain, an end-to-end AI-driven pipeline with human oversight which can develop and critique requirements, create prototypes, generate and correct code, support releases and capture post-launch feedback, helping us design, build and ship products to clients faster. Teams using the Toolchain have accelerated requirement definition and feature development. For companies that want to be in the money movement or payments business, they can build on top of the Visa as a Service stack in order to connect billions of buyers and sellers through secure and seamless digital payments. We believe this scale and reach will continue to drive innovative forms of commerce and support Visa’s long-term growth.",
+                  "after": "We are investing in capabilities that support the emerging agentic commerce ecosystem. We are developing products, infrastructure and standards intended to help enable trusted transactions initiated by AI agents, including solutions designed to support authentication, credentialing, security and consumer controls. By helping establish trust in agent-initiated transactions, these capabilities are intended to help consumers, sellers, financial institutions and technology partners participate in agentic commerce as adoption expands.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 167
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We are also applying agentic AI to how we build products through the Visa Agentic Toolchain, an end-to-end AI-driven pipeline with human oversight",
+                "char_start": 46710,
+                "char_end": 46856,
+                "context": {
+                  "before": "Product Innovation",
+                  "paragraph": "We are focused on our product innovation to build new capabilities and enhance our existing solutions. We introduced more than 350 product releases during fiscal 2026. We are also applying agentic AI to how we build products through the Visa Agentic Toolchain, an end-to-end AI-driven pipeline with human oversight which can develop and critique requirements, create prototypes, generate and correct code, support releases and capture post-launch feedback, helping us design, build and ship products to clients faster. Teams using the Toolchain have accelerated requirement definition and feature development. For companies that want to be in the money movement or payments business, they can build on top of the Visa as a Service stack in order to connect billions of buyers and sellers through secure and seamless digital payments. We believe this scale and reach will continue to drive innovative forms of commerce and support Visa’s long-term growth.",
+                  "after": "We are investing in capabilities that support the emerging agentic commerce ecosystem. We are developing products, infrastructure and standards intended to help enable trusted transactions initiated by AI agents, including solutions designed to support authentication, credentialing, security and consumer controls. By helping establish trust in agent-initiated transactions, these capabilities are intended to help consumers, sellers, financial institutions and technology partners participate in agentic commerce as adoption expands.",
+                  "quote_start_in_paragraph": 168,
+                  "quote_end_in_paragraph": 314
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Visa continues to invest in the development and deployment of next-generation technologies, such as generative AI (GenAI), stablecoins and agentic commerce.",
+                "char_start": 1673,
+                "char_end": 1829,
+                "context": {
+                  "before": "Visa is one of the world’s leaders in digital payments. Our purpose is to uplift everyone, everywhere by being the best way to pay and be paid. Since Visa’s early days in 1958, we have been in the business of facilitating secure, reliable and efficient global commerce and money movement. We provide transaction processing services (primarily authorization, clearing and settlement) among consumers, issuing and acquiring financial institutions and sellers in a structure we call the “four-party” model. Please see Four-Party Model discussion below.",
+                  "paragraph": "As the payments ecosystem continues to evolve, we have broadened this model to include digital banks, digital wallets, a range of financial technology companies (fintechs), governments and non-governmental organizations (NGOs). We are focused on extending, enhancing and investing in our proprietary advanced transaction processing network, VisaNet, to offer a single connection point for facilitating money movement to multiple endpoints through various form factors and innovative technologies across more than 200 countries and territories. With the emergence of new forms of commerce and money movement, we believe Visa's trusted brand, global network, security capabilities and risk management expertise position us to serve as a trust layer across the ecosystem, helping clients and partners adopt new technologies and payment experiences with confidence. Visa is committed to advancing innovation within the payment technology sector. Building upon our track record of industry leadership, including early adoption and integration of artificial intelligence (AI) models in payment systems, Visa continues to invest in the development and deployment of next-generation technologies, such as generative AI (GenAI), stablecoins and agentic commerce. Visa is embedding AI and agentic capabilities across both its internal workflows and its products, enabling internal efficiencies and more automated, analytics-driven solutions for clients and partners. These solutions, in turn, are helping our clients improve fraud prevention, risk management and payment performance, while enhancing the security, reliability and trust that underpin payments. During fiscal 2026, 355 billion payments and cash transactions with Visa’s brand were processed by Visa or other networks, equating to an average of 973 million transactions per day. Of the 355 billion total transactions, 281 billion were processed by Visa.",
+                  "after": "•We offer a wide range of Visa-branded payment products that our clients, including over 14,000 financial institutions, use to develop and offer payment solutions or services, including credit, debit, prepaid and cash access programs for individual, business and government account holders. During fiscal 2026, Visa’s total payments and cash volume was $18 trillion, and we had over 5 billion payment credentials, which are issued Visa card accounts, that were available to be used at more than 400 million(1) seller locations worldwide.",
+                  "quote_start_in_paragraph": 1097,
+                  "quote_end_in_paragraph": 1253
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:24+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 10,
+            "summary": "Visa reports exceptional liquidity and cash generation, ending fiscal 2026 with $12.9 billion in cash and cash equivalents, undrawn credit facilities and commercial paper, and confidence in covering needs beyond 12 months. This supports massive optional capital returns of $20.5 billion in share repurchases and $5.1 billion in dividends plus a 16% dividend hike.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "we believe that our current and projected sources of liquidity, including cash generated from operations, will be sufficient to meet our projected liquidity needs for more than the next 12 months.",
+                "char_start": 32537,
+                "char_end": 32733,
+                "context": {
+                  "before": "Liquidity and Capital Resources",
+                  "paragraph": "Based on our current cash flow budgets and forecasts of our short-term and long-term liquidity needs, we believe that our current and projected sources of liquidity, including cash generated from operations, will be sufficient to meet our projected liquidity needs for more than the next 12 months. We will continue to assess our liquidity position and potential sources of supplemental liquidity in view of our operating performance, current economic and capital market conditions and other relevant circumstances.",
+                  "after": "Cash Flow Data",
+                  "quote_start_in_paragraph": 102,
+                  "quote_end_in_paragraph": 298
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "As of September 30, 2026, our cash and cash equivalents balance was $12.9 billion and primarily consisted of cash and money market funds.",
+                "char_start": 34061,
+                "char_end": 34198,
+                "context": {
+                  "before": "Sources of Liquidity",
+                  "paragraph": "Cash, cash equivalents and investments. As of September 30, 2026, our cash and cash equivalents balance was $12.9 billion and primarily consisted of cash and money market funds. As of September 30, 2026, our available-for-sale debt securities balance was $850 million and consisted of debt securities issued by the U.S.",
+                  "after": "Treasury and U.S. government-sponsored agencies. Our investment portfolio is designed to meet our working capital and liquidity needs. Factors that may impact the liquidity of our investment portfolio include, but are not limited to, changes to credit ratings of the securities, uncertainty related to regulatory developments, actions by central banks and other monetary authorities and the ongoing strength and quality of credit markets.",
+                  "quote_start_in_paragraph": 40,
+                  "quote_end_in_paragraph": 177
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "During fiscal 2026, we repurchased shares of our class A common stock in the open market for $20.5 billion.",
+                "char_start": 38095,
+                "char_end": 38202,
+                "context": {
+                  "before": "Litigation. Judgments in and settlements of litigation or other fines imposed in investigations and proceedings could give rise to future liquidity needs. During fiscal 2026, we deposited $1.3 billion into the U.S. litigation escrow account to address claims associated with the interchange multidistrict litigation. The balance of this account as of September 30, 2026 was $628 million and is reflected as restricted cash equivalents in our consolidated balance sheets. See Note 5—U.S. and Europe Retrospective Responsibility Plans and Note 20—Legal Matters to our consolidated financial statements included in Item 8 of this report.",
+                  "paragraph": "Common stock repurchases. During fiscal 2026, we repurchased shares of our class A common stock in the open market for $20.5 billion. As of September 30, 2026, our share repurchase programs had remaining authorized funds of $24.4 billion. Share repurchases will be executed at prices we deem appropriate subject to various factors, including market conditions and our financial performance, and may be effected through accelerated share repurchase programs, open market purchases or privately negotiated transactions, including through Rule 10b5-1 plans. See Note 15—Stockholders’ Equity to our consolidated financial statements included in Item 8 of this report.",
+                  "after": "Dividends. During fiscal 2026, we declared and paid $5.1 billion in dividends to holders of our common and preferred stock. On October 27, 2026, our board of directors declared a 16% increase in our quarterly cash dividend to $0.78 per share of class A common stock (determined in the case of all other outstanding common and preferred stock on an as-converted basis). We expect to continue paying quarterly dividends in cash, subject to approval by the board of directors. See Note 15—Stockholders’ Equity to our consolidated financial statements included in Item 8 of this report.",
+                  "quote_start_in_paragraph": 26,
+                  "quote_end_in_paragraph": 133
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:24+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 8,
+            "summary": "Visa carries $22.6 billion in senior notes, modest relative to $23.5 billion in annual net income, with no amounts drawn on its revolving credit facility or commercial paper program and immaterial 100 bps rate sensitivity. Near-term 2027 maturities of $2.75 billion are explicitly backed by sufficient liquidity, fitting the 7-8 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "As of September 30, 2026, we had an outstanding aggregate principal amount relating to our senior notes of $22.6 billion.",
+                "char_start": 39844,
+                "char_end": 39965,
+                "context": {
+                  "before": "In February 2026, we acquired Prisma and Newpay in Argentina for a total purchase consideration of $1.5 billion in cash. See Note 2—Acquisitions to our consolidated financial statements included in Item 8 of this report.",
+                  "paragraph": "Senior notes. As of September 30, 2026, we had an outstanding aggregate principal amount relating to our senior notes of $22.6 billion. Principal payments on our senior notes totaling $2.75 billion are due between April 2027 and September 2027 for which we have sufficient liquidity. See Note 10—Debt to our consolidated financial statements included in Item 8 of this report.",
+                  "after": "Client incentives. As of September 30, 2026, we had short-term and long-term liabilities recorded on the consolidated balance sheet related to client incentive contracts of $12.2 billion and $0.2 billion, respectively.",
+                  "quote_start_in_paragraph": 14,
+                  "quote_end_in_paragraph": 135
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Principal payments on our senior notes totaling $2.75 billion are due between April 2027 and September 2027 for which we have sufficient liquidity.",
+                "char_start": 39966,
+                "char_end": 40113,
+                "context": {
+                  "before": "In February 2026, we acquired Prisma and Newpay in Argentina for a total purchase consideration of $1.5 billion in cash. See Note 2—Acquisitions to our consolidated financial statements included in Item 8 of this report.",
+                  "paragraph": "Senior notes. As of September 30, 2026, we had an outstanding aggregate principal amount relating to our senior notes of $22.6 billion. Principal payments on our senior notes totaling $2.75 billion are due between April 2027 and September 2027 for which we have sufficient liquidity. See Note 10—Debt to our consolidated financial statements included in Item 8 of this report.",
+                  "after": "Client incentives. As of September 30, 2026, we had short-term and long-term liabilities recorded on the consolidated balance sheet related to client incentive contracts of $12.2 billion and $0.2 billion, respectively.",
+                  "quote_start_in_paragraph": 136,
+                  "quote_end_in_paragraph": 283
+                }
+              },
+              {
+                "section_id": "item_7a",
+                "quote": "As of September 30, 2026 and 2025, a hypothetical 100 basis point increase in interest rates did not have a material impact on the interest expense for each fiscal year.",
+                "char_start": 4347,
+                "char_end": 4516,
+                "context": {
+                  "before": "Our investment portfolio has fixed-rate securities that carry a degree of interest rate risk, as their fair value may be adversely impacted due to a rise in interest rates. Additionally, a falling-rate environment creates reinvestment risk because as securities mature, the proceeds are reinvested at a lower rate, generating less interest income. As of September 30, 2026 and 2025, a hypothetical 100 basis point increase in interest rates did not have a material impact on the fair value of our investment securities.",
+                  "paragraph": "We have interest rate and cross-currency swap agreements on a portion of our outstanding senior notes that allow us to manage our interest rate exposure through a combination of fixed and floating rates. Together these swap agreements effectively convert a portion of our fixed-rate payments into floating-rate payments. By entering into interest rate swaps, we have assumed risks associated with market interest rate fluctuations. As of September 30, 2026 and 2025, a hypothetical 100 basis point increase in interest rates did not have a material impact on the interest expense for each fiscal year. See Note 13—Derivative and Hedging Instruments to our consolidated financial statements included in Item 8 of this report.",
+                  "after": "Equity Investment Risk",
+                  "quote_start_in_paragraph": 432,
+                  "quote_end_in_paragraph": 601
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:24+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 5,
+            "summary": "More than half of Visa's net revenue is earned outside the U.S., exposing it to FX swings, tariffs, sanctions, and rising payment sovereignty initiatives like the digital euro and China's BCCI licensing hurdles. Broad diversification across 200+ countries and the prior 2022 Russia exit prevent a lower score, placing it in the 5-6 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "More than half of our net revenue is earned outside the U.S., and international cross-border transaction revenue represents a significant part of our net revenue and growth strategy.",
+                "char_start": 36407,
+                "char_end": 36589,
+                "context": {
+                  "before": "Global economic, political, market, health and social events or conditions may harm our business.",
+                  "paragraph": "More than half of our net revenue is earned outside the U.S., and international cross-border transaction revenue represents a significant part of our net revenue and growth strategy. Our net revenue is dependent on the volume and number of payment transactions made by consumers, governments and businesses whose spending patterns may be affected by economic, political, market, health and social events or conditions. Adverse macroeconomic conditions within the U.S. or internationally, including but not limited to recessions, inflation, rising interest rates, increased tariff rates, high unemployment, currency fluctuations, actual or anticipated large-scale defaults or failures, rising energy prices, slowdowns or disruptions in global trade, trade retaliation, government shutdowns, and reduced consumer, small business, government and corporate spending, have a direct impact on international commerce. Our business depends on the smooth functioning of international financial systems and the free flow of cross-border commerce. Restrictions on multinational business activities, disruptions to global trade or deterioration in international relations could materially and adversely affect our payments volume, transactions, client relationships and net revenue. Events or conditions that impair the functioning of the financial markets, tighten credit markets or lead to a downgrade of our credit rating could increase our borrowing costs and impair our ability to access the capital and credit markets on favorable terms, which could adversely affect our liquidity, capital resources or cost of capital. In addition, governments responding to adverse macroeconomic conditions may introduce initiatives or requirements to reduce or eliminate payment fees or other costs, which could create additional financial pressures on our business.",
+                  "after": "Geopolitical trends towards nationalism, protectionism and restrictive visa requirements, as well as continued activity and uncertainty around economic sanctions, tariffs and trade restrictions, including restrictions on the cross-",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 182
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "In March 2022, we suspended our operations in Russia in response to economic sanctions, and we no longer generate revenue from domestic or cross-border activities related to Russia.",
+                "char_start": 39012,
+                "char_end": 39193,
+                "context": {
+                  "before": "Geopolitical trends towards nationalism, protectionism and restrictive visa requirements, as well as continued activity and uncertainty around economic sanctions, tariffs and trade restrictions, including restrictions on the cross-",
+                  "paragraph": "border flow of data, the potential for retaliatory domestic and international policies, have added uncertainty regarding new laws and regulations or changes in the interpretation or enforcement of existing ones, and have increased the risk of regulatory fragmentation. Changing perceptions of U.S.-based companies in markets where we operate or plan to operate compound these risks. These trends could impede the expansion of our business in certain regions and have resulted in our suspension of operations in other regions. In March 2022, we suspended our operations in Russia in response to economic sanctions, and we no longer generate revenue from domestic or cross-border activities related to Russia. The war in Ukraine and the ongoing instability in the Middle East, including any resulting regional conflicts, could have lasting impacts on the region, its economies, and our business. Changes in geopolitical conditions also heighten the security risks described elsewhere in these risk factors.",
+                  "after": "Outbreaks of illnesses, pandemics or other local or global health emergencies, political instability, international hostilities, armed conflicts, wars, civil unrest, climate-related events, including the increasing frequency of extreme weather events, impacts on or failures of the power grid, and natural disasters have, to varying degrees, negatively impacted our operations, clients, third-party suppliers, activities, and cross-border travel and spend. Any decline in cross-border travel and spend would reduce our cross-border volume, the number of cross-border transactions we process and our currency exchange activities, which in turn would reduce our international transaction revenue. These events or conditions could also impact our clients, whose decisions could reduce the number of cards, accounts and credit lines available to their account holders, and impact overall consumption by consumers and businesses, which would ultimately reduce our net revenue. Our clients may also implement cost-reduction measures that reduce or eliminate marketing budgets, and decrease spending on our value-added services.",
+                  "quote_start_in_paragraph": 526,
+                  "quote_end_in_paragraph": 707
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Geopolitical tensions, sanctions, trade disputes, and concerns regarding the resilience and continuity of critical payments infrastructure have intensified interest in payment sovereignty in a number of jurisdictions.",
+                "char_start": 10782,
+                "char_end": 10999,
+                "context": {
+                  "before": "•Central banks in numerous countries are developing or expanding national RTP networks, with some exploring cross-border RTP connectivity. An increasing number of jurisdictions are also pursuing central bank digital currencies for retail payments. If successfully deployed, these platforms could significantly impact our domestic and cross-border payments, through potential disintermediation.",
+                  "paragraph": "•Geopolitical tensions, sanctions, trade disputes, and concerns regarding the resilience and continuity of critical payments infrastructure have intensified interest in payment sovereignty in a number of jurisdictions. As a result, certain governments may support the development of domestic or regional payment systems, require additional localization, operational resiliency, processing continuity or other measures intended to reduce dependence on international payment providers like Visa. For example, the ECB has launched the European Payments Initiative's pan-European A2A payment system and a multi-year effort to explore a digital euro, as an alternative to foreign digital currency and payment service providers.",
+                  "after": "National laws protecting domestic providers or mandating local processing continue to evolve in the face of geopolitical developments, may increase costs; affect our ability to effectively compete with local providers, reduce payments volume and net revenue; limit our ability to leverage global processing capabilities; restrict growth, innovation, and market entry; and create new competitors, all of which could materially harm our business and financial results.",
+                  "quote_start_in_paragraph": 1,
+                  "quote_end_in_paragraph": 218
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:24+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 8,
+            "summary": "Visa discloses strong human-capital metrics—7% voluntary turnover and 87% employee engagement—backed by extensive learning, recognition (UPLIFT), GenAI enablement, and well-being programs. It is scored 8 rather than 9-10 because Item 1A highlights fierce competition for AI and cybersecurity talent, immigration constraints, and AI-driven restructuring risks.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Voluntary workforce turnover (rolling 12-month attrition) was approximately 7%.",
+                "char_start": 51872,
+                "char_end": 51951,
+                "context": {
+                  "before": "Talent and People",
+                  "paragraph": "Attracting, developing and advancing the best talent globally is critical to our continued success. As of September 30, 2026, we had approximately 34,800 employees located in 90 countries and territories, with approximately 65% located outside the U.S. Voluntary workforce turnover (rolling 12-month attrition) was approximately 7%. Based on our latest employee engagement survey, 87% of employees would recommend Visa as a great place to work.",
+                  "after": "As Visa strives to achieve our purpose and our growth objectives, we are focused on attracting talent with the skills and attributes needed in a global and AI-enabled business. We are committed to developing talent with the expertise and skills Visa needs to remain a leader in the payments industry. Guided by our Progress Starts With You employee value proposition, we continue to evolve the employee experience, investing in programs that help employees grow, connect and contribute through personalized onboarding experiences and opportunities to voice their ideas and feedback. We offer unique career pathways for employees and provide them with tools and support to build on their impact and grow their careers. Along with our educational assistance program, we invest in internal learning opportunities that help employees build the capabilities that are important to our business and culture, including Visa Smart Learning, our enterprise-wide program for building business fluency and skills. Visa’s commitment to development and innovation is also reflected in how we equip employees with GenAI capabilities that can enhance decision making and accelerate productivity, including through o…",
+                  "quote_start_in_paragraph": 253,
+                  "quote_end_in_paragraph": 332
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Based on our latest employee engagement survey, 87% of employees would recommend Visa as a great place to work.",
+                "char_start": 51952,
+                "char_end": 52063,
+                "context": {
+                  "before": "Talent and People",
+                  "paragraph": "Attracting, developing and advancing the best talent globally is critical to our continued success. As of September 30, 2026, we had approximately 34,800 employees located in 90 countries and territories, with approximately 65% located outside the U.S. Voluntary workforce turnover (rolling 12-month attrition) was approximately 7%. Based on our latest employee engagement survey, 87% of employees would recommend Visa as a great place to work.",
+                  "after": "As Visa strives to achieve our purpose and our growth objectives, we are focused on attracting talent with the skills and attributes needed in a global and AI-enabled business. We are committed to developing talent with the expertise and skills Visa needs to remain a leader in the payments industry. Guided by our Progress Starts With You employee value proposition, we continue to evolve the employee experience, investing in programs that help employees grow, connect and contribute through personalized onboarding experiences and opportunities to voice their ideas and feedback. We offer unique career pathways for employees and provide them with tools and support to build on their impact and grow their careers. Along with our educational assistance program, we invest in internal learning opportunities that help employees build the capabilities that are important to our business and culture, including Visa Smart Learning, our enterprise-wide program for building business fluency and skills. Visa’s commitment to development and innovation is also reflected in how we equip employees with GenAI capabilities that can enhance decision making and accelerate productivity, including through o…",
+                  "quote_start_in_paragraph": 333,
+                  "quote_end_in_paragraph": 444
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "The market for highly skilled workers and leaders in our industry, especially in fintech, technology, AI, cybersecurity and other specialized areas, is extremely competitive.",
+                "char_start": 61498,
+                "char_end": 61672,
+                "context": {
+                  "before": "We may be unable to attract, hire, develop, motivate and retain a highly qualified workforce, including key members of management.",
+                  "paragraph": "The talents and efforts of our employees, particularly our key members of management, are vital to our success. The market for highly skilled workers and leaders in our industry, especially in fintech, technology, AI, cybersecurity and other specialized areas, is extremely competitive. Our management team has significant industry experience and would be difficult to replace. We may be unable to retain them or to attract, hire or retain other highly qualified employees, particularly if we do not offer employment terms that are competitive with the broader labor market. Ongoing changes in laws and policies regarding immigration, travel and work authorizations have made it more difficult for employees to work in, or transfer among, jurisdictions in which we operate and could continue to impair our ability to attract, hire and retain qualified talent.",
+                  "after": "Failure to attract, hire, develop, motivate and retain highly qualified employees, particularly in light of changing worker expectations and talent marketplace variability; adequately address potential increased scrutiny of our talent-related programs and initiatives; develop and implement adequate succession plans for the management team; or maintain our strong corporate culture of fostering innovation and collaboration could impact our workforce development goals, impact our ability to achieve our business objectives, and adversely affect our business and our future success. Our efforts to drive efficiency across the Company, including through the adoption and deployment of AI technologies across our operations, have resulted and may continue to result in workforce reductions, changes to our operating model, and the need to reskill or upskill employees. We may not realize the expected cost savings or other anticipated benefits of any such restructuring within the anticipated timeframe, or at all, and any such restructuring could disrupt our operations, adversely affect employee morale and productivity, and lead to the loss of institutional knowledge. Over-reliance on AI could hi…",
+                  "quote_start_in_paragraph": 112,
+                  "quote_end_in_paragraph": 286
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:24+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 8,
+            "summary": "Management concluded both disclosure controls and internal control over financial reporting were effective under COSO 2013 as of September 30, 2026, with KPMG LLP providing an audit attestation and no material Q4 changes. It does not reach 9-10 because Item 10 details are omitted and Item 1A cites acquisition and AI governance risks.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "Based on this evaluation, our Chief Executive Officer and our Chief Financial Officer concluded that, as of September 30, 2026, our disclosure controls and procedures were effective at the reasonable assurance level.",
+                "char_start": 880,
+                "char_end": 1096,
+                "context": {
+                  "before": "We maintain a system of disclosure controls and procedures (as defined in the Rules 13a-15(e) and 15d-15(e) under the Securities Exchange Act of 1934 (Exchange Act)) that is designed to ensure that information required to be disclosed in our Exchange Act reports is recorded, processed, summarized and reported within the time periods specified in the SEC’s rules and forms, and that such information is accumulated and communicated to our management, including our Chief Executive Officer and Chief Financial Officer, as appropriate, to allow timely decisions regarding required disclosures.",
+                  "paragraph": "Under the supervision and with the participation of our management, including our Chief Executive Officer and Chief Financial Officer, we conducted an evaluation of our disclosure controls and procedures. Based on this evaluation, our Chief Executive Officer and our Chief Financial Officer concluded that, as of September 30, 2026, our disclosure controls and procedures were effective at the reasonable assurance level.",
+                  "after": "Management’s Report on Internal Control over Financial Reporting",
+                  "quote_start_in_paragraph": 205,
+                  "quote_end_in_paragraph": 421
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "Based on management’s assessment, management has concluded that our internal control over financial reporting was effective as of September 30, 2026.",
+                "char_start": 1552,
+                "char_end": 1701,
+                "context": {
+                  "before": "Management’s Report on Internal Control over Financial Reporting",
+                  "paragraph": "Our management is responsible for establishing and maintaining adequate internal control over our financial reporting. Management assessed the effectiveness of our internal control over financial reporting as of September 30, 2026 using the criteria set forth in Internal Control – Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission. Based on management’s assessment, management has concluded that our internal control over financial reporting was effective as of September 30, 2026.",
+                  "after": "The effectiveness of our internal control over financial reporting as of September 30, 2026, has been audited by KPMG LLP, an independent registered public accounting firm, as stated in their report which is included in Item 8 of this report.",
+                  "quote_start_in_paragraph": 390,
+                  "quote_end_in_paragraph": 539
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "The effectiveness of our internal control over financial reporting as of September 30, 2026, has been audited by KPMG LLP, an independent registered public accounting firm",
+                "char_start": 1702,
+                "char_end": 1873,
+                "context": {
+                  "before": "Our management is responsible for establishing and maintaining adequate internal control over our financial reporting. Management assessed the effectiveness of our internal control over financial reporting as of September 30, 2026 using the criteria set forth in Internal Control – Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission. Based on management’s assessment, management has concluded that our internal control over financial reporting was effective as of September 30, 2026.",
+                  "paragraph": "The effectiveness of our internal control over financial reporting as of September 30, 2026, has been audited by KPMG LLP, an independent registered public accounting firm, as stated in their report which is included in Item 8 of this report.",
+                  "after": "Inherent Limitations on Effectiveness of Disclosure Controls and Procedures and Internal Control over Financial Reporting",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 171
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:24+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2025,

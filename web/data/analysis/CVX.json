@@ -271,7 +271,666 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-03T10:49:13+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 10,
+            "summary": "Chevron aligns with the NIST framework, employs an experienced CISO who briefs the Audit Committee at least twice yearly and the Board annually, operates 24/7 Cyber Intelligence Centers, conducts phishing tests and continuity exercises, expands third-party vendor screening, and states no prior threat or incident has been material. All 9-10 criteria are satisfied.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "Chevron uses a risk-based information security process aligned with the National Institute of Standards and Technology (NIST) Cybersecurity Framework to identify, prioritize and mitigate cyber risks.",
+                "char_start": 638,
+                "char_end": 837,
+                "context": {
+                  "before": "Item 1C. Cybersecurity",
+                  "paragraph": "Chevron’s business and proprietary information, information technology (IT) and operational technology (OT) networks are essential to its success. The company’s cybersecurity program is designed to protect its information assets and operations from external and internal cyber threats by identifying and appropriately managing and mitigating risks while ensuring business resiliency. This program is integrated within the company’s Enterprise Risk Management (ERM) process, which is the company’s systematic approach to identifying, managing and assessing major risks and safeguards, including cybersecurity risks. Chevron uses a risk-based information security process aligned with the National Institute of Standards and Technology (NIST) Cybersecurity Framework to identify, prioritize and mitigate cyber risks.",
+                  "after": "The company’s worldwide team of cybersecurity professionals undertakes a range of preemptive activities to protect its people, assets and reputation globally. The company also leverages internal and external resources to monitor cybersecurity threats to its systems and networks and to understand the broader threat environment. The company seeks to remove exploitable weaknesses in its systems or devices before they become a threat. Chevron security experts use automated",
+                  "quote_start_in_paragraph": 615,
+                  "quote_end_in_paragraph": 814
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "Chevron’s CISO has 20 years of cybersecurity experience and is responsible for providing a single and consolidated view of the company’s enterprise cybersecurity risk.",
+                "char_start": 3011,
+                "char_end": 3178,
+                "context": {
+                  "before": "Chevron’s cyber risk management process includes testing and risk assessments of technologies, third-party suppliers, and its IT and OT networks. These assessments ensure that our focus is on the highest priorities to maintain the security of our company’s assets. To further protect the company’s systems and data, Chevron’s cybersecurity organization has threat intelligence capabilities to monitor security breaches impacting third-party suppliers. As third-party risks increase, the company’s approach to third-party supplier risk management and qualification continues to evolve, including the ongoing expansion of its current supplier risk management program beyond IT vendors to other high-risk, third-party vendors.",
+                  "paragraph": "Chevron’s Chief Information Officer (CIO) oversees Chevron’s broader IT program, which includes the company’s cybersecurity program and its ability to remediate and recover from a cybersecurity incident to minimize business and operational impacts. Chevron’s CIO joined Chevron in 2024, bringing more than 20 years of experience leading global innovation initiatives in digital, data, full supply chains, vehicle commerce, energy, and IT operations for technology and automotive companies. Chevron’s Chief Information Security Officer (CISO) reports to the CIO and leads a global cybersecurity team. Chevron’s CISO has 20 years of cybersecurity experience and is responsible for providing a single and consolidated view of the company’s enterprise cybersecurity risk. Before joining Chevron, he held senior leadership roles, including that of CISO, at other multinational, publicly traded companies.",
+                  "after": "Chevron operates four Cyber Intelligence Centers around the world, some co-located with critical assets, with cyber professionals who monitor and respond to cyber threats 24 hours a day, 365 days a year, to limit the scope and impact of cyber incidents in its networks. The cybersecurity organization provides the IT leadership, which includes Chevron’s CIO, with regular cybersecurity operations reports detailing prevention, detection, mitigation and remediation efforts associated with cyber incidents, both on Chevron’s networks and third-party supplier networks. The leadership of the cybersecurity organization has authority to mobilize a cross-functional cyber incident response team, including outside cybersecurity experts, to drive mitigation and remediation actions. Status updates on incidents are provided to senior management and to the Board, as appropriate.",
+                  "quote_start_in_paragraph": 600,
+                  "quote_end_in_paragraph": 767
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "To date, the company has not experienced a cybersecurity threat or incident that has materially affected or is reasonably likely to materially affect the company, including its business strategy, results of operations or financial condition;",
+                "char_start": 6747,
+                "char_end": 6988,
+                "context": {
+                  "before": "The Board provides oversight of Chevron’s cybersecurity program, receives reports from management on cybersecurity risks in connection with Chevron’s operations and projects, and also reviews cybersecurity risks as part of the company’s broader annual ERM process. In support of the Board’s oversight of the company’s policies and processes with respect to risk management and the company’s major financial risk exposures, including cybersecurity, the Audit Committee meets with Chevron’s CISO and CIO at least twice a year to review cybersecurity risks and implications, including the results of independent third-party assessments. The CISO and CIO present cybersecurity matters to the Board of Directors at least annually. The CISO and CIO also provide new Board members with a cybersecurity briefing as part of the onboarding process.",
+                  "paragraph": "To date, the company has not experienced a cybersecurity threat or incident that has materially affected or is reasonably likely to materially affect the company, including its business strategy, results of operations or financial condition;",
+                  "after": "however, the company has experienced and will continue to experience cyber incidents of varying degrees. Despite the cybersecurity measures that the company is taking to mitigate such risks, there can be no guarantee that such measures will be sufficient to protect the company’s systems, information, intellectual property and other assets from significant harm and that future cybersecurity incidents will not have a material adverse effect on the company or its results of operations or financial condition or cause reputational or other harm to the company. Refer to Item 1A. Risk Factors on pages 21 through 24 for further discussion of cyberattacks and the associated risks to Chevron’s business.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 241
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 7,
+            "summary": "Chevron discloses programs across E and S—including New Energies, stop-work safety authority, workforce gender and regional breakdowns, and a dated 2028 portfolio carbon intensity target of 71 g CO2e/MJ. However, dropping its 2050 net-zero timeline and lacking quantitative targets across all three pillars keep it in 7-8 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "The company’s PCI target is 71 grams (g) carbon dioxide equivalent (CO2e) per megajoule (MJ) by 2028.",
+                "char_start": 10940,
+                "char_end": 11041,
+                "context": {
+                  "before": "The company also targets zero routine flaring by 2030 as outlined in the World Bank’s “Zero Routine Flaring by 2030” initiative.",
+                  "paragraph": "2028 Portfolio Carbon Intensity Target The company also introduced a portfolio carbon intensity (PCI) metric, which is a measure of the carbon intensity across the full value chain of Chevron’s entire business. This metric encompasses the company’s upstream and downstream business and includes Scope 1 (direct emissions), Scope 2 (indirect emissions from imported electricity and steam), and certain Scope 3 (primarily emissions from use of sold products) emissions. The company’s PCI target is 71 grams (g) carbon dioxide equivalent (CO2e) per megajoule (MJ) by 2028.",
+                  "after": "Income Taxes The effective tax rate for the company can change substantially during periods of significant earnings volatility. This is due to the mix effects that are impacted by both the absolute level of earnings or losses and whether they arise in higher or lower tax rate jurisdictions. As a result, a decline or increase in the effective income tax rate in one period may not be indicative of expected results in future periods. Additional information related to the company’s effective income tax rate is included in Note 17 Taxes to the Consolidated Financial Statements.",
+                  "quote_start_in_paragraph": 468,
+                  "quote_end_in_paragraph": 569
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "As a result, Chevron is not on track to achieve the aspiration by 2050. While Chevron continues to have the aspiration, it will no longer use 2050 as a timeline.",
+                "char_start": 8007,
+                "char_end": 8168,
+                "context": {
+                  "before": "The company will continue to develop oil and gas resources to meet customers’ and consumers’ demand for energy. At the same time, Chevron believes that the future of energy is lower carbon. The company will continue to maintain flexibility in its portfolio to be responsive to changes in policy, technology, and customer and consumer preferences. Chevron aims to grow its oil and gas business, lower the carbon intensity of operations and grow new energies businesses. To grow new energies businesses, Chevron plans to leverage the company’s capabilities, assets, partnerships and customer relationships. The company’s oil and gas business may increase or decrease depending upon market, economic, legislative and regulatory forces, among other factors.",
+                  "paragraph": "In 2021, Chevron announced aspirations and targets that align with its strategy. Chevron uses emissions intensity targets, which enable the company to assess, quantify and transparently communicate its own carbon performance in a standardized way. Chevron regularly evaluates its aspirations, targets and goals. The company has changed and/or eliminated some of these aspirations, targets and goals and may continue to do so in the future for various reasons, including market conditions; its strategy or portfolio; and financial, operational, policy, reputational, legal and other factors. For its aspiration to achieve net zero for upstream production Scope 1 and 2 GHG emissions on an equity basis by 2050, many of the necessary advancements in technology, policy and collective action have not occurred. As a result, Chevron is not on track to achieve the aspiration by 2050. While Chevron continues to have the aspiration, it will no longer use 2050 as a timeline.",
+                  "after": "The company’s ability to achieve any aspiration, target or goal is subject to numerous risks and contingencies, many of which are outside of Chevron’s control and persist. Examples of such risks and contingencies include: (1) sufficient and substantial advances in technology, including progress of commercially viable technologies and low- or non-carbon-based energy sources; (2) laws, governmental regulation, policies, and other enabling actions, including those regarding subsidies, tax and other incentives as well as the granting of necessary permits by governing authorities; (3) successful generation, acquisition, retirement and accounting of cost-effective, verifiable carbon offsets from nature-based solutions or carbon capture and storage; (4) the availability of suppliers that can meet sustainability-related standards; (5) evolving regulatory requirements affecting ESG standards or disclosures; (6) evolving standards for tracking and reporting on emissions and emission reductions and removals; (7) customers’ and consumers’ preferences and use of the company’s products or substitute products; and (8) actions taken by the company’s competitors. Please refer to “Risk Factors” in …",
+                  "quote_start_in_paragraph": 808,
+                  "quote_end_in_paragraph": 969
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The company’s safety culture empowers every member of its workforce to exercise stop-work authority without repercussion to address any potential unsafe work conditions.",
+                "char_start": 7764,
+                "char_end": 7933,
+                "context": {
+                  "before": "Leader accountability and employee engagement remain key indicators of organizational health. Regular employee surveys help monitor engagement, support operational excellence, and track progress in culture, competitive performance, and execution.",
+                  "paragraph": "Chevron prioritizes the health, safety and well-being of its employees. The company’s safety culture empowers every member of its workforce to exercise stop-work authority without repercussion to address any potential unsafe work conditions. The company has set clear expectations for leaders to deliver operational excellence by prioritizing the safety and health of its workforce, and the protection of communities, the environment and the company’s assets.",
+                  "after": "Description of Business and Properties",
+                  "quote_start_in_paragraph": 72,
+                  "quote_end_in_paragraph": 241
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 3,
+            "summary": "Chevron warns that GHG regulations, carbon pricing, California fuel/vehicle mandates, and retroactive GHG liability laws could curtail profitability or render hydrocarbon reserves economically infeasible, alongside climate litigation, Congressional inquiries, and severe weather risks. This fits 3-4 rather than 5-6, partly offset by New Energies.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Similar to any significant changes in the regulatory environment, climate change-related legislation, regulation, or other government actions may curtail profitability, as well as render the extraction of the company’s hydrocarbon resources economically infeasible.",
+                "char_start": 21779,
+                "char_end": 22044,
+                "context": {
+                  "before": "… example, the company operates in jurisdictions with developing or existing programs, such as the Renewable Fuel Standard program in the U.S., California’s Cap-and-Trade Program and Low Carbon Fuel Standard, and mandates such as the California Air Resources Board Advanced Clean Cars II regulations, as well as other indirect regulation of GHG emissions, which may, among other things, ban or restrict technologies or products that use the company’s products. GHG emissions that may be directly regulated through such efforts include, among others, those associated with the company’s exploration and production of hydrocarbons; power generation; the conversion of crude oil, natural gas and biofeedstocks into refined hydrocarbon products; the processing, liquefaction, and regasification of natural gas; the transportation of crude oil, natural gas, and other products; and customers’ and consumers’ use of the company’s hydrocarbon products. Many of these actions, as well as customers’ and consumers’ preferences and use of the company’s products or substitute products, and actions taken by the company’s competitors in response to legislation and regulations, are beyond the company’s control.",
+                  "paragraph": "Similar to any significant changes in the regulatory environment, climate change-related legislation, regulation, or other government actions may curtail profitability, as well as render the extraction of the company’s hydrocarbon resources economically infeasible. In particular, GHG emissions-related legislation, regulations, and other government actions, and shifting customer and consumer preferences and other private efforts aimed at reducing GHG emissions may result in increased and substantial capital, compliance, operating, and maintenance costs and could, among other things, reduce demand for hydrocarbons and the company’s hydrocarbon-based products; increase demand for lower carbon products and alternative energy sources; make the company’s products more expensive; adversely affect the economic feasibility of the company’s resources; impact or limit our business plans; and adversely affect the company’s sales volumes, revenues, margins and reputation. For example, some jurisdictions are in various stages of design, adoption, and implementation of policies and programs that cap emissions and/or require short-, medium-, and long-term GHG reductions by operators at the asset or facility level, which may not be technologically feasible, or which could require significant capital expenditure, increase costs of or limit production, result in impairment of assets and limit Chevron’s ability to cost-effectively reduce GHG emissions across its global portfolio. Additionally, some jurisdictions are in various stages of enacting or implementing legislation that imposes retroactive liability on estimated past GHG emissions by certain energy producers and refiners.",
+                  "after": "The ultimate effect of international agreements; national, regional, and state legislation and regulation; and government and private actions related to GHG emissions and climate change on the company’s financial performance, and the timing of these effects, will depend on a number of factors. Such factors include, among others, the sectors covered, the GHG emissions reductions required, the use of standardized carbon accounting, the extent to which Chevron would be able to receive, generate, purchase, or retire credits, the price and availability of credits and the extent to which the company is able to recover, or continue to recover, the costs incurred through the pricing of the company’s products in the competitive marketplace. Further, the ultimate impact of GHG emissions and climate change-related agreements, legislation, regulation, and government actions on the company’s financial performance is highly uncertain because the company is unable to predict with certainty, for a multitude of individual jurisdictions, the outcome of political decision-making processes and",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 265
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Additionally, some jurisdictions are in various stages of enacting or implementing legislation that imposes retroactive liability on estimated past GHG emissions by certain energy producers and refiners.",
+                "char_start": 23264,
+                "char_end": 23467,
+                "context": {
+                  "before": "… example, the company operates in jurisdictions with developing or existing programs, such as the Renewable Fuel Standard program in the U.S., California’s Cap-and-Trade Program and Low Carbon Fuel Standard, and mandates such as the California Air Resources Board Advanced Clean Cars II regulations, as well as other indirect regulation of GHG emissions, which may, among other things, ban or restrict technologies or products that use the company’s products. GHG emissions that may be directly regulated through such efforts include, among others, those associated with the company’s exploration and production of hydrocarbons; power generation; the conversion of crude oil, natural gas and biofeedstocks into refined hydrocarbon products; the processing, liquefaction, and regasification of natural gas; the transportation of crude oil, natural gas, and other products; and customers’ and consumers’ use of the company’s hydrocarbon products. Many of these actions, as well as customers’ and consumers’ preferences and use of the company’s products or substitute products, and actions taken by the company’s competitors in response to legislation and regulations, are beyond the company’s control.",
+                  "paragraph": "Similar to any significant changes in the regulatory environment, climate change-related legislation, regulation, or other government actions may curtail profitability, as well as render the extraction of the company’s hydrocarbon resources economically infeasible. In particular, GHG emissions-related legislation, regulations, and other government actions, and shifting customer and consumer preferences and other private efforts aimed at reducing GHG emissions may result in increased and substantial capital, compliance, operating, and maintenance costs and could, among other things, reduce demand for hydrocarbons and the company’s hydrocarbon-based products; increase demand for lower carbon products and alternative energy sources; make the company’s products more expensive; adversely affect the economic feasibility of the company’s resources; impact or limit our business plans; and adversely affect the company’s sales volumes, revenues, margins and reputation. For example, some jurisdictions are in various stages of design, adoption, and implementation of policies and programs that cap emissions and/or require short-, medium-, and long-term GHG reductions by operators at the asset or facility level, which may not be technologically feasible, or which could require significant capital expenditure, increase costs of or limit production, result in impairment of assets and limit Chevron’s ability to cost-effectively reduce GHG emissions across its global portfolio. Additionally, some jurisdictions are in various stages of enacting or implementing legislation that imposes retroactive liability on estimated past GHG emissions by certain energy producers and refiners.",
+                  "after": "The ultimate effect of international agreements; national, regional, and state legislation and regulation; and government and private actions related to GHG emissions and climate change on the company’s financial performance, and the timing of these effects, will depend on a number of factors. Such factors include, among others, the sectors covered, the GHG emissions reductions required, the use of standardized carbon accounting, the extent to which Chevron would be able to receive, generate, purchase, or retire credits, the price and availability of credits and the extent to which the company is able to recover, or continue to recover, the costs incurred through the pricing of the company’s products in the competitive marketplace. Further, the ultimate impact of GHG emissions and climate change-related agreements, legislation, regulation, and government actions on the company’s financial performance is highly uncertain because the company is unable to predict with certainty, for a multitude of individual jurisdictions, the outcome of political decision-making processes and",
+                  "quote_start_in_paragraph": 1485,
+                  "quote_end_in_paragraph": 1688
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 6,
+            "summary": "Management reports lower 2025 net income ($12.3 billion vs. $17.7 billion) and lower return on capital employed (6.6% vs. 10.1%) alongside commodity and FX headwinds, while pointing constructively to 7–10% expected 2026 production growth post-Hess and 38 years of dividend increases. The overall tone is balanced and factual.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "The company estimates its net oil-equivalent production in 2026 to increase 7 to 10 percent over 2025, assuming a Brent crude oil price of $60 per barrel and excluding expected asset sales.",
+                "char_start": 22806,
+                "char_end": 22995,
+                "context": {
+                  "before": "Production The company’s worldwide net oil-equivalent production in 2025 was 3.7 million barrels per day, 12 percent higher than in 2024 primarily due to the acquisition of Hess and growth in TCO, the Permian Basin and the Gulf of America, which were partly offset by the impacts of asset sales. About 21 percent of the company’s net oil-equivalent production in 2025 occurred in OPEC+ member countries of Equatorial Guinea, Kazakhstan, Malaysia, Nigeria and the Partitioned Zone between Saudi Arabia and Kuwait.",
+                  "paragraph": "The company estimates its net oil-equivalent production in 2026 to increase 7 to 10 percent over 2025, assuming a Brent crude oil price of $60 per barrel and excluding expected asset sales. This includes a full year contribution from Hess assets. This estimate is subject to many factors and uncertainties, including quotas or other actions that may be imposed by OPEC+; price effects on entitlement volumes; changes in fiscal terms or restrictions on the scope of company operations; delays in construction; reservoir performance; greater-than-expected declines in production from mature fields; start-up or ramp-up of projects; acquisition and divestment of assets; fluctuations in demand for crude oil and natural gas in various markets; weather conditions that may shut in production; civil unrest; changing geopolitics; delays in completion of maintenance turnarounds; storage constraints or economic conditions that could lead to shut-in production; or other disruptions to operations. The outlook for future production levels is also affected by the size and number of economic investment opportunities and the time lag between initial exploration and the beginning of production.",
+                  "after": "Management’s Discussion and Analysis of Financial Condition and Results of Operations | Financial Table of Contents",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 189
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "International upstream earnings decreased by $4.0 billion, primarily due to higher DD&A of $2.8 billion, lower realizations of $2.0 billion, an unfavorable foreign currency effect of $803 million between periods",
+                "char_start": 34935,
+                "char_end": 35146,
+                "context": {
+                  "before": "2 MBD — thousands of barrels per day; MMCFD — millions of cubic feet per day; BBL — Barrel; MCF — thousands of cubic feet; MBOED — thousands of barrels of oil-equivalent per day.",
+                  "paragraph": "International upstream earnings decreased by $4.0 billion, primarily due to higher DD&A of $2.8 billion, lower realizations of $2.0 billion, an unfavorable foreign currency effect of $803 million between periods, and the absence of prior year favorable asset sales impacts of $260 million, partly offset by higher liftings of $2.2 billion, and lower operating expenses of $470 million. All figures are inclusive of Hess.",
+                  "after": "Net oil-equivalent production was up 126,000 barrels per day, or 7 percent. The increase was primarily due to the acquisition of Hess and higher production at TCO in Kazakhstan, partly offset by impacts from asset sales in Canada and the Republic of Congo.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 211
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 9,
+            "summary": "Chevron states clear strategic priorities—growing oil and gas, lowering carbon intensity, and building New Energies—tied to completed expansions, project FIDs like Gorgon backfill and Leviathan, and measurable targets including 7–10% 2026 production growth and the 2028 PCI goal. This satisfies the 9-10 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We are leveraging our capabilities, assets, partnerships and customer relationships as we aim to grow our oil and gas business, lower the carbon intensity of operations and grow new energies businesses.",
+                "char_start": 3522,
+                "char_end": 3724,
+                "context": {
+                  "before": "Chevron’s Strategic Direction",
+                  "paragraph": "Chevron’s strategy is to leverage our strengths to safely deliver lower carbon energy to a growing world. Our objective is to safely deliver higher returns, lower carbon and superior shareholder value in any business environment. We are leveraging our capabilities, assets, partnerships and customer relationships as we aim to grow our oil and gas business, lower the carbon intensity of operations and grow new energies businesses.",
+                  "after": "Information about the company is available on the company’s website at www.chevron.com. Information contained on the company’s website is not part of this Annual Report on Form 10-K. The company’s Annual Reports on Form 10-K, Quarterly Reports on Form 10-Q, Current Reports on Form 8-K, and any amendments to these reports filed or furnished pursuant to Section 13(a) or 15(d) of the Securities Exchange Act of 1934 are available free of charge on the company’s website soon",
+                  "quote_start_in_paragraph": 230,
+                  "quote_end_in_paragraph": 432
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The company’s PCI target is 71 grams (g) carbon dioxide equivalent (CO2e) per megajoule (MJ) by 2028.",
+                "char_start": 10940,
+                "char_end": 11041,
+                "context": {
+                  "before": "The company also targets zero routine flaring by 2030 as outlined in the World Bank’s “Zero Routine Flaring by 2030” initiative.",
+                  "paragraph": "2028 Portfolio Carbon Intensity Target The company also introduced a portfolio carbon intensity (PCI) metric, which is a measure of the carbon intensity across the full value chain of Chevron’s entire business. This metric encompasses the company’s upstream and downstream business and includes Scope 1 (direct emissions), Scope 2 (indirect emissions from imported electricity and steam), and certain Scope 3 (primarily emissions from use of sold products) emissions. The company’s PCI target is 71 grams (g) carbon dioxide equivalent (CO2e) per megajoule (MJ) by 2028.",
+                  "after": "Income Taxes The effective tax rate for the company can change substantially during periods of significant earnings volatility. This is due to the mix effects that are impacted by both the absolute level of earnings or losses and whether they arise in higher or lower tax rate jurisdictions. As a result, a decline or increase in the effective income tax rate in one period may not be indicative of expected results in future periods. Additional information related to the company’s effective income tax rate is included in Note 17 Taxes to the Consolidated Financial Statements.",
+                  "quote_start_in_paragraph": 468,
+                  "quote_end_in_paragraph": 569
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Reached FID on the Leviathan Gas Expansion project, which is expected to increase production capacity to 2.1 billion cubic feet per day and support increased exports to Egypt.",
+                "char_start": 28563,
+                "char_end": 28738,
+                "context": {
+                  "before": "Guyana Achieved first oil at Yellowtail, the fourth development in the offshore Stabroek Block, and reached FID on the Hammerhead project, the seventh development.",
+                  "paragraph": "Israel Reached FID on the Leviathan Gas Expansion project, which is expected to increase production capacity to 2.1 billion cubic feet per day and support increased exports to Egypt.",
+                  "after": "Kazakhstan Started production at the Future Growth Project and ramped up total production to approximately 1 million barrels of oil-equivalent per day at Tengiz.",
+                  "quote_start_in_paragraph": 7,
+                  "quote_end_in_paragraph": 182
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 7,
+            "summary": "Chevron benefits from global upstream and downstream scale, 13,800+ branded service stations, over 4,000 patents with nearly 3,400 pending, and deepwater/shale capabilities including Anchor high-pressure subsea technology. Commodity price exposure and intense competition from majors, national oil companies, and substitutes keep it in 7-8 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "The company holds more than 4,000 patents for new technologies, with nearly 3,400 additional patents pending, making Chevron one of the leading U.S. patent holders in the industry.",
+                "char_start": 73976,
+                "char_end": 74156,
+                "context": {
+                  "before": "The organization is focused on technologies that are ready to adopt and scale today, as well as breakthrough technologies in support of its oil, natural gas and products and new energies businesses, including shale and tight recovery, deepwater development, lowering the carbon intensity of heavy oil, advancing facilities of the future, renewable fuels, carbon capture, utilization and storage, hydrogen and geothermal energy.",
+                  "paragraph": "Chevron leverages its expertise to undertake research and development to advance energy solutions. The company holds more than 4,000 patents for new technologies, with nearly 3,400 additional patents pending, making Chevron one of the leading U.S. patent holders in the industry.",
+                  "after": "Collaboration is increasingly important to close innovation gaps and integrate emerging technologies into existing energy value chains. Chevron works with startups, universities, national laboratories, joint ventures and service companies to explore, evaluate and scale solutions. The Chevron Technology Ventures (CTV) unit identifies and invests in externally developed technologies and new business solutions with the potential to enhance the way Chevron produces and delivers affordable, reliable and lower carbon energy. CTV has more than 26 years of being the primary on-ramp for early-stage, external innovation into Chevron, including venture investing, with 10 funds that have supported more than 140 startups. Chevron also makes investments indirectly through a few select limited partnership funds.",
+                  "quote_start_in_paragraph": 99,
+                  "quote_end_in_paragraph": 279
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "In the upstream business, Chevron competes with fully integrated, major global petroleum companies, as well as independent and national petroleum companies, for the acquisition of crude oil and natural gas leases",
+                "char_start": 2383,
+                "char_end": 2595,
+                "context": {
+                  "before": "Petroleum industry operations and profitability are influenced by many factors. Prices for crude oil, natural gas, liquefied natural gas (LNG), petroleum products and petrochemicals are generally determined by supply and demand. Production levels from the members of Organization of Petroleum Exporting Countries (OPEC), Russia and the United States are major factors in determining worldwide supply. Demand for crude oil and its products and for natural gas is largely driven by the conditions of local, national and global economies, although weather patterns, the pace of energy transition and taxation relative to other energy sources also play a significant part. Laws and governmental policies, particularly in the areas of taxation, energy and the environment, affect where and how companies invest, conduct their operations, select feedstocks, and formulate their products and, in some cases, limit their profits directly.",
+                  "paragraph": "Strong competition exists in all sectors of the petroleum and petrochemical industries in supplying the energy, fuel and chemical needs of industry and individual consumers. In the upstream business, Chevron competes with fully integrated, major global petroleum companies, as well as independent and national petroleum companies, for the acquisition of crude oil and natural gas leases and other properties and for the equipment and labor required to develop and operate those properties. In its downstream business, Chevron competes with fully integrated, major petroleum companies, as well as independent refining and marketing, transportation and chemicals entities and national petroleum companies in the refining, manufacturing, sale and marketing of fuels, lubricants, additives and petrochemicals.",
+                  "after": "Operating Environment",
+                  "quote_start_in_paragraph": 174,
+                  "quote_end_in_paragraph": 386
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "not_disclosed",
+            "score": null,
+            "summary": "The provided filing excerpts do not disclose customer concentration figures, revenue shares from major customers, or reliance on specific customers.",
+            "confidence": "high",
+            "evidence": [],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 6,
+            "summary": "Chevron notes long lead times for key capital equipment and tight offshore vessel/subsea markets, but mitigates cost and supply pressures through supplier planning, volume commitments, and fixed or index-based contracts, with 2025 tariffs under 1% of third-party spend. This places it at the upper end of 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Chevron has addressed equipment cost increases and long lead times by partnering with suppliers on demand planning, volume commitments, standardization, and scope optimization.",
+                "char_start": 12695,
+                "char_end": 12871,
+                "context": {
+                  "before": "Supply Chain and Inflation Impacts The company is actively managing its contracting, procurement and supply chain activities to effectively manage costs and facilitate supply chain resiliency and continuity in support of the company’s operational goals. Third party costs for capital and operating expenses can be subject to external factors beyond the company’s control including, but not limited to: severe weather or civil unrest, delays in construction, global and local supply chain distribution issues, inflation, tariffs or other taxes imposed on goods or services, and market-based prices charged by the industry’s material and service providers. Chevron utilizes contracts with various pricing mechanisms, which may result in a lag before the company’s costs reflect changes in market trends.",
+                  "paragraph": "Trends in the costs of goods and services vary by spend category. Chevron has applied inflation mitigation strategies to temper cost increases, including fixed price and index-based contracts. Lead times for key capital equipment remain long due to strong demand levels. Chevron has addressed equipment cost increases and long lead times by partnering with suppliers on demand planning, volume commitments, standardization, and scope optimization. The offshore market remains competitive for vessels and subsea equipment. In the United States, cost pressures for onshore drilling and completion equipment continue to ease.",
+                  "after": "In 2025, the U.S. announced the imposition of various changing tariffs on imports from our trade partners. The tariff impact in 2025 was less than one percent of the company’s third party spend and was not material to the company’s financial results. In first quarter 2026, the company continued to work with partners across its supply chain to identify alternative sourcing options and mitigate the impact of the tariffs. Although the U.S. Supreme Court struck down some global tariffs in February 2026, there remains significant uncertainty as to the duration and magnitude of any future tariffs that may be imposed as permitted under U.S. laws and, accordingly, as to the resultant impacts these tariffs could have on the company and its suppliers and the company’s future results of operations.",
+                  "quote_start_in_paragraph": 271,
+                  "quote_end_in_paragraph": 447
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The tariff impact in 2025 was less than one percent of the company’s third party spend and was not material to the company’s financial results.",
+                "char_start": 13154,
+                "char_end": 13297,
+                "context": {
+                  "before": "Trends in the costs of goods and services vary by spend category. Chevron has applied inflation mitigation strategies to temper cost increases, including fixed price and index-based contracts. Lead times for key capital equipment remain long due to strong demand levels. Chevron has addressed equipment cost increases and long lead times by partnering with suppliers on demand planning, volume commitments, standardization, and scope optimization. The offshore market remains competitive for vessels and subsea equipment. In the United States, cost pressures for onshore drilling and completion equipment continue to ease.",
+                  "paragraph": "In 2025, the U.S. announced the imposition of various changing tariffs on imports from our trade partners. The tariff impact in 2025 was less than one percent of the company’s third party spend and was not material to the company’s financial results. In first quarter 2026, the company continued to work with partners across its supply chain to identify alternative sourcing options and mitigate the impact of the tariffs. Although the U.S. Supreme Court struck down some global tariffs in February 2026, there remains significant uncertainty as to the duration and magnitude of any future tariffs that may be imposed as permitted under U.S. laws and, accordingly, as to the resultant impacts these tariffs could have on the company and its suppliers and the company’s future results of operations.",
+                  "after": "Acquisition and Disposition of Assets The company continually evaluates opportunities to dispose of assets that are not expected to provide sufficient long-term value and to acquire assets or operations complementary to its asset base to help augment the company’s financial performance and value growth. The company was targeting $10-15 billion of asset sales over the five-year period ending in 2028. From 2024 through January 2026, the company has generated approximately $9 billion of asset sales proceeds. Looking ahead, the company expects $1-2 billion in annual asset sale proceeds through 2030. Asset dispositions and restructurings may result in significant gains or losses in future periods.",
+                  "quote_start_in_paragraph": 107,
+                  "quote_end_in_paragraph": 250
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 4,
+            "summary": "Beyond heavy global environmental, tax, and sanctions regulation, Chevron discloses Congressional climate/methane demands, climate litigation, a $1.0 million+ New Mexico air-quality Notice of Violation, and potential Hess Midstream general-partner fiduciary claims, alongside substantial self-insurance. These active proceedings and heightened exposures fit 3-4 rather than 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_3",
+                "quote": "Resolution of the alleged violations may result in the payment of a civil penalty of $1.0 million or more.",
+                "char_start": 723,
+                "char_end": 829,
+                "context": {
+                  "before": "The following is a description of legal proceedings that involve governmental authorities as a party and that the company reasonably believes would result in $1.0 million or more of monetary sanctions, exclusive of interest and costs, under federal, state and local laws that have been enacted or adopted regulating the discharge of materials into the environment or primarily for the purpose of protecting the environment.",
+                  "paragraph": "As previously disclosed, on May 20, 2024, the New Mexico Environment Department issued a Notice of Violation (NOV) for alleged violations of state and federal regulations of air quality between October 2022 and September 2023 at different Chevron facilities in New Mexico. Resolution of the alleged violations may result in the payment of a civil penalty of $1.0 million or more.",
+                  "after": "As previously disclosed, on May 26, 2023, Chevron’s refinery in El Segundo, California notified the U.S. EPA that it had inadvertently overstated the number of biofuel credits generated by co-processing in 2022 in violation of the Renewable Fuel Standard program. The parties began negotiating a resolution of the violation in October 2024. Resolution of the violation will result in the payment of a civil penalty of $1.0 million or more.",
+                  "quote_start_in_paragraph": 273,
+                  "quote_end_in_paragraph": 379
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "For instance, we have received investigative requests and demands from the U.S. Congress for information relating to climate change, methane leak detection and repair, and other topics, and further requests and/or demands are possible.",
+                "char_start": 25848,
+                "char_end": 26083,
+                "context": {
+                  "before": "legal challenges, including the actual laws and regulations enacted, the variables and trade-offs that inevitably occur in connection with such processes, and market conditions, including the responses of consumers to such changes.",
+                  "paragraph": "Attention to environmental, social, and governance (ESG) matters impacts our company Attention to ESG matters, including those related to climate change and sustainability, evolving societal, investor and governmental pressure on companies to address ESG matters, and potential customer and consumer use of substitutes to Chevron’s products have resulted and may continue to result in changes to the portfolio and company activities, increased costs, reduced demand for our products, reduced profits, increased investigations and litigation or threats thereof, negative impacts on our stock price and access to capital markets, impaired participation in public discourse and debate by the company relating to mandatory and voluntary standards and regulations, and damage to our reputation. For example, trends in attention to ESG matters, including climate change, have resulted and may result in the future in shifting demand for our hydrocarbon products, additional litigation and governmental investigations, and/or threats thereof, against the company. For instance, we have received investigative requests and demands from the U.S. Congress for information relating to climate change, methane leak detection and repair, and other topics, and further requests and/or demands are possible. At this time, Chevron cannot predict the ultimate impact any Congressional or other investigations may have on the company. Information related to climate-change related litigation matters is included in Note 16 Litigation under the heading “Climate Change.”",
+                  "after": "Some stakeholders, including but not limited to sovereign wealth, pension, and endowment funds, have been divesting and promoting divestment of, or screening out, fossil fuel equities and urging lenders to limit funding to companies engaged in the extraction of fossil fuel reserves. Further, voluntary carbon-related and target-setting frameworks have been developed that may limit the ability of certain sectors, including the oil and gas sector, from accessing capital, and may result in exclusion of the company’s equity or debt from being included as an investment option in portfolios. In addition, some stakeholders, including some of our investors, have divergent and evolving views on our ESG-related strategies and priorities, vis-à-vis our lines of business, calling for focus on increased production of oil and gas products rather than lower carbon business lines and climate-related targets. These circumstances, among others, may result in pressure from activists on production; unfavorable reputational impacts, including inaccurate perceptions or a misrepresentation of our actual ESG policies, practices and performance; diversion of management’s attention and resources; and proxy …",
+                  "quote_start_in_paragraph": 1057,
+                  "quote_end_in_paragraph": 1292
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Our control of the general partner of Hess Midstream may increase the possibility that we could be subject to claims of breach of duties owed to Hess Midstream, including claims of conflict of interest.",
+                "char_start": 13339,
+                "char_end": 13541,
+                "context": {
+                  "before": "The acquisition of Hess may cause Chevron’s financial results to differ from the company’s expectations or the expectations of the investment community, the company may not achieve the anticipated benefits of the acquisition, and the acquisition may disrupt the company’s current plans or operations The success of the acquisition of Hess, which closed in July 2025, will depend, in part, on Chevron’s ability to realize the anticipated benefits, including the anticipated run-rate cost synergies, estimated five-year production and free cash flow growth rates, and anticipated higher returns to shareholders over the long-term. Failure to realize anticipated synergies in the expected timeframe, operational challenges, the diversion of management’s attention from ongoing business concerns, and unforeseen expenses associated with the acquisition may have an adverse impact on our financial results.",
+                  "paragraph": "One of our subsidiaries acts as the general partner of a publicly traded limited partnership, Hess Midstream LP, which may involve a potential legal liability One of our subsidiaries acts as the general partner of Hess Midstream, a publicly traded limited partnership. Our control of the general partner of Hess Midstream may increase the possibility that we could be subject to claims of breach of duties owed to Hess Midstream, including claims of conflict of interest. Any liability resulting from such claims could have an adverse impact on our future business, financial condition, results of operations and cash flows.",
+                  "after": "LEGAL, REGULATORY AND ESG-RELATED RISK FACTORS",
+                  "quote_start_in_paragraph": 269,
+                  "quote_end_in_paragraph": 471
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 7,
+            "summary": "Chevron highlights its centralized TPE technical organization, over 4,000 patents, high-pressure subsea production at Anchor, and Chevron Technology Ventures' 10 funds backing over 140 startups, plus New Energies initiatives. It scores 7 rather than 9-10 because R&D spending amounts are deferred to Note 27 outside these sections.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "The company holds more than 4,000 patents for new technologies, with nearly 3,400 additional patents pending, making Chevron one of the leading U.S. patent holders in the industry.",
+                "char_start": 73976,
+                "char_end": 74156,
+                "context": {
+                  "before": "The organization is focused on technologies that are ready to adopt and scale today, as well as breakthrough technologies in support of its oil, natural gas and products and new energies businesses, including shale and tight recovery, deepwater development, lowering the carbon intensity of heavy oil, advancing facilities of the future, renewable fuels, carbon capture, utilization and storage, hydrogen and geothermal energy.",
+                  "paragraph": "Chevron leverages its expertise to undertake research and development to advance energy solutions. The company holds more than 4,000 patents for new technologies, with nearly 3,400 additional patents pending, making Chevron one of the leading U.S. patent holders in the industry.",
+                  "after": "Collaboration is increasingly important to close innovation gaps and integrate emerging technologies into existing energy value chains. Chevron works with startups, universities, national laboratories, joint ventures and service companies to explore, evaluate and scale solutions. The Chevron Technology Ventures (CTV) unit identifies and invests in externally developed technologies and new business solutions with the potential to enhance the way Chevron produces and delivers affordable, reliable and lower carbon energy. CTV has more than 26 years of being the primary on-ramp for early-stage, external innovation into Chevron, including venture investing, with 10 funds that have supported more than 140 startups. Chevron also makes investments indirectly through a few select limited partnership funds.",
+                  "quote_start_in_paragraph": 99,
+                  "quote_end_in_paragraph": 279
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "CTV has more than 26 years of being the primary on-ramp for early-stage, external innovation into Chevron, including venture investing, with 10 funds that have supported more than 140 startups.",
+                "char_start": 74682,
+                "char_end": 74875,
+                "context": {
+                  "before": "Chevron leverages its expertise to undertake research and development to advance energy solutions. The company holds more than 4,000 patents for new technologies, with nearly 3,400 additional patents pending, making Chevron one of the leading U.S. patent holders in the industry.",
+                  "paragraph": "Collaboration is increasingly important to close innovation gaps and integrate emerging technologies into existing energy value chains. Chevron works with startups, universities, national laboratories, joint ventures and service companies to explore, evaluate and scale solutions. The Chevron Technology Ventures (CTV) unit identifies and invests in externally developed technologies and new business solutions with the potential to enhance the way Chevron produces and delivers affordable, reliable and lower carbon energy. CTV has more than 26 years of being the primary on-ramp for early-stage, external innovation into Chevron, including venture investing, with 10 funds that have supported more than 140 startups. Chevron also makes investments indirectly through a few select limited partnership funds.",
+                  "after": "Chevron is applying artificial intelligence (AI) to drive productivity, efficiency and value to its global operations. The company is building high-impact use cases leveraging its extensive data and insights and collaborating with others to access AI solutions to help unlock value. In an effort to ensure its AI systems are reliable and effective, the company is employing processes to assess its capabilities, limitations and readiness. Chevron is a member of the Responsible AI institute, a consortium focused on integrating AI responsibly while safeguarding human values.",
+                  "quote_start_in_paragraph": 525,
+                  "quote_end_in_paragraph": 718
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 9,
+            "summary": "Chevron generated $20.2 billion in adjusted free cash flow and returned $24.9 billion to shareholders via $12.8 billion in dividends (38th straight annual increase) and $12.1 billion in share repurchases, while retaining flexibility to adjust capex and buybacks in downturns. Total returns exceeding 2025 free cash flow keep it at 9 rather than 10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Dividends paid to common stockholders were $12.8 billion in 2025 and $11.8 billion in 2024.",
+                "char_start": 48444,
+                "char_end": 48535,
+                "context": {
+                  "before": "Restricted cash of $1.0 billion and $1.5 billion at December 31, 2025 and 2024, respectively, was held in cash and short-term marketable securities and recorded as “Deferred charges and other assets” and “Prepaid expenses and other current assets” on the Consolidated Balance Sheet. These amounts are generally associated with upstream decommissioning activities and tax payments. The decrease of restricted cash in 2025 is mainly due to the release of funds for tax-deferred exchanges.",
+                  "paragraph": "Dividends Dividends paid to common stockholders were $12.8 billion in 2025 and $11.8 billion in 2024.",
+                  "after": "Debt and Finance Lease Liabilities Total debt, including finance lease liabilities, was $40.8 billion at December 31, 2025, up from $24.5 billion at year-end 2024. In 2025, the company issued $11.2 billion of public bonds, retired $4.0 billion of public bonds at maturity and reduced commercial paper balances. In third quarter 2025, the company also assumed $10.0 billion of debt and finance lease liabilities as part of the acquisition of Hess, including approximately $3.7 billion related to Hess Midstream Operations LP that is non-recourse to Chevron Corporation.",
+                  "quote_start_in_paragraph": 10,
+                  "quote_end_in_paragraph": 101
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "During 2025, the company purchased a total of 79.9 million shares for $12.1 billion and paid an additional $146 million in excise taxes related to 2024 buybacks.",
+                "char_start": 54240,
+                "char_end": 54401,
+                "context": {
+                  "before": "Total net equity (deficit) | $ | 4,151 | $ | 186",
+                  "paragraph": "Common Stock Repurchase Program On January 25, 2023, the Board of Directors authorized the repurchase of the company’s shares of common stock in an aggregate amount of $75 billion (the “2023 Program”). The 2023 Program took effect on April 1, 2023, and does not have a fixed expiration date. During 2025, the company purchased a total of 79.9 million shares for $12.1 billion and paid an additional $146 million in excise taxes related to 2024 buybacks. As of December 31, 2025, the company had purchased a total of 250.8 million shares for $38.5 billion excluding excise taxes, resulting in $36.5 billion remaining under the 2023 Program. Chevron expects share repurchases in the first quarter of 2026 to be between $2.5-$3.0 billion.",
+                  "after": "Repurchases of shares of the company’s common stock may be made from time to time in the open market, by block purchases, in privately negotiated transactions or in such other manner as determined by the company. The timing of the repurchases and the actual amount repurchased will depend on a variety of factors, including the market price of the company’s shares, general market and economic conditions, and other factors. The stock repurchase program does not obligate the company to acquire any particular amount of common stock and may be suspended or discontinued at any time.",
+                  "quote_start_in_paragraph": 292,
+                  "quote_end_in_paragraph": 453
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Based on its high-quality debt ratings, the company believes that it has substantial borrowing capacity to meet unanticipated cash requirements.",
+                "char_start": 51796,
+                "char_end": 51940,
+                "context": {
+                  "before": "The major debt rating agencies routinely evaluate the company’s debt, and the company’s cost of borrowing can increase or decrease depending on these debt ratings. The company has outstanding public bonds issued by Chevron Corporation, CUSA, Noble Energy, Inc. (Noble), Texaco Capital Inc., and Hess Corporation. The securities that are the obligation of, or guaranteed by, Chevron Corporation carry an AA- rating by Standard and Poor’s Corporation and an Aa2 rating by Moody’s Investors Service. The company’s U.S. commercial paper is rated A-1+ by Standard and Poor’s and P-1 by Moody’s. All of these ratings denote high-quality, investment-grade securities.",
+                  "paragraph": "The company’s future debt level is dependent primarily on results of operations, cash that may be generated from asset dispositions, the capital program, acquisitions, investments, lending commitments to affiliates and cash returned to shareholders. Based on its high-quality debt ratings, the company believes that it has substantial borrowing capacity to meet unanticipated cash requirements. During extended periods of low prices for crude oil and natural gas and narrow margins for refined products and commodity chemicals, the company has the ability to modify its capital spending plans and discontinue or curtail the stock repurchase program. This provides the flexibility to continue paying the common stock dividend and remain committed to retaining the company’s high-quality debt ratings.",
+                  "after": "Committed Credit Facilities Information related to committed credit facilities is included in Note 19 Short-Term Debt.",
+                  "quote_start_in_paragraph": 250,
+                  "quote_end_in_paragraph": 394
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 8,
+            "summary": "Although total debt rose to $40.8 billion following $10.0 billion of debt assumed in the Hess acquisition, Chevron maintains AA-/Aa2 ratings, committed credit facilities backing near-term maturities, an automatic shelf registration, and well-spread interest obligations. This strong credit profile fits 7-8 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Total debt, including finance lease liabilities, was $40.8 billion at December 31, 2025, up from $24.5 billion at year-end 2024.",
+                "char_start": 48571,
+                "char_end": 48699,
+                "context": {
+                  "before": "Dividends Dividends paid to common stockholders were $12.8 billion in 2025 and $11.8 billion in 2024.",
+                  "paragraph": "Debt and Finance Lease Liabilities Total debt, including finance lease liabilities, was $40.8 billion at December 31, 2025, up from $24.5 billion at year-end 2024. In 2025, the company issued $11.2 billion of public bonds, retired $4.0 billion of public bonds at maturity and reduced commercial paper balances. In third quarter 2025, the company also assumed $10.0 billion of debt and finance lease liabilities as part of the acquisition of Hess, including approximately $3.7 billion related to Hess Midstream Operations LP that is non-recourse to Chevron Corporation.",
+                  "after": "The company’s total debt due within one year, consisting primarily of the current portion of long-term debt and redeemable long-term obligations, totaled $10.9 billion at December 31, 2025, compared with $12.7 billion at year-end 2024. Of these amounts, $9.9 billion and $8.25 billion were reclassified to long-term debt at the end of 2025 and 2024, respectively, since settlement of these obligations was not expected to require the use of working capital within one year, as the company had the intent and the ability, as evidenced by committed credit facilities, to continue refinancing them.",
+                  "quote_start_in_paragraph": 35,
+                  "quote_end_in_paragraph": 163
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The securities that are the obligation of, or guaranteed by, Chevron Corporation carry an AA- rating by Standard and Poor’s Corporation and an Aa2 rating by Moody’s Investors Service.",
+                "char_start": 51198,
+                "char_end": 51381,
+                "context": {
+                  "before": "*Refer to page 52 for calculations of debt and debt ratios",
+                  "paragraph": "The major debt rating agencies routinely evaluate the company’s debt, and the company’s cost of borrowing can increase or decrease depending on these debt ratings. The company has outstanding public bonds issued by Chevron Corporation, CUSA, Noble Energy, Inc. (Noble), Texaco Capital Inc., and Hess Corporation. The securities that are the obligation of, or guaranteed by, Chevron Corporation carry an AA- rating by Standard and Poor’s Corporation and an Aa2 rating by Moody’s Investors Service. The company’s U.S. commercial paper is rated A-1+ by Standard and Poor’s and P-1 by Moody’s. All of these ratings denote high-quality, investment-grade securities.",
+                  "after": "The company’s future debt level is dependent primarily on results of operations, cash that may be generated from asset dispositions, the capital program, acquisitions, investments, lending commitments to affiliates and cash returned to shareholders. Based on its high-quality debt ratings, the company believes that it has substantial borrowing capacity to meet unanticipated cash requirements. During extended periods of low prices for crude oil and natural gas and narrow margins for refined products and commodity chemicals, the company has the ability to modify its capital spending plans and discontinue or curtail the stock repurchase program. This provides the flexibility to continue paying the common stock dividend and remain committed to retaining the company’s high-quality debt ratings.",
+                  "quote_start_in_paragraph": 313,
+                  "quote_end_in_paragraph": 496
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 4,
+            "summary": "Chevron discloses specific, active geopolitical and sanctions risks across Venezuela (non-equity cash-only treatment dependent on shifting U.S. authorizations), Russia (potential disruption to CPC crude exports from Kazakhstan), and the Middle East, alongside forced contract-renegotiation risks. These concrete contested-region exposures place it in 3-4 rather than 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Further, Chevron is required to comply with sanctions and other trade laws and regulations of the United States and other jurisdictions where we operate, such as sanctions imposed in Venezuela and Russia",
+                "char_start": 16357,
+                "char_end": 16560,
+                "context": {
+                  "before": "For information concerning some of the litigation in which the company is involved, see Note 16 Litigation.",
+                  "paragraph": "Political instability and significant changes in the legal and regulatory environment could harm Chevron’s business The company’s operations, particularly exploration and production, can be affected by changing political, regulatory and economic environments in the various countries in which it operates. As has occurred in the past, actions could be taken by governments to increase public ownership of the company’s partially or wholly owned businesses, to force contract renegotiations, or to impose additional taxes, tariffs, royalties, fees, penalties or other costs. In a number of locations, including the European Union, governments have proposed or imposed direct and indirect obligations with respect to the company’s activities, trade, taxes, and public disclosures, as well as currency exchange controls that might harm the company’s competitiveness, return on investments, or relations with other governments or third parties. In other countries, political conditions have existed that may threaten the safety of employees and the company’s continued presence in those countries, and internal unrest, acts of violence or strained relations between a government and the company or other governments may adversely affect the company’s operations. Those developments have, at times, significantly affected the company’s operations and results and are carefully considered by management when evaluating the level of current and future activity in such countries. Further, Chevron is required to comply with sanctions and other trade laws and regulations of the United States and other jurisdictions where we operate, such as sanctions imposed in Venezuela and Russia, which, depending upon their scope, could adversely impact the company’s operations and financial results in these countries. In addition, litigation or changes in national, state or local environmental regulations or laws, including those designed to stop or impede the development or production of oil and gas, such as those related to the use of hydraulic fracturing or bans on drilling, or any law or regulation that impacts the demand for our products, could adversely affect the company’s current or anticipated future operations and profitability.",
+                  "after": "Legislative or regulatory changes in tax laws may expose Chevron to additional tax liabilities Changes in tax laws and regulations around the world are regularly enacted due to political or economic factors beyond the company’s control. Chevron’s taxes in the jurisdictions where the company conducts business activities have been and may be adversely affected by changes in tax laws or regulations, including but not limited to, substantive changes in, reductions in, or the repeal or expiration of, tax incentives. Furthermore, Chevron’s tax returns are subject to audit by taxing authorities around the world. There is no assurance that taxing authorities or courts will agree with the positions that Chevron has reflected on the company’s tax returns, in which case interest and penalties could be imposed that may have a material adverse effect on the company’s results of operations or financial condition.",
+                  "quote_start_in_paragraph": 1473,
+                  "quote_end_in_paragraph": 1676
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Governments (including Russia) have imposed and may impose additional sanctions and other trade laws, restrictions and regulations that could lead to disruption in our ability to produce, transport and/or export crude",
+                "char_start": 19732,
+                "char_end": 19949,
+                "context": {
+                  "before": "Chevron maintains an equity interest in the Caspian Pipeline Consortium (CPC) which provides a primary export route for Tengiz field production in Kazakhstan. An adverse event or incident affecting CPC operations, which CPC has experienced from time to time, such as recent drone attacks, could have a negative impact on the Tengiz field and the company’s future results of operations and financial position. The financial impacts of such risks remain uncertain.",
+                  "paragraph": "Governments (including Russia) have imposed and may impose additional sanctions and other trade laws, restrictions and regulations that could lead to disruption in our ability to produce, transport and/or export crude in the region around Russia.",
+                  "after": "Chevron holds a 39.7 percent interest in the Leviathan field and a 25 percent interest in the Tamar field in Israel. The conflict between Israel and various regional adversaries has not significantly impacted the company’s operations, with the company continuing to maintain safe and reliable operations while meeting its contractual commitments. The company continues to monitor the potential for further conflict in the region, and any future impacts on the company’s results of operations and financial condition remain uncertain.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 217
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 7,
+            "summary": "Chevron details global headcount and gender demographics, merit-based selection, performance-linked compensation, regular employee engagement surveys, and stop-work safety authority. Inherent industry safety hazards and political security risks to employees in certain countries keep it in 7-8 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Regular employee surveys help monitor engagement, support operational excellence, and track progress in culture, competitive performance, and execution.",
+                "char_start": 7539,
+                "char_end": 7691,
+                "context": {
+                  "before": "Chevron seeks to foster an inclusive work environment that values the uniqueness and diversity of individual talents, experiences and ideas. Chevron rejects the use of quotas, focuses on removing barriers to opportunity and makes selection decisions based on merit.",
+                  "paragraph": "Leader accountability and employee engagement remain key indicators of organizational health. Regular employee surveys help monitor engagement, support operational excellence, and track progress in culture, competitive performance, and execution.",
+                  "after": "Chevron prioritizes the health, safety and well-being of its employees. The company’s safety culture empowers every member of its workforce to exercise stop-work authority without repercussion to address any potential unsafe work conditions. The company has set clear expectations for leaders to deliver operational excellence by prioritizing the safety and health of its workforce, and the protection of communities, the environment and the company’s assets.",
+                  "quote_start_in_paragraph": 94,
+                  "quote_end_in_paragraph": 246
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The company’s safety culture empowers every member of its workforce to exercise stop-work authority without repercussion to address any potential unsafe work conditions.",
+                "char_start": 7764,
+                "char_end": 7933,
+                "context": {
+                  "before": "Leader accountability and employee engagement remain key indicators of organizational health. Regular employee surveys help monitor engagement, support operational excellence, and track progress in culture, competitive performance, and execution.",
+                  "paragraph": "Chevron prioritizes the health, safety and well-being of its employees. The company’s safety culture empowers every member of its workforce to exercise stop-work authority without repercussion to address any potential unsafe work conditions. The company has set clear expectations for leaders to deliver operational excellence by prioritizing the safety and health of its workforce, and the protection of communities, the environment and the company’s assets.",
+                  "after": "Description of Business and Properties",
+                  "quote_start_in_paragraph": 72,
+                  "quote_end_in_paragraph": 241
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 8,
+            "summary": "Management concluded disclosure controls and COSO-based internal control over financial reporting were effective as of December 31, 2025, audited by PricewaterhouseCoopers LLP with no Q4 changes, alongside proxy-incorporated committee governance. The standard first-year exclusion of newly acquired Hess from ICFR assessment prevents a 9-10 score.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "Based on the results of this evaluation, the company’s management concluded that internal control over financial reporting was effective as of December 31, 2025.",
+                "char_start": 1178,
+                "char_end": 1339,
+                "context": {
+                  "before": "(a) Evaluation of Disclosure Controls and Procedures The company’s management has evaluated, with the participation of the Chief Executive Officer and the Chief Financial Officer, the effectiveness of the company’s disclosure controls and procedures (as defined in Rule 13a-15(e) and 15d-15(e) under the Securities Exchange Act of 1934 (Exchange Act)) as of the end of the period covered by this report. Based on this evaluation, management concluded that the company’s disclosure controls and procedures were effective as of December 31, 2025.",
+                  "paragraph": "(b) Management’s Report on Internal Control Over Financial Reporting The company’s management is responsible for establishing and maintaining adequate internal control over financial reporting, as defined in the Exchange Act Rules 13a-15(f) and 15d-15(f). The company’s management, including the Chief Executive Officer and Chief Financial Officer, conducted an evaluation of the effectiveness of the company’s internal control over financial reporting based on the Internal Control – Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission (COSO). Based on the results of this evaluation, the company’s management concluded that internal control over financial reporting was effective as of December 31, 2025.",
+                  "after": "The company excluded Hess from our assessment of internal control over financial reporting as of December 31, 2025, because it was acquired by the company in a business combination during 2025. Total assets and total revenues of Hess, a",
+                  "quote_start_in_paragraph": 600,
+                  "quote_end_in_paragraph": 761
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "The effectiveness of the company’s internal control over financial reporting as of December 31, 2025, has been audited by PricewaterhouseCoopers LLP, an independent registered public accounting firm, as stated in its report included herein.",
+                "char_start": 1781,
+                "char_end": 2021,
+                "context": {
+                  "before": "wholly-owned subsidiary of Chevron Corporation, represent 24 percent and 3 percent, respectively, of the related consolidated financial statement amounts as of and for the period ended December 31, 2025.",
+                  "paragraph": "The effectiveness of the company’s internal control over financial reporting as of December 31, 2025, has been audited by PricewaterhouseCoopers LLP, an independent registered public accounting firm, as stated in its report included herein.",
+                  "after": "(c) Changes in Internal Control Over Financial Reporting During the quarter ended December 31, 2025, there were no changes in the company’s internal control over financial reporting that have materially affected, or are reasonably likely to materially affect, the company’s internal control over financial reporting.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 240
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2024,

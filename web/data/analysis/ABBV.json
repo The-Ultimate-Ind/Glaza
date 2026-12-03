@@ -271,7 +271,823 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-03T10:49:07+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 10,
+            "summary": "AbbVie aligns with the NIST Cybersecurity Framework with biennial third-party maturity assessments, penetration testing, tabletop drills, contractual vendor security controls, an experienced CISO (>25 years, CISSP), at-least-annual full board reporting alongside regular Audit Committee updates, and an explicit no-material-impact statement.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "We follow the National Institute of Standards and Technology (NIST) Cybersecurity Framework and undergo a third-party assessment every two years to measure the maturity of our cybersecurity program against the NIST Cybersecurity Framework.",
+                "char_start": 2507,
+                "char_end": 2746,
+                "context": {
+                  "before": "In addition, we have implemented a cybersecurity awareness program designed to educate and train our entire workforce on how to identify and report cybersecurity threats. Training programs are conducted on a periodic basis and are focused on giving employees information to manage and defend against the most relevant and prevalent cybersecurity risks to AbbVie. We also provide specialized training for employees in specialized information technology roles and for business functions who may be impacted by a cyber incident. We conduct regular drills, such as tabletop exercises, to help with our overall preparedness.",
+                  "paragraph": "We take measures to regularly update and improve our cybersecurity program, including conducting independent program assessments, penetration testing and scanning of our systems for vulnerabilities. We follow the National Institute of Standards and Technology (NIST) Cybersecurity Framework and undergo a third-party assessment every two years to measure the maturity of our cybersecurity program against the NIST Cybersecurity Framework. In addition, we periodically engage third-party advisors to assess the effectiveness and capabilities of our cybersecurity program, strengthen our cybersecurity policies and practices and identify potential vulnerabilities of our systems.",
+                  "after": "With respect to third-party service providers, our information security program includes conducting due diligence of relevant service providers’ information security programs prior to onboarding. We also contractually require third-party",
+                  "quote_start_in_paragraph": 199,
+                  "quote_end_in_paragraph": 438
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "He has more than 25 years of experience in information security and information technology risk management, holding chief information security officer positions with Fortune 500 companies in the retail, healthcare and life sciences industries.",
+                "char_start": 6676,
+                "char_end": 6919,
+                "context": {
+                  "before": "The Audit Committee, comprised solely of independent directors, oversees our enterprise risk management program and assists the board of directors in fulfilling its oversight responsibility with respect to our information security and technology risks (including cybersecurity), which are fully integrated into our enterprise risk management program. The Audit Committee reviews and discusses our information security and technology risks (such as cybersecurity), including our information security and risk management programs.",
+                  "paragraph": "Our cybersecurity program is led by our Chief Information Security Officer, who is responsible for assessing and managing our information security and technology risks (including cybersecurity). He has more than 25 years of experience in information security and information technology risk management, holding chief information security officer positions with Fortune 500 companies in the retail, healthcare and life sciences industries. He has also served on the Health-ISAC board of directors and is a Certified Information System Security Professional (CISSP).",
+                  "after": "Our Chief Information Security Officer meets regularly with our information technology teams as well as other members of management to review and discuss our cybersecurity and other information technology risks and opportunities. Our global incident response plan sets forth a detailed security incident management and reporting protocol, with escalation timelines and responsibilities.",
+                  "quote_start_in_paragraph": 195,
+                  "quote_end_in_paragraph": 438
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "As of December 31, 2025, cybersecurity risks have not materially affected our business, strategy, results of operations, or financial condition.",
+                "char_start": 4453,
+                "char_end": 4597,
+                "context": {
+                  "before": "…roviders with access to our information technology systems, sensitive business data or personally identifiable information to implement and maintain appropriate security controls and contractually restrict their ability to use our data, including personally identifiable information, for purposes other than to provide services to us, except as required by law. To oversee the risks associated with these service providers, we work with them to help ensure that their cybersecurity protocols are appropriate to the risk presented by their access to or use of our systems and/or data, including notification and coordination concerning incidents occurring on third-party systems that may affect us. These relevant service providers are contractually required to notify us promptly of information security incidents that may affect our systems or data, including personally identifiable information. While we conduct due diligence on the security and business controls of our third-party service providers and take steps to monitor their compliance with our security requirements, we may not have the ability in all cases to effectively monitor or oversee the implementation of these control measures.",
+                  "paragraph": "As of December 31, 2025, cybersecurity risks have not materially affected our business, strategy, results of operations, or financial condition. Although we have invested in the protection of our data and information technology and monitor our systems on an ongoing basis, there can be no assurance that such efforts will in the future prevent material compromises to our information technology systems that could have a material adverse effect on our business. We maintain cybersecurity insurance coverage to mitigate our financial exposure to certain incidents. For additional information about our cybersecurity risks, see Item 1A, \"Risk Factors - AbbVie depends on information technology and a failure of, or significant disruption to, those systems could have a material adverse effect on AbbVie's business.\"",
+                  "after": "Our board of directors has risk oversight responsibility for AbbVie and administers this responsibility both directly and with assistance from its committees. Each of the committees periodically reports to the board of directors on its risk oversight activities. Cybersecurity is a critical component of our enterprise risk management program, which is designed to be business aligned, risk-focused and multi-faceted to protect our and our patients', customers' and business partners' data. Our board of directors is actively involved in reviewing our information security and technology risks and opportunities (including cybersecurity) and discusses these topics on a regular basis.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 144
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:07+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 7,
+            "summary": "AbbVie discloses substantive programs across environmental, social, and governance areas—including $17 million in 2025 pollution-control capex and $44 million in operating spend, annual pay equity analyses, third-party employee engagement surveys showing steady or improving results, and a Board Public Policy and Sustainability Committee. It scores 7 rather than 9-10 because dated quantitative ESG goals are not reported.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "AbbVie's capital expenditures for pollution control in 2025 were approximately $17 million and operating expenditures were approximately $44 million.",
+                "char_start": 62788,
+                "char_end": 62937,
+                "context": {
+                  "before": "Environmental Matters",
+                  "paragraph": "AbbVie believes that its operations comply in all material respects with applicable laws and regulations concerning environmental protection. Regulations under federal and state environmental laws impose stringent limitations on emissions and discharges to the environment from various manufacturing operations. AbbVie's capital expenditures for pollution control in 2025 were approximately $17 million and operating expenditures were approximately $44 million. In 2026, capital expenditures for pollution control are estimated to be approximately $21 million and operating expenditures are estimated to be approximately $46 million.",
+                  "after": "Abbott was identified as one of many potentially responsible parties in investigations and/or remediations at several locations in the United States, including Puerto Rico, under the Comprehensive Environmental Response, Compensation and Liability Act, commonly known as Superfund. Some of these locations were transferred to AbbVie in connection with the separation and distribution, and AbbVie has become a party to these investigations and remediations. Abbott was also engaged in remediation at several other sites, some of which have been transferred to AbbVie in connection with the separation and distribution, in cooperation with the Environmental Protection Agency or similar agencies. While it is not feasible to predict with certainty the final costs related to those investigations and remediation activities, AbbVie believes that such costs, together with other expenditures to maintain compliance with applicable laws and regulations concerning environmental protection, should not have a material adverse effect on the company's financial position, cash flows, or results of operations.",
+                  "quote_start_in_paragraph": 312,
+                  "quote_end_in_paragraph": 461
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Employee engagement consistently remains strong, with survey results holding steady or improving across all measured categories.",
+                "char_start": 69302,
+                "char_end": 69430,
+                "context": {
+                  "before": "reflecting both the opportunities AI presents and its commitment to supporting employees as work evolves. AbbVie's talent philosophy holds leaders accountable for building a high-performing organization, and the company provides development opportunities for all levels of leadership. AbbVie's Learn, Develop, Perform program offers year-long, self-directed leadership education, supplemented with tools and resources, and leverages leaders as role models and teachers. In addition, a foundational success factor to AbbVie's leadership pipeline is the company's Professional Development Programs, which attract graduates, postgraduates and post-doctoral talent to participate in formal development programs lasting up to three years, with the objective of strengthening functional and leadership capabilities.",
+                  "paragraph": "Culture. AbbVie’s shared principles of transforming lives, acting with integrity, driving innovation, embracing diversity and inclusion, and serving the community form the core of the company's culture. AbbVie articulates the behaviors associated with these values in the Ways We Work, a core set of working behaviors that emphasize how the company achieves results is equally as important as achieving them. The Ways We Work are designed to ensure that every AbbVie employee is aware of the company's cultural expectations. AbbVie integrates the Ways We Work into all talent processes, forming the basis for assessing performance, prioritizing development and ultimately rewarding employees. AbbVie believes its culture creates strong engagement, which is measured regularly through a confidential, third-party all-employee survey. Employee engagement consistently remains strong, with survey results holding steady or improving across all measured categories. AbbVie continues to be recognized among the world’s top places to work. This engagement supports AbbVie’s mission of making a remarkable impact on people’s lives.",
+                  "after": "Diversity & Inclusion. A cornerstone of AbbVie’s human capital management approach is to prioritize fostering an inclusive workforce where all employees have equal opportunity to succeed. AbbVie is committed to equal employment opportunity and non-discrimination in all aspects of employment. Further, AbbVie is committed to pay equity and conducts pay equity analyses annually. A critical component of AbbVie's strategy is to instill an inclusive mindset in all AbbVie leaders and employees, so the company continues to realize the full value of its workforce from recruitment through retirement. AbbVie's Employee Resource Groups also help the company nurture an inclusive culture for all by building community and creating connections.",
+                  "quote_start_in_paragraph": 833,
+                  "quote_end_in_paragraph": 961
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "AbbVie's corporate governance guidelines, outline of directorship qualifications, code of business conduct and the charters of AbbVie's audit committee, compensation committee, nominations and governance committee and public policy and sustainability committee",
+                "char_start": 70836,
+                "char_end": 71096,
+                "context": {
+                  "before": "Copies of AbbVie's Annual Reports on Form 10-K, Quarterly Reports on Form 10-Q, Current Reports on Form 8-K and amendments to those reports filed or furnished pursuant to Section 13(a) or 15(d) of the Securities Exchange Act of 1934 are available free of charge through AbbVie's investor relations website (investors.abbvie.com) as soon as reasonably practicable after AbbVie electronically files the material with, or furnishes it to, the Securities and Exchange Commission (SEC).",
+                  "paragraph": "AbbVie's corporate governance guidelines, outline of directorship qualifications, code of business conduct and the charters of AbbVie's audit committee, compensation committee, nominations and governance committee and public policy and sustainability committee are all available on AbbVie's investor relations website (investors.abbvie.com).",
+                  "after": "",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 260
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:07+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 7,
+            "summary": "AbbVie expects environmental compliance and Superfund remediation costs not to be material to its financials, while Item 1A notes limited climate exposure centered on potential natural-disaster manufacturing disruptions, hazardous-material logistics liabilities, and ESG stakeholder expectations. It scores 7 rather than 9-10 because physical weather and chemical-handling risks remain relevant to manufacturing.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "should not have a material adverse effect on the company's financial position, cash flows, or results of operations.",
+                "char_start": 64095,
+                "char_end": 64211,
+                "context": {
+                  "before": "AbbVie believes that its operations comply in all material respects with applicable laws and regulations concerning environmental protection. Regulations under federal and state environmental laws impose stringent limitations on emissions and discharges to the environment from various manufacturing operations. AbbVie's capital expenditures for pollution control in 2025 were approximately $17 million and operating expenditures were approximately $44 million. In 2026, capital expenditures for pollution control are estimated to be approximately $21 million and operating expenditures are estimated to be approximately $46 million.",
+                  "paragraph": "Abbott was identified as one of many potentially responsible parties in investigations and/or remediations at several locations in the United States, including Puerto Rico, under the Comprehensive Environmental Response, Compensation and Liability Act, commonly known as Superfund. Some of these locations were transferred to AbbVie in connection with the separation and distribution, and AbbVie has become a party to these investigations and remediations. Abbott was also engaged in remediation at several other sites, some of which have been transferred to AbbVie in connection with the separation and distribution, in cooperation with the Environmental Protection Agency or similar agencies. While it is not feasible to predict with certainty the final costs related to those investigations and remediation activities, AbbVie believes that such costs, together with other expenditures to maintain compliance with applicable laws and regulations concerning environmental protection, should not have a material adverse effect on the company's financial position, cash flows, or results of operations.",
+                  "after": "Employees",
+                  "quote_start_in_paragraph": 985,
+                  "quote_end_in_paragraph": 1101
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "business interruptions stemming from natural disasters, such as climate change, earthquakes, hurricanes, flooding, fires, or efforts taken by third parties to prevent or mitigate such disasters",
+                "char_start": 55751,
+                "char_end": 55944,
+                "context": {
+                  "before": "•information loss or damage to AbbVie's reputation, brand, image or goodwill due to increased use of social media platforms;",
+                  "paragraph": "•business interruptions stemming from natural disasters, such as climate change, earthquakes, hurricanes, flooding, fires, or efforts taken by third parties to prevent or mitigate such disasters; and",
+                  "after": "•changes in business, economic and political conditions, including: war, political instability, terrorist attacks, the threat of future terrorist activity and related military action; natural disasters; pandemics and epidemics, the cost and availability of insurance due to any of the foregoing events; labor disputes, strikes, slow-downs, or other forms of labor or union activity; and pressure from third-party interest groups.",
+                  "quote_start_in_paragraph": 1,
+                  "quote_end_in_paragraph": 194
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "environmental liabilities in connection with AbbVie’s manufacturing processes and distribution logistics, including the handling of hazardous materials",
+                "char_start": 55162,
+                "char_end": 55313,
+                "context": {
+                  "before": "•changes in the creditworthiness of counterparties that transact business with or provide services to AbbVie or its employee benefit trusts;",
+                  "paragraph": "•environmental liabilities in connection with AbbVie’s manufacturing processes and distribution logistics, including the handling of hazardous materials;",
+                  "after": "•changes in the ability of third parties that provide information technology, accounting, human resources, payroll and other outsourced services to AbbVie to meet their contractual obligations to AbbVie;",
+                  "quote_start_in_paragraph": 1,
+                  "quote_end_in_paragraph": 152
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:07+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 8,
+            "summary": "Management's MD&A tone is upbeat and confident, highlighting 9% revenue growth to $61.2 billion, surging Skyrizi (+50%) and Rinvoq (+39%) sales, $19.0 billion operating cash flow, a 5.5% dividend increase, and Moody's A2 rating upgrade. It scores 8 rather than 9-10 because it candidly notes aesthetics sales declines, higher interest rates, and higher litigation outflows.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "The company's financial performance in 2025 included delivering worldwide net revenues of $61.2 billion, operating earnings of $15.1 billion, diluted earnings per share of $2.36 and cash flows from operations of $19.0 billion.",
+                "char_start": 4925,
+                "char_end": 5151,
+                "context": {
+                  "before": "2025 Financial Results",
+                  "paragraph": "AbbVie's strategy has focused on delivering strong financial results, maximizing the benefits of a diversified revenue base, advancing and investing in its pipeline and returning value to shareholders while ensuring a strong, sustainable growth business over the long term. The company's financial performance in 2025 included delivering worldwide net revenues of $61.2 billion, operating earnings of $15.1 billion, diluted earnings per share of $2.36 and cash flows from operations of $19.0 billion. Worldwide net revenues increased by 9% on a reported and on a constant currency basis.",
+                  "after": "Financial results for 2025 also included the following costs: (i) $7.4 billion related to the amortization of intangible assets; (ii) $6.5 billion for the change in fair value of contingent consideration liabilities; (iii) $847 million related to intangible asset impairment; and (iv) $276 million of acquisition and integration expenses. Additionally, financial results reflected continued funding to support all stages of AbbVie’s pipeline assets and continued investment in AbbVie’s on-market brands.",
+                  "quote_start_in_paragraph": 274,
+                  "quote_end_in_paragraph": 500
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Net revenues for Skyrizi increased 50% in 2025 primarily driven by continued strong market share uptake as well as market growth across all indications.",
+                "char_start": 26145,
+                "char_end": 26297,
+                "context": {
+                  "before": "The following discussion and analysis of AbbVie's net revenues by product is presented on a constant currency basis.",
+                  "paragraph": "Net revenues for Skyrizi increased 50% in 2025 primarily driven by continued strong market share uptake as well as market growth across all indications.",
+                  "after": "Net revenues for Rinvoq increased 39% in 2025 primarily driven by continued strong market share uptake as well as market growth across all indications.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 152
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Net revenues for Juvederm Collection decreased 15% in 2025 primarily driven by decreased consumer demand, partially offset by the timing of customer inventory destocking in the prior year.",
+                "char_start": 28318,
+                "char_end": 28506,
+                "context": {
+                  "before": "Net revenues for Botox Cosmetic decreased 4% in 2025. In the United States, Botox Cosmetic net revenues decreased 11% primarily driven by unfavorable pricing due to customer loyalty program changes, lower market share and decreased consumer demand, partially offset by the timing of customer inventory destocking in the prior year. Internationally, Botox Cosmetic net revenues increased 6% primarily driven by increased consumer demand across certain international markets, partially offset by unfavorable pricing.",
+                  "paragraph": "Net revenues for Juvederm Collection decreased 15% in 2025 primarily driven by decreased consumer demand, partially offset by the timing of customer inventory destocking in the prior year.",
+                  "after": "Gross Margin",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 188
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:07+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 8,
+            "summary": "AbbVie outlines clear 2026 strategic objectives across immunology, neuroscience, oncology, aesthetics, and obesity, supported by new U.S. manufacturing investments in Illinois, Massachusetts, and Arizona, expected 12-month pipeline transitions, and a $100 billion 10-year U.S. R&D and capital commitment. It scores 8 rather than 9-10 because explicit financial return targets are not specified.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "AbbVie expects multiple mid-stage programs to transition into late-stage programs in the next 12 months.",
+                "char_start": 10853,
+                "char_end": 10957,
+                "context": {
+                  "before": "AbbVie’s pipeline currently includes approximately 90 compounds, devices or indications in development individually or under collaboration or license agreements. Of these programs, approximately 60 are in mid- and late-stage development. The company’s pipeline is focused on such important therapeutic areas as immunology, neuroscience, oncology and aesthetics and other specialties, including obesity.",
+                  "paragraph": "The following sections summarize transitions of significant programs from mid-stage development to late-stage development as well as developments in significant late-stage and registrational programs. AbbVie expects multiple mid-stage programs to transition into late-stage programs in the next 12 months.",
+                  "after": "Significant Programs and Developments",
+                  "quote_start_in_paragraph": 201,
+                  "quote_end_in_paragraph": 305
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "In 2025, AbbVie announced the start of construction of a new active pharmaceutical ingredient facility in Illinois and an expansion of biologics manufacturing and research and development capacity in Massachusetts.",
+                "char_start": 8780,
+                "char_end": 8994,
+                "context": {
+                  "before": "U.S. Capital Investment",
+                  "paragraph": "In 2025, AbbVie announced the start of construction of a new active pharmaceutical ingredient facility in Illinois and an expansion of biologics manufacturing and research and development capacity in Massachusetts. In January 2026, AbbVie announced that it entered into an agreement to acquire a device manufacturing facility in Arizona. These projects are part of AbbVie's plan to increase capital investment in the U.S. to broadly support innovation and expand critical manufacturing capabilities and capacity.",
+                  "after": "Intellectual Property Protection and Regulatory Exclusivity",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 214
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Additionally, AbbVie pledged $100 billion in U.S.-based research and development and capital investments, including manufacturing, over the next decade.",
+                "char_start": 6115,
+                "char_end": 6267,
+                "context": {
+                  "before": "Regulatory Environment",
+                  "paragraph": "Subsequent to December 31, 2025, AbbVie announced a voluntary agreement with the U.S. government to further advance access and affordability of AbbVie’s products in the U.S. while protecting and investing in U.S. pharmaceutical innovation. AbbVie will provide low prices in Medicaid and expand affordable, direct-to-patient offerings. Additionally, AbbVie pledged $100 billion in U.S.-based research and development and capital investments, including manufacturing, over the next decade. Under this voluntary agreement, the U.S. government has agreed to provide AbbVie a three-year exemption from tariffs and future price mandates.",
+                  "after": "On July 4, 2025, the United States government signed into law the One Big Beautiful Bill Act of 2025 (2025 Act). Included within the 2025 Act are provisions that permanently extend certain expiring provisions of the 2017 Tax Cuts and Jobs Act, modify the international tax framework to reduce the tax rate on certain foreign earned income, restore the tax treatment of expensing for domestic research and development costs and bonus depreciation, and allow for full expensing of qualified production property. In addition, the legislation contains multiple effective dates and transition elections, with certain provisions effective in 2025 and others implemented through 2027. The 2025 Act also includes certain new health care provisions related to the orphan drug exclusion of the Inflation Reduction Act of 2022, and Medicaid, which have various effective dates. The new legislation had a favorable impact on cash tax payments in the current year.",
+                  "quote_start_in_paragraph": 335,
+                  "quote_end_in_paragraph": 487
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:07+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 8,
+            "summary": "AbbVie holds leadership positions across immunology, neuroscience, oncology, and aesthetics, anchored by Skyrizi and Rinvoq (~42% of 2025 net revenues) with U.S. composition-of-matter patents expiring in 2033 and Rinvoq generic entry barred prior to April 2037. It scores 8 rather than 9-10 due to product concentration, biosimilar competition, and PBM pricing pressure.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "AbbVie is a global, diversified research-based biopharmaceutical company positioned for success with a comprehensive product portfolio that has leadership positions across immunology, neuroscience, oncology and aesthetics.",
+                "char_start": 147,
+                "char_end": 369,
+                "context": {
+                  "before": "Overview",
+                  "paragraph": "AbbVie or \"the company\" refer to AbbVie Inc., or AbbVie Inc. and its consolidated subsidiaries, as the context requires. AbbVie is a global, diversified research-based biopharmaceutical company positioned for success with a comprehensive product portfolio that has leadership positions across immunology, neuroscience, oncology and aesthetics. AbbVie uses its expertise, dedicated people and unique approach to innovation to develop and market advanced therapies that address some of the world’s most complex and serious diseases. AbbVie was incorporated in Delaware on April 10, 2012. On January 1, 2013, AbbVie became an independent, publicly-traded company as a result of the distribution by Abbott Laboratories (Abbott) of 100% of the outstanding common stock of AbbVie to Abbott's shareholders.",
+                  "after": "Segments",
+                  "quote_start_in_paragraph": 121,
+                  "quote_end_in_paragraph": 343
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Given the settlement and license agreements, which are subject to standard acceleration provisions, assuming pediatric exclusivity is granted, no generic entry for Rinvoq tablets is expected prior to April 2037 in the United States.",
+                "char_start": 31702,
+                "char_end": 31934,
+                "context": {
+                  "before": "AbbVie owns or has licensed rights to a substantial number of patents and patent applications. AbbVie licenses or owns a patent portfolio of thousands of patent families, each of which includes United States patent applications and/or issued patents and may also contain the non-United States counterparts to these patents and applications. These patents and applications, including various patents that expire during the period 2026 to the mid 2040s, in aggregate are believed to be of material importance in the operation of AbbVie’s business.",
+                  "paragraph": "The following patents, licenses and trademarks are significant: those related to risankizumab (which is sold under the trademark Skyrizi) and those related to upadacitinib (which is sold under the trademark Rinvoq). The United States composition of matter patents covering risankizumab and upadacitinib are expected to expire in 2033. In September 2025, AbbVie settled litigation with all generic manufacturers that filed abbreviated new drug applications with the U.S. FDA for generic versions of upadacitinib tablets. Given the settlement and license agreements, which are subject to standard acceleration provisions, assuming pediatric exclusivity is granted, no generic entry for Rinvoq tablets is expected prior to April 2037 in the United States. AbbVie believes that no other single patent, license, trademark (or related group of patents, licenses, or trademarks), is material in relation to the company’s business as a whole.",
+                  "after": "AbbVie may rely, in some circumstances, on trade secrets to protect its technology. AbbVie seeks to protect its technology and product candidates, in part, by confidentiality agreements with its employees, consultants, advisors, contractors and collaborators. These agreements may be breached, and AbbVie may not have adequate remedies for any breach. In addition, AbbVie’s trade secrets may otherwise become known or be independently discovered by competitors. To the extent that AbbVie’s employees, consultants, advisors, contractors and collaborators use intellectual property owned by others in their work for the company, disputes may arise as to the rights in related or resulting know-how and inventions.",
+                  "quote_start_in_paragraph": 520,
+                  "quote_end_in_paragraph": 752
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Specifically, Skyrizi and Rinvoq each represented greater than 10% of AbbVie's total net revenues and, in aggregate, these products accounted for approximately 42% of total net revenues in 2025.",
+                "char_start": 3921,
+                "char_end": 4115,
+                "context": {
+                  "before": "Large pharmaceutical companies and generics manufacturers of pharmaceutical products continue to expand into the biotechnology field and form partnerships to pursue biosimilars. Companies have developed and are developing biosimilars that compete with AbbVie’s biologic products. As competitors obtain marketing approval for biosimilars referencing AbbVie’s biologic products, AbbVie’s products may become subject to competition from such biosimilars, with the attendant competitive pressure and consequences. Expiration of or successful challenges to AbbVie’s applicable patent rights could also trigger competition from other products, assuming any relevant exclusivity period has expired. As a result, AbbVie could face increased litigation and administrative proceedings with respect to the validity and/or scope of patents relating to its biologic products.",
+                  "paragraph": "A significant portion of AbbVie's revenues and operating earnings are derived from two major products. Specifically, Skyrizi and Rinvoq each represented greater than 10% of AbbVie's total net revenues and, in aggregate, these products accounted for approximately 42% of total net revenues in 2025.",
+                  "after": "AbbVie's principal patents and trademarks are described in greater detail in Item 1, \"Business—Intellectual Property Protection and Regulatory Exclusivity\" and Item 7, \"Management's Discussion and Analysis of Financial Condition and Results of Operations—Results of Operations,\" and litigation regarding these patents is described in Item 3, \"Legal Proceedings.\"",
+                  "quote_start_in_paragraph": 103,
+                  "quote_end_in_paragraph": 297
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:07+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 4,
+            "summary": "Three U.S. wholesale distributors—McKesson, Cardinal Health, and Cencora—accounted for substantially all U.S. pharmaceutical sales in 2025, with a single wholesaler representing up to 43% of U.S. gross revenues. It scores 4 rather than 5-6 due to high channel concentration, though AbbVie notes no single customer loss would be material.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "In 2025, three wholesale distributors (McKesson Corporation, Cardinal Health, Inc. and Cencora, Inc.) accounted for substantially all of AbbVie's pharmaceutical product sales in the United States.",
+                "char_start": 20166,
+                "char_end": 20362,
+                "context": {
+                  "before": "AbbVie's products are generally sold worldwide directly to wholesalers, distributors, government agencies, health care facilities, specialty pharmacies and independent retailers from AbbVie-owned distribution centers and public warehouses. Certain products (including aesthetic products and devices) are also sold directly to physicians and other licensed healthcare providers. Although AbbVie's business does not have significant seasonality, AbbVie's product revenues may be affected by end customer and retail buying patterns, fluctuations in wholesaler inventory levels and other factors.",
+                  "paragraph": "In the United States, AbbVie distributes pharmaceutical products principally through independent wholesale distributors, with some sales directly to retailers, pharmacies, patients or other customers. In 2025, three wholesale distributors (McKesson Corporation, Cardinal Health, Inc. and Cencora, Inc.) accounted for substantially all of AbbVie's pharmaceutical product sales in the United States. No individual wholesaler accounted for greater than 43% of AbbVie's 2025 gross revenues in the United States. Outside the United States, AbbVie sells products primarily to wholesalers or through distributors, and depending on the market, works through largely centralized national payers systems to agree on reimbursement terms.",
+                  "after": "Certain products are co-marketed or co-promoted with other companies. AbbVie has no single customer that, if the customer were lost, would have a material adverse effect on the company's business. Orders are generally filled on a current basis and order backlog is not material to AbbVie's business.",
+                  "quote_start_in_paragraph": 201,
+                  "quote_end_in_paragraph": 397
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "No individual wholesaler accounted for greater than 43% of AbbVie's 2025 gross revenues in the United States.",
+                "char_start": 20363,
+                "char_end": 20472,
+                "context": {
+                  "before": "AbbVie's products are generally sold worldwide directly to wholesalers, distributors, government agencies, health care facilities, specialty pharmacies and independent retailers from AbbVie-owned distribution centers and public warehouses. Certain products (including aesthetic products and devices) are also sold directly to physicians and other licensed healthcare providers. Although AbbVie's business does not have significant seasonality, AbbVie's product revenues may be affected by end customer and retail buying patterns, fluctuations in wholesaler inventory levels and other factors.",
+                  "paragraph": "In the United States, AbbVie distributes pharmaceutical products principally through independent wholesale distributors, with some sales directly to retailers, pharmacies, patients or other customers. In 2025, three wholesale distributors (McKesson Corporation, Cardinal Health, Inc. and Cencora, Inc.) accounted for substantially all of AbbVie's pharmaceutical product sales in the United States. No individual wholesaler accounted for greater than 43% of AbbVie's 2025 gross revenues in the United States. Outside the United States, AbbVie sells products primarily to wholesalers or through distributors, and depending on the market, works through largely centralized national payers systems to agree on reimbursement terms.",
+                  "after": "Certain products are co-marketed or co-promoted with other companies. AbbVie has no single customer that, if the customer were lost, would have a material adverse effect on the company's business. Orders are generally filled on a current basis and order backlog is not material to AbbVie's business.",
+                  "quote_start_in_paragraph": 398,
+                  "quote_end_in_paragraph": 507
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "AbbVie has no single customer that, if the customer were lost, would have a material adverse effect on the company's business.",
+                "char_start": 20762,
+                "char_end": 20888,
+                "context": {
+                  "before": "In the United States, AbbVie distributes pharmaceutical products principally through independent wholesale distributors, with some sales directly to retailers, pharmacies, patients or other customers. In 2025, three wholesale distributors (McKesson Corporation, Cardinal Health, Inc. and Cencora, Inc.) accounted for substantially all of AbbVie's pharmaceutical product sales in the United States. No individual wholesaler accounted for greater than 43% of AbbVie's 2025 gross revenues in the United States. Outside the United States, AbbVie sells products primarily to wholesalers or through distributors, and depending on the market, works through largely centralized national payers systems to agree on reimbursement terms.",
+                  "paragraph": "Certain products are co-marketed or co-promoted with other companies. AbbVie has no single customer that, if the customer were lost, would have a material adverse effect on the company's business. Orders are generally filled on a current basis and order backlog is not material to AbbVie's business.",
+                  "after": "5 | 2025 Form 10-K",
+                  "quote_start_in_paragraph": 70,
+                  "quote_end_in_paragraph": 196
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:07+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 6,
+            "summary": "AbbVie procures certain products and raw materials from limited or single-source suppliers and relies on complex international API supply chains, but mitigates these risks in most cases through alternate supply relationships, inventory buffers, and supplier monitoring programs. It scores 6 rather than 7-8 because qualifying alternate pharmaceutical suppliers requires lengthy regulatory approval.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "AbbVie procures certain products and services from a limited number of suppliers and, in some cases, a single supply source.",
+                "char_start": 34065,
+                "char_end": 34189,
+                "context": {
+                  "before": "Third Party Agreements",
+                  "paragraph": "AbbVie has agreements with third parties for process development, product distribution, analytical services and manufacturing of certain products. AbbVie procures certain products and services from a limited number of suppliers and, in some cases, a single supply source. In addition, AbbVie has agreements with third parties for active pharmaceutical ingredient and product manufacturing, formulation and development services, fill, finish and packaging services, transportation and distribution and logistics services for certain products. AbbVie does not believe that these manufacturing-related agreements are material because AbbVie's business is not substantially dependent on any individual agreement. In most cases, AbbVie maintains alternate supply relationships that it can utilize without undue disruption of its manufacturing processes if a third party fails to perform its contractual obligations. AbbVie seeks to maintain sufficient inventory of product to minimize the impact of any supply disruption.",
+                  "after": "AbbVie is also party to certain collaborations and other arrangements, as discussed in Note 5, \"Licensing, Acquisitions and Other Arrangements—Other Licensing & Acquisitions Activity,\" to the Consolidated Financial Statements included under Item 8, \"Financial Statements and Supplementary Data.\"",
+                  "quote_start_in_paragraph": 147,
+                  "quote_end_in_paragraph": 271
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "In most cases, AbbVie maintains alternate supply relationships that it can utilize without undue disruption of its manufacturing processes if a third party fails to perform its contractual obligations.",
+                "char_start": 34627,
+                "char_end": 34828,
+                "context": {
+                  "before": "Third Party Agreements",
+                  "paragraph": "AbbVie has agreements with third parties for process development, product distribution, analytical services and manufacturing of certain products. AbbVie procures certain products and services from a limited number of suppliers and, in some cases, a single supply source. In addition, AbbVie has agreements with third parties for active pharmaceutical ingredient and product manufacturing, formulation and development services, fill, finish and packaging services, transportation and distribution and logistics services for certain products. AbbVie does not believe that these manufacturing-related agreements are material because AbbVie's business is not substantially dependent on any individual agreement. In most cases, AbbVie maintains alternate supply relationships that it can utilize without undue disruption of its manufacturing processes if a third party fails to perform its contractual obligations. AbbVie seeks to maintain sufficient inventory of product to minimize the impact of any supply disruption.",
+                  "after": "AbbVie is also party to certain collaborations and other arrangements, as discussed in Note 5, \"Licensing, Acquisitions and Other Arrangements—Other Licensing & Acquisitions Activity,\" to the Consolidated Financial Statements included under Item 8, \"Financial Statements and Supplementary Data.\"",
+                  "quote_start_in_paragraph": 709,
+                  "quote_end_in_paragraph": 910
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Finding an alternative supplier could take a significant amount of time and involve significant expense due to the nature of the products and the need to obtain regulatory approvals.",
+                "char_start": 28299,
+                "char_end": 28481,
+                "context": {
+                  "before": "AbbVie uses raw materials and components in its pharmaceutical and biologic manufacturing processes, including those sourced from single suppliers around the world, and an interruption in the supply of those raw materials and components could adversely affect AbbVie's business and results of operations.",
+                  "paragraph": "AbbVie uses raw materials and components in its pharmaceutical and biologic manufacturing processes that may be sourced from single suppliers. The failure of AbbVie's suppliers, and particularly its single-source suppliers, to fulfill their contractual obligations in a timely manner or as a result of regulatory noncompliance or physical disruption at a manufacturing site may impair AbbVie's ability to deliver its products to customers on a timely and competitive basis, which could adversely affect AbbVie's business and results of operations. Increases in demand on any of AbbVie's suppliers could result in delays and disruptions in the manufacturing, distribution and sale of its products and/or product shortages, leading to lost revenue. Finding an alternative supplier could take a significant amount of time and involve significant expense due to the nature of the products and the need to obtain regulatory approvals. AbbVie cannot guarantee that it will be able to reach agreement with alternative providers or that regulatory authorities would approve AbbVie's use of such alternatives. Business interruption insurance may not provide adequate compensation in the case of a failure by a supplier.",
+                  "after": "Certain aspects of AbbVie’s operations are highly dependent upon third party service providers.",
+                  "quote_start_in_paragraph": 747,
+                  "quote_end_in_paragraph": 929
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:07+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "AbbVie is subject to comprehensive FDA, EMA, Class III medical device, and IRA/government pricing regulation alongside ordinary-course IP, commercial, and securities proceedings and higher 2025 litigation cash payments. It scores 5 rather than 7-8 due to heavy pharmaceutical and device regulatory enforcement and active legal contingencies.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "The manufacturing, marketing, sale, promotion and distribution of AbbVie's products are subject to comprehensive government regulation.",
+                "char_start": 44570,
+                "char_end": 44705,
+                "context": {
+                  "before": "Regulation—Commercialization, Distribution and Manufacturing",
+                  "paragraph": "The manufacturing, marketing, sale, promotion and distribution of AbbVie's products are subject to comprehensive government regulation. Government regulation by various national, regional, federal, state and local agencies, both in the United States and other countries, addresses (among other matters) inspection of, and controls over, research and laboratory procedures, clinical investigations, product approvals and manufacturing, labeling, packaging, marketing and promotion, pricing and reimbursement, sampling, distribution, quality control, post-marketing surveillance, record keeping, storage and disposal practices. AbbVie's operations are also affected by trade regulations in many countries that limit the import of raw materials and finished products and by laws and regulations that seek to prevent corruption and bribery in the marketplace (including the United States Foreign Corrupt Practices Act and the United Kingdom Bribery Act, which provide guidance on corporate interactions with government officials) and require safeguards for the protection of personal data. In addition, AbbVie is subject to laws and regulations pertaining to health care fraud and abuse, including state and federal anti-kickback and false claims laws in the United States. Prescription drug manufacturers such as AbbVie are also subject to taxes, as well as application, product, user and other fees.",
+                  "after": "Compliance with these laws and regulations is costly and materially affects AbbVie's business. Among other effects, health care regulations substantially increase the time, difficulty and costs incurred in obtaining and maintaining approval to market newly developed and existing products. AbbVie expects compliance with these regulations to continue to require significant technical expertise and capital investment to ensure compliance. Failure to comply can delay the release of a new product or result in regulatory and enforcement actions, the seizure or recall of a product, the suspension or revocation of the authority necessary for a product's production and sale and other civil or criminal sanctions, including fines and penalties.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 135
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The majority of AbbVie’s medical device products, including AbbVie’s breast implants, are regulated as Class III medical devices.",
+                "char_start": 58674,
+                "char_end": 58803,
+                "context": {
+                  "before": "…l devices are subject to regulation by the FDA, state agencies and foreign government health authorities. FDA regulations, as well as various U.S. federal and state laws, govern the development, clinical testing, manufacturing, labeling, record keeping and marketing of medical device products agencies in the United States. AbbVie’s medical device product candidates, including AbbVie’s breast implants, must undergo rigorous clinical testing and an extensive government regulatory clearance or approval process prior to sale in the United States and other countries. The lengthy process of clinical development and submissions for clearance or approval, and the continuing need for compliance with applicable laws and regulations, require the expenditure of substantial resources. Regulatory clearance or approval, when and if obtained, may be limited in scope, and may significantly limit the indicated uses for which a product may be marketed. Cleared or approved products and their manufacturers are subject to ongoing review and discovery of previously unknown problems with products may result in restrictions on their manufacture, sale and/or use or require their withdrawal from the market.",
+                  "paragraph": "United States. AbbVie’s medical device products are subject to extensive regulation by the FDA in the United States. Unless an exemption applies, each medical device AbbVie markets in the United States must have a 510(k) clearance or a Premarket Approval Application (PMA) in accordance with the FFDCA and its implementing regulations. The FDA classifies medical devices into one of three classes, depending on the degree of risk associated with each medical device and the extent of controls that are needed to ensure safety and effectiveness. Devices deemed to pose a lower risk are placed in either Class I or Class II, and devices deemed by the FDA to pose the greatest risk, such as life-sustaining, life-supporting or implantable devices, or a device deemed to be not substantially equivalent to a previously cleared 510(k) device, are placed in Class III. In general, a Class III device cannot be marketed in the United States unless the FDA approves the device after submission of a PMA, and any changes to the device subsequent to initial FDA approval must also be reviewed and approved by the FDA. The majority of AbbVie’s medical device products, including AbbVie’s breast implants, are regulated as Class III medical devices. A Class III device may have significant additional obligations imposed in its conditions of approval, and the time in which it takes to obtain approval can be long. Compliance with regulatory requirements is assured through periodic, unannounced facility inspections by the FDA and other regulatory authorities, and these inspections may include the manufacturing facilities of AbbVie’s subcontractors or other third-party manufacturers. Failure to comply with applicable regulatory requirements can result in enforcement action by the FDA, which may include any of the following sanctions: warning letters or untitled letters; fines, injunctions and civil penalties; recall or seizure of AbbVie’ products; operating restrictions, partial suspension or total shutdown of production; refusing AbbVie’ request for 510(k) clearance or PMA approval of new products; withdrawing 510(k) clearance or PMA approvals that are already granted; and criminal prosecution.",
+                  "after": "A clinical trial is almost always required to support a PMA application and is sometimes required for a 510(k) premarket notification. Clinical trials generally require submission of an application for an investigational device exemption (IDE), which must be supported by appropriate data, such as animal and laboratory testing results, showing that it is safe to test the device in humans and that the testing protocol is scientifically sound. A study sponsor must obtain approval for its IDE from the FDA, and it must also obtain approval of its study from the Institutional Review Board overseeing the trial. The results of clinical testing may not be sufficient to obtain approval of the investigational device.",
+                  "quote_start_in_paragraph": 1108,
+                  "quote_end_in_paragraph": 1237
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "AbbVie is also the subject of other claims, legal proceedings and investigations in the ordinary course of business, which relate to intellectual property, commercial, securities and other matters.",
+                "char_start": 33268,
+                "char_end": 33465,
+                "context": {
+                  "before": "In the ordinary course of business, AbbVie is the subject of product liability claims and lawsuits alleging that AbbVie's current or historical products or the products of other companies that it promotes have resulted or could result in an unsafe condition for or injury to patients. Product liability claims and lawsuits and safety alerts or product recalls, regardless of their ultimate outcome, may have a material adverse effect on AbbVie's business, results of operations and reputation and on its ability to attract and retain customers. Consequences may also include additional costs, a decrease in market share for the product in question, lower revenue and exposure to other claims. Additionally, some of these matters involve numerous plaintiffs and parties seeking large or indeterminate financial claims and may remain unresolved for several years. AbbVie evaluates its risks and has determined that the cost of obtaining product liability insurance outweighs the likely benefits of the coverage that is available and, as such, AbbVie's product liability losses are self-insured.",
+                  "paragraph": "AbbVie is also the subject of other claims, legal proceedings and investigations in the ordinary course of business, which relate to intellectual property, commercial, securities and other matters. Adverse outcomes in such claims, legal proceedings and investigations may also adversely affect AbbVie’s business, results of operations and reputation. See Note 15, \"Legal Proceedings and Contingencies\" to the Consolidated Financial Statements included under Item 8, \"Financial Statements and Supplementary Data.\" AbbVie cannot predict with certainty the outcome of these proceedings.",
+                  "after": "AbbVie is subject to governmental regulations, and it can be costly to comply with these regulations and to develop compliant products and processes.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 197
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:07+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 9,
+            "summary": "Innovation is central to AbbVie's single-segment business model, backed by $9.1 billion in 2025 R&D expense (with underlying R&D excluding prior-year impairments increasing), integrated discovery teams, multiple programs advancing to late-stage trials, and expanding Massachusetts biologics R&D capacity. It scores 9 rather than 10 because an itemized pipeline compound table is not in the excerpts.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "AbbVie makes a significant investment in research and development and has numerous compounds (and complementary devices) in clinical development, including potential treatments for complex, life-threatening diseases.",
+                "char_start": 35685,
+                "char_end": 35901,
+                "context": {
+                  "before": "Research and Development Activities",
+                  "paragraph": "AbbVie makes a significant investment in research and development and has numerous compounds (and complementary devices) in clinical development, including potential treatments for complex, life-threatening diseases. AbbVie's ability to discover and develop new compounds is enhanced by the company's use of integrated discovery and development project teams, which include chemists, biologists, physicians and pharmacologists who work on the same compounds as a team. AbbVie also partners with third parties, such as biotechnology companies, other pharmaceutical companies and academic institutions to identify and prioritize promising new treatments that complement and enhance AbbVie’s existing portfolio. AbbVie also supplements its research and development efforts with acquisitions.",
+                  "after": "The research and development process generally begins with discovery research which focuses on the identification of a molecule that has a desired effect against a given disease. If preclinical testing of an identified compound proves successful, the compound moves into clinical development which generally includes the following phases:",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 216
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "R&D expenses other than intangible asset impairment charges increased to support all stages of the company's pipeline assets.",
+                "char_start": 30184,
+                "char_end": 30309,
+                "context": {
+                  "before": "as a % of net revenues | 15 | % | 23 | % | 14 | %",
+                  "paragraph": "Research and development (R&D) expenses as a percentage of net revenues decreased in 2025 compared to 2024. R&D expense percentage for 2025 was favorably impacted by lower intangible asset impairment charges. Intangible asset impairment charges were $4.5 billion in 2024. R&D expenses other than intangible asset impairment charges increased to support all stages of the company's pipeline assets.",
+                  "after": "Acquired IPR&D and Milestones",
+                  "quote_start_in_paragraph": 272,
+                  "quote_end_in_paragraph": 397
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "AbbVie expects multiple mid-stage programs to transition into late-stage programs in the next 12 months.",
+                "char_start": 10853,
+                "char_end": 10957,
+                "context": {
+                  "before": "AbbVie’s pipeline currently includes approximately 90 compounds, devices or indications in development individually or under collaboration or license agreements. Of these programs, approximately 60 are in mid- and late-stage development. The company’s pipeline is focused on such important therapeutic areas as immunology, neuroscience, oncology and aesthetics and other specialties, including obesity.",
+                  "paragraph": "The following sections summarize transitions of significant programs from mid-stage development to late-stage development as well as developments in significant late-stage and registrational programs. AbbVie expects multiple mid-stage programs to transition into late-stage programs in the next 12 months.",
+                  "after": "Significant Programs and Developments",
+                  "quote_start_in_paragraph": 201,
+                  "quote_end_in_paragraph": 305
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:07+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 9,
+            "summary": "AbbVie delivered $19.0 billion in operating cash flow on $61.2 billion in net revenues, maintains $8.0 billion in undrawn revolving credit facilities, and returned $11.7 billion via dividends (raised 5.5% for 2026) plus $606 million in share buybacks. It scores 9 rather than 10 because of its substantial $64.5 billion long-term debt balance.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "The company's financial performance in 2025 included delivering worldwide net revenues of $61.2 billion, operating earnings of $15.1 billion, diluted earnings per share of $2.36 and cash flows from operations of $19.0 billion.",
+                "char_start": 4925,
+                "char_end": 5151,
+                "context": {
+                  "before": "2025 Financial Results",
+                  "paragraph": "AbbVie's strategy has focused on delivering strong financial results, maximizing the benefits of a diversified revenue base, advancing and investing in its pipeline and returning value to shareholders while ensuring a strong, sustainable growth business over the long term. The company's financial performance in 2025 included delivering worldwide net revenues of $61.2 billion, operating earnings of $15.1 billion, diluted earnings per share of $2.36 and cash flows from operations of $19.0 billion. Worldwide net revenues increased by 9% on a reported and on a constant currency basis.",
+                  "after": "Financial results for 2025 also included the following costs: (i) $7.4 billion related to the amortization of intangible assets; (ii) $6.5 billion for the change in fair value of contingent consideration liabilities; (iii) $847 million related to intangible asset impairment; and (iv) $276 million of acquisition and integration expenses. Additionally, financial results reflected continued funding to support all stages of AbbVie’s pipeline assets and continued investment in AbbVie’s on-market brands.",
+                  "quote_start_in_paragraph": 274,
+                  "quote_end_in_paragraph": 500
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Financing cash flows also included cash dividend payments of $11.7 billion in 2025 and $11.0 billion in 2024.",
+                "char_start": 38261,
+                "char_end": 38370,
+                "context": {
+                  "before": "Financing cash flows in 2024 included the issuance of unsecured senior notes totaling $15.0 billion aggregate principal which were used to finance the acquisitions of ImmunoGen and Cerevel Therapeutics. Additionally, financing cash flows included the issuance and repayment of $5.0 billion under the term loan credit agreement and repayments of $3.8 billion aggregate principal amount of 2.60% senior notes, €1.5 billion aggregate principal amount of 1.38% senior euro notes, €700 million aggregate principal amount of 1.25% senior euro notes, $1.0 billion aggregate principal amount of 3.85% senior notes, $99 million of secured term notes assumed from ImmunoGen in conjunction with the acquisition and settlement of $400 million aggregate amount of 2.5% convertible senior notes assumed from Cerevel Therapeutics. Additionally, the company refinanced its $2.0 billion floating rate three-year term loan. As part of the refinancing, the company repaid the existing $2.0 billion term loan due May 2025 and borrowed $2.0 billion under a new term loan due April 2027.",
+                  "paragraph": "Financing cash flows also included cash dividend payments of $11.7 billion in 2025 and $11.0 billion in 2024. The increase in cash dividend payments was primarily driven by an increase of the dividend rate.",
+                  "after": "The company's stock repurchase authorization permits purchases of AbbVie shares from time to time in open-market or private transactions at management’s discretion. The program has no time limit and can be discontinued at any time. AbbVie repurchased 3 million shares for $606 million in 2025 and 7 million shares for $1.3 billion in 2024. AbbVie's remaining stock repurchase authorization was $2.9 billion as of December 31, 2025. On February 16, 2023, AbbVie's board of directors authorized a $5.0 billion increase to the existing stock repurchase authorization.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 109
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "At the current time, the company believes it has sufficient financial flexibility to issue debt, enter into other financing arrangements and attract long-term capital on acceptable terms to support the company's growth objectives.",
+                "char_start": 42342,
+                "char_end": 42572,
+                "context": {
+                  "before": "Access to Capital",
+                  "paragraph": "The company intends to fund short-term and long-term financial obligations as they mature through cash on hand, future cash flows from operations or has the ability to issue additional debt. The company's ability to generate cash flows from operations, issue debt or enter into financing arrangements on acceptable terms could be adversely affected if there is a material decline in the demand for the company's products or in the solvency of its customers or suppliers, deterioration in the company's key financial ratios or credit ratings, or other material unfavorable changes in business conditions. At the current time, the company believes it has sufficient financial flexibility to issue debt, enter into other financing arrangements and attract long-term capital on acceptable terms to support the company's growth objectives.",
+                  "after": "Credit Ratings",
+                  "quote_start_in_paragraph": 604,
+                  "quote_end_in_paragraph": 834
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:07+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 6,
+            "summary": "AbbVie carries $64.5 billion in long-term debt ($6.0 billion current) plus $2.5 billion in short-term borrowings and saw higher effective interest rates in 2025, but maintains ample debt service capacity, $8.0 billion in revolving facilities, and an upgraded A2/Prime-1 Moody's rating. It scores 6 rather than 7-8 due to the large absolute debt load.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Interest expense in 2025 increased compared to 2024 primarily due to the impact of higher effective interest rates.",
+                "char_start": 31841,
+                "char_end": 31956,
+                "context": {
+                  "before": "Other expense, net | 5,793 | 3,240 | 4,677",
+                  "paragraph": "Interest expense in 2025 increased compared to 2024 primarily due to the impact of higher effective interest rates.",
+                  "after": "Interest income in 2025 decreased compared to 2024 primarily due to a lower average cash and equivalents balance.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 115
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "In February 2026, Moody’s Investors Service upgraded AbbVie’s senior unsecured long-term credit rating to A2 with a stable outlook from A3 with a positive outlook and upgraded AbbVie’s short-term credit rating to Prime-1 from Prime-2.",
+                "char_start": 42588,
+                "char_end": 42822,
+                "context": {
+                  "before": "Credit Ratings",
+                  "paragraph": "In February 2026, Moody’s Investors Service upgraded AbbVie’s senior unsecured long-term credit rating to A2 with a stable outlook from A3 with a positive outlook and upgraded AbbVie’s short-term credit rating to Prime-1 from Prime-2. There were no other changes in the company’s credit ratings during the year ended December 31, 2025. Unfavorable changes to the ratings may have an adverse impact on future financing arrangements; however, they would not affect the company’s ability to draw on its credit facilities and would not result in an acceleration of scheduled maturities of any of the company’s outstanding debt.",
+                  "after": "Future Cash Requirements",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 234
+                }
+              },
+              {
+                "section_id": "item_7a",
+                "quote": "The company estimates that an increase of 100 basis points in long-term interest rates would decrease the fair value of long-term debt by $4.5 billion at December 31, 2025.",
+                "char_start": 3137,
+                "char_end": 3309,
+                "context": {
+                  "before": "Interest Rate Risk",
+                  "paragraph": "The company estimates that an increase in interest rates of 100 basis points would adversely impact the fair value of AbbVie's interest rate swap contracts by approximately $81 million at December 31, 2025. If realized, the fair value reduction would affect earnings over the remaining life of the contracts. The company estimates that an increase of 100 basis points in long-term interest rates would decrease the fair value of long-term debt by $4.5 billion at December 31, 2025. A 100 basis point change is believed to be a reasonably possible near-term change in interest rates.",
+                  "after": "2025 Form 10-K | 50",
+                  "quote_start_in_paragraph": 309,
+                  "quote_end_in_paragraph": 481
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:07+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 7,
+            "summary": "International net revenues were approximately 24% of AbbVie's 2025 total, and a post-year-end U.S. agreement provides a three-year exemption from tariffs and future price mandates, though complex global API supply chains and foreign pricing rules create ongoing cross-border exposure. It scores 7 rather than 9-10 because international sourcing and market risks remain significant.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Net revenues outside of the United States made up approximately 24% of AbbVie's total net revenues in 2025.",
+                "char_start": 39305,
+                "char_end": 39412,
+                "context": {
+                  "before": "The international nature of AbbVie's business subjects it to additional business risks that may cause its revenue and profitability to decline.",
+                  "paragraph": "AbbVie's business is subject to risks associated with doing business internationally, including in emerging markets. Net revenues outside of the United States made up approximately 24% of AbbVie's total net revenues in 2025. The risks associated with AbbVie's operations outside the United States include:",
+                  "after": "•fluctuations in currency exchange rates;",
+                  "quote_start_in_paragraph": 117,
+                  "quote_end_in_paragraph": 224
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "AbbVie operates in a global environment and relies on complex international supply chains for the development, manufacture, and distribution of its products, including the sourcing of active pharmaceutical ingredients and key materials.",
+                "char_start": 23358,
+                "char_end": 23594,
+                "context": {
+                  "before": "Trade restrictions, tariffs, and other changes in global trade policy could increase costs, disrupt supply chains, and adversely affect AbbVie’s business and results of operations.",
+                  "paragraph": "AbbVie operates in a global environment and relies on complex international supply chains for the development, manufacture, and distribution of its products, including the sourcing of active pharmaceutical ingredients and key materials. Changes in global trade policy, including the potential imposition of import or export tariffs, trade restrictions, or other measures affecting pharmaceutical products or related inputs, could increase manufacturing and procurement costs, reduce margins or disrupt supply continuity. If AbbVie is unable to substantially mitigate or offset increased costs or disruptions resulting from such measures through pricing adjustments, operational changes, or alternative sourcing arrangements, it may have an adverse effect on AbbVie’s business and results of operations.",
+                  "after": "New products and technological advances by AbbVie's competitors may negatively affect AbbVie's results of operations.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 236
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Under this voluntary agreement, the U.S. government has agreed to provide AbbVie a three-year exemption from tariffs and future price mandates.",
+                "char_start": 6268,
+                "char_end": 6411,
+                "context": {
+                  "before": "Regulatory Environment",
+                  "paragraph": "Subsequent to December 31, 2025, AbbVie announced a voluntary agreement with the U.S. government to further advance access and affordability of AbbVie’s products in the U.S. while protecting and investing in U.S. pharmaceutical innovation. AbbVie will provide low prices in Medicaid and expand affordable, direct-to-patient offerings. Additionally, AbbVie pledged $100 billion in U.S.-based research and development and capital investments, including manufacturing, over the next decade. Under this voluntary agreement, the U.S. government has agreed to provide AbbVie a three-year exemption from tariffs and future price mandates.",
+                  "after": "On July 4, 2025, the United States government signed into law the One Big Beautiful Bill Act of 2025 (2025 Act). Included within the 2025 Act are provisions that permanently extend certain expiring provisions of the 2017 Tax Cuts and Jobs Act, modify the international tax framework to reduce the tax rate on certain foreign earned income, restore the tax treatment of expensing for domestic research and development costs and bonus depreciation, and allow for full expensing of qualified production property. In addition, the legislation contains multiple effective dates and transition elections, with certain provisions effective in 2025 and others implemented through 2027. The 2025 Act also includes certain new health care provisions related to the orphan drug exclusion of the Inflation Reduction Act of 2022, and Medicaid, which have various effective dates. The new legislation had a favorable impact on cash tax payments in the current year.",
+                  "quote_start_in_paragraph": 488,
+                  "quote_end_in_paragraph": 631
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:07+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 8,
+            "summary": "AbbVie discloses comprehensive programs for its ~57,000 employees across >70 countries—including AI skills training, 3-year Professional Development Programs, annual pay equity reviews, and employee relief/scholarship funds—alongside good labor relations and consistently strong or improving third-party engagement survey trends. It scores 8 rather than 9-10 because numerical engagement or turnover metrics are omitted.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "AbbVie employed approximately 57,000 employees in over 70 countries as of December 31, 2025.",
+                "char_start": 64222,
+                "char_end": 64314,
+                "context": {
+                  "before": "Employees",
+                  "paragraph": "AbbVie employed approximately 57,000 employees in over 70 countries as of December 31, 2025. Outside the United States, some of AbbVie's employees are represented by unions or works councils. AbbVie believes that it has good relations with its employees.",
+                  "after": "Human Capital Management",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 92
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "AbbVie believes that it has good relations with its employees.",
+                "char_start": 64414,
+                "char_end": 64476,
+                "context": {
+                  "before": "Employees",
+                  "paragraph": "AbbVie employed approximately 57,000 employees in over 70 countries as of December 31, 2025. Outside the United States, some of AbbVie's employees are represented by unions or works councils. AbbVie believes that it has good relations with its employees.",
+                  "after": "Human Capital Management",
+                  "quote_start_in_paragraph": 192,
+                  "quote_end_in_paragraph": 254
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "AbbVie believes its culture creates strong engagement, which is measured regularly through a confidential, third-party all-employee survey. Employee engagement consistently remains strong, with survey results holding steady or improving across all measured categories.",
+                "char_start": 69162,
+                "char_end": 69430,
+                "context": {
+                  "before": "reflecting both the opportunities AI presents and its commitment to supporting employees as work evolves. AbbVie's talent philosophy holds leaders accountable for building a high-performing organization, and the company provides development opportunities for all levels of leadership. AbbVie's Learn, Develop, Perform program offers year-long, self-directed leadership education, supplemented with tools and resources, and leverages leaders as role models and teachers. In addition, a foundational success factor to AbbVie's leadership pipeline is the company's Professional Development Programs, which attract graduates, postgraduates and post-doctoral talent to participate in formal development programs lasting up to three years, with the objective of strengthening functional and leadership capabilities.",
+                  "paragraph": "Culture. AbbVie’s shared principles of transforming lives, acting with integrity, driving innovation, embracing diversity and inclusion, and serving the community form the core of the company's culture. AbbVie articulates the behaviors associated with these values in the Ways We Work, a core set of working behaviors that emphasize how the company achieves results is equally as important as achieving them. The Ways We Work are designed to ensure that every AbbVie employee is aware of the company's cultural expectations. AbbVie integrates the Ways We Work into all talent processes, forming the basis for assessing performance, prioritizing development and ultimately rewarding employees. AbbVie believes its culture creates strong engagement, which is measured regularly through a confidential, third-party all-employee survey. Employee engagement consistently remains strong, with survey results holding steady or improving across all measured categories. AbbVie continues to be recognized among the world’s top places to work. This engagement supports AbbVie’s mission of making a remarkable impact on people’s lives.",
+                  "after": "Diversity & Inclusion. A cornerstone of AbbVie’s human capital management approach is to prioritize fostering an inclusive workforce where all employees have equal opportunity to succeed. AbbVie is committed to equal employment opportunity and non-discrimination in all aspects of employment. Further, AbbVie is committed to pay equity and conducts pay equity analyses annually. A critical component of AbbVie's strategy is to instill an inclusive mindset in all AbbVie leaders and employees, so the company continues to realize the full value of its workforce from recruitment through retirement. AbbVie's Employee Resource Groups also help the company nurture an inclusive culture for all by building community and creating connections.",
+                  "quote_start_in_paragraph": 693,
+                  "quote_end_in_paragraph": 961
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:07+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 9,
+            "summary": "Management and Ernst & Young LLP both concluded AbbVie maintained effective COSO 2013 internal control over financial reporting as of December 31, 2025, with no fourth-quarter changes, strict Audit Committee code-waiver rules, and no control weakness risk factors. It scores 9 rather than 10 because Item 10 incorporates director details by reference and Item 1A notes anti-takeover provisions.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "Based on that assessment, management concluded that AbbVie maintained effective internal control over financial reporting as of December 31, 2025, based on the COSO criteria.",
+                "char_start": 4343,
+                "char_end": 4517,
+                "context": {
+                  "before": "Management's annual report on internal control over financial reporting. Management of AbbVie is responsible for establishing and maintaining adequate internal control over financial reporting, as such term is defined in Rule 13a-15(f) under the Securities Exchange Act of 1934. AbbVie's internal control over financial reporting is designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements for external purposes in accordance with generally accepted accounting principles in the United States. However, all internal control systems, no matter how well designed, have inherent limitations. Therefore, even those systems determined to be effective can provide only reasonable assurance with respect to financial statement preparation and reporting.",
+                  "paragraph": "Management assessed the effectiveness of AbbVie's internal control over financial reporting as of December 31, 2025. In making this assessment, management used the criteria set forth by the Committee of Sponsoring Organizations of the Treadway Commission (COSO) in Internal Control-Integrated Framework (2013 framework). Based on that assessment, management concluded that AbbVie maintained effective internal control over financial reporting as of December 31, 2025, based on the COSO criteria.",
+                  "after": "The effectiveness of AbbVie's internal control over financial reporting as of December 31, 2025 has been audited by Ernst & Young LLP, an independent registered public accounting firm, as stated in their attestation report below, which expresses an unqualified opinion on the effectiveness of AbbVie's internal control over financial reporting as of December 31, 2025.",
+                  "quote_start_in_paragraph": 321,
+                  "quote_end_in_paragraph": 495
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "In our opinion, AbbVie Inc. and subsidiaries (the Company) maintained, in all material respects, effective internal control over financial reporting as of December 31, 2025, based on the COSO criteria.",
+                "char_start": 5617,
+                "char_end": 5818,
+                "context": {
+                  "before": "Opinion on Internal Control Over Financial Reporting",
+                  "paragraph": "We have audited AbbVie Inc. and subsidiaries' internal control over financial reporting as of December 31, 2025, based on criteria established in Internal Control—Integrated Framework issued by the Committee of Sponsoring Organizations of the Treadway Commission (2013 framework) (the COSO criteria). In our opinion, AbbVie Inc. and subsidiaries (the Company) maintained, in all material respects, effective internal control over financial reporting as of December 31, 2025, based on the COSO criteria.",
+                  "after": "We also have audited, in accordance with the standards of the Public Company Accounting Oversight Board (United States) (PCAOB), the consolidated balance sheets of the Company as of December 31, 2025 and 2024, the related consolidated statements of earnings, comprehensive income, equity (deficit) and cash flows for each of the three years in the period ended December 31, 2025, and the related notes and our report dated February 20, 2026 expressed an unqualified opinion thereon.",
+                  "quote_start_in_paragraph": 301,
+                  "quote_end_in_paragraph": 502
+                }
+              },
+              {
+                "section_id": "item_10",
+                "quote": "Any waiver of the code of business conduct for directors or executive officers may be made only by AbbVie's audit committee.",
+                "char_start": 1156,
+                "char_end": 1280,
+                "context": {
+                  "before": "AbbVie's code of business conduct requires all its business activities to be conducted in compliance with all applicable laws, regulations and ethical principles and values. All directors, officers and employees of AbbVie are expected to understand and abide by the requirements of the code of business conduct applicable to them. AbbVie's code of business conduct is available in the corporate governance section of AbbVie's investor relations website at investors.abbvie.com.",
+                  "paragraph": "Any waiver of the code of business conduct for directors or executive officers may be made only by AbbVie's audit committee. AbbVie will disclose any amendment to, or waiver from, a provision of the code of conduct for the principal executive officer, principal financial officer, principal accounting officer or controller, or persons performing similar functions, on its website within four business days following the date of the amendment or waiver. In addition, AbbVie will disclose any waiver from the code of business conduct for the other executive officers and for directors on the website.",
+                  "after": "AbbVie has a chief ethics and compliance officer who reports to the Executive Vice President, General Counsel and Secretary, to the public policy and sustainability committee, and to the full board of directors. The chief ethics and compliance officer is responsible for overseeing, administering and monitoring AbbVie's compliance program.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 124
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:07+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2024,

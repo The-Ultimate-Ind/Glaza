@@ -166,15 +166,18 @@ export function bindUnscoredActions(container, ticker, apiStatus) {
           return;
         }
         if (t.status === "error") throw new Error(t.error);
-        out.textContent = `Downloading & parsing ${ticker} 10-K… (${(i + 1) * 2}s)`;
+        out.textContent = t.progress || `Downloading & parsing ${ticker} 10-K… (${(i + 1) * 2}s)`;
       }
       throw new Error("Timed out waiting for background queue task.");
     } catch (err) {
-      if (String(err.message).includes("contact email") && emailWrap) {
+      const rawMsg = String(err.message || "");
+      if (rawMsg.includes("unknown action") || (apiStatus && !apiStatus.api_version)) {
+        out.innerHTML = `<span class="form-error">Your local <code>glaza serve</code> process is running an older version. Press <code>Ctrl+C</code> in Terminal and run <code>.venv/bin/glaza serve</code>, then reload.</span>`;
+      } else if (rawMsg.includes("contact email") && emailWrap) {
         emailWrap.hidden = false;
         out.textContent = "Enter your SEC contact email above once to download the 10-K from EDGAR.";
       } else {
-        out.innerHTML = `<span class="form-error">${esc(err.message)}</span>`;
+        out.innerHTML = `<span class="form-error">${esc(rawMsg)}</span>`;
       }
       btn.disabled = false;
     }
@@ -200,9 +203,12 @@ export function bindUnscoredActions(container, ticker, apiStatus) {
 }
 
 export function unscoredCardHtml(ticker, apiStatus) {
+  const isQueued = Boolean(apiStatus?.queued_tickers?.includes(ticker));
   const localBlock = apiStatus
     ? `<div class="co-actions" style="margin-top:4px">
-        <button type="button" class="btn primary sm" data-queue-ticker>Download &amp; queue ${esc(ticker)} for AI scoring</button>
+        ${isQueued
+          ? `<span class="badge accent">Queued in Antigravity ($0 API)</span>`
+          : `<button type="button" class="btn primary sm" data-queue-ticker>Download &amp; queue ${esc(ticker)} for AI scoring</button>`}
         <a class="btn sm" href="measures.html">Open Measures Lab</a>
       </div>
       <div data-queue-email-wrap hidden style="margin-top:8px">
@@ -212,16 +218,16 @@ export function unscoredCardHtml(ticker, apiStatus) {
           <button type="submit" class="btn primary sm">Save email &amp; download</button>
         </form>
       </div>
-      <div class="small muted" data-queue-status aria-live="polite"></div>`
-    : `<p class="small muted">Run <code>glaza filings --tickers ${esc(ticker)}</code>, <code>glaza parse --tickers ${esc(ticker)}</code>, and <code>glaza score plan --tickers ${esc(ticker)}</code> locally to score this 10-K.</p>`;
+      <div class="small muted" data-queue-status aria-live="polite">${isQueued ? `Latest 10-K is downloaded, parsed, and waiting in the scoring queue. Run <code>glaza score next</code> or <code>/schedule</code>.` : ""}</div>`
+    : `<p class="small muted">Run <code>glaza download --tickers ${esc(ticker)}</code>, <code>glaza parse --tickers ${esc(ticker)}</code>, and <code>glaza score plan --tickers ${esc(ticker)}</code> locally to score this 10-K.</p>`;
 
   return `<div class="card card-pad" style="display:grid;gap:8px;margin-bottom:16px">
     <div class="dim-top">
       <div>
         <div class="small muted">Qualitative 10-K AI Analysis</div>
-        <h3 style="margin-top:2px">${esc(ticker)} is not scored yet</h3>
+        <h3 style="margin-top:2px">${esc(ticker)} ${isQueued ? "is queued for AI scoring" : "is not scored yet"}</h3>
       </div>
-      <span class="badge">Not scored yet</span>
+      <span class="badge ${isQueued ? "accent" : ""}">${isQueued ? "Queued for AI scoring" : "Not scored yet"}</span>
     </div>
     <p class="small muted">XBRL financials and accounting consistency checks are complete. Qualitative AI scoring runs on demand via Antigravity Queue ($0 API) or Gemini API.</p>
     ${localBlock}

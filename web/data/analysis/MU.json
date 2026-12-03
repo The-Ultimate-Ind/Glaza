@@ -271,7 +271,823 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-03T10:49:20+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 9,
+            "summary": "Micron aligns with NIST-CSF, provides quarterly Audit Committee and annual Board briefings by a CSO/CIO team with 45+ combined years of experience, tests safeguards with third-party assessors, addresses vendor security, and reports no material incidents, fitting 9-10 over 7-8. Omission of explicit tabletop exercise details keeps it at 9 rather than 10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "We have aligned our cybersecurity program with recognized security frameworks, such as NIST-CSF (National Institute of Standard and Technologies – CyberSecurity Framework).",
+                "char_start": 269,
+                "char_end": 441,
+                "context": {
+                  "before": "Risk Management and Strategy",
+                  "paragraph": "We have established policies and processes for assessing, identifying, and managing material risk from cybersecurity threats and have integrated these processes into our overall risk management systems and processes. We have aligned our cybersecurity program with recognized security frameworks, such as NIST-CSF (National Institute of Standard and Technologies – CyberSecurity Framework). We routinely assess material risks",
+                  "after": "47 | 2026 10-K",
+                  "quote_start_in_paragraph": 217,
+                  "quote_end_in_paragraph": 389
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "Our Chief Security Officer and Chief Information Officer provide quarterly briefings to the Audit Committee regarding our company’s cybersecurity risks and activities",
+                "char_start": 5069,
+                "char_end": 5235,
+                "context": {
+                  "before": "Our Chief Security Officer and Chief Information Officer have combined relevant experience of more than 45 years, including over 20 years in cybersecurity, and they work with our executive officers and other high-level personnel to oversee our cybersecurity policies and processes, including those described in “Risk Management and Strategy” above. Our Chief Security Officer monitors and stays informed about prevention, detection, mitigation, and remediation efforts through regular communication and reporting from our security team, the use of technological tools and software, and results from third-party assessments.",
+                  "paragraph": "Our Chief Security Officer and Chief Information Officer provide quarterly briefings to the Audit Committee regarding our company’s cybersecurity risks and activities, including any recent cybersecurity incidents and related responses, cybersecurity systems testing, activities of third parties, and the like. Our Audit Committee provides regular updates to the Board of Directors on such reports. In addition, our Chief Security Officer and our Chief Information Officer provide annual briefings to the Board of Directors on cybersecurity risks and activities.",
+                  "after": "",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 166
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "However, we have not experienced any cybersecurity incidents that have been determined to be material.",
+                "char_start": 3037,
+                "char_end": 3139,
+                "context": {
+                  "before": "We periodically engage assessors, consultants, auditors, or other third parties in connection with our risk assessment processes. These service providers assist us to design, implement, or assess our cybersecurity policies and procedures, as well as to monitor and test our safeguards. We work with our third-party suppliers and service providers to address the use of appropriate security measures in connection with their work with us.",
+                  "paragraph": "We evaluate cybersecurity incidents individually and in the aggregate to assess materiality. Like any other technology company operating in today’s environment, we have experienced incidents in the past and may experience them in the future. However, we have not experienced any cybersecurity incidents that have been determined to be material. For additional information regarding risks from cybersecurity threats, and their effect on our company, including our business strategy, results of operations, or financial condition, please see Item 1A. Risk Factors, “Risks Related to Our Business, Operations, and Industry—Breaches of our security systems or products, systems failures, interruptions, delays in service, catastrophic events, and resulting interruptions in the availability of our systems or those of our customers, suppliers, or business partners, could expose us to losses.”",
+                  "after": "Governance",
+                  "quote_start_in_paragraph": 242,
+                  "quote_end_in_paragraph": 344
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:20+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 7,
+            "summary": "Micron discloses environmental (ISO 14001/50001 fabs, VPPAs), social (ISO 45001, RBA membership, 11 ERGs exceeding 50% workforce participation), and governance (Code of Business Conduct, responsible sourcing) programs with a measured ERG participation result, exceeding 5-6. Lack of dated quantitative environmental goals and progress metrics in the 10-K prevents 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Our wafer fabrication facilities conform to the requirements of the ISO 14001:2015 environmental, ISO 45001:2018 occupational health and safety, and ISO 50001:2018 energy management systems standards, supporting continuous improvement in our performance.",
+                "char_start": 50502,
+                "char_end": 50756,
+                "context": {
+                  "before": "Environmental, Health, and Safety Compliance",
+                  "paragraph": "Manufacturing and sales of our products are subject to complex and evolving federal, state, local, and foreign environmental, health, safety and product laws, regulations, and expectations. We approach compliance and environmental sustainability proactively to meet applicable government regulations regarding use of raw materials and chemicals, discharges, emissions, climate change, disclosures, energy use, waste disposal and materials management, worker health and safety, and product compliance. Our approach also considers the expectations of our investors, customers, team members, community members, and other stakeholders. Compliance with the law and other obligations is a minimum expectation at Micron. Our wafer fabrication facilities conform to the requirements of the ISO 14001:2015 environmental, ISO 45001:2018 occupational health and safety, and ISO 50001:2018 energy management systems standards, supporting continuous improvement in our performance. Within these frameworks, we maintain a global environmental, health, safety, and energy policy that addresses matters such as aspect and hazard evaluation and control, compliance obligations, training, communication, document and operational control, emergency preparedness and response, and management review. While we have not experienced any material adverse effects to our operations from these laws and regulations, changes in regulations or stakeholder expectations could necessitate additional capital expenditures, modification of our operations or chemical usage, increased compliance and reporting costs, or other compliance actions.",
+                  "after": "Trade Regulations",
+                  "quote_start_in_paragraph": 714,
+                  "quote_end_in_paragraph": 968
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We also leverage our 11 Employee Resource Groups (“ERGs”) to cultivate welcoming environments where team members connect, grow, and give back. ERG membership now exceeds more than half our workforce.",
+                "char_start": 46506,
+                "char_end": 46705,
+                "context": {
+                  "before": "Culture",
+                  "paragraph": "At Micron, we empower a culture that reflects our core values and enables the best talent to innovate and thrive. To further this mission, we have required comprehensive training for all employees on fostering a respectful workplace, free from harassment or discrimination. We also train our leaders on the principles of psychological safety, enabling higher levels of trust, collaboration, and performance. Recognizing the significance of mental health and well-being, we offer a global employee assistance program accessible to all team members. We also leverage our 11 Employee Resource Groups (“ERGs”) to cultivate welcoming environments where team members connect, grow, and give back. ERG membership now exceeds more than half our workforce. In addition, we create opportunities for team members to participate in community engagement events and to build social connections through onsite workplace experiences.",
+                  "after": "Health, Safety, and Well-being",
+                  "quote_start_in_paragraph": 548,
+                  "quote_end_in_paragraph": 747
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We actively manage these issues and have established and publicly announced certain sustainability goals, commitments, and targets which we may refine or modify further in the future.",
+                "char_start": 79662,
+                "char_end": 79845,
+                "context": {
+                  "before": "Evolving sustainability and governance expectations or standards or failure to achieve our related goals could adversely affect our business, results of operations, financial condition, or stock price.",
+                  "paragraph": "In recent years, there has been an ongoing focus from stakeholders on sustainability and governance matters, including greenhouse gas emissions and climate-related risks, carbon-free electricity, energy consumption, water stewardship, waste management, inclusion, responsible sourcing and supply chain, and human rights. We actively manage these issues and have established and publicly announced certain sustainability goals, commitments, and targets which we may refine or modify further in the future. These goals, commitments, and targets reflect our current plans and aspirations and are not guarantees that we will be able to achieve them. Achieving these goals may entail significant costs. For example, we have entered into several virtual power purchase agreements to obtain renewable energy credits at a cost that will vary based on future prices for electrical power. Evolving stakeholder expectations and our efforts to manage these issues, report on them, and accomplish our goals present numerous operational, regulatory, reputational, financial, legal, and other risks, any of which could have a material adverse impact, including on our reputation and stock price.",
+                  "after": "Such risks and uncertainties include:",
+                  "quote_start_in_paragraph": 321,
+                  "quote_end_in_paragraph": 504
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:20+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "Micron's wafer fabrication relies on water and power and faces physical extreme-weather risks alongside GHG, PFAS, chemical, and VPPA compliance costs, placing it below 7-8. ISO 14001/50001 systems and no material adverse effects to date partly mitigate these exposures, avoiding 3-4.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "In addition, climate change may pose physical risks to our manufacturing facilities or our suppliers’ facilities, including increased extreme weather events that could result in supply delays or disruptions.",
+                "char_start": 49697,
+                "char_end": 49904,
+                "context": {
+                  "before": "We and our subcontractors and suppliers manufacture products using highly complex processes that require technologically advanced equipment and continuous modification to improve yields and performance. Difficulties in the manufacturing process or the effects from a shift in product mix can reduce yields or disrupt production and may increase our per gigabit manufacturing costs. We and our subcontractors and suppliers maintain operations and continuously implement new product and process technology at manufacturing facilities, which are widely dispersed in multiple locations in several countries, including the United States, Singapore, Taiwan, Japan, Malaysia, China, and India. As a result of the necessary interdependence within our network of manufacturing facilities, an operational disruption at one of our or a subcontractor’s or supplier’s facilities may have a disproportionate impact on our ability to produce many of our products.",
+                  "paragraph": "From time to time, there have been disruptions in our manufacturing operations as a result of power outages, improperly functioning equipment and facilities, disruptions in supply of raw materials or components, equipment failures, or the lack of availability of water, electricity, or labor resources to support our existing operations or planned expansions. We have manufacturing and other operations in locations subject to natural occurrences and possible climate changes, such as severe and variable weather and geological events resulting in increased costs, or disruptions to our manufacturing operations or those of our suppliers or customers. In addition, climate change may pose physical risks to our manufacturing facilities or our suppliers’ facilities, including increased extreme weather events that could result in supply delays or disruptions. Other events, including political or public health crises, such as an outbreak of contagious diseases, may also affect our production capabilities or that of our suppliers, including as a result of quarantines, closures of production facilities, lack of supplies, or delays caused by restrictions on travel or shipping. Events of the types noted above have occurred from time to time and, because these risks are a characteristic of our business, they may occur in the future. As a result, in addition to disruptions to operations, our insurance premiums may increase or we may not be able to fully recover any sustained losses through insurance.",
+                  "after": "If production is disrupted for any reason, manufacturing yields may be adversely affected, or we may be unable to meet our customers’ requirements and they may purchase products from other suppliers. This could result in a significant increase in manufacturing costs, loss of revenue, or damage to customer relationships, any of which could have a material adverse effect on our business, results of operations, or financial condition.",
+                  "quote_start_in_paragraph": 652,
+                  "quote_end_in_paragraph": 859
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "New and evolving environmental, health, safety, and product considerations, including those related to per- and polyfluoroalkyl substances (PFAS), greenhouse gas emissions and climate change",
+                "char_start": 103232,
+                "char_end": 103422,
+                "context": {
+                  "before": "The manufacture of our products requires the use of facilities, equipment, chemicals, and materials that are subject to a broad array of laws and regulations in numerous jurisdictions in which we operate. Additionally, we are subject to a variety of other laws and regulations relative to the construction, maintenance, and operations of our facilities. Any changes in laws, regulations, or industry standards could cause us to incur additional direct costs, as well as increased indirect costs related to our relationships with our customers and suppliers, and otherwise harm our operations and financial condition. Any failure to comply with laws, regulations, or industry standards could adversely impact our reputation and our financial results. Additionally, we engage various third parties as sales channel partners or to represent us or otherwise act on our behalf who are also subject to a broad array of laws, regulations, and industry standards. Our engagement with these third parties may also expose us to risks associated with their respective compliance with laws and regulations.",
+                  "paragraph": "New and evolving environmental, health, safety, and product considerations, including those related to per- and polyfluoroalkyl substances (PFAS), greenhouse gas emissions and climate change, the purchase, use, discharge, and disposal of regulated and/or hazardous chemicals, and the potential resulting environmental, health, or safety impacts, may result in new laws, regulations, or industry standards that may affect us, our suppliers, and our customers. Such laws, regulations, or industry standards could require us to alter our product design, manufacturing, and operations and incur additional direct costs for compliance, as well as increased indirect costs resulting from our customers, suppliers, or both incurring additional compliance costs that are passed on to us. These costs may adversely impact our results of operations and financial condition.",
+                  "after": "As a result of the considerations detailed in this risk factor, we could experience the following:",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 190
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "While we have not experienced any material adverse effects to our operations from these laws and regulations, changes in regulations or stakeholder expectations could necessitate additional capital expenditures",
+                "char_start": 51068,
+                "char_end": 51278,
+                "context": {
+                  "before": "Environmental, Health, and Safety Compliance",
+                  "paragraph": "Manufacturing and sales of our products are subject to complex and evolving federal, state, local, and foreign environmental, health, safety and product laws, regulations, and expectations. We approach compliance and environmental sustainability proactively to meet applicable government regulations regarding use of raw materials and chemicals, discharges, emissions, climate change, disclosures, energy use, waste disposal and materials management, worker health and safety, and product compliance. Our approach also considers the expectations of our investors, customers, team members, community members, and other stakeholders. Compliance with the law and other obligations is a minimum expectation at Micron. Our wafer fabrication facilities conform to the requirements of the ISO 14001:2015 environmental, ISO 45001:2018 occupational health and safety, and ISO 50001:2018 energy management systems standards, supporting continuous improvement in our performance. Within these frameworks, we maintain a global environmental, health, safety, and energy policy that addresses matters such as aspect and hazard evaluation and control, compliance obligations, training, communication, document and operational control, emergency preparedness and response, and management review. While we have not experienced any material adverse effects to our operations from these laws and regulations, changes in regulations or stakeholder expectations could necessitate additional capital expenditures, modification of our operations or chemical usage, increased compliance and reporting costs, or other compliance actions.",
+                  "after": "Trade Regulations",
+                  "quote_start_in_paragraph": 1280,
+                  "quote_end_in_paragraph": 1490
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:20+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 9,
+            "summary": "Management is strongly positive throughout, highlighting AI-driven demand outpacing supply, gross margin expansion from 40% to 81%, and take-or-pay contracts expected to yield floor margins above prior cycle peaks, fitting 9-10 over 7-8. Noting supply-allocation constraints on MCBU shipments keeps it at 9 rather than 10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "AI-driven memory and storage demand growth is outpacing industry supply. In 2026, we continued to benefit from substantial improvements in pricing and margins",
+                "char_start": 689,
+                "char_end": 847,
+                "context": {
+                  "before": "Memory and Storage Demand",
+                  "paragraph": "AI-driven memory and storage demand growth is outpacing industry supply. In 2026, we continued to benefit from substantial improvements in pricing and margins, reflecting strong demand growth, driven in large part by the continued advancement of AI. The AI-driven growth in the data center has accelerated demand for memory and storage at a rate greater than our ability and the industry’s ability to increase supply. This has led to decisions on supply allocation that may impact certain customers and end markets. Robust overall DRAM and NAND demand and constrained supply has led to increased pricing and improved the profitability across our portfolio.",
+                  "after": "In 2025, we benefited from substantial improvements in DRAM pricing, volumes and margins as compared to 2024, reflecting strong demand growth, driven in part by the continued advancement of AI. During 2025, we shifted a portion of our DRAM supply to the data center and hyperscale cloud markets to meet the strong demand fueled by AI, resulting in a revenue mix weighted more prominently toward segments experiencing higher growth. The pivot to higher-growth segments, together with our strong execution, robust overall industry DRAM demand, and constrained supply, led to improved profitability across our DRAM portfolio. In 2025, NAND revenue increased from 2024 on higher bit shipments due to demand growth. The 2025 NAND gross margin percentage increased from 2024 due to cost reductions.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 158
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Our consolidated gross margin percentage improved to 81% for 2026 from 40% for 2025 as a result of improvements in margins for both DRAM and NAND products.",
+                "char_start": 5860,
+                "char_end": 6015,
+                "context": {
+                  "before": "•Sales of NAND products increased 18% primarily due to a high-teen percentage increase in bit shipments.",
+                  "paragraph": "Consolidated Gross Margin: Our consolidated gross margin has been impacted by the factors described in the section titled “Industry Conditions—Memory and Storage Demand” above. Our consolidated gross margin percentage improved to 81% for 2026 from 40% for 2025 as a result of improvements in margins for both DRAM and NAND products. Margins improved primarily due to increases in average selling prices and also benefited from favorable mix and manufacturing cost reductions due to continued strong execution.",
+                  "after": "Our consolidated gross margin percentage improved to 40% for 2025 from 22% for 2024 as a result of improvements in margins for both DRAM and NAND products. DRAM margins improved primarily due to increases in average selling prices, an increased mix of higher-margin products, including HBM, and manufacturing cost reductions driven by improvements in product and process technology. NAND margins improved primarily due to manufacturing cost reductions. Our consolidated gross margin for 2024 reflected $987 million of benefit due to lower costs from the sale of inventories written down to their net realizable value in 2023.",
+                  "quote_start_in_paragraph": 177,
+                  "quote_end_in_paragraph": 332
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Accordingly, we believe these agreements accelerate the transformation of our business model and will significantly enhance the durability and predictability of our financial performance.",
+                "char_start": 3472,
+                "char_end": 3659,
+                "context": {
+                  "before": "The evolving industry landscape, characterized by strong long-term customer demand for memory solutions and structurally constrained supply growth, has elevated the strategic importance of memory to our customers’ product roadmaps. As customers increasingly seek to secure committed long-term access to advanced memory technology and committed long-term memory supply, we have experienced increased customer engagement in strategic commitments. In the third and fourth quarters of 2026, we entered into, and expect to continue to enter into, strategic customer agreements. These agreements provide customers with contracted supply assurance and greater pricing visibility, and provide us with greater visibility and improved stability in our business performance.",
+                  "paragraph": "Strategic customer agreements are structured as take-or-pay agreements, with binding commitments for specific volumes over the multi-year contract terms. Pricing for our contracts is either fixed or periodically negotiated, with the majority of the strategic customer agreements having pricing that is subject to minimum and maximum bands. We expect gross margins from our strategic customer agreements with price bands, even at floor pricing levels, to yield gross margins meaningfully above our peak quarterly margins in any past cycle. Accordingly, we believe these agreements accelerate the transformation of our business model and will significantly enhance the durability and predictability of our financial performance.",
+                  "after": "55 | 2026 10-K",
+                  "quote_start_in_paragraph": 539,
+                  "quote_end_in_paragraph": 726
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:20+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 9,
+            "summary": "Micron pairs clear technology and commercial priorities (1γ/1δ EUV DRAM, HBM4E, take-or-pay agreements) with specific investments and dated milestones (calendar 2027 HBM4E ramp, calendar 2030 NY wafer output, ~$25B H1 FY27 capex, $6.4B CHIPS Act grants), fitting 9-10 over 7-8. Variable full-year FY27 capex keeps it at 9 rather than 10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Development of HBM4E, our next-generation HBM product, is well underway, and we expect to ramp volume in calendar 2027.",
+                "char_start": 40759,
+                "char_end": 40878,
+                "context": {
+                  "before": "Research and Development",
+                  "paragraph": "Our R&D efforts are focused primarily on development of memory and storage solutions, including our industry-leading DRAM and NAND technology, that enable continuous improvement in performance and cost structure for our products. In 2025, we began shipping the 1γ production node, which is our first DRAM node incorporating EUV lithography. We plan to increase EUV adoption at the 1δ (1-delta) DRAM node utilizing the latest-generation EUV tools. These more advanced EUV tools will help us optimize both cleanroom space efficiency and patterning when scaling to 1δ and beyond. In 2025, we also began volume production on our Micron G9 NAND node. Development of HBM4E, our next-generation HBM product, is well underway, and we expect to ramp volume in calendar 2027. Our HBM4E will leverage our production-proven, industry-leading 1γ DRAM technology node and is expected to deliver another step-function improvement in performance, enabling a whole new generation of AI compute platforms across the industry. Additionally, HBM4E customization options offer us further differentiation opportunities and even deeper R&D engagement with customers. We are also focused on developing new and fundamentally different memory structures, materials, and packages designed to facilitate our transition to next generation products. Additional R&D efforts are concentrated on the enablement of advanced computing, storage, and mobile memory architectures and the investigation of new opportunities that leverage our core semiconductor expertise. Product design and development efforts include HBM, DDR, LPDDR, high-capacity DRAM modules, vertically stacked DRAM products for edge and data center applications and advanced graphics DRAM; TLC and QLC NAND technologies; and storage solutions (including firmware and controllers) in SSDs; and other memory technologies and systems enabled with advanced packaging technologies.",
+                  "after": "To compete in the semiconductor memory and storage markets, we must continue to develop technologically advanced products and processes. The continued evolution of our semiconductor product offerings is necessary to meet expected customer requirements for memory and storage products and solutions. Our process, design, firmware, controller, package, and system development efforts occur at multiple locations across the world. Our R&D centers are located in Boise, Idaho; San Jose, California; India; Japan; Singapore; Taiwan; Italy; Mexico; China; Germany; Malaysia; and other sites in the United States. In 2026, we announced the establishment of Micron Research Labs, a long-horizon research institution headquartered in Boise, Idaho, supported by a planned investment of approximately $10 billion over the next decade to advance memory, compute and semiconductor manufacturing technologies.",
+                  "quote_start_in_paragraph": 646,
+                  "quote_end_in_paragraph": 765
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "In July 2026, we achieved the first concrete pour for the foundation of that fab, marking the transition from site preparation into vertical construction. We expect initial wafer output in calendar 2030.",
+                "char_start": 20872,
+                "char_end": 21075,
+                "context": {
+                  "before": "As part of this plan, in September 2022, we broke ground on a leading-edge memory manufacturing fab in Boise, Idaho. Construction of the fab began in October 2023, with first DRAM wafer output projected in mid-calendar 2027. In June 2025, in connection with certain amendments to our CHIPS Act agreements, we announced plans for a second leading-edge memory manufacturing fab in Idaho to serve growing market demand fueled by AI. Construction activities for the second Idaho fab began in 2026, and we expect initial wafer output by late calendar 2028.",
+                  "paragraph": "Our investment plan for New York includes construction of a leading-edge DRAM memory manufacturing site, consisting of up to four fabs to be built over the next 20-plus years, in Clay, New York. In January 2026, we broke ground on our first New York fab. In July 2026, we achieved the first concrete pour for the foundation of that fab, marking the transition from site preparation into vertical construction. We expect initial wafer output in calendar 2030. We expect these new fabs to be key to meeting our requirements for additional wafer capacity, in line with industry demand trends and our objective of maintaining stable bit share.",
+                  "after": "In 2026, we launched first production starts of our 1α (1-alpha) DDR4 technology in our Manassas, Virginia, fab, which will add to our capability to support the legacy product needs of our customers in auto, industrial, medical, aerospace and defense markets.",
+                  "quote_start_in_paragraph": 255,
+                  "quote_end_in_paragraph": 458
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We estimate capital expenditures for property, plant, and equipment, net of proceeds from government incentives, to be approximately $11.5 billion in the first quarter of 2027",
+                "char_start": 18690,
+                "char_end": 18865,
+                "context": {
+                  "before": "59 | 2026 10-K",
+                  "paragraph": "To develop new product and process technology, support future growth, achieve operating efficiencies, and maintain product quality, we must continue to invest in manufacturing technologies, facilities and equipment, and R&D. We estimate capital expenditures for property, plant, and equipment, net of proceeds from government incentives, to be approximately $11.5 billion in the first quarter of 2027, approximately $25 billion in the first six months of 2027, and higher in the second half of 2027. Actual amounts for 2027 will vary depending on market conditions and may vary from quarter to quarter due to the timing of expenditures and proceeds from government incentives. As of September 3, 2026, we had purchase obligations of approximately $4.18 billion for the acquisition of property, plant, and equipment, substantially all of which is expected to be paid within one year. For a description of other contractual obligations, such as finance leases, debt, and commitments, see Item 8. Financial Statements and Supplementary Data, Notes to Consolidated Financial Statements, Note 9. Debt as well as Note 10. Commitments.",
+                  "after": "In addition to the supply capacity we generate through our proprietary product and process technology that increases bit density per wafer, we will need to add new DRAM wafer capacity to support projected memory demand in the second half of the decade and beyond. Following the enactment of the CHIPS Act, we announced plans to invest in leading-edge memory manufacturing sites in Idaho and New York, based on CHIPS Act support through grants and investment tax credits.",
+                  "quote_start_in_paragraph": 225,
+                  "quote_end_in_paragraph": 400
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:20+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 8,
+            "summary": "Over 62,000 granted patents, 1γ EUV DRAM, HBM4E customer co-design, and multi-year take-or-pay agreements backed by $12.75B in customer deposits demonstrate strong competitive advantages above 5-6. Intense oligopolistic rivalry (Samsung, SK hynix, Chinese entrants) and cyclical capacity-ramp risks prevent a 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "As of September 3, 2026, we have been granted over 62,000 patents and we owned approximately 15,500 active U.S. patents and 8,000 active foreign patents.",
+                "char_start": 38962,
+                "char_end": 39115,
+                "context": {
+                  "before": "Patents and Licenses",
+                  "paragraph": "As of September 3, 2026, we have been granted over 62,000 patents and we owned approximately 15,500 active U.S. patents and 8,000 active foreign patents. In addition, we have thousands of U.S. and foreign patent applications pending. Our patents have various terms expiring through 2045.",
+                  "after": "From time to time, we sell and/or license our technology to other parties, and we continue to pursue opportunities to monetize our investments in our intellectual property through partnering and other arrangements.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 153
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We face intense competition in the semiconductor memory and storage markets from a number of companies, including Samsung Electronics Co., Ltd.; SK hynix Inc.; Kioxia Holdings Corporation; Sandisk Corporation; ChangXin Memory Technologies, Inc.",
+                "char_start": 22430,
+                "char_end": 22674,
+                "context": {
+                  "before": "Competitive Conditions",
+                  "paragraph": "We face intense competition in the semiconductor memory and storage markets from a number of companies, including Samsung Electronics Co., Ltd.; SK hynix Inc.; Kioxia Holdings Corporation; Sandisk Corporation; ChangXin Memory Technologies, Inc. (“CXMT”); and Yangtze Memory Technologies Co., Ltd. (“YMTC”). Our competitors may use aggressive pricing to obtain market share. Some of our competitors are large corporations or conglomerates that may operate in jurisdictions with lower labor and compliance costs and may have a larger market share and greater resources to invest in technology, capitalize on growth opportunities, and withstand downturns in the semiconductor markets in which we compete. Consolidation of industry competitors could put us at a competitive disadvantage as our competitors may benefit from increased manufacturing scale and a stronger product portfolio. Alternatively, new entrants into the memory and storage market could have a significant adverse impact on our competitive position. We operate in different jurisdictions than our competitors and may be impacted by unfavorable changes in currency exchange rates, import/export restrictions, and other trade regulations, including tariffs.",
+                  "after": "In addition, governments have provided, and may continue to provide, significant assistance, financial or otherwise, to some of our competitors or to new entrants and may intervene in support of national industries and/or competitors. As a result, we face the threat of increasing competition and DRAM and NAND oversupply due to significant investment in the semiconductor industry, including by the Chinese government and various state-owned or affiliated entities, such as CXMT and YMTC. In addition, the May 2023 decision by China’s Cyberspace Administration (the “CAC”) that critical information infrastructure operators in China may not purchase Micron products had an adverse impact on our ability to compete effectively in China and elsewhere.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 244
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Some of our competitors are large corporations or conglomerates that may operate in jurisdictions with lower labor and compliance costs and may have a larger market share and greater resources to invest in technology",
+                "char_start": 18453,
+                "char_end": 18669,
+                "context": {
+                  "before": "The semiconductor memory and storage markets are highly competitive.",
+                  "paragraph": "We face intense competition in the semiconductor memory and storage markets from a number of companies, including Samsung Electronics Co., Ltd.; SK hynix Inc.; Kioxia Holdings Corporation; Sandisk Corporation; ChangXin Memory Technologies, Inc. (“CXMT”); and Yangtze Memory Technologies Co., Ltd. (“YMTC”). Our competitors may use aggressive pricing to obtain market share. Some of our competitors are large corporations or conglomerates that may operate in jurisdictions with lower labor and compliance costs and may have a larger market share and greater resources to invest in technology, capitalize on growth opportunities, and withstand downturns in the semiconductor markets in which we compete. Consolidation of industry competitors could put us at a competitive disadvantage as our competitors may benefit from increased manufacturing scale and a stronger product portfolio. Alternatively, new entrants into the memory and storage market could have a significant adverse impact on our competitive position. We operate in different jurisdictions than our competitors and may be impacted by unfavorable changes in currency exchange rates, import/export restrictions, and other trade regulations, including tariffs.",
+                  "after": "In addition, governments have provided, and may continue to provide, significant assistance, financial or otherwise, to some of our competitors or to new entrants and may intervene in support of national industries and/or competitors. As a result, we face the threat of increasing competition and DRAM and NAND oversupply due to significant investment in the semiconductor industry, including by the Chinese government and various state-owned or affiliated entities, such as CXMT and YMTC. In addition, the CAC’s decision that critical information infrastructure operators in China may not purchase Micron products had an adverse impact on our ability to compete effectively in China and elsewhere.",
+                  "quote_start_in_paragraph": 374,
+                  "quote_end_in_paragraph": 590
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:20+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 5,
+            "summary": "Approximately half of Micron's revenue over the past three years came from its top ten customers, and Item 1A flags material exposure to losing one or more major customers or end markets, fitting 5-6 rather than 7-8. Individual customer percentages from Note 21 are not in the excerpt, precluding a tighter 3-4 classification.",
+            "confidence": "medium",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "In each of the last three years, approximately one-half of our total revenue was from our top ten customers.",
+                "char_start": 22089,
+                "char_end": 22197,
+                "context": {
+                  "before": "Contracts with certain of our customers are short-term in duration. We also have strategic customer agreements structured as take-or-pay agreements, with binding commitments for specific contractually enforceable volumes over the multi-year contract terms. Pricing for our contracts is either fixed or periodically negotiated, with the majority of the strategic customer agreements having pricing that is subject to minimum and maximum bands. For all of our contracts, payments are generally due shortly after delivery. Under the strategic agreements, our customers have provided financial security in the form of cash deposits and letters of credit.",
+                  "paragraph": "In each of the last three years, approximately one-half of our total revenue was from our top ten customers. For other information regarding our concentrations and customers, see Part II, Item 8. Financial Statements and Supplementary Data, Notes to Consolidated Financial Statements, Note 21. Certain Concentrations.",
+                  "after": "Competitive Conditions",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 108
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "A significant portion of our revenue is concentrated with certain customers and end markets.",
+                "char_start": 50988,
+                "char_end": 51080,
+                "context": {
+                  "before": "If production is disrupted for any reason, manufacturing yields may be adversely affected, or we may be unable to meet our customers’ requirements and they may purchase products from other suppliers. This could result in a significant increase in manufacturing costs, loss of revenue, or damage to customer relationships, any of which could have a material adverse effect on our business, results of operations, or financial condition.",
+                  "paragraph": "A significant portion of our revenue is concentrated with certain customers and end markets.",
+                  "after": "In 2026, over half of our total revenue came from our top ten customers. Among our end markets, approximately 60% of our total revenue was concentrated in the data center end market. A disruption in our relationship with any of our top customers or a significant decrease in demand for our data center products, including due to disruptions or delays in the build-out of data centers by our customers and partners, or in the overall data center end market, could adversely affect our business. Particularly with respect to data center build outs, supply constraints or availability issues with respect to any one component have had and may continue to have a broader revenue impact. For example, our ability to sell certain products has been and could be impeded if components necessary for the finished products are not available from third parties. In addition, the build-out of data centers by our customers and partners requires significant energy capacity, water, and capital, and any shortage of these and other necessary resources, any stakeholder opposition to data center development, or any delays in the build-out of data centers, could impact our future revenue and financial performance…",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 92
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "The loss of, or restrictions on our ability to sell to, one or more of our major customers or in certain end markets, or any significant reduction in orders",
+                "char_start": 55435,
+                "char_end": 55591,
+                "context": {
+                  "before": "…, we may need to enforce our contractual rights, which could result in litigation or disputes that could adversely affect our business, customer relationships, or both, and any such disputes could have a material adverse effect on our business, results of operations, or financial condition. Further, if we are unable to satisfy customer demand and customers are required to purchase products from our competitors, they may shift immediate and future purchases to such competitors, which could harm our customer relationships and adversely impact our access to certain end markets. Efforts by us and our competitors to align supply to long-term customer agreements could contribute to industry supply exceeding demand if customers were to breach their purchase obligations and if overall demand is lower than anticipated. In addition, customer purchases in excess of production needs to satisfy their obligations under long-term agreements may result in elevated customer inventories. If these conditions materialize, they may cause an oversupplied memory and storage market, downward pressure on pricing, and a material adverse effect on our business, results of operations, or financial condition.",
+                  "paragraph": "The loss of, or restrictions on our ability to sell to, one or more of our major customers or in certain end markets, or any significant reduction in orders or a shift in product mix, could have a material adverse effect on our business, results of operations, or financial condition. See Part II, Item 8. Financial Statements and Supplementary Data, Notes to Consolidated Financial Statements, Note 20. Segment and Other Information and Note 21. Certain Concentrations.",
+                  "after": "Increases in sales of system solutions may increase our dependency upon specific customers and our costs to develop, qualify, and manufacture our system solutions.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 156
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:20+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 3,
+            "summary": "Micron depends on single or sole sources for critical inputs including photolithography tools, faces current material/component shortages and extended lead times, and relies on China-dominated rare earths subject to export curbs, fitting 3-4 rather than 5-6. Using multiple suppliers where available avoids 0-2.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "For certain key types of equipment, including photolithography tools, we are sometimes dependent on a single supplier.",
+                "char_start": 43756,
+                "char_end": 43874,
+                "context": {
+                  "before": "Our operations are dependent on a reliable and uninterrupted supply of electrical power, gas, and water to our manufacturing facilities. Growing demand from semiconductor manufacturing, AI-related data centers, and other industrial development may increase competition for utility resources and contribute to power shortages, capacity constraints, prolonged outages, or increased utility costs. Any such disruption could have a material adverse effect on our business, results of operations, or financial condition.",
+                  "paragraph": "Our operations are dependent on our ability to procure advanced semiconductor manufacturing equipment that enables the transition to lower cost manufacturing processes. For certain key types of equipment, including photolithography tools, we are sometimes dependent on a single supplier. From time to time, we have experienced difficulties in obtaining some equipment on a timely basis due to suppliers’ limited capacity. Our inability to obtain equipment on a timely basis could adversely affect our ability to transition to next generation manufacturing processes and reduce our costs. Delays in obtaining equipment could also impede our ability to ramp production and could increase our overall costs of a ramp. Our inability to obtain advanced semiconductor manufacturing equipment in a timely manner could have a material adverse effect on our business, results of operations, or financial condition.",
+                  "after": "Our construction projects to expand production and R&D capacity are highly dependent on available sources of labor, materials, equipment, and services. Increasing demand, supply constraints, inflation, tariffs, and other market conditions could result in increasing shortages and higher costs for these items. Difficulties in obtaining these resources could result in delays in completion of our construction projects and cost increases, which could have a material adverse effect on our business, results of operations, or financial condition.",
+                  "quote_start_in_paragraph": 169,
+                  "quote_end_in_paragraph": 287
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Shortages or increases in lead times have occurred in the past, are currently occurring with respect to some materials and components, and may occur from time to time in the future",
+                "char_start": 38027,
+                "char_end": 38207,
+                "context": {
+                  "before": "Our business, results of operations, or financial condition could be adversely affected by the availability and quality of materials, supplies, electrical power, gas, water, and capital equipment, or dependency on third-party service providers.",
+                  "paragraph": "Our supply chain and operations are dependent on the availability of materials that meet exacting standards and the use of third parties to provide us with components and services. We generally have multiple sources of supply for our materials and services. However, only a limited number of suppliers are capable of delivering certain materials, components, and services that meet our standards and, in some cases, materials, components, or services are provided by a single or sole source, and we may be unable to qualify new suppliers on a timely basis. The availability of materials or components, such as chemicals, silicon wafers, gases, photoresists, semiconductors, substrates, lead frames, printed circuit boards, targets, and reticle glass blanks is impacted by various factors. These factors could include a shortage of raw materials or a disruption in the processing or purification of those raw materials into finished goods. Shortages or increases in lead times have occurred in the past, are currently occurring with respect to some materials and components, and may occur from time to time in the future because of the nature of the industry. Constraints within our supply chain for certain materials and integrated circuit components could limit our bit shipments, which could have a material adverse effect on our business, results of operations, or financial condition.",
+                  "after": "Our manufacturing processes are also dependent on our relationships with third-party manufacturers of controllers, analog integrated circuits, and other components used in some of our products and with outsourced semiconductor foundries, assembly and test providers, contract manufacturers, logistics carriers, and other service providers, including providers of maintenance for our advanced semiconductor manufacturing equipment and providers of electricity and other utilities. Increasing AI-driven demand may intensify competition for critical materials, manufacturing equipment, advanced packaging capacity, and other key inputs, which could increase costs, extend lead times, or limit availability. Although we have certain long-term contracts with some of our suppliers, many of these contracts do not provide for long-term capacity or pricing commitments. To the extent we do not have firm commitments from our third-party suppliers over a specific time period or for any specific capacity, quantity, and/or pricing, our suppliers may allocate capacity to their other customers and capacity and/or materials may not be available when needed or at reasonable prices. Inflationary pressures may…",
+                  "quote_start_in_paragraph": 939,
+                  "quote_end_in_paragraph": 1119
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "China has restricted export of certain of these materials and may in the future continue to restrict, expand restrictions, or stop exporting these or other materials",
+                "char_start": 35692,
+                "char_end": 35857,
+                "context": {
+                  "before": "…ir other customers and capacity and/or materials may not be available when needed or at reasonable prices. Inflationary pressures may continue to increase costs for materials, supplies, and services. Regardless of contract structure, large swings in demand may exceed our contracted supply and/or our suppliers’ capacity to meet those demand changes, resulting in a shortage of parts, materials, or capacity needed to manufacture our products. In periods of shortage, we may not be able to obtain the needed supply in a timely manner or we may be required to incur increased costs in order to meet our contractual commitments and demand from our customers or experience a decrease in revenue. In addition, if any of our suppliers were to cease operations or become insolvent, this could impact their ability to provide us with necessary supplies, and we may not be able to obtain the needed supply in a timely manner or at all from other providers. Our direct suppliers may depend upon complex multi-tier supply chains over which we have limited visibility or control. Disruptions affecting sub-tier suppliers may adversely affect our supply chain even where our direct suppliers remain operational.",
+                  "paragraph": "Certain materials are primarily available in a limited number of countries, including rare earth elements, minerals, and metals. Trade disputes, geopolitical tensions, economic circumstances, political conditions, or public health issues may limit our ability to obtain such materials. Although these rare earth and other materials are generally available from multiple suppliers, China is a predominant producer of these materials. China has restricted export of certain of these materials and may in the future continue to restrict, expand restrictions, or stop exporting these or other materials, and as a result, our suppliers’ ability to obtain such supply may be constrained, and we may be unable to obtain sufficient quantities, or obtain supply in a timely manner or at a commercially reasonable cost. Constrained supply of rare earth elements, minerals, and metals may restrict our ability to manufacture certain of our products and make it difficult or impossible to compete with other semiconductor memory and storage manufacturers who are able to obtain sufficient quantities of these materials from China.",
+                  "after": "We and/or our suppliers and service providers could be affected by regional conflicts, acts of war, civil unrest, labor disruptions, cyberattacks, sanctions, tariffs, weather related events, embargoes, or other trade restrictions, and retaliatory actions in response to such actions, as well as laws and regulations enacted in response to concerns regarding climate change, conflict minerals, responsible sourcing practices, public health crises, or other matters, which could limit the supply of materials critical to our operations and/or increase the cost. Environmental regulations could limit our ability to procure or use certain chemicals or materials in our operations or products. In addition, disruptions in transportation lines could delay our receipt of materials. Our ability to procure components to repair equipment essential for our manufacturing processes could also be negatively impacted by various restrictions or disruptions in supply chains, among other items. The disruption of our supply of materials, components, labor, or services, or the extension of our lead times could have a material adverse effect on our business, results of operations, or financial condition.",
+                  "quote_start_in_paragraph": 433,
+                  "quote_end_in_paragraph": 598
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:20+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 4,
+            "summary": "Micron faces major regulatory actions and probes—including China's CAC ban on critical-infrastructure purchases, U.S. export controls, and Section 232 and 301 trade investigations—alongside CHIPS Act compliance audits and antitrust/IP litigation risk, fitting 3-4 rather than 5-6. These restrictions do not force a global business-model break-up as in 0-2.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Following the May 2023 decision of its cybersecurity review of our products sold in China, the CAC determined that critical information infrastructure operators in China may not purchase Micron products",
+                "char_start": 15934,
+                "char_end": 16136,
+                "context": {
+                  "before": "If we or our customers, suppliers, or vendors are impacted by any of these risks, it could have a material adverse effect on our business, results of operations, or financial condition.",
+                  "paragraph": "Following the May 2023 decision of its cybersecurity review of our products sold in China, the CAC determined that critical information infrastructure operators in China may not purchase Micron products, impacting our revenue with companies headquartered in mainland China and Hong Kong, including direct sales, as well as indirect sales through distributors. Further actions by the Chinese government, through CAC action or other means, could impact revenue inside or outside China, or our operations in China, or our ability to ship products to our customers, any of which could have a material adverse effect on our business, results of operations, or financial condition.",
+                  "after": "In addition, the U.S. government has in the past and continues to restrict U.S. firms, including us, from selling products and software to certain of our customers and may in the future impose similar restrictions on one or more of our significant customers. We may not be able to fully prevent the unauthorized resale, diversion, or misuse of our products by third parties. These restrictions may not prohibit our competitors from selling similar products to our customers, which may result in a loss of sales and market share. Even as such restrictions are lifted, financial or other penalties or continuing export restrictions imposed with respect to our customers could have a continuing negative impact on our future revenue and results of operations, and we may not be able to recover any customers or market share we lose, or make such recoveries at acceptable average selling prices, while complying with such restrictions.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 202
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "On April 14, 2025, the U.S. Bureau of Industry and Security announced the initiation of investigations into the industry on the effects on U.S. national security of imports of semiconductors under Section 232",
+                "char_start": 97705,
+                "char_end": 97913,
+                "context": {
+                  "before": "…terials, impede or slow the movement of our goods across borders, impede our ability to perform R&D activities, or otherwise restrict our ability to conduct operations. Government actions around the world may lead to further changes in trade policy, domestic sourcing initiatives, increases in foreign government incentives supporting domestic businesses, or other formal and informal measures that could make it more difficult to sell our products in, or restrict our access to, some markets and/or customers. For example, following the May 2023 decision of its cybersecurity review of our products sold in China, the CAC determined that critical information infrastructure operators in China may not purchase Micron products, impacting our revenue with companies headquartered in mainland China and Hong Kong, including direct sales, as well as indirect sales through distributors. Further actions by the Chinese government, through CAC action or other means, could impact revenue inside or outside China, or our operations in China, or our ability to ship products to our customers, any of which could have a material adverse effect on our business, results of operations, or financial condition.",
+                  "paragraph": "We cannot predict what actions may be taken with respect to export regulations, tariffs, or other trade regulations between the United States and other countries, what products or companies may be subject to such actions, or what actions may be taken by other countries in retaliation. Further changes in trade policy, tariffs, restrictions on exports or other trade barriers, or restrictions on supplies, equipment, and raw materials, including rare earth minerals, may limit our ability to produce products, increase our selling and/or manufacturing costs, decrease margins, reduce the competitiveness of our products, reduce customer demand for our products, or inhibit our ability to sell products or purchase necessary equipment and supplies. For example, increasing geopolitical tensions have resulted in new and proposed export controls associated with products, including those that support or enable AI applications, which could, in turn, restrict future sales of certain products to China or other markets, or restrict our ability to obtain equipment, components, and raw materials. Similarly, new and proposed tariffs in the United States, China, or other markets on products, materials, and equipment may increase our selling costs, thus impacting demand for our products. On April 14, 2025, the U.S. Bureau of Industry and Security announced the initiation of investigations into the industry on the effects on U.S. national security of imports of semiconductors under Section 232 of the Trade Expansion Act of 1962. The scope of the industry-wide investigation includes semiconductors, semiconductor manufacturing equipment, and their derivative products, including semiconductor substrates and bare wafers, legacy chips, leading-edge chips, microelectronics, and other components. While the results of this investigation are currently unknown, the investigation may result in additional industry-wide tariffs and trade restrictions, which may adversely impact our business. Such changes may also result in reputational harm to us, the development or adoption of technologies that compete with our products, long-term changes in global trade and technology supply chains, or negative impacts on our customers’ products which incorporate our solutions. On February 20, 2026, the administration announced they would initiate new trade investigations under Section 301 of the Trade Act of 1974. While the scope of any such investigations is currently unknown, these proposed investigations may also result in additional tariffs or trade restrictions, which could adversely impact our business. We may take actions to mitigate the impact of increases in tariffs and changes in trade policies, and any such actions could result in additional costs, manufacturing delays, or other difficulties, as well as additional risks, and may not be effective. Any of the effects described in this risk factor could have a material adverse effect on our business, results of operations, or financial condition.",
+                  "after": "The technology industry is subject to intense media, political, and regulatory scrutiny, which can increase our exposure to reputational hazards, government investigations and measures aimed at addressing market and other challenges, legal actions, and penalties. Although we have policies, controls, and procedures designed to help ensure compliance with applicable laws, there can be no assurance that our employees, contractors, suppliers, or agents will not violate such laws or our policies. Violations of trade laws, restrictions, or regulations can result in fines; criminal sanctions against us or our officers, directors, or employees; prohibitions on the conduct of our business; and damage to our reputation.",
+                  "quote_start_in_paragraph": 1285,
+                  "quote_end_in_paragraph": 1493
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "On February 20, 2026, the administration announced they would initiate new trade investigations under Section 301 of the Trade Act of 1974.",
+                "char_start": 98686,
+                "char_end": 98825,
+                "context": {
+                  "before": "…terials, impede or slow the movement of our goods across borders, impede our ability to perform R&D activities, or otherwise restrict our ability to conduct operations. Government actions around the world may lead to further changes in trade policy, domestic sourcing initiatives, increases in foreign government incentives supporting domestic businesses, or other formal and informal measures that could make it more difficult to sell our products in, or restrict our access to, some markets and/or customers. For example, following the May 2023 decision of its cybersecurity review of our products sold in China, the CAC determined that critical information infrastructure operators in China may not purchase Micron products, impacting our revenue with companies headquartered in mainland China and Hong Kong, including direct sales, as well as indirect sales through distributors. Further actions by the Chinese government, through CAC action or other means, could impact revenue inside or outside China, or our operations in China, or our ability to ship products to our customers, any of which could have a material adverse effect on our business, results of operations, or financial condition.",
+                  "paragraph": "We cannot predict what actions may be taken with respect to export regulations, tariffs, or other trade regulations between the United States and other countries, what products or companies may be subject to such actions, or what actions may be taken by other countries in retaliation. Further changes in trade policy, tariffs, restrictions on exports or other trade barriers, or restrictions on supplies, equipment, and raw materials, including rare earth minerals, may limit our ability to produce products, increase our selling and/or manufacturing costs, decrease margins, reduce the competitiveness of our products, reduce customer demand for our products, or inhibit our ability to sell products or purchase necessary equipment and supplies. For example, increasing geopolitical tensions have resulted in new and proposed export controls associated with products, including those that support or enable AI applications, which could, in turn, restrict future sales of certain products to China or other markets, or restrict our ability to obtain equipment, components, and raw materials. Similarly, new and proposed tariffs in the United States, China, or other markets on products, materials, and equipment may increase our selling costs, thus impacting demand for our products. On April 14, 2025, the U.S. Bureau of Industry and Security announced the initiation of investigations into the industry on the effects on U.S. national security of imports of semiconductors under Section 232 of the Trade Expansion Act of 1962. The scope of the industry-wide investigation includes semiconductors, semiconductor manufacturing equipment, and their derivative products, including semiconductor substrates and bare wafers, legacy chips, leading-edge chips, microelectronics, and other components. While the results of this investigation are currently unknown, the investigation may result in additional industry-wide tariffs and trade restrictions, which may adversely impact our business. Such changes may also result in reputational harm to us, the development or adoption of technologies that compete with our products, long-term changes in global trade and technology supply chains, or negative impacts on our customers’ products which incorporate our solutions. On February 20, 2026, the administration announced they would initiate new trade investigations under Section 301 of the Trade Act of 1974. While the scope of any such investigations is currently unknown, these proposed investigations may also result in additional tariffs or trade restrictions, which could adversely impact our business. We may take actions to mitigate the impact of increases in tariffs and changes in trade policies, and any such actions could result in additional costs, manufacturing delays, or other difficulties, as well as additional risks, and may not be effective. Any of the effects described in this risk factor could have a material adverse effect on our business, results of operations, or financial condition.",
+                  "after": "The technology industry is subject to intense media, political, and regulatory scrutiny, which can increase our exposure to reputational hazards, government investigations and measures aimed at addressing market and other challenges, legal actions, and penalties. Although we have policies, controls, and procedures designed to help ensure compliance with applicable laws, there can be no assurance that our employees, contractors, suppliers, or agents will not violate such laws or our policies. Violations of trade laws, restrictions, or regulations can result in fines; criminal sanctions against us or our officers, directors, or employees; prohibitions on the conduct of our business; and damage to our reputation.",
+                  "quote_start_in_paragraph": 2266,
+                  "quote_end_in_paragraph": 2405
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:20+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 10,
+            "summary": "R&D is central to Micron's business, rising 49% to $5,650M in FY26 alongside over 62,000 granted patents, commercial 1γ EUV DRAM and G9 NAND nodes, and an HBM4E pipeline ramping in 2027, squarely fitting 9-10 over 7-8. Both rising spending and concrete node/product execution support the top score.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Research and development | 5,650 | 4 | % | 3,798 | 10 | % | 3,430 | 14 | %",
+                "char_start": 3976,
+                "char_end": 4050,
+                "context": {
+                  "before": "Gross margin | 107,504 | 81 | % | 14,873 | 40 | % | 5,613 | 22 | %",
+                  "paragraph": "Research and development | 5,650 | 4 | % | 3,798 | 10 | % | 3,430 | 14 | %",
+                  "after": "Selling, general, and administrative | 1,947 | 1 | % | 1,205 | 3 | % | 1,129 | 4 | %",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 74
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "R&D expenses for 2026 increased 49% as compared to 2025 primarily due to increases in employee compensation, including higher variable compensation expense, and higher volumes of development and pre-qualification wafers",
+                "char_start": 11814,
+                "char_end": 12033,
+                "context": {
+                  "before": "Research and Development: R&D expenses vary primarily with the number of development and pre-qualification wafers processed and end-product solutions developed, personnel costs, and the cost of advanced equipment dedicated to new product and process development. Because of the lead times necessary to manufacture our products, we typically begin to process wafers before completion of performance and reliability testing. Development of a product is deemed complete when it is qualified through internal reviews and tests for performance, functionality, and reliability. R&D expenses can vary significantly depending on the timing of product qualification and product specifications.",
+                  "paragraph": "R&D expenses for 2026 increased 49% as compared to 2025 primarily due to increases in employee compensation, including higher variable compensation expense, and higher volumes of development and pre-qualification wafers, as we ramp R&D investments in support of long-term opportunities in memory and storage. R&D expenses for 2025 increased 11% as compared to 2024 primarily due to increases in employee compensation, depreciation expense, and higher volumes of development and pre-qualification wafers.",
+                  "after": "Selling, General, and Administrative: SG&A expenses for 2026 increased 62% as compared to 2025 primarily due to increases in employee compensation, including higher variable compensation expense, and community investments. SG&A expenses for 2025 increased 7% as compared to 2024 primarily due to increases in employee compensation and professional services.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 219
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "In 2025, we began shipping the 1γ production node, which is our first DRAM node incorporating EUV lithography. We plan to increase EUV adoption at the 1δ (1-delta) DRAM node",
+                "char_start": 40343,
+                "char_end": 40516,
+                "context": {
+                  "before": "Research and Development",
+                  "paragraph": "Our R&D efforts are focused primarily on development of memory and storage solutions, including our industry-leading DRAM and NAND technology, that enable continuous improvement in performance and cost structure for our products. In 2025, we began shipping the 1γ production node, which is our first DRAM node incorporating EUV lithography. We plan to increase EUV adoption at the 1δ (1-delta) DRAM node utilizing the latest-generation EUV tools. These more advanced EUV tools will help us optimize both cleanroom space efficiency and patterning when scaling to 1δ and beyond. In 2025, we also began volume production on our Micron G9 NAND node. Development of HBM4E, our next-generation HBM product, is well underway, and we expect to ramp volume in calendar 2027. Our HBM4E will leverage our production-proven, industry-leading 1γ DRAM technology node and is expected to deliver another step-function improvement in performance, enabling a whole new generation of AI compute platforms across the industry. Additionally, HBM4E customization options offer us further differentiation opportunities and even deeper R&D engagement with customers. We are also focused on developing new and fundamentally different memory structures, materials, and packages designed to facilitate our transition to next generation products. Additional R&D efforts are concentrated on the enablement of advanced computing, storage, and mobile memory architectures and the investigation of new opportunities that leverage our core semiconductor expertise. Product design and development efforts include HBM, DDR, LPDDR, high-capacity DRAM modules, vertically stacked DRAM products for edge and data center applications and advanced graphics DRAM; TLC and QLC NAND technologies; and storage solutions (including firmware and controllers) in SSDs; and other memory technologies and systems enabled with advanced packaging technologies.",
+                  "after": "To compete in the semiconductor memory and storage markets, we must continue to develop technologically advanced products and processes. The continued evolution of our semiconductor product offerings is necessary to meet expected customer requirements for memory and storage products and solutions. Our process, design, firmware, controller, package, and system development efforts occur at multiple locations across the world. Our R&D centers are located in Boise, Idaho; San Jose, California; India; Japan; Singapore; Taiwan; Italy; Mexico; China; Germany; Malaysia; and other sites in the United States. In 2026, we announced the establishment of Micron Research Labs, a long-horizon research institution headquartered in Boise, Idaho, supported by a planned investment of approximately $10 billion over the next decade to advance memory, compute and semiconductor manufacturing technologies.",
+                  "quote_start_in_paragraph": 230,
+                  "quote_end_in_paragraph": 403
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:20+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 10,
+            "summary": "Cash and marketable investments surged to $73.45B alongside $12.75B in customer deposits, $10.04B in debt repayments, a $2.00B undrawn credit facility, $6.4B in CHIPS Act grants, and a $35.16B share repurchase authorization, fitting 9-10 over 7-8. Exceptional net liquidity and capital-return capacity earn the highest rating.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Cash and marketable investments totaled $73.45 billion as of September 3, 2026, and $11.94 billion as of August 28, 2025.",
+                "char_start": 15828,
+                "char_end": 15949,
+                "context": {
+                  "before": "Our primary source of liquidity is cash generated from operations. We also receive significant funding from government assistance and customer deposits associated with strategic customer agreements. In prior years, we have obtained significant financing from capital markets and financial institutions. Cash generated from operations is highly dependent on selling prices for our products, which can vary significantly from period to period.",
+                  "paragraph": "Cash and marketable investments totaled $73.45 billion as of September 3, 2026, and $11.94 billion as of August 28, 2025. Our cash and investments consist primarily of bank deposits, money market funds, and liquid investment-grade, fixed-income securities, which are diversified among industries and individual issuers. To mitigate credit risk, we invest in high-credit-quality issuers and, by policy, generally limit the concentration of credit exposure by restricting the amount of investments with any single obligor. To mitigate interest rate risk, we primarily invest in shorter term securities. As of September 3, 2026, $5.12 billion of our cash and marketable investments was held by our foreign subsidiaries.",
+                  "after": "In 2026, we executed strategic customer agreements with a number of customers. These agreements included binding commitments for specific contractually enforceable volumes over the multi-year contract terms. Strategic customer agreements often include substantial customer deposits that are returned to the customer if the customer meets the minimum purchase commitments. If the customer does not meet the minimum purchase commitments, we may retain all or a portion of the deposit. In connection with these strategic customer agreements, we received cash deposits of $12.75 billion in 2026. Nearly all of the deposits are scheduled to be repaid between 2029 and 2031. Certain strategic customer agreements also include terms requiring our customers to maintain letters of credit with third-party financial institutions. Our right to access such letters of credit is contingent upon the occurrence of specified events of default or breach by our customers. Letters of credit are not recognized as revenue unless an event of default or breach has occurred. The aggregate amount of letters of credit issued, or contractually committed to be issued, by third-party financial institutions was $7 billion…",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 121
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "on October 8, 2026 our Board of Directors authorized an increase in the maximum amount of discretionary repurchases of our outstanding common stock to be made from December 9, 2026 to $35.16 billion.",
+                "char_start": 26084,
+                "char_end": 26283,
+                "context": {
+                  "before": "See Item 8. Financial Statements and Supplementary Data, Notes to Consolidated Financial Statements, Note 15. Government Incentives.",
+                  "paragraph": "In 2018, our Board of Directors has authorized the discretionary repurchase of up to $10 billion of our outstanding common stock through open-market purchases, block trades, privately-negotiated transactions, derivative transactions, and/or pursuant to Rule 10b5-1 trading plans and on October 8, 2026 our Board of Directors authorized an increase in the maximum amount of discretionary repurchases of our outstanding common stock to be made from December 9, 2026 to $35.16 billion. Any repurchases made will be in accordance with our CHIPS Act direct funding agreements. Our stock repurchase program and the new authorization have no expiration date, do not obligate us to acquire any common stock, and are subject to market conditions, restrictions applicable under our CHIPS Act direct funding agreements, and our ongoing determination of the best use of available cash. See Item 8. Financial Statements and Supplementary Data, Notes to Consolidated Financial Statements, Note 12. Equity, as well as Note 15. Government Incentives.",
+                  "after": "On September 30, 2026, our Board of Directors declared a quarterly dividend of $0.15 per share, payable in cash on October 29, 2026, to shareholders of record as of the close of business on October 14, 2026. The declaration and payment of any future cash dividends are at the discretion and subject to the approval of our Board of Directors. Our Board of Directors’ decisions regarding the amount and payment of dividends will depend on many factors, including, but not limited to, our financial condition, results of operations, capital requirements, business conditions, debt service obligations, contractual restrictions, industry practice, legal requirements, regulatory constraints, and other factors that our Board of Directors may deem relevant.",
+                  "quote_start_in_paragraph": 283,
+                  "quote_end_in_paragraph": 482
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We expect that our cash and investments, cash flows from operations, funding from government incentives, customer deposits under strategic customer agreements, and available financing will be sufficient to meet our requirements",
+                "char_start": 27589,
+                "char_end": 27816,
+                "context": {
+                  "before": "On September 30, 2026, our Board of Directors declared a quarterly dividend of $0.15 per share, payable in cash on October 29, 2026, to shareholders of record as of the close of business on October 14, 2026. The declaration and payment of any future cash dividends are at the discretion and subject to the approval of our Board of Directors. Our Board of Directors’ decisions regarding the amount and payment of dividends will depend on many factors, including, but not limited to, our financial condition, results of operations, capital requirements, business conditions, debt service obligations, contractual restrictions, industry practice, legal requirements, regulatory constraints, and other factors that our Board of Directors may deem relevant.",
+                  "paragraph": "We expect that our cash and investments, cash flows from operations, funding from government incentives, customer deposits under strategic customer agreements, and available financing will be sufficient to meet our requirements at least through the next 12 months and thereafter for the foreseeable future.",
+                  "after": "61 | 2026 10-K",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 227
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:20+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 9,
+            "summary": "After repaying $10.04B of debt in FY26, Micron's $5.18B carrying debt (including $2.79B fixed-rate) is tiny relative to $73.45B in cash and investments and a $2.00B undrawn revolver, fitting 9-10 over 7-8. Item 1A caveats on cash-flow cyclicality and potential future debt for capex keep it at 9 rather than 10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "As of September 3, 2026, we had debt with a carrying value of $5.18 billion and may incur additional debt, including under our $2.00 billion Revolving Credit Facility.",
+                "char_start": 107333,
+                "char_end": 107500,
+                "context": {
+                  "before": "Debt obligations could adversely affect our financial condition.",
+                  "paragraph": "We have incurred in the past, and expect to incur in the future, debt to finance our capital investments, business acquisitions, and to realign our capital structure. As of September 3, 2026, we had debt with a carrying value of $5.18 billion and may incur additional debt, including under our $2.00 billion Revolving Credit Facility. Our debt obligations could adversely impact us as follows:",
+                  "after": "•require us to use a large portion of our cash flow to pay principal and interest on debt, which will reduce the amount of cash flow available to fund our business activities;",
+                  "quote_start_in_paragraph": 167,
+                  "quote_end_in_paragraph": 334
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "For 2026, net cash provided by financing activities consisted primarily of $12.75 billion of proceeds from customer contract liability deposits on strategic customer agreements; partially offset by $10.04 billion of repayments of debt",
+                "char_start": 30836,
+                "char_end": 31070,
+                "context": {
+                  "before": "For 2024, net cash used for investing activities consisted primarily of $8.39 billion of expenditures for property, plant, and equipment and $205 million of net outflows from purchases, maturities, and sales of available-for-sale securities, partially offset by $315 million of proceeds from government incentives to offset capital expenditures.",
+                  "paragraph": "Financing Activities: For 2026, net cash provided by financing activities consisted primarily of $12.75 billion of proceeds from customer contract liability deposits on strategic customer agreements; partially offset by $10.04 billion of repayments of debt; $1.13 billion for the repurchases of common stock for withholdings on employee equity awards; $650 million for the acquisition of 2.5 million shares of our common stock under our share repurchase authorization; and $610 million for the payments of dividends to shareholders. See Item 8. Financial Statements and Supplementary Data, Notes to Consolidated Financial Statements, Note 16. Revenue and Customer Contract Liabilities and Note 9. Debt.",
+                  "after": "For 2025, net cash used for financing activities consisted primarily of $4.62 billion of repayments of debt; $522 million for the payments of dividends to shareholders; and $340 million for the repurchases of common stock for withholdings on employee equity awards; partially offset by approximately $4.43 billion of proceeds from the issuance of debt.",
+                  "quote_start_in_paragraph": 22,
+                  "quote_end_in_paragraph": 256
+                }
+              },
+              {
+                "section_id": "item_7a",
+                "quote": "As of September 3, 2026 and August 28, 2025, we had fixed-rate debt with an aggregate carrying value of $2.79 billion and $10.55 billion, respectively.",
+                "char_start": 259,
+                "char_end": 410,
+                "context": {
+                  "before": "Interest Rate Risk",
+                  "paragraph": "We are exposed to interest rate risk related to our indebtedness and our investment portfolio. The fair value of our debt fluctuates with changes in market interest rates. As of September 3, 2026 and August 28, 2025, we had fixed-rate debt with an aggregate carrying value of $2.79 billion and $10.55 billion, respectively. We estimate that, as of September 3, 2026 and August 28, 2025, a hypothetical 1% decrease in market interest rates would increase the fair value of our fixed-rate debt by approximately $200 million and $660 million, respectively.",
+                  "after": "Interest rate risk related to our investment portfolio is managed by primarily investing in shorter term securities. We estimate that, as of September 3, 2026 and August 28, 2025, a hypothetical 1% increase in interest rates would decrease the fair value of our portfolio by approximately $520 million and $20 million, respectively. Such impact would only be realized if investments were sold prior to maturity.",
+                  "quote_start_in_paragraph": 172,
+                  "quote_end_in_paragraph": 323
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:20+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 3,
+            "summary": "Substantial fabs and operations sit in Taiwan, Singapore, Japan, Malaysia, China, and India with ~70% of shipments outside the U.S., while Micron already suffers China's CAC sales ban, U.S. export controls, and Section 232/301 trade probes, fitting 3-4 rather than 5-6. U.S. fab expansion and non-China diversification avoid 0-2.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "In addition to our U.S. operations, a substantial portion of our operations are conducted in Taiwan, Singapore, Japan, Malaysia, China, and India, and many of our customers, suppliers, and vendors also operate internationally.",
+                "char_start": 13103,
+                "char_end": 13329,
+                "context": {
+                  "before": "We face geopolitical and other risks associated with our international operations that could materially adversely affect our business, results of operations, or financial condition.",
+                  "paragraph": "In addition to our U.S. operations, a substantial portion of our operations are conducted in Taiwan, Singapore, Japan, Malaysia, China, and India, and many of our customers, suppliers, and vendors also operate internationally. Further, in 2026, approximately one-third of our revenue was from sales to customers who have headquarters located outside the United States, while approximately 70% of our revenue in 2026 was from products shipped to customer locations outside the United States.",
+                  "after": "Our international operations are subject to a number of risks, including:",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 226
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "approximately 70% of our revenue in 2026 was from products shipped to customer locations outside the United States.",
+                "char_start": 13478,
+                "char_end": 13593,
+                "context": {
+                  "before": "We face geopolitical and other risks associated with our international operations that could materially adversely affect our business, results of operations, or financial condition.",
+                  "paragraph": "In addition to our U.S. operations, a substantial portion of our operations are conducted in Taiwan, Singapore, Japan, Malaysia, China, and India, and many of our customers, suppliers, and vendors also operate internationally. Further, in 2026, approximately one-third of our revenue was from sales to customers who have headquarters located outside the United States, while approximately 70% of our revenue in 2026 was from products shipped to customer locations outside the United States.",
+                  "after": "Our international operations are subject to a number of risks, including:",
+                  "quote_start_in_paragraph": 375,
+                  "quote_end_in_paragraph": 490
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "following the May 2023 decision of its cybersecurity review of our products sold in China, the CAC determined that critical information infrastructure operators in China may not purchase Micron products",
+                "char_start": 95744,
+                "char_end": 95946,
+                "context": {
+                  "before": "Government actions and regulations, such as export restrictions, tariffs, and trade protection measures, may limit our ability to sell our products to certain customers or markets, or could otherwise restrict our ability to conduct operations.",
+                  "paragraph": "International trade disputes, geopolitical tensions, and military conflicts have led, and continue to lead, to new and increasing export restrictions, trade barriers, tariffs, and other measures, as well as retaliatory actions, that can increase our manufacturing costs, make our products less competitive, reduce demand for our products, limit our ability to sell to certain customers or markets, limit our ability to procure or increase our costs for components or raw materials, impede or slow the movement of our goods across borders, impede our ability to perform R&D activities, or otherwise restrict our ability to conduct operations. Government actions around the world may lead to further changes in trade policy, domestic sourcing initiatives, increases in foreign government incentives supporting domestic businesses, or other formal and informal measures that could make it more difficult to sell our products in, or restrict our access to, some markets and/or customers. For example, following the May 2023 decision of its cybersecurity review of our products sold in China, the CAC determined that critical information infrastructure operators in China may not purchase Micron products, impacting our revenue with companies headquartered in mainland China and Hong Kong, including direct sales, as well as indirect sales through distributors. Further actions by the Chinese government, through CAC action or other means, could impact revenue inside or outside China, or our operations in China, or our ability to ship products to our customers, any of which could have a material adverse effect on our business, results of operations, or financial condition.",
+                  "after": "We cannot predict what actions may be taken with respect to export regulations, tariffs, or other trade regulations between the United States and other countries, what products or companies may be subject to such actions, or what actions may be taken by other countries in retaliation. Further changes in trade policy, tariffs, restrictions on exports or other trade barriers, or restrictions on supplies, equipment, and raw materials, including rare earth minerals, may limit our ability to produce products, increase our selling and/or manufacturing costs, decrease margins, reduce the competitiveness of our products, reduce customer demand for our products, or inhibit our ability to sell products or purchase necessary equipment and supplies. For example, increasing geopolitical tensions have resulted in new and proposed export controls associated with products, including those that support or enable AI applications, which could, in turn, restrict future sales of certain products to China or other markets, or restrict our ability to obtain equipment, components, and raw materials. Similarly, new and proposed tariffs in the United States, China, or other markets on products, materials, …",
+                  "quote_start_in_paragraph": 997,
+                  "quote_end_in_paragraph": 1199
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:20+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 5,
+            "summary": "Micron highlights STEM hiring pipelines, AI training, site safety committees, and 11 ERGs (>50% workforce participation), avoiding severe 3-4 talent breakdown, but intense semiconductor engineering competition and active union mediations that could permit strike actions keep it in 5-6 rather than 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "As of September 3, 2026, we had approximately 61,000 employees located primarily in Asia, North America, and Europe.",
+                "char_start": 43793,
+                "char_end": 43909,
+                "context": {
+                  "before": "Human Capital",
+                  "paragraph": "We depend on a highly educated and experienced workforce to design, develop, and manufacture high-quality, cutting-edge memory and storage solutions. As of September 3, 2026, we had approximately 61,000 employees located primarily in Asia, North America, and Europe.",
+                  "after": "Talent Acquisition, Development, and Engagement",
+                  "quote_start_in_paragraph": 150,
+                  "quote_end_in_paragraph": 266
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Labor unions representing a portion of our workforce have been engaged in union organizing and collective bargaining activities, including formal mediations",
+                "char_start": 73981,
+                "char_end": 74137,
+                "context": {
+                  "before": "We rely on a large, skilled workforce to operate our semiconductor manufacturing facilities worldwide. A substantial portion of our global production capacity is concentrated in several of our manufacturing facilities, and our wafer fabrication output depends on their continued, uninterrupted operation.",
+                  "paragraph": "Certain of our employees have formed or joined labor unions, and additional unionization efforts may occur in the future. Labor unions representing a portion of our workforce have been engaged in union organizing and collective bargaining activities, including formal mediations (which, if not successful, could permit strike actions), and public demands for revised incentive structures. Such disputes could escalate rapidly and affect manufacturing output across the industry.",
+                  "after": "A strike, work stoppage, slowdown, or other labor action at any of our manufacturing facilities could cause significant business interruption, including the temporary or prolonged cessation of production at one or more fabrication lines. Even a brief disruption could result in substantial losses of production volume, reduced manufacturing yields, damage to work-in-process inventory, and delays in fulfilling customer orders. Such disruptions could also impair our ability to meet delivery schedules under strategic customer agreements, which could result in contractual liability, loss of customer confidence, or diversion of customer demand to competing suppliers.",
+                  "quote_start_in_paragraph": 122,
+                  "quote_end_in_paragraph": 278
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Competition for highly skilled talent can be intense, particularly as continued growth and investment across the industry increases demand for individuals with specialized technical, operational, leadership, and other critical skills.",
+                "char_start": 71987,
+                "char_end": 72221,
+                "context": {
+                  "before": "We must attract, retain, and motivate highly skilled employees.",
+                  "paragraph": "To stay competitive, we need a highly skilled, global workforce and effective succession management for key roles. Hiring, retaining, and motivating qualified executives and other skilled talent is critical to our business. Competition for highly skilled talent can be intense, particularly as continued growth and investment across the industry increases demand for individuals with specialized technical, operational, leadership, and other critical skills. Our competitors and other companies seeking similar talent may target individuals within our organization who possess desired skills and experience, which could make it more difficult to attract, retain, and motivate key employees. If our total compensation programs, benefits, and workplace culture are not seen as competitive and inclusive, our ability to attract and retain talent could be compromised.",
+                  "after": "Intense competition for talent can lead to increased compensation costs. Significant attrition and delays in replacing employees can result in a loss of critical skills, reduced morale, business disruptions, inefficiencies during transitions, and increased expenses. Additionally, changes to immigration policies and travel restrictions due to public health crises or other causes may limit our ability to hire, retain, or transfer talent to specific locations.",
+                  "quote_start_in_paragraph": 224,
+                  "quote_end_in_paragraph": 458
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:20+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 7,
+            "summary": "Management concluded disclosure controls and ICFR (COSO 2013) were effective as of September 3, 2026 with PricewaterhouseCoopers LLP's audit, no Q4 changes, and no ICFR risk factors in Item 1A, placing it in 7-8 above 5-6. Absence of Item 10 corporate governance disclosures from the excerpt keeps it at 7 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "Based on this evaluation, management concluded that our internal control over financial reporting was effective as of September 3, 2026.",
+                "char_start": 3147,
+                "char_end": 3283,
+                "context": {
+                  "before": "Because of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Also, projections of any evaluation of effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions or that the degree of compliance with the policies or procedures may deteriorate.",
+                  "paragraph": "Management conducted an evaluation of the effectiveness of our internal control over financial reporting based on the framework in Internal Control – Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission. Based on this evaluation, management concluded that our internal control over financial reporting was effective as of September 3, 2026. The effectiveness of our internal control over financial reporting as of September 3, 2026 has been audited by PricewaterhouseCoopers LLP, an independent registered public accounting firm, as stated in their report, which is included in Part II, Item 8, of this Annual Report on Form 10-K.",
+                  "after": "97 | 2026 10-K",
+                  "quote_start_in_paragraph": 258,
+                  "quote_end_in_paragraph": 394
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "The effectiveness of our internal control over financial reporting as of September 3, 2026 has been audited by PricewaterhouseCoopers LLP, an independent registered public accounting firm, as stated in their report",
+                "char_start": 3284,
+                "char_end": 3498,
+                "context": {
+                  "before": "Because of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Also, projections of any evaluation of effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions or that the degree of compliance with the policies or procedures may deteriorate.",
+                  "paragraph": "Management conducted an evaluation of the effectiveness of our internal control over financial reporting based on the framework in Internal Control – Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission. Based on this evaluation, management concluded that our internal control over financial reporting was effective as of September 3, 2026. The effectiveness of our internal control over financial reporting as of September 3, 2026 has been audited by PricewaterhouseCoopers LLP, an independent registered public accounting firm, as stated in their report, which is included in Part II, Item 8, of this Annual Report on Form 10-K.",
+                  "after": "97 | 2026 10-K",
+                  "quote_start_in_paragraph": 395,
+                  "quote_end_in_paragraph": 609
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "During the fourth quarter of 2026, there were no changes in our internal control over financial reporting that have materially affected, or are reasonably likely to materially affect, our internal control over financial reporting.",
+                "char_start": 1065,
+                "char_end": 1295,
+                "context": {
+                  "before": "An evaluation was carried out under the supervision and with the participation of our management, including our principal executive officer and principal financial officer, of the effectiveness of the design and operation of our disclosure controls and procedures (as defined in Rules 13a-15(e) and 15d-15(e) under the Securities Exchange Act of 1934, as amended (the “Exchange Act”)) as of the end of the period covered by this report. Based upon that evaluation, the principal executive officer and principal financial officer concluded that those disclosure controls and procedures were effective to ensure that information required to be disclosed by us in the reports that we file or submit under the Exchange Act are recorded, processed, summarized, and reported within the time periods specified in the SEC’s rules and forms and that such information is accumulated and communicated to our management, including the principal executive officer and principal financial officer, to allow timely decisions regarding disclosure.",
+                  "paragraph": "During the fourth quarter of 2026, there were no changes in our internal control over financial reporting that have materially affected, or are reasonably likely to materially affect, our internal control over financial reporting.",
+                  "after": "Management’s Report on Internal Control Over Financial Reporting",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 230
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:20+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2025,

@@ -6,13 +6,16 @@ across ticker removals and re-additions unless explicitly purged with ``purge_ca
 
 from __future__ import annotations
 
+import os
 import shutil
+from collections.abc import Callable
 from datetime import date
 from pathlib import Path
 from typing import Any
 
 import pandas as pd
 
+from . import llm_runner
 from .companies import annual_filings
 from .config import ROOT, Config, load_config, load_tag_map, save_universe_tickers
 from .export import export_all
@@ -81,14 +84,19 @@ def add_ticker(
     download_filings: bool = True,
     parse: bool = True,
     plan_jobs: bool = True,
+    latest_only_plan: bool = True,
+    auto_score: bool = True,
+    progress: Callable[[str], None] | None = None,
     output_dir: Path | None = None,
     web_analysis_dir: Path | None = None,
 ) -> dict[str, Any]:
-    """Validate, cache, extract, and optionally download/parse/queue a US 10-K ticker."""
+    """Validate, cache, extract, download/parse 10-Ks, queue, and optionally auto-score."""
+    emit = progress or (lambda _msg: None)
     ticker = ticker.strip().upper()
     if not ticker:
         raise ValueError("Ticker cannot be empty.")
 
+    emit(f"Validating {ticker} on SEC EDGAR…")
     tmap = client.ticker_map()
     if ticker not in tmap and not client.offline:
         tmap = client.ticker_map(refresh=True)
@@ -102,6 +110,7 @@ def add_ticker(
     # Preserve explicit test/caller paths if overridden
     fresh_cfg.paths = cfg.paths
 
+    emit(f"Fetching SEC submissions & XBRL facts for {ticker}…")
     company = next(c for c in resolve_universe(client, fresh_cfg.universe) if c.ticker == ticker)
     n_years = fresh_cfg.universe.n_fiscal_years
     sub_current = client.submissions(company.cik, min_10k=n_years + 1)
@@ -112,7 +121,7 @@ def add_ticker(
     )
     facts = client.companyfacts(company.filings_cik)
 
-    # Re-run V1 extraction & export across the configured universe (offline cache for others)
+    emit("Extracting 5-year financials & exporting company cards…")
     extract_all(fresh_cfg, client=SecClient(fresh_cfg.paths.raw, offline=True))
     facts_dir = fresh_cfg.paths.raw / "companyfacts"
     newest = (
@@ -135,10 +144,11 @@ def add_ticker(
     if download_filings:
         tenks = annual_filings(sub_filings, company.filings_cik, n_years)
         labels = fiscal_year_labels(facts_to_frame(facts, load_tag_map()))
-        for f in tenks:
+        for idx, f in enumerate(tenks, start=1):
             end = pd.Timestamp(f["report_date"])
             near = [e for e in labels if abs((e - end).days) <= 7]
             fy = labels[near[0]].fiscal_year if near else fallback_fiscal_year(end)
+            emit(f"Downloading & parsing {ticker} FY{fy} 10-K ({idx}/{len(tenks)})…")
             meta, is_new = store_filing(
                 client, ticker, company.filings_cik, fy, f, sub_filings, paths.filings
             )
@@ -148,12 +158,36 @@ def add_ticker(
                 sections_for(meta, paths)
                 parsed_count += 1
 
-    queued = {}
-    if plan_jobs and stored_filings(ticker, paths.filings):
-        queued = plan([ticker], fresh_cfg.ai, paths)
+    queued: dict[str, Any] = {}
+    stored = stored_filings(ticker, paths.filings)
+    latest_fy = max((m["fiscal_year"] for m in stored), default=None)
+    if plan_jobs and stored:
+        years = [latest_fy] if (latest_only_plan and latest_fy is not None) else None
+        emit(f"Queuing {ticker} FY{latest_fy} for AI scoring…")
+        queued = plan([ticker], fresh_cfg.ai, paths, years=years)
 
     out_dir = output_dir or (ROOT / "output")
     web_ana = web_analysis_dir or (fresh_cfg.paths.web_data / "analysis")
+
+    auto_scored = False
+    auto_score_error: str | None = None
+    gemini_ready = (
+        fresh_cfg.llm.runner == "gemini_api"
+        and bool(os.environ.get("GEMINI_API_KEY"))
+        and fresh_cfg.ai.max_api_usd > 0
+    )
+    openai_ready = fresh_cfg.llm.runner == "openai_compatible" and (
+        llm_runner.is_local_endpoint(fresh_cfg.llm.openai_base_url)
+        or (bool(os.environ.get("OPENAI_API_KEY")) and fresh_cfg.ai.max_api_usd > 0)
+    )
+    if auto_score and (gemini_ready or openai_ready) and queued.get("jobs_created", 0) > 0:
+        emit(f"Scoring {ticker} FY{latest_fy} with {fresh_cfg.ai.api_model}…")
+        try:
+            llm_runner.run_direct(fresh_cfg.ai, paths, 1, llm=fresh_cfg.llm)
+            auto_scored = True
+        except Exception as exc:
+            auto_score_error = f"{type(exc).__name__}: {exc}"
+
     build_output(ticker, paths, output_dir=out_dir, web_dir=web_ana)
     write_web_measures(web_ana)
 
@@ -161,10 +195,13 @@ def add_ticker(
         "ticker": ticker,
         "added_to_universe": added,
         "tickers_count": len(updated_tickers),
+        "latest_fiscal_year": latest_fy,
         "filings_downloaded": downloaded,
         "filings_reused_from_cache": reused,
         "sections_parsed": parsed_count,
         "plan": queued,
+        "auto_scored": auto_scored,
+        "auto_score_error": auto_score_error,
     }
 
 
@@ -275,12 +312,14 @@ def queue_ticker_for_scoring(
             reused += int(not is_new)
             sections_for(meta, paths)
         existing = stored_filings(ticker, paths.filings)
+        newest = max(existing, key=lambda m: m["fiscal_year"])
     else:
-        targets = [existing[0]] if latest_only else existing
+        newest = max(existing, key=lambda m: m["fiscal_year"])
+        targets = [newest] if latest_only else existing
         for meta in targets:
             sections_for(meta, paths)
 
-    latest_fy = existing[0]["fiscal_year"]
+    latest_fy = newest["fiscal_year"]
     years = [latest_fy] if latest_only else [m["fiscal_year"] for m in existing]
     queued = plan([ticker], cfg.ai, paths, years=years)
     out_dir = output_dir or (ROOT / "output")

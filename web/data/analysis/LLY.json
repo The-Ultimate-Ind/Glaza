@@ -271,7 +271,823 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-03T10:49:17+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 9,
+            "summary": "Lilly aligns its cybersecurity program with the NIST Cybersecurity Framework under an experienced CISO and CIDO, backed by Audit Committee oversight, regular threat simulations and third-party audits, vendor risk controls, and an explicit statement of no material impact to date. It scores 9 rather than 10 because board/committee meeting cadence is described as regular rather than on a fixed schedule.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "We have based our cybersecurity program on industry frameworks, including, among others, the U.S. National Institute of Standards and Technology Cybersecurity Framework",
+                "char_start": 163,
+                "char_end": 331,
+                "context": {
+                  "before": "Risk Management and Strategy",
+                  "paragraph": "We manage cybersecurity threats as part of our oversight, evaluation, and mitigation of enterprise-level risks. We have based our cybersecurity program on industry frameworks, including, among others, the U.S. National Institute of Standards and Technology Cybersecurity Framework, with the goal of building enterprise resilience against an evolving landscape of cybersecurity threats and responding to cybersecurity threats as they materialize. Our program includes monitoring, identification, assessment, and management components, as well as information sharing and escalation components designed to inform management and the board of directors of prospective risks and developments.",
+                  "after": "Our information security program encompasses functions dedicated to both proactive and reactive management of cybersecurity threats. We implement our cybersecurity program internally through established policies, standards, reference architectures, and the use of enterprise security services that focus on emerging and ongoing cybersecurity risks. Our proactive management of cybersecurity risks entails many actions, including the maintenance of system access restrictions, utilization of data security technology, employee education and training initiatives, and retention of cyber liability insurance, among other measures. We regularly engage third-party auditors and consultants and leverage our internal audit function to assess various facets of our cybersecurity program. These engagements include completion of industry-standard assessments or certifications, maturity model reviews, threat simulations, as well as internal reviews to assess the effectiveness of our cybersecurity processes. We also maintain enterprise-wide processes to oversee and identify risks from cybersecurity threats associated with our use of third-party service providers. As examples, we generally review curren…",
+                  "quote_start_in_paragraph": 112,
+                  "quote_end_in_paragraph": 280
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "Our CISO and CIDO have significant experience managing global cybersecurity threats across the pharmaceutical, technology, entertainment, and defense industries.",
+                "char_start": 4675,
+                "char_end": 4836,
+                "context": {
+                  "before": "Governance",
+                  "paragraph": "Management, under the supervision of our Chief Information Security Officer (CISO), is directly responsible for assessing and managing cybersecurity risks and otherwise implementing our cybersecurity program, which includes our Incident Response Playbook. The CISO reports directly to our Chief Information and Digital Officer (CIDO), who is a member of our Executive Committee and leads our information technology, cybersecurity, digital health, and advanced analytics and data science functions. Our CIDO in turn regularly updates our Executive Committee on cybersecurity matters. Our CISO and CIDO have significant experience managing global cybersecurity threats across the pharmaceutical, technology, entertainment, and defense industries. In addition to providing regular updates to the CIDO and his staff, the CISO is a member of our Executive Information Security Governance function (EISG), which meets regularly and is composed of executive and senior leadership from a variety of functions, including information security, legal, finance, audit, and ethics and compliance to assess and manage cybersecurity developments and risks and our internal programs. Each of the CIDO, the CISO and the EISG may call upon business and legal stakeholders across our company to manage cybersecurity threats and incidents.",
+                  "after": "Our board of directors monitors cybersecurity risks and regularly participates in presentations on cybersecurity and information technology. The audit committee of our board of directors is responsible for oversight of our programs, policies, procedures, and risk management activities related to information security, cybersecurity and data protection. The audit committee meets regularly with our CIDO, CISO, and Chief Privacy Officer to discuss threats, risks, and ongoing efforts to enhance cyber resiliency, as well as changes to the broader cybersecurity landscape. In addition, the ethics and compliance committee supports the audit committee and board in oversight of legal and regulatory compliance. In addition to regular presentations, management promptly updates our board of directors regarding significant threats and incidents as they arise.",
+                  "quote_start_in_paragraph": 583,
+                  "quote_end_in_paragraph": 744
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "that we have encountered have not had a material impact on our business strategy, results of operations or financial condition.",
+                "char_start": 44352,
+                "char_end": 44479,
+                "context": {
+                  "before": "…ata privacy and security requirements, including new and greater monetary fines or penalties for privacy violations, and jurisdictions where we operate have passed, and continue to propose, privacy and data protection legislation and/or regulations. For example, we are subject to existing laws in the EU, United Kingdom, China, and U.S., all of which provide for substantial penalties for noncompliance. Other jurisdictions where we operate have passed, or continue to propose, similar legislation and regulations. Many jurisdictions, including the U.S., the EU, and China have passed, or expect to pass, restrictions on international data transfers and local access requirements. Compliance with current and future laws and regulations requires implementing costly new controls and processes, may restrict certain core activities, including impacting our ability to carry out research and clinical studies across multiple geographies, and creates the potential for data misuse or espionage. Failure to comply with current and future laws and regulations could result in significant penalties and reputational harm and could have a material adverse effect on our business and results of operations.",
+                  "paragraph": "To date, system inadequacies, inadequate controls or procedures, operating failures, unauthorized access, service interruptions or failures, security breaches, malicious intrusions, theft, exfiltration, ransomware, cyber-attacks, and the compromise, disruption, degradation, manipulation, loss, theft, exfiltration, destruction, or unauthorized disclosure or use of confidential information, or the unauthorized access to, disruption of, interference with, or attack of, our IT systems, products and services that we have encountered have not had a material impact on our business strategy, results of operations or financial condition. We maintain cyber liability insurance; however, this insurance may not be sufficient to cover the financial, operational, legal, business, or reputational losses that may result from an interruption or breach of our IT systems. We continue to implement measures in an effort to protect, detect, respond to, remediate, and minimize or prevent these",
+                  "after": "risks and to enhance the resiliency of our IT systems; however, these measures may not be successful, and we may fail to detect or remediate system inadequacies, inadequate controls or procedures, operating failures, unauthorized access, service interruptions or failures, security breaches, malicious intrusions, theft, exfiltration, ransomware, cyber-attacks, or other compromises of our systems. Any of these events could result in material financial, operational, legal, business, or reputational harm to our business. For a discussion of our management of cybersecurity risks, see Item 1C, \"Cybersecurity—Risk Management and Strategy\" and \"Cybersecurity—Governance.\"",
+                  "quote_start_in_paragraph": 509,
+                  "quote_end_in_paragraph": 636
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 5,
+            "summary": "Lilly describes workplace, training, nondiscrimination, and regular confidential employee survey programs in Item 1, while Item 1A notes voluntary climate and sustainability commitments mainly in the context of stakeholder and regulatory risks. It scores 5 rather than 7-8 because no measurable ESG targets, dates, or reported progress metrics are disclosed.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We regularly conduct confidential employee surveys to seek feedback from our workforce on a variety of topics.",
+                "char_start": 81464,
+                "char_end": 81574,
+                "context": {
+                  "before": "We are committed to creating a safe, supportive, ethical, and rewarding work environment through intentional focus on our human capital management process, fairness and nondiscrimination in our employment practices, robust training and development opportunities, and competitive pay and benefits. Our focus on inclusion strengthens innovation at Lilly, and we always aim to hire the most qualified candidates.",
+                  "paragraph": "We regularly conduct confidential employee surveys to seek feedback from our workforce on a variety of topics. These results are analyzed by our leaders to identify opportunities to adjust our practices and benefits to improve our employees' experience. As a result of our efforts, we believe that we have a highly performing and cohesive workforce.",
+                  "after": "At the end of 2025, we employed approximately 50,000 people, including approximately 27,000 employees outside the U.S. Our employees include approximately 12,000 people engaged in research and development activities.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 110
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Our focus on inclusion strengthens innovation at Lilly, and we always aim to hire the most qualified candidates.",
+                "char_start": 81351,
+                "char_end": 81463,
+                "context": {
+                  "before": "Our core values—integrity, excellence, and respect for people—shape our approach to attracting, retaining, engaging, and developing a highly skilled workforce. Our long-term success depends on our ability to continually discover or acquire, develop, and commercialize innovative medicines. We believe fostering a positive, inclusive culture that values the contributions of our talented colleagues helps drive our success.",
+                  "paragraph": "We are committed to creating a safe, supportive, ethical, and rewarding work environment through intentional focus on our human capital management process, fairness and nondiscrimination in our employment practices, robust training and development opportunities, and competitive pay and benefits. Our focus on inclusion strengthens innovation at Lilly, and we always aim to hire the most qualified candidates.",
+                  "after": "We regularly conduct confidential employee surveys to seek feedback from our workforce on a variety of topics. These results are analyzed by our leaders to identify opportunities to adjust our practices and benefits to improve our employees' experience. As a result of our efforts, we believe that we have a highly performing and cohesive workforce.",
+                  "quote_start_in_paragraph": 297,
+                  "quote_end_in_paragraph": 409
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Moreover, from time to time we voluntarily establish and publicly announce goals, initiatives, and commitments, including on climate (including greenhouse gas emission reduction goals), social, and other sustainability matters.",
+                "char_start": 76184,
+                "char_end": 76411,
+                "context": {
+                  "before": "Furthermore, there is a sustained focus by foreign, federal, state, and local regulatory and legislative bodies on legislation and policies relating to climate change, greenhouse gas emissions, carbon taxes, emissions trading schemes, sustainability, human rights and related due diligence, workforce matters, and disclosures regarding the foregoing, many of which may be ambiguous, inconsistent, dynamic or conflicting. We have experienced increased compliance costs, legal costs, and expenses related to such new or changing legal or regulatory requirements. Moreover, compliance with any such legal or regulatory requirements requires us to devote time and attention, which may be substantial, to these matters. In addition, we may still be subject to penalties or potential litigation if such laws and regulations are interpreted or applied in a manner inconsistent with our practices.",
+                  "paragraph": "Additionally, there is attention from the media, stockholders, activists, political leadership, regulatory authorities, and other stakeholders on climate, social, and other sustainability matters. The perception that we or others in our industry or supply chain have failed to act in an appropriate manner, whether or not valid, results in publicity that can negatively affect our business, brand, and reputation, as well as result in increased scrutiny from political leadership, legislators and regulatory authorities. For example, negative perception of inclusion initiatives, whether due to a perceived over- or under-pursuit of such initiatives, may result in issues hiring or retaining employees, as well as potential investigations, enforcement actions, litigation, reputational harm, or other adverse impacts. Moreover, from time to time we voluntarily establish and publicly announce goals, initiatives, and commitments, including on climate (including greenhouse gas emission reduction goals), social, and other sustainability matters. Our ability to achieve any of these stated goals, targets or objectives is subject to numerous factors and conditions, many of which are outside our control. Examples of such factors include evolving regulatory requirements affecting sustainability standards or disclosures or imposing different requirements, and the availability of suppliers that can meet our sustainability and other goals. If we fail to achieve, are perceived to have failed or been delayed in achieving, or improperly report our progress toward achieving these goals, initiatives, and commitments, it could negatively affect our reputation, brand, or investor confidence, and expose us to investigations, enforcement actions and litigation. Conversely, our pursuit or achievement of such goals, initiatives, and commitments may not be viewed favorably by certain stakeholders and could increase scrutiny of our business, negatively affect our reputation, or expose us to investigations, enforcement actions, and litigation.",
+                  "after": "",
+                  "quote_start_in_paragraph": 818,
+                  "quote_end_in_paragraph": 1045
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 7,
+            "summary": "Lilly's climate exposure centers on rising compliance and legal costs from evolving climate and GHG disclosure rules, potential natural-disaster supply chain impacts, and reputational scrutiny around sustainability goals. It scores 7 rather than 5-6 because climate risks do not materially threaten its core pharmaceutical business model.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Furthermore, there is a sustained focus by foreign, federal, state, and local regulatory and legislative bodies on legislation and policies relating to climate change, greenhouse gas emissions, carbon taxes, emissions trading schemes, sustainability",
+                "char_start": 74476,
+                "char_end": 74725,
+                "context": {
+                  "before": "We rely on the FDA and other global regulatory bodies for appropriate oversight, administration and enforcement across our industry, anyone marketing or purporting to market medicines, and public health. Oversight, administrative, and enforcement changes, delays, inconsistencies, lapses, and failures could materially impact our business and reputation. See Item 1, \"Business—Government Regulation of Our Operations and Products,\" for additional information on regulatory risks, including as related to counterfeit, misbranded, adulterated, and mass-compounded drugs. Regulatory oversight and compliance processes in jurisdictions outside the U.S. may be particularly unpredictable and result in additional costs, uncertainties, and risks.",
+                  "paragraph": "Furthermore, there is a sustained focus by foreign, federal, state, and local regulatory and legislative bodies on legislation and policies relating to climate change, greenhouse gas emissions, carbon taxes, emissions trading schemes, sustainability, human rights and related due diligence, workforce matters, and disclosures regarding the foregoing, many of which may be ambiguous, inconsistent, dynamic or conflicting. We have experienced increased compliance costs, legal costs, and expenses related to such new or changing legal or regulatory requirements. Moreover, compliance with any such legal or regulatory requirements requires us to devote time and attention, which may be substantial, to these matters. In addition, we may still be subject to penalties or potential litigation if such laws and regulations are interpreted or applied in a manner inconsistent with our practices.",
+                  "after": "Additionally, there is attention from the media, stockholders, activists, political leadership, regulatory authorities, and other stakeholders on climate, social, and other sustainability matters. The perception that we or others in our industry or supply chain have failed to act in an appropriate manner, whether or not valid, results in publicity that can negatively affect our business, brand, and reputation, as well as result in increased scrutiny from political leadership, legislators and regulatory authorities. For example, negative perception of inclusion initiatives, whether due to a perceived over- or under-pursuit of such initiatives, may result in issues hiring or retaining employees, as well as potential investigations, enforcement actions, litigation, reputational harm, or other adverse impacts. Moreover, from time to time we voluntarily establish and publicly announce goals, initiatives, and commitments, including on climate (including greenhouse gas emission reduction goals), social, and other sustainability matters. Our ability to achieve any of these stated goals, targets or objectives is subject to numerous factors and conditions, many of which are outside our cont…",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 249
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We have experienced increased compliance costs, legal costs, and expenses related to such new or changing legal or regulatory requirements.",
+                "char_start": 74897,
+                "char_end": 75036,
+                "context": {
+                  "before": "We rely on the FDA and other global regulatory bodies for appropriate oversight, administration and enforcement across our industry, anyone marketing or purporting to market medicines, and public health. Oversight, administrative, and enforcement changes, delays, inconsistencies, lapses, and failures could materially impact our business and reputation. See Item 1, \"Business—Government Regulation of Our Operations and Products,\" for additional information on regulatory risks, including as related to counterfeit, misbranded, adulterated, and mass-compounded drugs. Regulatory oversight and compliance processes in jurisdictions outside the U.S. may be particularly unpredictable and result in additional costs, uncertainties, and risks.",
+                  "paragraph": "Furthermore, there is a sustained focus by foreign, federal, state, and local regulatory and legislative bodies on legislation and policies relating to climate change, greenhouse gas emissions, carbon taxes, emissions trading schemes, sustainability, human rights and related due diligence, workforce matters, and disclosures regarding the foregoing, many of which may be ambiguous, inconsistent, dynamic or conflicting. We have experienced increased compliance costs, legal costs, and expenses related to such new or changing legal or regulatory requirements. Moreover, compliance with any such legal or regulatory requirements requires us to devote time and attention, which may be substantial, to these matters. In addition, we may still be subject to penalties or potential litigation if such laws and regulations are interpreted or applied in a manner inconsistent with our practices.",
+                  "after": "Additionally, there is attention from the media, stockholders, activists, political leadership, regulatory authorities, and other stakeholders on climate, social, and other sustainability matters. The perception that we or others in our industry or supply chain have failed to act in an appropriate manner, whether or not valid, results in publicity that can negatively affect our business, brand, and reputation, as well as result in increased scrutiny from political leadership, legislators and regulatory authorities. For example, negative perception of inclusion initiatives, whether due to a perceived over- or under-pursuit of such initiatives, may result in issues hiring or retaining employees, as well as potential investigations, enforcement actions, litigation, reputational harm, or other adverse impacts. Moreover, from time to time we voluntarily establish and publicly announce goals, initiatives, and commitments, including on climate (including greenhouse gas emission reduction goals), social, and other sustainability matters. Our ability to achieve any of these stated goals, targets or objectives is subject to numerous factors and conditions, many of which are outside our cont…",
+                  "quote_start_in_paragraph": 421,
+                  "quote_end_in_paragraph": 560
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "natural disasters (including increased instances or severity of natural disasters or other events that may be due to climate change)",
+                "char_start": 49438,
+                "char_end": 49570,
+                "context": {
+                  "before": "Regional or single-source dependencies may in some cases accentuate risks and costs (e.g., tariffs) related to manufacturing and supply. For example, we, and the pharmaceutical industry generally, depend on China-based suppliers for portions of our supply chain, including integral chemical synthesis, reagents, starting materials, and ingredients. Finding alternative suppliers if and as necessary due to geopolitical developments or otherwise may not be feasible or could require significant time and expense due to the nature of our products and the need to obtain regulatory approvals, which would cause disruptions to patients and detrimentally impact our business. See, Item 1A, \"Risk Factors—Risks Related to Our Operations—Reliance on third-party relationships and outsourcing arrangements could adversely affect our business,\" and \"Risk Factors—Risks Related to Doing Business Internationally—Our global operations subject us to risks, including as related to uneven economic growth or downturns, international trade, and other global disruptions, geopolitical tensions, or disputes\" for more details.",
+                  "paragraph": "External environmental factors have also caused, and in the future may cause, delays in, and/or increase costs related to, distribution of our medicines, the construction or other acquisition of additional manufacturing capacity, procurement activity, and supplier or contract manufacturer arrangements. Relevant external environmental factors include (i) tariffs, (ii) cost inflation and global transportation and logistics challenges; (iii) labor market dynamics; (iv) natural disasters (including increased instances or severity of natural disasters or other events that may be due to climate change); (v) public health outbreaks, epidemics, or pandemics; (vi) periods of uneven economic growth or downturns; and (vii) the emergence or escalation of, or responses to international tension and conflicts.",
+                  "after": "Difficulties in predicting or variability in demand and supply for our products and those of our competitors and the very long lead times necessary for the expansion and regulatory qualification of pharmaceutical manufacturing capacity have resulted, and in the future may result, in difficulty meeting demand, causing disruptions, shortages, or higher costs in the supply of our products. Despite our ongoing efforts to meet projected worldwide demand for our products by obtaining additional internal and contracted manufacturing capacity, there can be no assurances that such capacity increases that we expect will be needed to meet",
+                  "quote_start_in_paragraph": 471,
+                  "quote_end_in_paragraph": 603
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 8,
+            "summary": "Management's MD&A tone is strongly constructive, spotlighting 45% revenue growth, 95% net income growth, surging Mounjaro and Zepbound demand, expanding gross margins, and an advancing Phase 3 pipeline. It scores 8 rather than 9-10 because management balances optimism with candid warnings about lower realized prices, regulatory timing, and tax and currency headwinds.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Revenue increased in 2025 driven primarily by increased volume, partially offset by lower realized prices. The increased volume and lower realized prices in 2025 were primarily driven by Mounjaro and Zepbound.",
+                "char_start": 1314,
+                "char_end": 1523,
+                "context": {
+                  "before": "Earnings per share - diluted | 22.95 | 11.71 | 96",
+                  "paragraph": "Revenue increased in 2025 driven primarily by increased volume, partially offset by lower realized prices. The increased volume and lower realized prices in 2025 were primarily driven by Mounjaro and Zepbound.",
+                  "after": "Net income and earnings per share increased in 2025, primarily due to higher gross margin, partially offset by increased marketing, selling, and administrative expenses and research and development expenses.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 209
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Net income and earnings per share increased in 2025, primarily due to higher gross margin, partially offset by increased marketing, selling, and administrative expenses and research and development expenses.",
+                "char_start": 1524,
+                "char_end": 1731,
+                "context": {
+                  "before": "Revenue increased in 2025 driven primarily by increased volume, partially offset by lower realized prices. The increased volume and lower realized prices in 2025 were primarily driven by Mounjaro and Zepbound.",
+                  "paragraph": "Net income and earnings per share increased in 2025, primarily due to higher gross margin, partially offset by increased marketing, selling, and administrative expenses and research and development expenses.",
+                  "after": "See \"Results of Operations\" for additional information.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 207
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Longer term, the durability of our cardiometabolic health product offerings and sustainability of our growth and prospects will depend on our ability to maintain or strengthen our competitive position",
+                "char_start": 16246,
+                "char_end": 16446,
+                "context": {
+                  "before": "Mounjaro and Zepbound accounted for 56 percent of our total revenues in 2025 and we expect cardiometabolic health products will continue to represent a significant and growing portion of our business, revenues, and prospects. In 2025, we reached preliminary drug pricing agreements with the U.S. government. As part of these agreements, Medicare beneficiaries will have access to discounted Lilly obesity medicines by July 1, 2026 and individual state Medicaid programs will have the option to expand access to these medicines. Also in 2025, we received a U.S. Commissioner’s National Priority Voucher for our product candidate orforglipron for the treatment of obesity, and we submitted to the FDA under that expedited review pathway. Internationally, we launched Mounjaro in all major markets. To support anticipated demand for our current and prospective products, we have undertaken significant manufacturing expansion initiatives. Additional capacity is expected to become operational over the next several years.",
+                  "paragraph": "We expect our near-term financial performance will be impacted by, among other factors, the timing of potential regulatory approvals for orforglipron and U.S. Medicare access for Zepbound (and, if approved, orforglipron), as well as the demand and pace of uptake in new incretin channels and markets. More generally, incretin volume fluctuations due to channel dynamics or demand can have a disproportionate impact on our results of operations in any given period. Longer term, the durability of our cardiometabolic health product offerings and sustainability of our growth and prospects will depend on our ability to maintain or strengthen our competitive position as the therapeutic landscape evolves and to deliver further innovations that provide sufficient value to sustain our growth momentum.",
+                  "after": "We continue to see the production, marketing, and sale of counterfeit, misbranded, adulterated, and mass-compounded incretins. These practices may impact patient safety and undermine regulatory drug approval processes. While the FDA confirmed in late 2024 that the previous shortage of tirzepatide had ended and that compounding pharmacies are required to cease mass production, we cannot guarantee adequate regulation or compliance. Lilly will continue to consider all options, including filing lawsuits where appropriate, to address unlawful practices and the patient safety risks of unapproved, untested, and manipulated drugs.",
+                  "quote_start_in_paragraph": 465,
+                  "quote_end_in_paragraph": 665
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 8,
+            "summary": "Lilly clearly focuses on discovering, acquiring, and commercializing innovative human pharmaceuticals, backed by concrete investments including a 21% R&D increase, $2.91 billion in acquired IPR&D, 10 named manufacturing expansion sites, and clear regulatory priorities for orforglipron and Zepbound access. It scores 8 rather than 9-10 because explicit multi-year financial targets are not disclosed.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Our long-term success depends on our ability to continually discover or acquire, develop, and commercialize innovative medicines.",
+                "char_start": 463,
+                "char_end": 592,
+                "context": {
+                  "before": "Eli Lilly and Company (referred to as the company, Lilly, we, or us) was incorporated in 1901 in Indiana to succeed to the drug manufacturing business founded in Indianapolis, Indiana, in 1876 by Colonel Eli Lilly. We discover, develop, manufacture, and market products in a single business segment—human pharmaceutical products.",
+                  "paragraph": "Our purpose is to unite caring with discovery to create medicines that make life better for people around the world. Our long-term success depends on our ability to continually discover or acquire, develop, and commercialize innovative medicines.",
+                  "after": "We manufacture and distribute our products through facilities in the United States (U.S.), including Puerto Rico, and in Europe and Asia. Our products are sold in approximately 90 countries.",
+                  "quote_start_in_paragraph": 117,
+                  "quote_end_in_paragraph": 246
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Investments to increase our manufacturing capacity include new sites in North Carolina, Wisconsin, Indiana, Virginia, Texas, Alabama, Pennsylvania, Ireland, Germany, and the Netherlands.",
+                "char_start": 67992,
+                "char_end": 68178,
+                "context": {
+                  "before": "Most of the principal materials we use in our manufacturing operations are available from more than one source. However, certain materials are procured from a single source. We seek to maintain sufficient inventory to provide reliability of production and manage unforeseen supply variability. However, various developments have led, and may in the future lead, to interruption or shortages in supply until we establish new sources, implement alternative processes, bring new manufacturing facilities online, or pause or discontinue product sales in one or more markets.",
+                  "paragraph": "Our active ingredient manufacturing and finishing operations, including formulation, filling, assembling, delivery device manufacturing, and packaging, take place at sites in the U.S., including Puerto Rico, Ireland and a number of other sites throughout the world. To support anticipated demand for our current and prospective products, we have undertaken significant manufacturing expansion initiatives. Investments to increase our manufacturing capacity include new sites in North Carolina, Wisconsin, Indiana, Virginia, Texas, Alabama, Pennsylvania, Ireland, Germany, and the Netherlands. We also utilize third parties for certain active ingredient manufacturing, filling, finishing operations, and for device or component production and assembly. Among other third-party providers, we, and the pharmaceutical industry generally, depend on China-based suppliers for portions of our supply chain. U.S. officials have enacted and continue to consider legislation or other actions that are intended to limit supply chain reliance on China, including the BIOSECURE Act. In addition, historically, geopolitical tensions between the U.S. and China have led to the imposition of tariffs, sanctions, and certain",
+                  "after": "other business restrictions between the U.S. and China. In 2025, the U.S. government imposed new tariffs on Chinese goods, and China responded with tariffs on select U.S. goods. If new legislation or additional trade restrictions are adopted or geopolitical tensions were to increase and disrupt our operations in or related to China, such disruption could significantly impact our business and results of operations. See Item 1A, \"Risk Factors—Risks Related to Our Operations—Reliance on third-party relationships and outsourcing arrangements could adversely affect our business\" and \"Risk Factors—Risks Related to Doing Business Internationally—Our global operations subject us to risks, including as related to uneven economic growth or downturns, international trade, and other global disruptions, geopolitical tensions, or disputes\" for additional information.",
+                  "quote_start_in_paragraph": 406,
+                  "quote_end_in_paragraph": 592
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Research and development expenses increased 21 percent in 2025, primarily driven by continued investments in our early and late-stage portfolio.",
+                "char_start": 23466,
+                "char_end": 23610,
+                "context": {
+                  "before": "Gross margin as a percent of revenue in 2025 increased 1.7 percentage points compared with 2024, primarily driven by favorable product mix and improved cost of production, partially offset by lower realized prices.",
+                  "paragraph": "Research and development expenses increased 21 percent in 2025, primarily driven by continued investments in our early and late-stage portfolio.",
+                  "after": "Marketing, selling, and administrative expenses increased 29 percent in 2025, primarily driven by promotional efforts supporting ongoing and planned launches.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 144
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 7,
+            "summary": "Lilly's competitive position rests on patent-protected therapies across ~90 countries and a 12,000-person R&D organization, enabling rapid cardiometabolic expansion. It scores 7 rather than 9-10 because it faces substantive threats from mass-compounded incretins, PBM formulary exclusions like CVS Caremark's Zepbound decision, upcoming Trulicity patent loss, and intensifying Chinese R&D competition.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Intellectual property protection is critical to our ability to successfully commercialize our life sciences innovations and invest in the search for new medicines and uses.",
+                "char_start": 20805,
+                "char_end": 20977,
+                "context": {
+                  "before": "Overview",
+                  "paragraph": "Intellectual property protection is critical to our ability to successfully commercialize our life sciences innovations and invest in the search for new medicines and uses. Loss of effective patent protection for pharmaceuticals can result in the loss of effective market exclusivity for the product, often leading to a severe and rapid decline in revenues for the product. We own, have applied for, or are licensed under, a large number of patents in the U.S. and many other countries relating to products, product uses, formulations, and manufacturing processes. In addition, for some products we have effective intellectual property protection in the form of data protection under pharmaceutical regulatory laws.",
+                  "after": "The patent protection generally anticipated to be of most relevance to pharmaceuticals is provided by patents claiming the active ingredient (the compound patent) for our products, particularly those in major markets such as the U.S., major European countries, and Japan. In general, patents in each relevant country last for a period of 20 years from their filing date, which is often years prior to the launch of a commercial product. Further patent term adjustments and restorations may extend the original patent term:",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 172
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We face intensifying competition worldwide, including from China and other markets that have significantly expanded and accelerated research and development capabilities.",
+                "char_start": 13104,
+                "char_end": 13274,
+                "context": {
+                  "before": "Most new products or uses that we introduce must compete with other branded, biosimilar, or generic products already on the market or that are later developed. When new products, uses, or delivery systems with therapeutic, convenience, or cost advantages are introduced, including by developing new modalities, our existing products become subject to decreased sales volumes, progressive price reductions, or both.",
+                  "paragraph": "We believe our long-term competitive success depends on discovering and developing or acquiring and further developing innovative, cost-effective products that provide improved outcomes for patients and deliver value to payers, and continuously improving the productivity of our operations in a highly competitive and global environment. We face intensifying competition worldwide, including from China and other markets that have significantly expanded and accelerated research and development capabilities. Companies in these markets are increasingly licensing products to multinational pharmaceutical companies, entering into strategic partnerships, and competing directly in major markets. Our ability to compete effectively depends on our capacity to innovate at the pace of global scientific advancement, to access innovation through strategic partnerships and licensing arrangements across geographies, and to efficiently bring differentiated products to market. There can be no assurance that our efforts will result in commercially successful products, and it is possible that our products or indications will be, or will become, uncompetitive from time to time. See also \"—Competition—U.S. Private Sector Dynamics.\"",
+                  "after": "Generic Pharmaceuticals and Biosimilars",
+                  "quote_start_in_paragraph": 338,
+                  "quote_end_in_paragraph": 508
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "For example, in July 2025, CVS Caremark, the pharmacy benefit management division of CVS Health, stopped covering Zepbound as a preferred obesity management medicine on some insurance plans",
+                "char_start": 25149,
+                "char_end": 25338,
+                "context": {
+                  "before": "In addition, in the U.S., most of our products are distributed through a limited number of wholesalers. If one of these significant wholesalers encounters financial or other difficulties or otherwise is unable or unwilling to support distribution of our products, it could cause disruption to our supply chain or we might be unable to timely collect the amounts that the wholesaler owes us, which could negatively impact our results of operations. See Item 1, \"Business—Marketing and Distribution,\" for more details. Challenges to U.S. retail pharmacies due to pharmacy benefit manager reimbursement pressures, among other things, have resulted and may result in financial difficulties for some pharmacies that impact patient experiences, lead to determinations by certain pharmacies to not carry one or more of our significant products or threaten the viability of these pharmacies, which could negatively impact our business and results of operations.",
+                  "paragraph": "Moreover, the negotiating power of health plans, managed care organizations, pharmacy benefit managers, and other supply chain entities has increased, and they, along with governments, employ formularies and other methods to control costs and encourage utilization of certain drugs, including through the use of formulary inclusion or favorable formulary placement. Such stakeholders have also increasingly imposed utilization management and other tools to limit access to our products. These practices in some cases create difficulty in obtaining or maintaining timely or adequate pricing or formulary placement of our products. For example, in July 2025, CVS Caremark, the pharmacy benefit management division of CVS Health, stopped covering Zepbound as a preferred obesity management medicine on some insurance plans, which has negatively impacted access for patients covered under these plans. We expect supply chain entities will continue to exert competitive and pricing pressures on pharmaceutical manufacturers.",
+                  "after": "Pharmacy benefit manager practices have come under increased scrutiny from U.S. policymakers at the federal and state levels who have proposed and enacted legislation or administrative rules, or undertaken enforcement actions intended to address concerns regarding the impact these intermediaries have on drug pricing and patients’ out of pocket costs. Such legislation, rules, or enforcement could have implications, costs, or consequences for our business and how we interact with these entities. For additional information on pricing and reimbursement for our pharmaceutical products, see Item 1, \"Business—U.S. Private Sector Dynamics\" and \"Regulations and Private Payer Actions Affecting Pharmaceutical Pricing, Reimbursement, and Access—U.S.\"",
+                  "quote_start_in_paragraph": 630,
+                  "quote_end_in_paragraph": 819
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 4,
+            "summary": "Lilly relies heavily on three U.S. wholesale distributors—McKesson, Cencora, and Cardinal Health—each of which accounted for a significant percentage (>10%) of consolidated revenue in 2025, 2024, and 2023. It scores 4 rather than 5-6 because three customers each exceeding 10% and handling most U.S. distribution represents material channel and customer concentration.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "In 2025, 2024, and 2023, three wholesale distributors in the U.S.—McKesson Corporation, Cencora, Inc., and Cardinal Health, Inc.—each accounted for a significant percentage of our consolidated revenue.",
+                "char_start": 9007,
+                "char_end": 9208,
+                "context": {
+                  "before": "Our account managers service wholesalers, pharmacy benefit managers, insurers, plan sponsors, employers, managed care organizations, group purchasing organizations, government and long-term care institutions, hospitals, and certain retail pharmacies. Our arrangements with these organizations often include discounts or rebates on our products.",
+                  "paragraph": "In the U.S., most of our products are distributed through wholesalers that serve pharmacies, physicians and other healthcare professionals, and hospitals. In 2025, 2024, and 2023, three wholesale distributors in the U.S.—McKesson Corporation, Cencora, Inc., and Cardinal Health, Inc.—each accounted for a significant percentage of our consolidated revenue. No other customer accounted for more than 10 percent of our consolidated revenue in any of these years. For additional information, see Item 8, \"Financial Statements and Supplementary Data—Note 2: Revenue.\"",
+                  "after": "In certain jurisdictions, we utilize LillyDirect, our direct-to-patient digital health care platform, to provide delivery of select Lilly medicines dispensed by third-party pharmacies to patients. Tools to help patients access care from independent healthcare providers and programs to assist patients in adhering to treatment plans are also available on the platform where applicable. Sales through LillyDirect represented a growing portion of our business in 2025 and we have launched, and continue to explore, new partnerships and tools, including through LillyDirect, to further expand access to our medicines. New initiatives may expose us to new risks or exacerbate existing risks. See, for examples, Item 1A, \"Risk Factors—Risks Related to Our Operations—Failure, inadequacy, breach of, or unauthorized access to, our IT systems or those of our third-party service providers, unauthorized access to our confidential information, or violations of data protection laws, could result in material harm to our business and reputation\" and \"Risk Factors—Risks Related to Litigation and Government Regulation—Regulatory compliance problems could be damaging to the company.\"",
+                  "quote_start_in_paragraph": 155,
+                  "quote_end_in_paragraph": 356
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "No other customer accounted for more than 10 percent of our consolidated revenue in any of these years.",
+                "char_start": 9209,
+                "char_end": 9312,
+                "context": {
+                  "before": "Our account managers service wholesalers, pharmacy benefit managers, insurers, plan sponsors, employers, managed care organizations, group purchasing organizations, government and long-term care institutions, hospitals, and certain retail pharmacies. Our arrangements with these organizations often include discounts or rebates on our products.",
+                  "paragraph": "In the U.S., most of our products are distributed through wholesalers that serve pharmacies, physicians and other healthcare professionals, and hospitals. In 2025, 2024, and 2023, three wholesale distributors in the U.S.—McKesson Corporation, Cencora, Inc., and Cardinal Health, Inc.—each accounted for a significant percentage of our consolidated revenue. No other customer accounted for more than 10 percent of our consolidated revenue in any of these years. For additional information, see Item 8, \"Financial Statements and Supplementary Data—Note 2: Revenue.\"",
+                  "after": "In certain jurisdictions, we utilize LillyDirect, our direct-to-patient digital health care platform, to provide delivery of select Lilly medicines dispensed by third-party pharmacies to patients. Tools to help patients access care from independent healthcare providers and programs to assist patients in adhering to treatment plans are also available on the platform where applicable. Sales through LillyDirect represented a growing portion of our business in 2025 and we have launched, and continue to explore, new partnerships and tools, including through LillyDirect, to further expand access to our medicines. New initiatives may expose us to new risks or exacerbate existing risks. See, for examples, Item 1A, \"Risk Factors—Risks Related to Our Operations—Failure, inadequacy, breach of, or unauthorized access to, our IT systems or those of our third-party service providers, unauthorized access to our confidential information, or violations of data protection laws, could result in material harm to our business and reputation\" and \"Risk Factors—Risks Related to Litigation and Government Regulation—Regulatory compliance problems could be damaging to the company.\"",
+                  "quote_start_in_paragraph": 357,
+                  "quote_end_in_paragraph": 460
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "In addition, in the U.S., most of our products are distributed through a limited number of wholesalers.",
+                "char_start": 23565,
+                "char_end": 23668,
+                "context": {
+                  "before": "…ardy, and Trijardy XR) that collectively accounted for 82 percent of our total revenues in 2025. In particular, Mounjaro and Zepbound accounted for 56 percent of our total revenues in 2025, and we expect cardiometabolic health products will continue to represent a significant and growing portion of our business, revenues, and prospects. Factors such as loss of patent protection, changes in prescription rates, material product liability or pricing claims or litigation, unexpected side effects or safety concerns, significant changes or fluctuations in demand, channel dynamics, regulatory proceedings and investigations, negative publicity affecting doctor or patient confidence, pressure from existing or new competitive products, pipeline developments by us or our competitors, counterfeit and illegally compounded drugs, changes in labeling, pricing, and insufficient access, or reimbursement, or actual or perceived supply shortages, imbalances, or disruptions for these products or any of our other major products could materially impact our results of operations or result in significant and sudden declines or volatility in the trading price of our common stock and market capitalization.",
+                  "paragraph": "In addition, in the U.S., most of our products are distributed through a limited number of wholesalers. If one of these significant wholesalers encounters financial or other difficulties or otherwise is unable or unwilling to support distribution of our products, it could cause disruption to our supply chain or we might be unable to timely collect the amounts that the wholesaler owes us, which could negatively impact our results of operations. See Item 1, \"Business—Marketing and Distribution,\" for more details. Challenges to U.S. retail pharmacies due to pharmacy benefit manager reimbursement pressures, among other things, have resulted and may result in financial difficulties for some pharmacies that impact patient experiences, lead to determinations by certain pharmacies to not carry one or more of our significant products or threaten the viability of these pharmacies, which could negatively impact our business and results of operations.",
+                  "after": "Moreover, the negotiating power of health plans, managed care organizations, pharmacy benefit managers, and other supply chain entities has increased, and they, along with governments, employ formularies and other methods to control costs and encourage utilization of certain drugs, including through the use of formulary inclusion or favorable formulary placement. Such stakeholders have also increasingly imposed utilization management and other tools to limit access to our products. These practices in some cases create difficulty in obtaining or maintaining timely or adequate pricing or formulary placement of our products. For example, in July 2025, CVS Caremark, the pharmacy benefit management division of CVS Health, stopped covering Zepbound as a preferred obesity management medicine on some insurance plans, which has negatively impacted access for patients covered under these plans. We expect supply chain entities will continue to exert competitive and pricing pressures on pharmaceutical manufacturers.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 103
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "While most principal materials are multi-sourced and Lilly is aggressively expanding internal manufacturing across the U.S. and Europe, it depends on single-source materials, long regulatory qualification lead times, and China-based suppliers exposed to tariffs and the BIOSECURE Act. It scores 5 rather than 7-8 due to China and single-source dependencies.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Most of the principal materials we use in our manufacturing operations are available from more than one source. However, certain materials are procured from a single source.",
+                "char_start": 67015,
+                "char_end": 67188,
+                "context": {
+                  "before": "Raw Materials and Product Supply",
+                  "paragraph": "Most of the principal materials we use in our manufacturing operations are available from more than one source. However, certain materials are procured from a single source. We seek to maintain sufficient inventory to provide reliability of production and manage unforeseen supply variability. However, various developments have led, and may in the future lead, to interruption or shortages in supply until we establish new sources, implement alternative processes, bring new manufacturing facilities online, or pause or discontinue product sales in one or more markets.",
+                  "after": "Our active ingredient manufacturing and finishing operations, including formulation, filling, assembling, delivery device manufacturing, and packaging, take place at sites in the U.S., including Puerto Rico, Ireland and a number of other sites throughout the world. To support anticipated demand for our current and prospective products, we have undertaken significant manufacturing expansion initiatives. Investments to increase our manufacturing capacity include new sites in North Carolina, Wisconsin, Indiana, Virginia, Texas, Alabama, Pennsylvania, Ireland, Germany, and the Netherlands. We also utilize third parties for certain active ingredient manufacturing, filling, finishing operations, and for device or component production and assembly. Among other third-party providers, we, and the pharmaceutical industry generally, depend on China-based suppliers for portions of our supply chain. U.S. officials have enacted and continue to consider legislation or other actions that are intended to limit supply chain reliance on China, including the BIOSECURE Act. In addition, historically, geopolitical tensions between the U.S. and China have led to the imposition of tariffs, sanctions, and…",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 173
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "For example, we, and the pharmaceutical industry generally, depend on China-based suppliers for portions of our supply chain, including integral chemical synthesis, reagents, starting materials, and ingredients.",
+                "char_start": 47993,
+                "char_end": 48204,
+                "context": {
+                  "before": "… cases, supply constraints may also lead to pauses, discontinuations, or other product availability issues in one or more markets, which could have a material adverse effect on our consolidated results of operations, cash flows, and reputation. Challenges and disruptions may include (i) actual or perceived quality, oversight, or regulatory compliance problems; (ii) equipment, mechanical, data, or IT system vulnerabilities, such as system inadequacies, inadequate controls or procedures, operating failures, unauthorized access, service interruptions or failures, security breaches, malicious intrusions, theft, exfiltration, ransomware or other cyber-attacks from a variety of sources; (iii) labor deficiencies; (iv) inability to obtain single-source or other raw or intermediate materials; or (v) issues related to contractors and suppliers, including the failure, inability, or refusal of a supplier or contract manufacturer to supply contracted quantities in a timely or compliant manner or at all, increases in demand on a supplier with constrained capacity, contractual disputes with our suppliers and contract manufacturers, and vertical integration by competitors within our supply chain.",
+                  "paragraph": "Regional or single-source dependencies may in some cases accentuate risks and costs (e.g., tariffs) related to manufacturing and supply. For example, we, and the pharmaceutical industry generally, depend on China-based suppliers for portions of our supply chain, including integral chemical synthesis, reagents, starting materials, and ingredients. Finding alternative suppliers if and as necessary due to geopolitical developments or otherwise may not be feasible or could require significant time and expense due to the nature of our products and the need to obtain regulatory approvals, which would cause disruptions to patients and detrimentally impact our business. See, Item 1A, \"Risk Factors—Risks Related to Our Operations—Reliance on third-party relationships and outsourcing arrangements could adversely affect our business,\" and \"Risk Factors—Risks Related to Doing Business Internationally—Our global operations subject us to risks, including as related to uneven economic growth or downturns, international trade, and other global disruptions, geopolitical tensions, or disputes\" for more details.",
+                  "after": "External environmental factors have also caused, and in the future may cause, delays in, and/or increase costs related to, distribution of our medicines, the construction or other acquisition of additional manufacturing capacity, procurement activity, and supplier or contract manufacturer arrangements. Relevant external environmental factors include (i) tariffs, (ii) cost inflation and global transportation and logistics challenges; (iii) labor market dynamics; (iv) natural disasters (including increased instances or severity of natural disasters or other events that may be due to climate change); (v) public health outbreaks, epidemics, or pandemics; (vi) periods of uneven economic growth or downturns; and (vii) the emergence or escalation of, or responses to international tension and conflicts.",
+                  "quote_start_in_paragraph": 137,
+                  "quote_end_in_paragraph": 348
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "U.S. officials have enacted and continue to consider legislation or other actions that are intended to limit supply chain reliance on China, including the BIOSECURE Act.",
+                "char_start": 53809,
+                "char_end": 53978,
+                "context": {
+                  "before": "We rely on third parties, including suppliers, distributors, alliances and collaborations with other pharmaceutical and biotechnology companies, and third-party service providers, for selected aspects of product and clinical development, manufacturing, commercialization, hosting of and support for IT systems, product distribution, and certain financial transactional processes. As examples, we outsource the day-to-day management and oversight of some of our clinical trials to contract research organizations, some product testing to contract laboratories, certain active ingredient manufacturing, finishing operations, device or component production and assembly, and packaging to contract manufacturing organizations, and the distribution of our products through logistics providers. To support anticipated demand for our current and prospective products and further other business initiatives, we have expanded relationships with contract manufacturing organizations, entities supporting consumer directed access channels, artificial intelligence vendors, and other third parties in recent periods.",
+                  "paragraph": "Outsourcing involves many risks, including the risk that third parties may not perform to our standards or legal requirements; may not produce reliable results; may not perform in a timely manner; may misuse or not maintain the confidentiality, integrity, and availability of confidential and proprietary information relating to us, our clinical trial subjects, or patients; may experience disruption or fail to perform due to IT system vulnerabilities, such as inadequacies, inadequate controls or procedures, operating failures, unauthorized access, service interruptions or failures, security breaches, malicious intrusions, fraud, theft, exfiltration, ransomware or other cyber-attacks; may be unable to satisfy their commitments to us in which case we may not be able to achieve acceptable alternative sourcing; or may fail to perform at all. The foregoing risks may be heightened in jurisdictions outside the U.S., where we may have fewer alternative providers as well as face additional costs, uncertainties, and risks. Among other third-party providers, we, and the pharmaceutical industry generally, depend on China-based suppliers for portions of our supply chain. U.S. officials have enacted and continue to consider legislation or other actions that are intended to limit supply chain reliance on China, including the BIOSECURE Act. In addition, historically, geopolitical tensions between the U.S. and China have led to the imposition of tariffs, sanctions, and certain other business restrictions between the U.S. and China. In 2025, the U.S. government imposed new tariffs on Chinese goods and China responded with tariffs on select U.S. goods. Tariffs have been imposed or proposed on a variety of other geographies in which we have third-party suppliers. If enacted, additional measures could result in supply disruptions or delays, increase costs more significantly, or invite further retaliatory measures, any of which could negatively impact our business and results of operations. See Item 1A, \"Risk Factors—Risks Related to Doing Business Internationally—Our global operations subject us to risks, including as related to uneven economic growth or downturns, international trade, and other global disruptions, geopolitical tensions, or disputes\" for additional information. In some cases, product or indication approvals depend on the outcome of regulatory inspections of third parties on which we rely. Third-party inspection outcomes have and may in the future delay or prevent product launches and otherwise negatively affect our business. Failure of third parties to meet their contractual, regulatory, confidentiality, privacy, security, or other obligations to us, our clinical trial subjects, and patients could have a material adverse effect on our business and could also result in non-compliance with legal or regulatory requirements or industry standards or subject us to reputational harm.",
+                  "after": "Our use of artificial intelligence (AI) or other emerging technologies could adversely impact us.",
+                  "quote_start_in_paragraph": 1175,
+                  "quote_end_in_paragraph": 1344
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "Lilly faces extensive global pharmaceutical regulation across clinical trials, cGMP manufacturing, and drug pricing/reimbursement, alongside a substantial number of legal claims and government inquiries. It scores 5 rather than 7-8 because heavy regulatory enforcement and numerous product, pricing, and IP proceedings represent ongoing operational risks.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Our operations are regulated extensively by numerous government agencies.",
+                "char_start": 35537,
+                "char_end": 35610,
+                "context": {
+                  "before": "Government Regulation of Our Operations and Products",
+                  "paragraph": "Our operations are regulated extensively by numerous government agencies. The lengthy process of laboratory and clinical testing, data analysis, manufacturing development, and regulatory review necessary for governmental approvals of our products is extremely costly and can significantly delay product introductions and revenue generation. In addition, our operations are subject to complex federal, state, local, and foreign laws and regulations concerning relationships with healthcare providers and suppliers, pricing and reimbursement for our products, the environment, occupational health and safety, data privacy and security, and other matters. Evolving regulatory priorities have intensified governmental scrutiny of our operations and those of other healthcare intermediaries, including with respect to current Good Manufacturing Practices (cGMP), quality assurance, marketing, and similar regulations. U.S. and other authorities are actively proposing, enacting, and pursuing numerous policy, regulatory, and enforcement changes that impact our business. These changes create additional uncertainty for our business, while in some cases presenting new opportunities for our business. Regulatory oversight of the pharmaceutical industry entails judgment and interpretation, which can result in varying interpretations of laws and regulations by health and other authorities. Compliance with the laws and regulations affecting the manufacture and sale of our current products and the discovery, development, and introduction of new products and uses has and will continue to require substantial effort, expense, and capital investment.",
+                  "after": "Of particular importance to our business is regulation by the FDA in the U.S. Pursuant to laws and regulations that include the Federal Food, Drug, and Cosmetic Act (FDCA) and the Public Health Service Act (PHSA), the FDA exercises jurisdiction over all of our products and devices in the U.S. and administers requirements covering the testing, safety, effectiveness, manufacturing, quality control, distribution, labeling, marketing, promotion, advertising, dissemination of information, and post-marketing surveillance of those products and devices. The FDA holds broad discretion under the FDCA to interpret the conditions and evidence necessary for timely approval of and ability to market our products and devices as well as those of our competitors. The centrality to our business of the FDA and corresponding international regulators exposes us to risks of oversight, administrative, and enforcement changes, delays, inconsistencies, lapses, or failures, including as may derive from inadequate agency staffing levels, expertise, or resources.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 73
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We are subject to a substantial number of claims, litigation, and investigations involving various current and historical products and practices.",
+                "char_start": 66066,
+                "char_end": 66211,
+                "context": {
+                  "before": "We are party to litigation and investigations, which could adversely affect our business.",
+                  "paragraph": "We are subject to a substantial number of claims, litigation, and investigations involving various current and historical products and practices. These claims relate to how we commercialize and/or price our products, product safety, our operations, intellectual property disputes and protection, as well as contractual matters and other disputes. We have also filed lawsuits and taken other legal actions to protect our intellectual property and address unlawful practices. See Item 8, \"Financial Statements and Supplementary Data—Note 16: Contingencies,\" for more information on certain matters. Like many companies in our industry, from time to time investigations into aspects of our business include inquiries, subpoenas, and other types of information demands from government and regulatory authorities. There continues to be a significant volume of government and regulatory investigations and litigation against companies operating in our industry, as well as robust regulatory enforcement. Additionally, government and regulatory authorities have considered and",
+                  "after": "initiated enforcement or other actions across industries to seek alignment with policy initiatives. Because of the nature of pharmaceutical products and our evolving business, we are, and could increasingly become, subject to large numbers of product liability claims for our previous, current, or future products, or to further litigation or investigations, including related to product safety, marketing, pricing, or other commercial practices. Some of these matters involve or may involve numerous plaintiffs and parties seeking large or indeterminate financial claims and may remain unresolved for several years. Such matters could negatively impact our reputation, affect our results of operations, or require us to recognize substantial charges to resolve and, if involving marketed products, could adversely affect sales of the product and our consolidated results of operations in any given period. We may also be unsuccessful in protecting our intellectual property or mitigating harm to us from unlawful practices. The ability to insure against such exposures is limited, and due to a very restrictive market for liability insurance we are predominately self-insured for litigation liabili…",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 145
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "criminal charges and fines, criminal and civil penalties, damages, and other monetary or non-monetary remedies, including exclusion from U.S. federal and other healthcare programs.",
+                "char_start": 71233,
+                "char_end": 71413,
+                "context": {
+                  "before": "Regulatory compliance problems could be damaging to the company.",
+                  "paragraph": "The marketing, promotional, and pricing practices of pharmaceutical manufacturers, as well as the manner in which manufacturers interact with purchasers, prescribers, and patients, are subject to extensive scrutiny and regulation. New or ongoing business practices or commercial capabilities may subject us to additional scrutiny over compliance with applicable regulatory schemes and compliance obligations or expose us to new regulatory schemes and compliance obligations entirely. Many companies, including us, are and have been subject to investigations, litigation, and claims related to these practices asserted by governmental authorities and other parties. Such investigations, litigation, and claims result in substantial expense and other significant consequences, including in some cases criminal charges and fines, criminal and civil penalties, damages, and other monetary or non-monetary remedies, including exclusion from U.S. federal and other healthcare programs. Evolving U.S. and foreign regulatory priorities may result in an increase in such investigations, litigation, and claims. In addition, regulatory issues and evolving standards concerning compliance with cGMP and quality assurance, including increased scrutiny around excipients, potential impurities such as nitrosamines, and chemicals important to pharmaceutical manufacturing, in some cases lead to regulatory and legal actions, product recalls and seizures, fines and penalties, interruption of production leading to product shortages, import bans, or denials of import certifications, delays or denials in new product approvals or line extensions or supplemental approvals of current products pending resolution of the issues, and reputational harm, any of which adversely affects our business. Regulatory oversight of the pharmaceutical industry entails judgment and interpretation, which can result in varying interpretations of laws and regulations by health and other authorities.",
+                  "after": "U.S. and other authorities are regularly and actively proposing, enacting, and pursuing numerous policy, regulatory, and enforcement changes that impact many aspects of our operations. These changes are in some cases advanced with short notice. Such changes may undermine our ability to achieve business objectives, may be costly to implement, may provide only limited time for compliance, may change accounting and reporting standards, may carry significant penalties for non-compliance, or may otherwise create",
+                  "quote_start_in_paragraph": 799,
+                  "quote_end_in_paragraph": 979
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 9,
+            "summary": "R&D is central to Lilly's business model, backed by approximately 12,000 R&D personnel, a 21% increase in 2025 R&D expenses, $2.91 billion in acquired IPR&D, and a broad late-stage and newly approved pipeline including tirzepatide, orforglipron, and retatrutide. It scores 9 rather than 10 only because exact consolidated R&D dollar expense is omitted from the excerpted tables.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "At the end of 2025, we employed approximately 12,000 people in pharmaceutical research and development activities, including a substantial number of physicians, scientists holding graduate or postgraduate degrees, and highly skilled technical personnel.",
+                "char_start": 62027,
+                "char_end": 62280,
+                "context": {
+                  "before": "Research and Development",
+                  "paragraph": "Our commitment to research and development dates back nearly 150 years. We invest heavily in research and development because we believe it is critical to our long-term competitiveness. At the end of 2025, we employed approximately 12,000 people in pharmaceutical research and development activities, including a substantial number of physicians, scientists holding graduate or postgraduate degrees, and highly skilled technical personnel.",
+                  "after": "Our internal pharmaceutical research focuses primarily on the areas of cardiometabolic health, immunology, neuroscience, and oncology. In addition to discovering and developing new medicines, we seek to expand the value of existing products through new uses, formulations, and therapeutic approaches, including complementary delivery devices or diagnostic tools, that can provide additional value to patients.",
+                  "quote_start_in_paragraph": 186,
+                  "quote_end_in_paragraph": 439
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Research and development expenses increased 21 percent in 2025, primarily driven by continued investments in our early and late-stage portfolio.",
+                "char_start": 23466,
+                "char_end": 23610,
+                "context": {
+                  "before": "Gross margin as a percent of revenue in 2025 increased 1.7 percentage points compared with 2024, primarily driven by favorable product mix and improved cost of production, partially offset by lower realized prices.",
+                  "paragraph": "Research and development expenses increased 21 percent in 2025, primarily driven by continued investments in our early and late-stage portfolio.",
+                  "after": "Marketing, selling, and administrative expenses increased 29 percent in 2025, primarily driven by promotional efforts supporting ongoing and planned launches.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 144
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Orforglipron | Obesity(1) | Submitted | Submitted in the U.S., the EU, and Japan.",
+                "char_start": 3029,
+                "char_end": 3110,
+                "context": {
+                  "before": "Insulin efsitora alfa | Type 2 diabetes | Submitted | Submitted in the U.S., the EU, and Japan.",
+                  "paragraph": "Orforglipron | Obesity(1) | Submitted | Submitted in the U.S., the EU, and Japan.",
+                  "after": "Type 2 diabetes | Submitted | Submitted in the EU. Phase 3 trials are ongoing.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 81
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 9,
+            "summary": "Lilly's cash and equivalents more than doubled to $7.3 billion and operating cash flow surged to $16.8 billion in 2025, supplemented by $10.1 billion in unused credit facilities, enabling higher dividends and $4.1 billion in share repurchases. It scores 9 rather than 10 because total debt also rose by $8.9 billion alongside heavy capital needs.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Cash and cash equivalents increased to $7.3 billion as of December 31, 2025, compared with $3.3 billion at December 31, 2024.",
+                "char_start": 27314,
+                "char_end": 27439,
+                "context": {
+                  "before": "As we expand our manufacturing capacity in order to meet existing and expected demand of our medicines, we have entered, and expect to continue to enter, into various agreements for contract manufacturing and for supply of materials. Executed agreements related to our medicines in development could, under certain circumstances, require us to pay up to approximately $10 billion if we do not purchase specified amounts of goods or services over the durations of the agreements, which are generally up to 8 years.",
+                  "paragraph": "Cash and cash equivalents increased to $7.3 billion as of December 31, 2025, compared with $3.3 billion at December 31, 2024. Net cash provided by operating activities increased to $16.8 billion in 2025, compared with $8.8 billion in 2024. Refer to the consolidated statements of cash flows for additional information on the significant sources and uses of cash for the years ended December 31, 2025 and 2024.",
+                  "after": "In addition to our cash and cash equivalents, we held total investments of $2.9 billion and $3.4 billion as of December 31, 2025 and 2024, respectively. As of December 31, 2025, we had approximately $902 million of unfunded commitments to invest in venture capital funds, which we anticipate will be paid over a period of up to 10 years. See Note 7 to the consolidated financial statements for additional information.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 125
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Net cash provided by operating activities increased to $16.8 billion in 2025, compared with $8.8 billion in 2024.",
+                "char_start": 27440,
+                "char_end": 27553,
+                "context": {
+                  "before": "As we expand our manufacturing capacity in order to meet existing and expected demand of our medicines, we have entered, and expect to continue to enter, into various agreements for contract manufacturing and for supply of materials. Executed agreements related to our medicines in development could, under certain circumstances, require us to pay up to approximately $10 billion if we do not purchase specified amounts of goods or services over the durations of the agreements, which are generally up to 8 years.",
+                  "paragraph": "Cash and cash equivalents increased to $7.3 billion as of December 31, 2025, compared with $3.3 billion at December 31, 2024. Net cash provided by operating activities increased to $16.8 billion in 2025, compared with $8.8 billion in 2024. Refer to the consolidated statements of cash flows for additional information on the significant sources and uses of cash for the years ended December 31, 2025 and 2024.",
+                  "after": "In addition to our cash and cash equivalents, we held total investments of $2.9 billion and $3.4 billion as of December 31, 2025 and 2024, respectively. As of December 31, 2025, we had approximately $902 million of unfunded commitments to invest in venture capital funds, which we anticipate will be paid over a period of up to 10 years. See Note 7 to the consolidated financial statements for additional information.",
+                  "quote_start_in_paragraph": 126,
+                  "quote_end_in_paragraph": 239
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "In 2025, we repurchased $4.1 billion of shares under our $15.0 billion share repurchase program that our board authorized in December 2024.",
+                "char_start": 29585,
+                "char_end": 29724,
+                "context": {
+                  "before": "Dividends of $6.00 per share and $5.20 per share were paid in 2025 and 2024, respectively. The quarterly dividend was increased to $1.73 per share effective for the dividend to be paid in the first quarter of 2026, resulting in an indicated annual rate for 2026 of $6.92 per share.",
+                  "paragraph": "In 2025, we repurchased $4.1 billion of shares under our $15.0 billion share repurchase program that our board authorized in December 2024. As of December 31, 2025, we had $10.9 billion remaining under this program. See Note 13 to the consolidated financial statements for additional information.",
+                  "after": "Both domestically and abroad, we monitor the potential impacts of the economic environment and international tension and conflicts; the creditworthiness of our wholesalers and other customers, including foreign government-backed agencies and suppliers; the uncertain impact of healthcare legislation; and various international government funding levels.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 139
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 7,
+            "summary": "Total debt rose $8.9 billion to $42.5 billion at year-end 2025, but refinancing risk is well cushioned by $16.8 billion in operating cash flow, $10.1 billion in unused credit facilities supporting commercial paper, and immaterial one-year sensitivity to a 10% rate move. It scores 7 rather than 9-10 due to the higher debt load and omitted maturity schedule.",
+            "confidence": "medium",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "As of December 31, 2025, total debt was $42.5 billion, an increase of $8.9 billion compared with $33.6 billion at December 31, 2024.",
+                "char_start": 28698,
+                "char_end": 28830,
+                "context": {
+                  "before": "As part of our business development activities in 2026, we have entered into acquisition agreements, subject to closing conditions. Potential amounts payable at closing for these pending acquisitions would be less than $3 billion.",
+                  "paragraph": "As of December 31, 2025, total debt was $42.5 billion, an increase of $8.9 billion compared with $33.6 billion at December 31, 2024. See Note 11 to the consolidated financial statements for additional information.",
+                  "after": "As of December 31, 2025, we had a total of $10.1 billion of unused committed bank credit facilities, $10.0 billion of which is available to support our commercial paper program. See Note 11 to the consolidated financial statements for additional information. We believe that amounts accessible through existing commercial paper markets should be adequate to fund short-term borrowing needs.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 132
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "As of December 31, 2025, we had a total of $10.1 billion of unused committed bank credit facilities, $10.0 billion of which is available to support our commercial paper program.",
+                "char_start": 28912,
+                "char_end": 29089,
+                "context": {
+                  "before": "As of December 31, 2025, total debt was $42.5 billion, an increase of $8.9 billion compared with $33.6 billion at December 31, 2024. See Note 11 to the consolidated financial statements for additional information.",
+                  "paragraph": "As of December 31, 2025, we had a total of $10.1 billion of unused committed bank credit facilities, $10.0 billion of which is available to support our commercial paper program. See Note 11 to the consolidated financial statements for additional information. We believe that amounts accessible through existing commercial paper markets should be adequate to fund short-term borrowing needs.",
+                  "after": "Dividends of $6.00 per share and $5.20 per share were paid in 2025 and 2024, respectively. The quarterly dividend was increased to $1.73 per share effective for the dividend to be paid in the first quarter of 2026, resulting in an indicated annual rate for 2026 of $6.92 per share.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 177
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We believe that amounts accessible through existing commercial paper markets should be adequate to fund short-term borrowing needs.",
+                "char_start": 29171,
+                "char_end": 29302,
+                "context": {
+                  "before": "As of December 31, 2025, total debt was $42.5 billion, an increase of $8.9 billion compared with $33.6 billion at December 31, 2024. See Note 11 to the consolidated financial statements for additional information.",
+                  "paragraph": "As of December 31, 2025, we had a total of $10.1 billion of unused committed bank credit facilities, $10.0 billion of which is available to support our commercial paper program. See Note 11 to the consolidated financial statements for additional information. We believe that amounts accessible through existing commercial paper markets should be adequate to fund short-term borrowing needs.",
+                  "after": "Dividends of $6.00 per share and $5.20 per share were paid in 2025 and 2024, respectively. The quarterly dividend was increased to $1.73 per share effective for the dividend to be paid in the first quarter of 2026, resulting in an indicated annual rate for 2026 of $6.92 per share.",
+                  "quote_start_in_paragraph": 259,
+                  "quote_end_in_paragraph": 390
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 5,
+            "summary": "Lilly sells products in ~90 countries with ~27,000 non-U.S. employees and carries meaningful exposure to U.S.-China trade tensions, 2025 bilateral tariffs, China-based supply chain dependencies, and foreign exchange swings. It scores 5 rather than 7-8 because escalating China tariffs, BIOSECURE Act risks, and international drug price controls pose substantive cross-border headwinds.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "In 2025, the U.S. government imposed new tariffs on Chinese goods, and China responded with tariffs on select U.S. goods.",
+                "char_start": 68850,
+                "char_end": 68971,
+                "context": {
+                  "before": "…ve ingredient manufacturing and finishing operations, including formulation, filling, assembling, delivery device manufacturing, and packaging, take place at sites in the U.S., including Puerto Rico, Ireland and a number of other sites throughout the world. To support anticipated demand for our current and prospective products, we have undertaken significant manufacturing expansion initiatives. Investments to increase our manufacturing capacity include new sites in North Carolina, Wisconsin, Indiana, Virginia, Texas, Alabama, Pennsylvania, Ireland, Germany, and the Netherlands. We also utilize third parties for certain active ingredient manufacturing, filling, finishing operations, and for device or component production and assembly. Among other third-party providers, we, and the pharmaceutical industry generally, depend on China-based suppliers for portions of our supply chain. U.S. officials have enacted and continue to consider legislation or other actions that are intended to limit supply chain reliance on China, including the BIOSECURE Act. In addition, historically, geopolitical tensions between the U.S. and China have led to the imposition of tariffs, sanctions, and certain",
+                  "paragraph": "other business restrictions between the U.S. and China. In 2025, the U.S. government imposed new tariffs on Chinese goods, and China responded with tariffs on select U.S. goods. If new legislation or additional trade restrictions are adopted or geopolitical tensions were to increase and disrupt our operations in or related to China, such disruption could significantly impact our business and results of operations. See Item 1A, \"Risk Factors—Risks Related to Our Operations—Reliance on third-party relationships and outsourcing arrangements could adversely affect our business\" and \"Risk Factors—Risks Related to Doing Business Internationally—Our global operations subject us to risks, including as related to uneven economic growth or downturns, international trade, and other global disruptions, geopolitical tensions, or disputes\" for additional information.",
+                  "after": "We manage our supply chain (including our own facilities, contracted arrangements, and inventory) in a way that is intended to allow us to meet product demand while maintaining flexibility to reallocate manufacturing capacity to improve efficiency and respond to changes in supply and demand. To maintain supply of our products, we use a variety of techniques, including comprehensive quality systems, inventory management, and back-up sites.",
+                  "quote_start_in_paragraph": 56,
+                  "quote_end_in_paragraph": 177
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Moreover, tensions between the U.S. and China, which have already led to a series of tariffs and sanctions, as well as other business restrictions, could further escalate",
+                "char_start": 61637,
+                "char_end": 61807,
+                "context": {
+                  "before": "…tions, and developments, including those related to tariffs, trade protection measures, import or export licensing requirements or disagreements with authorities regarding tariff classifications, transfer pricing, or valuations, the imposition of trade sanctions or similar restrictions by the U.S. or other governments, international tension and conflicts, as well as economic stagnation, cost inflation, strains on global transportation, manufacturing, and labor markets, and public health outbreaks, epidemics, or pandemics affect our ability to do business and, in some cases, result in financial, operational, legal, business, or reputational harm. Among other risks, the use of tariffs and other trade restrictions may increase costs, impact clinical trials or sales of our products, result in supply disruptions or delays, or otherwise complicate aspects of our business. In 2025, the U.S. and other countries imposed or reached alignment on new tariffs. In some cases, imposed tariffs have been paused but may come into effect quickly and unpredictably. While pharmaceuticals are exempt from certain of these tariffs, such exemptions may be terminated or may not apply to any future tariffs.",
+                  "paragraph": "Moreover, tensions between the U.S. and China, which have already led to a series of tariffs and sanctions, as well as other business restrictions, could further escalate based on additional trade restrictions, retaliation thereto, or otherwise, which could significantly impact our business, including by increasing scrutiny of, or restrictions on, market access, operations, and business development transactions. See Item 1A, \"Risk Factors—Risks Related to Our Operations—Reliance on third-party relationships and outsourcing arrangements could adversely affect our business,\" for additional information. The precise impact of tariffs, trade protection measures, and other restrictions may depend on their ultimate scope, timing, and other factors. If enacted, additional restrictions could result in supply disruptions or delays, further increase costs, or otherwise have a negative impact on our business. Given the nature of pharmaceutical regulation and commercialization, we may not be able to offset the burden of increased costs from tariffs and related impacts to any meaningful degree.",
+                  "after": "In most international markets, we operate in an environment of government-mandated cost-containment programs. In some markets, including the EU, Japan, and China, governments have significant power as large single payors to regulate prices and access criteria or impose other means of cost control. Geopolitical and economic factors have in various cases exacerbated financial pressures on governments with single-payer or government funded healthcare systems, leading to increases in rebates, clawbacks, and other reforms to reimbursement systems, policies and programs. These and similar events have adversely affected, and may continue to adversely affect, us, our business partners, and our customers. For more details, see Item 1, \"Business—Regulations and Private Payer Actions Affecting Pharmaceutical Pricing, Reimbursement, and Access.\" Our arrangements with the U.S. government and broader U.S. policy efforts to align domestic pharmaceutical pricing with international benchmarks may further pressure international payers, and the outcome of competing U.S. and international pricing objectives is uncertain. See Item 1A, \"Risk Factors—Risks Related to Our Business and Industry—Our busine…",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 170
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "As a global company, we face foreign currency risk exposure from fluctuating currency exchange rates, primarily the U.S. dollar against the euro, Japanese yen, Chinese yuan, and British pound sterling.",
+                "char_start": 19391,
+                "char_end": 19592,
+                "context": {
+                  "before": "Foreign Currency Exchange Rates",
+                  "paragraph": "As a global company, we face foreign currency risk exposure from fluctuating currency exchange rates, primarily the U.S. dollar against the euro, Japanese yen, Chinese yuan, and British pound sterling. While we seek to manage a portion of these exposures through hedging and other risk management techniques, significant fluctuations in currency rates can have a material impact, either positive or negative, on our consolidated results of operations in any given period. There is uncertainty in the future movements in foreign currency exchange rates, and fluctuations in these rates have and could adversely impact our consolidated results of operations and cash flows.",
+                  "after": "Other Factors",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 201
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 7,
+            "summary": "Lilly discloses a 50,000-person global workforce (including 12,000 in R&D), regular confidential employee surveys, training programs, and competitive pay, while warning of intense competition for scientific and manufacturing talent raising labor costs. It scores 7 rather than 9-10 because quantitative survey or turnover results are not disclosed and talent competition remains material.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "At the end of 2025, we employed approximately 50,000 people, including approximately 27,000 employees outside the U.S. Our employees include approximately 12,000 people engaged in research and development activities.",
+                "char_start": 81814,
+                "char_end": 82030,
+                "context": {
+                  "before": "We regularly conduct confidential employee surveys to seek feedback from our workforce on a variety of topics. These results are analyzed by our leaders to identify opportunities to adjust our practices and benefits to improve our employees' experience. As a result of our efforts, we believe that we have a highly performing and cohesive workforce.",
+                  "paragraph": "At the end of 2025, we employed approximately 50,000 people, including approximately 27,000 employees outside the U.S. Our employees include approximately 12,000 people engaged in research and development activities.",
+                  "after": "Information Available on Our Website",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 216
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We regularly conduct confidential employee surveys to seek feedback from our workforce on a variety of topics.",
+                "char_start": 81464,
+                "char_end": 81574,
+                "context": {
+                  "before": "We are committed to creating a safe, supportive, ethical, and rewarding work environment through intentional focus on our human capital management process, fairness and nondiscrimination in our employment practices, robust training and development opportunities, and competitive pay and benefits. Our focus on inclusion strengthens innovation at Lilly, and we always aim to hire the most qualified candidates.",
+                  "paragraph": "We regularly conduct confidential employee surveys to seek feedback from our workforce on a variety of topics. These results are analyzed by our leaders to identify opportunities to adjust our practices and benefits to improve our employees' experience. As a result of our efforts, we believe that we have a highly performing and cohesive workforce.",
+                  "after": "At the end of 2025, we employed approximately 50,000 people, including approximately 27,000 employees outside the U.S. Our employees include approximately 12,000 people engaged in research and development activities.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 110
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Our failure to compete effectively for talent could negatively affect our ability to discover, develop, manufacture, and sell our medicines, resulting in material financial, legal, commercial, or reputational harm to our business.",
+                "char_start": 12898,
+                "char_end": 13128,
+                "context": {
+                  "before": "…irements. Developments that undermine that landscape can significantly impact our business and reputation. For example, we continue to see the production, marketing, and sale of counterfeit, misbranded, adulterated, and mass-compounded incretins in the U.S. and other markets that could materially impact us. In addition to patient safety concerns, improper commercialization and dispensation practices by these actors may inappropriately condition consumer expectations or otherwise disadvantage compliant market participants. Our actions intended to stop or prevent illegal sales of such medicines are costly and may be ineffective. See Item 1, \"Business—Government Regulation of Our Operations and Products,\" for additional information on market risks related to counterfeit, misbranded, adulterated, and mass-compounded medicines. If inadequately regulated, e-commerce may increase the prevalence of dangerous counterfeit or mass-compounded products and scams, potentially exposing patients to significant risks. Our reputation and business could suffer harm as a result of counterfeit or mass-compounded drugs sold under our brand name, which may also impact our business and financial results.",
+                  "paragraph": "In addition, we rely on our ability to attract and retain highly qualified and skilled scientific, technical, management, and other personnel in order to compete effectively. To capitalize on the rapid development of next-generation technologies and otherwise effectively compete, we must continue to enhance skill sets and develop our workforce, both in and outside the U.S. We face intense competition for qualified individuals from numerous multinational companies, academic and other research institutions, as well as employers near our manufacturing and other facilities, which has increased and may continue to increase our labor costs. Our failure to compete effectively for talent could negatively affect our ability to discover, develop, manufacture, and sell our medicines, resulting in material financial, legal, commercial, or reputational harm to our business.",
+                  "after": "Our business is subject to government price controls and other public and private restrictions on pricing, reimbursement, and access for our drugs, which could have a material adverse effect on our results of operations, reputation, or business.",
+                  "quote_start_in_paragraph": 643,
+                  "quote_end_in_paragraph": 873
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 8,
+            "summary": "Management concluded both disclosure controls and COSO 2013 internal control over financial reporting were effective as of December 31, 2025, Ernst & Young LLP issued an attestation report, no fourth-quarter ICFR changes occurred, and the audit committee is fully independent. It scores 8 rather than 9-10 because Item 10 governance details are incorporated by reference from the Proxy Statement.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "management concluded that the company's internal control over financial reporting is effective at December 31, 2025",
+                "char_start": 1216,
+                "char_end": 1331,
+                "context": {
+                  "before": "Management's Report on Internal Control over Financial Reporting",
+                  "paragraph": "Mr. Ricks and Mr. Montarce provided a report on behalf of management on our internal control over financial reporting, in which management concluded that the company's internal control over financial reporting is effective at December 31, 2025 based on the framework in \"Internal Control—Integrated Framework\" (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission. Our internal control over financial reporting is designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements for external purposes in accordance with generally accepted accounting principles in the United States. Due to the inherent limitations, no evaluation over internal control can provide absolute assurance that no material misstatements or fraud exist.",
+                  "after": "In addition, Ernst & Young LLP, the company's independent registered public accounting firm, issued an attestation report on the company's internal control over financial reporting as of December 31, 2025.",
+                  "quote_start_in_paragraph": 128,
+                  "quote_end_in_paragraph": 243
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "In addition, Ernst & Young LLP, the company's independent registered public accounting firm, issued an attestation report on the company's internal control over financial reporting as of December 31, 2025.",
+                "char_start": 1919,
+                "char_end": 2124,
+                "context": {
+                  "before": "Mr. Ricks and Mr. Montarce provided a report on behalf of management on our internal control over financial reporting, in which management concluded that the company's internal control over financial reporting is effective at December 31, 2025 based on the framework in \"Internal Control—Integrated Framework\" (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission. Our internal control over financial reporting is designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements for external purposes in accordance with generally accepted accounting principles in the United States. Due to the inherent limitations, no evaluation over internal control can provide absolute assurance that no material misstatements or fraud exist.",
+                  "paragraph": "In addition, Ernst & Young LLP, the company's independent registered public accounting firm, issued an attestation report on the company's internal control over financial reporting as of December 31, 2025.",
+                  "after": "See Item 8 for the full text of management's report and Ernst & Young's attestation report.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 205
+                }
+              },
+              {
+                "section_id": "item_10",
+                "quote": "The board of directors has appointed an audit committee consisting entirely of independent directors in accordance with applicable Securities and Exchange Commission and New York Stock Exchange requirements for audit committees.",
+                "char_start": 1463,
+                "char_end": 1691,
+                "context": {
+                  "before": "Information about the procedures by which shareholders can recommend nominees to our board of directors is found in our Proxy Statement under \"Governance - How We Build an Effective Board - Director Nominations - Shareholder Director Candidates\" and is incorporated in this Annual Report on Form 10-K by reference.",
+                  "paragraph": "The board of directors has appointed an audit committee consisting entirely of independent directors in accordance with applicable Securities and Exchange Commission and New York Stock Exchange requirements for audit committees. Information about our audit committee is found in our Proxy Statement under \"Governance - How We Operate an Effective Board - Board Structure - Meetings of the Board and Its Committees - Committees of the Board - Audit Committee\" and is incorporated in this Annual Report on Form 10-K by reference.",
+                  "after": "Section 16(a) Reporting Compliance",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 228
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2024,

@@ -271,7 +271,783 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-03T10:49:14+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 9,
+            "summary": "JNJ discloses a highly experienced CISO (>25 years), quarterly CISO reporting to the Board's Regulatory Compliance & Sustainability Committee, periodic third-party maturity assessments, structured third-party vendor risk management, mandatory training, and no known material cybersecurity incidents to date. It scores 9 rather than 10 because no specific external framework name or simulation exercises are cited.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "To date, the Company is not aware of any cybersecurity incident that has had or is reasonably likely to have a material impact on the Company’s business or operations",
+                "char_start": 1283,
+                "char_end": 1449,
+                "context": {
+                  "before": "To evaluate and enhance its cybersecurity program, the Company periodically utilizes third-party experts to undertake maturity assessments of the Company’s information security program.",
+                  "paragraph": "To date, the Company is not aware of any cybersecurity incident that has had or is reasonably likely to have a material impact on the Company’s business or operations; however, because of the frequently changing attack techniques, along with the increased volume and sophistication of the attacks, there is the potential for the Company to be adversely impacted. This impact could result in reputational, competitive, operational or other business harm as well as financial costs and regulatory action. Refer to the risk factor captioned An information security incident, including a cybersecurity breach, could have a negative impact to the Company’s business or reputation in Part I, Item 1A. Risk factors for additional description of cybersecurity risks and potential related impacts on the Company.",
+                  "after": "Governance - management’s responsibility",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 166
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "The current CISO has over twenty-five years of experience in information security, and his background includes technical experience, strategy and architecture focused roles, cyber and threat experience, and various leadership roles.",
+                "char_start": 2700,
+                "char_end": 2932,
+                "context": {
+                  "before": "The Company takes a risk-based approach to cybersecurity and has implemented cybersecurity controls designed to address cybersecurity threats and risks. The Chief Information Officer (CIO), who is a member of the Company’s Executive Committee, and the Chief Information Security Officer (CISO) are responsible for assessing and managing cybersecurity risks, including security incident detection, response, and recovery.",
+                  "paragraph": "The Company’s CISO, in coordination with the CIO, is responsible for leading the Company’s cybersecurity program and management of cybersecurity risk. The current CISO has over twenty-five years of experience in information security, and his background includes technical experience, strategy and architecture focused roles, cyber and threat experience, and various leadership roles.",
+                  "after": "Governance - board oversight",
+                  "quote_start_in_paragraph": 151,
+                  "quote_end_in_paragraph": 383
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "The CISO provides quarterly updates each year to RCSC on cybersecurity matters.",
+                "char_start": 3523,
+                "char_end": 3602,
+                "context": {
+                  "before": "The Company’s Board of Directors oversees the overall risk management process, including cybersecurity risks, directly and through its committees. The Regulatory Compliance & Sustainability Committee (RCSC) of the board is primarily responsible for oversight of risk from cybersecurity threats and oversees compliance with applicable laws, regulations and Company policies related to, among others, privacy and cybersecurity.",
+                  "paragraph": "RCSC meetings include discussions of specific risk areas throughout the year including, among others, those relating to cybersecurity. The CISO provides quarterly updates each year to RCSC on cybersecurity matters. These reports include an overview of the cybersecurity threat landscape, key cybersecurity initiatives to improve the Company’s risk posture, changes in the legal and regulatory landscape relative to cybersecurity, and overviews of certain cybersecurity incidents that have occurred within the Company and within the industry.",
+                  "after": "2025 Annual Report | 17",
+                  "quote_start_in_paragraph": 135,
+                  "quote_end_in_paragraph": 214
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:14+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 7,
+            "summary": "JNJ details substantial social and governance commitments anchored by Our Credo, a Board Regulatory Compliance & Sustainability Committee, J&J Learn, J&J Flex, and measured results including 95% global Credo Survey participation and 5.8% voluntary turnover. It scores 7 rather than 9-10 because environmental disclosure in the excerpts covers only regulatory compliance without quantitative targets.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "In 2025, 95% of global employees across 73 countries participated in Our Credo Survey which was offered in 36 languages.",
+                "char_start": 29076,
+                "char_end": 29196,
+                "context": {
+                  "before": "Culture and employee engagement",
+                  "paragraph": "At Johnson & Johnson, employees are guided by Our Credo, which sets forth the Company's responsibilities to patients, consumers, customers, healthcare professionals, employees, communities and shareholders. Employees worldwide must adhere to the Company’s Code of Business Conduct, which sets fundamental requirements and serves as a foundation for the Company policies, procedures and guidelines, all of which provide additional guidance on expected employee behaviors in every market where it operates. The Company conducts global surveys that offer its employees the ability to provide feedback and valuable insight to help address potential human resources risks and identify opportunities to improve. In 2025, 95% of global employees across 73 countries participated in Our Credo Survey which was offered in 36 languages.",
+                  "after": "Growth and development",
+                  "quote_start_in_paragraph": 706,
+                  "quote_end_in_paragraph": 826
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "In 2025, the Company's voluntary turnover rate was 5.8%.",
+                "char_start": 29340,
+                "char_end": 29396,
+                "context": {
+                  "before": "Growth and development",
+                  "paragraph": "To lead in the changing healthcare landscape, it is crucial that the Company continue to attract and retain top talent. In 2025, the Company's voluntary turnover rate was 5.8%. The Company believes that its employees must be equipped with the right knowledge and skills and be provided with opportunities to grow and develop in their careers. Accordingly, professional development programs and educational resources are available to all employees. The Company's objective is to foster a learning culture that helps shape each person’s unique career path while creating a robust pipeline of talent to deliver on the Company’s long-term strategies. In furtherance of this objective, the Company deploys a global approach to ensure development is for everyone, regardless of where they are on their career journey. To prioritize learning, the Company has an annual Global Learning Day in which employees are encouraged to set aside a full day to explore skill-building courses on its state-of-the-art learning platform, J&J Learn.",
+                  "after": "Our workforce",
+                  "quote_start_in_paragraph": 120,
+                  "quote_end_in_paragraph": 176
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The Company’s compliance with these requirements is not expected to have a material effect upon its capital expenditures, cash flows, earnings or competitive position.",
+                "char_start": 15335,
+                "char_end": 15502,
+                "context": {
+                  "before": "Environment",
+                  "paragraph": "The Company is subject to a variety of environmental laws and regulations in the United States and other jurisdictions. The Company believes that its operations comply in all material respects with applicable environmental laws and regulations. The Company’s compliance with these requirements is not expected to have a material effect upon its capital expenditures, cash flows, earnings or competitive position.",
+                  "after": "Regulation",
+                  "quote_start_in_paragraph": 245,
+                  "quote_end_in_paragraph": 412
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:14+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 7,
+            "summary": "JNJ's current environmental compliance is not expected to have a material financial impact, while forward climate risks focus on potential extreme-weather supply disruptions, water scarcity, higher future regulatory compliance costs, and shifting customer preferences. It scores 7 rather than 5-6 because core operations do not face acute climate transition obsolescence.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "The Company’s compliance with these requirements is not expected to have a material effect upon its capital expenditures, cash flows, earnings or competitive position.",
+                "char_start": 15335,
+                "char_end": 15502,
+                "context": {
+                  "before": "Environment",
+                  "paragraph": "The Company is subject to a variety of environmental laws and regulations in the United States and other jurisdictions. The Company believes that its operations comply in all material respects with applicable environmental laws and regulations. The Company’s compliance with these requirements is not expected to have a material effect upon its capital expenditures, cash flows, earnings or competitive position.",
+                  "after": "Regulation",
+                  "quote_start_in_paragraph": 245,
+                  "quote_end_in_paragraph": 412
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Natural disasters and extreme weather conditions, such as a hurricane, tornado, earthquake, wildfire or flooding, may pose physical risks to our facilities and disrupt the operation of our supply chain.",
+                "char_start": 37955,
+                "char_end": 38157,
+                "context": {
+                  "before": "Climate change or legal, regulatory or market measures to address climate change may negatively affect our business and results of operations.",
+                  "paragraph": "Climate change resulting from increased concentrations of carbon dioxide and other greenhouse gases in the atmosphere could present risks to our operations, including an adverse impact on global temperatures, weather patterns and the frequency and severity of extreme weather and natural disasters. Natural disasters and extreme weather conditions, such as a hurricane, tornado, earthquake, wildfire or flooding, may pose physical risks to our facilities and disrupt the operation of our supply chain. The impacts of the changing climate on water resources may result in water scarcity, limiting our ability to access sufficient high-quality water in certain locations, which may increase operational costs.",
+                  "after": "Concern over climate change may also result in new or additional legal or regulatory requirements designed to reduce greenhouse gas emissions and/or mitigate the effects of climate change on the environment. If such laws or regulations are more stringent than current legal or regulatory obligations, we may experience disruption in, or an increase in the costs associated with sourcing, manufacturing and distribution of our products, which may adversely affect our business, results of operations or financial condition. Further, the impacts of climate change have an influence on customer preferences, and failure to provide climate-friendly products could potentially result in loss of market share.",
+                  "quote_start_in_paragraph": 299,
+                  "quote_end_in_paragraph": 501
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Further, the impacts of climate change have an influence on customer preferences, and failure to provide climate-friendly products could potentially result in loss of market share.",
+                "char_start": 38887,
+                "char_end": 39067,
+                "context": {
+                  "before": "Climate change resulting from increased concentrations of carbon dioxide and other greenhouse gases in the atmosphere could present risks to our operations, including an adverse impact on global temperatures, weather patterns and the frequency and severity of extreme weather and natural disasters. Natural disasters and extreme weather conditions, such as a hurricane, tornado, earthquake, wildfire or flooding, may pose physical risks to our facilities and disrupt the operation of our supply chain. The impacts of the changing climate on water resources may result in water scarcity, limiting our ability to access sufficient high-quality water in certain locations, which may increase operational costs.",
+                  "paragraph": "Concern over climate change may also result in new or additional legal or regulatory requirements designed to reduce greenhouse gas emissions and/or mitigate the effects of climate change on the environment. If such laws or regulations are more stringent than current legal or regulatory obligations, we may experience disruption in, or an increase in the costs associated with sourcing, manufacturing and distribution of our products, which may adversely affect our business, results of operations or financial condition. Further, the impacts of climate change have an influence on customer preferences, and failure to provide climate-friendly products could potentially result in loss of market share.",
+                  "after": "An information security incident, including a cybersecurity breach, could have a negative impact on the Company’s business or reputation.",
+                  "quote_start_in_paragraph": 523,
+                  "quote_end_in_paragraph": 703
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:14+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 8,
+            "summary": "Management's MD&A tone is constructive and confident, emphasizing 6.9% U.S. and 5.0% international sales growth, 22.1% Oncology growth, 15.8% MedTech Cardiovascular growth, $24.5 billion operating cash flow, and the planned Orthopaedics separation. It scores 8 rather than 9-10 because it candidly addresses STELARA biosimilar erosion, Medicare Part D headwinds, and Surgery restructuring.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Oncology products achieved sales of $25.4 billion in 2025, representing an increase of 22.1% as compared to the prior year.",
+                "char_start": 10707,
+                "char_end": 10830,
+                "context": {
+                  "before": "* Percentage greater than 100% or not meaningful",
+                  "paragraph": "Oncology products achieved sales of $25.4 billion in 2025, representing an increase of 22.1% as compared to the prior year. Strong sales of DARZALEX (daratumumab) were driven by continued share gains and market growth. Growth of ERLEADA (apalutamide) was primarily due to continued share gains and market growth partially offset by the impact of Medicare Part D redesign. Increased sales of CARVYKTI (ciltacabtagene autoleucel) were driven by continued share gains and capacity expansion. Additionally, sales from the ongoing launches and share gains of TECVAYLI (teclistamab-cqyv), TALVEY (talquetamab-tgvs) and RYBREVANT (amivantamab)/LAZCLUZE (lazertinib) contributed to the growth. Growth was partially offset by ZYTIGA (abiraterone acetate) due to loss of exclusivity and IMBRUVICA (ibrutinib) due to competitive pressures and the impact of Medicare Part D redesign.",
+                  "after": "Immunology products sales were $15.7 billion in 2025, a decline of 11.8% as compared to the prior year primarily due to the decline of STELARA (ustekinumab) sales driven by the impact of biosimilar competition and Medicare Part D redesign. The growth of TREMFYA (guselkumab) was due to share gains and market growth. The increase in SIMPONI/SIMPONI ARIA sales was primarily driven by the Merck, Sharp & Dohme return of rights in Europe in the fiscal fourth quarter of 2024. The increase in REMICADE (infliximab) sales was due to favorable patient mix, market growth and the Merck, Sharp & Dohme return of rights in Europe in the fiscal fourth quarter of 2024, partially offset by continued biosimilar competition.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 123
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The Cardiovascular franchise achieved sales of $8.9 billion in 2025, representing an increase of 15.8% from 2024.",
+                "char_start": 21109,
+                "char_end": 21222,
+                "context": {
+                  "before": "In October 2025, the Company announced its intention to separate its Orthopaedics business. The Company intends to explore multiple paths to effect the planned separation with a targeted completion within 18 to 24 months after the initial announcement.",
+                  "paragraph": "The Cardiovascular franchise achieved sales of $8.9 billion in 2025, representing an increase of 15.8% from 2024. Electrophysiology growth was driven by procedure growth, new product performance and commercial execution. This was partially offset by competitive pressures in Pulsed Field Ablation catheters. Abiomed sales reflect the continued strong adoption of Impella 5.5 and Impella CP. Shockwave sales growth was driven by Coronary and Peripheral portfolios and new product launches.",
+                  "after": "The Vision franchise achieved sales of $5.5 billion in 2025, representing an increase of 6.3% from 2024. Contact Lenses/Other growth was primarily driven by market growth, continued strong performance in the ACUVUE OASYS 1-Day family of products (including recent launches) and strategic price actions. Surgical growth was primarily driven by the continued strength of recent product innovations, robust demand and commercial execution.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 113
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Immunology products sales were $15.7 billion in 2025, a decline of 11.8% as compared to the prior year primarily due to the decline of STELARA (ustekinumab) sales driven by the impact of biosimilar competition",
+                "char_start": 11579,
+                "char_end": 11788,
+                "context": {
+                  "before": "Oncology products achieved sales of $25.4 billion in 2025, representing an increase of 22.1% as compared to the prior year. Strong sales of DARZALEX (daratumumab) were driven by continued share gains and market growth. Growth of ERLEADA (apalutamide) was primarily due to continued share gains and market growth partially offset by the impact of Medicare Part D redesign. Increased sales of CARVYKTI (ciltacabtagene autoleucel) were driven by continued share gains and capacity expansion. Additionally, sales from the ongoing launches and share gains of TECVAYLI (teclistamab-cqyv), TALVEY (talquetamab-tgvs) and RYBREVANT (amivantamab)/LAZCLUZE (lazertinib) contributed to the growth. Growth was partially offset by ZYTIGA (abiraterone acetate) due to loss of exclusivity and IMBRUVICA (ibrutinib) due to competitive pressures and the impact of Medicare Part D redesign.",
+                  "paragraph": "Immunology products sales were $15.7 billion in 2025, a decline of 11.8% as compared to the prior year primarily due to the decline of STELARA (ustekinumab) sales driven by the impact of biosimilar competition and Medicare Part D redesign. The growth of TREMFYA (guselkumab) was due to share gains and market growth. The increase in SIMPONI/SIMPONI ARIA sales was primarily driven by the Merck, Sharp & Dohme return of rights in Europe in the fiscal fourth quarter of 2024. The increase in REMICADE (infliximab) sales was due to favorable patient mix, market growth and the Merck, Sharp & Dohme return of rights in Europe in the fiscal fourth quarter of 2024, partially offset by continued biosimilar competition.",
+                  "after": "Sales of STELARA in the United States were approximately $3.8 billion in fiscal 2025. Third parties have filed biologics license applications with the U.S. FDA, the European Medicines Agency, and other government authorities seeking approval to market biosimilar versions of STELARA around the globe. The Company expects continued launches of biosimilar versions of STELARA globally which will continue to negatively impact the Company’s sales of STELARA.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 209
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:14+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 8,
+            "summary": "JNJ clearly articulates its two-segment focus on Innovative Medicine and MedTech alongside concrete portfolio actions—a targeted 18-to-24-month Orthopaedics separation, the $14.5 billion Intra-Cellular acquisition, $14.7 billion in R&D spending, and Surgery restructuring completing by end of 2026. It scores 8 rather than 9-10 because multi-year consolidated financial targets are not disclosed.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "The Company intends to explore multiple paths to effect the planned separation with a targeted completion within 18 to 24 months after the initial announcement.",
+                "char_start": 1381,
+                "char_end": 1541,
+                "context": {
+                  "before": "The Company is organized into two business segments: Innovative Medicine and MedTech. The Innovative Medicine segment is focused on the following therapeutic areas: Oncology, Immunology, Neuroscience, Pulmonary Hypertension, Infectious Diseases, and Cardiovascular and Metabolism. Products in this segment are distributed directly to retailers, wholesalers, distributors, hospitals and healthcare professionals for prescription use. The MedTech segment includes a broad portfolio of products used in the Surgery, Orthopaedic, Cardiovascular and Vision fields. These products are distributed to wholesalers, hospitals and retailers, and used principally in the professional fields by physicians, nurses, hospitals, eye care professionals and clinics.",
+                  "paragraph": "In October 2025, the Company announced its intention to separate its Orthopaedics business. The Company intends to explore multiple paths to effect the planned separation with a targeted completion within 18 to 24 months after the initial announcement.",
+                  "after": "The Chief Operating Decision Maker (CODM) is the Company's Chief Executive Officer (Principal Executive Officer). The Executive Committee is Johnson & Johnson’s senior leadership team responsible for setting the strategy and priorities of the Company and driving accountability at all levels. Within the strategic parameters provided by the Executive Committee, senior management groups at U.S. and international operating companies are each responsible for their own strategic plans and the day-to-day operations of those companies.",
+                  "quote_start_in_paragraph": 92,
+                  "quote_end_in_paragraph": 252
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "New products introduced within the past five years accounted for approximately 25% of 2025 sales. In 2025, $14.7 billion was invested in research and development",
+                "char_start": 3318,
+                "char_end": 3479,
+                "context": {
+                  "before": "With Our Credo as the foundation, the Company believes health is everything. The Company's strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through the Company's expertise in Innovative Medicine and MedTech, the Company is uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity.",
+                  "paragraph": "New products introduced within the past five years accounted for approximately 25% of 2025 sales. In 2025, $14.7 billion was invested in research and development reflecting management’s commitment to create life-enhancing innovations and to create value through partnerships that will profoundly impact of health for humanity.",
+                  "after": "Our approximately 138,200 employees are critical drivers of the Company’s success. Employees are empowered and inspired to lead with Our Credo and purpose as guides. This allows every employee to use the Company’s reach and size to advance the Company’s purpose, and to also lead with agility and urgency. Leveraging the extensive resources across the enterprise enables the Company to innovate and execute with excellence. This ensures the Company can remain focused on addressing the unmet needs of society every day and invest for an enduring impact, ultimately delivering value to its patients, consumers and healthcare professionals, employees, communities and shareholders.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 161
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The estimated costs of the total program are between $0.9 billion - $1.0 billion and is expected to be substantially completed by the end of fiscal year 2026.",
+                "char_start": 32713,
+                "char_end": 32871,
+                "context": {
+                  "before": "•Tariffs, unfavorable transactional currency and macroeconomic factors in Cost of products sold",
+                  "paragraph": "Restructuring: In fiscal 2025, the company initiated a restructuring program of its Surgery franchise within the MedTech segment to simplify and focus operations by exiting certain non-strategic product lines and optimize select sites across the network. The pre-tax restructuring expense was $205 million in the fiscal year 2025, of which $76 million was recorded in Restructuring, $122 million in Other income and expense and $7 million in Cost of products sold on the Consolidated Statement of Earnings. The pre-tax restructuring expense in the fiscal year 2025 primarily included costs related to asset impairments as well as product exits. The estimated costs of the total program are between $0.9 billion - $1.0 billion and is expected to be substantially completed by the end of fiscal year 2026.",
+                  "after": "In fiscal 2023, the Company initiated a restructuring program of its Orthopaedics franchise within its MedTech segment to streamline operations by exiting certain markets, product lines and distribution network arrangements. The pretax restructuring expense was $307 million in the fiscal year 2025, of which $152 million was recorded in Restructuring, $84 million in Cost of products sold and $71 million in Other (Income)/Expense on the Consolidated Statement of Earnings primarily for costs related to asset impairments as well as market and product exits. The pre-tax restructuring expense was $167 million in the fiscal year 2024, of which $132 million was recorded in Restructuring and $35 million was recorded in Cost of products sold on the Consolidated Statement of Earnings, primarily included costs related to market and product exits. The pre-tax restructuring expense was $319 million in the fiscal year 2023, of which $40 million was recorded in Restructuring and $279 million was recorded in Cost of products sold on the Consolidated Statement of Earnings, primarily included inventory and instrument charges related to market and product exits. Total project costs of approximately $…",
+                  "quote_start_in_paragraph": 645,
+                  "quote_end_in_paragraph": 803
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:14+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 7,
+            "summary": "JNJ possesses durable competitive advantages across global Innovative Medicine and MedTech franchises backed by substantial R&D investment, patent protection, and 25% of sales from products launched within five years. It scores 7 rather than 9-10 because biosimilar and generic competition (such as STELARA erosion) and MedTech innovation cycles require continuous reinvestment.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "The development of new and innovative products, as well as protecting the underlying intellectual property of the Company’s product portfolio, is important to the Company's success in all areas of its business.",
+                "char_start": 14782,
+                "char_end": 14992,
+                "context": {
+                  "before": "Competition",
+                  "paragraph": "In all of their product lines, the Company's subsidiaries compete with companies both locally and globally. Competition exists in all product lines without regard to the number and size of the competing companies involved. Competition in research, both internally and externally sourced, involving the development and the improvement of new and existing products and processes, is particularly significant. The development of new and innovative products, as well as protecting the underlying intellectual property of the Company’s product portfolio, is important to the Company's success in all areas of its business. The competitive environment requires substantial investments in continuing research.",
+                  "after": "Environment",
+                  "quote_start_in_paragraph": 407,
+                  "quote_end_in_paragraph": 617
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "New products introduced within the past five years accounted for approximately 25% of 2025 sales.",
+                "char_start": 22101,
+                "char_end": 22198,
+                "context": {
+                  "before": "Significant challenges or delays in the Company’s innovation, development and implementation of new products, technologies and indications could have an adverse impact on the Company’s long-term success.",
+                  "paragraph": "The Company’s continued growth and success depends on its ability to innovate and develop new and differentiated products and services that address the evolving healthcare needs of patients, providers and consumers. Development of successful products and technologies is also necessary to offset revenue losses when the Company’s existing products lose market share due to various factors such as competition and loss of patent exclusivity. New products introduced within the past five years accounted for approximately 25% of 2025 sales. The Company cannot be certain when or whether it will be able to develop, license or otherwise acquire companies, products and technologies, whether particular product candidates will be granted regulatory approval, and, if approved, whether the products will be commercially successful.",
+                  "after": "The Company pursues product development through internal research and development as well as through collaborations, acquisitions, joint ventures and licensing or other arrangements with third parties. In all of these contexts, developing new products, particularly pharmaceutical and biotechnology products and medical devices, requires significant investment of resources over many years. Only a very few biopharmaceutical research and development programs result in commercially viable products. The process depends on many factors including the ability to: discern patients’ and healthcare providers’ future needs; develop promising new compounds, strategies and technologies; achieve successful clinical trial results; secure effective intellectual property protection; obtain regulatory approvals on a timely basis; and, if and when they reach the market, successfully differentiate the Company’s products from competing products and approaches to treatment. Moreover, the development and regulatory approval of new products may be delayed due to limits on federal agency budgets or personnel, including reductions to the U.S. FDA’s budget, employees, and operations, which may lead to slower …",
+                  "quote_start_in_paragraph": 441,
+                  "quote_end_in_paragraph": 538
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "For the Company’s Innovative Medicine businesses, loss of patent exclusivity for a product often is followed by a substantial reduction in sales as competitors gain regulatory approval for generic, biosimilar and other competing products",
+                "char_start": 2582,
+                "char_end": 2819,
+                "context": {
+                  "before": "…es, pricing and availability and rate of reimbursement. The Company also competes with other market participants in securing rights to acquisitions, collaborations and licensing agreements with third parties. Competition for rights to product candidates and technologies may result in significant investment and acquisition costs and onerous agreement terms for the Company. Competitors’ development of more effective or less costly products, and/or their ability to secure patent and other intellectual property rights and successfully market products ahead of the Company, could negatively impact sales of the Company’s existing products as well as its ability to bring new products to market despite significant prior investment in the related product development. The Company may also experience operational and financial risk in connection with acquisitions if we are unable to fully identify potential risks and liabilities associated with acquired businesses or products, successfully integrate operations and employees, and successfully identify and realize synergies with existing businesses while containing acquisition-related strain on our management, operations and financial resources.",
+                  "paragraph": "For the Company’s Innovative Medicine businesses, loss of patent exclusivity for a product often is followed by a substantial reduction in sales as competitors gain regulatory approval for generic, biosimilar and other competing products and enter the market. For the Company’s MedTech businesses, technological innovation, product quality, reputation and customer service are especially important to competitiveness. Development by other companies of new or improved products, processes and technologies could threaten to make the Company’s products or technologies less desirable, less economical or obsolete. The Company’s business and operations will be negatively impacted if we are unable to introduce new products or technological advances that are safe, more effective, more effectively marketed or otherwise outperform those of our competitors.",
+                  "after": "Interruptions and delays in manufacturing operations could adversely affect the Company’s business, sales and reputation.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 237
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:14+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "not_disclosed",
+            "score": null,
+            "summary": "While Item 7 lists broad distribution channels such as wholesalers, retailers, hospitals, and healthcare professionals, the provided Item 1, Item 1A, and Item 7 excerpts do not disclose customer concentration percentages or whether any single customer exceeds 10% of revenue.",
+            "confidence": "high",
+            "evidence": [],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:14+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 7,
+            "summary": "JNJ operates 63 manufacturing facilities and sources from thousands of suppliers worldwide, noting that essential raw materials are generally available from multiple sources and temporary exceptions would not likely be material. It scores 7 rather than 9-10 because third-party manufacturing reliance still carries quality, regulatory, and disruption risks.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Raw materials essential to the Company's business are generally readily available from multiple sources.",
+                "char_start": 10783,
+                "char_end": 10887,
+                "context": {
+                  "before": "Raw materials",
+                  "paragraph": "Raw materials essential to the Company's business are generally readily available from multiple sources. Where there are exceptions, the temporary unavailability of those raw materials would not likely have a material adverse effect on the financial results of the Company.",
+                  "after": "Patents",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 104
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Where there are exceptions, the temporary unavailability of those raw materials would not likely have a material adverse effect on the financial results of the Company.",
+                "char_start": 10888,
+                "char_end": 11056,
+                "context": {
+                  "before": "Raw materials",
+                  "paragraph": "Raw materials essential to the Company's business are generally readily available from multiple sources. Where there are exceptions, the temporary unavailability of those raw materials would not likely have a material adverse effect on the financial results of the Company.",
+                  "after": "Patents",
+                  "quote_start_in_paragraph": 105,
+                  "quote_end_in_paragraph": 273
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "The Company’s subsidiaries operate 63 manufacturing facilities as well as sourcing from thousands of suppliers around the world.",
+                "char_start": 3700,
+                "char_end": 3828,
+                "context": {
+                  "before": "Interruptions and delays in manufacturing operations could adversely affect the Company’s business, sales and reputation.",
+                  "paragraph": "The Company’s manufacturing of products requires the timely delivery of sufficient amounts of complex, high-quality components and materials. The Company’s subsidiaries operate 63 manufacturing facilities as well as sourcing from thousands of suppliers around the world. The Company has in the past, and may in the future, face unanticipated interruptions and delays in manufacturing through its internal or external supply chain. Manufacturing disruptions can occur for many reasons including regulatory action, production quality deviations or safety issues, labor disputes, labor shortages, site-specific incidents (such as fires), natural disasters such as hurricanes and other severe weather events, raw material shortages, lack of available inspectors, political unrest, terrorist attacks and epidemics or pandemics. Such delays and difficulties in manufacturing can result in product shortages, declines in sales and reputational impact as well as significant remediation and related costs associated with addressing the shortage.",
+                  "after": "The Company relies on third parties to manufacture and supply certain of our products. Any failure by or loss of a third-party manufacturer or supplier could result in delays and increased costs, which may adversely affect our business.",
+                  "quote_start_in_paragraph": 142,
+                  "quote_end_in_paragraph": 270
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:14+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 4,
+            "summary": "JNJ faces extensive global FDA, cGMP, IRA pricing, and FCPA regulation alongside major active product-liability litigation—most notably talc lawsuits carrying a $3.4 billion year-end reserve—and lacks third-party product liability insurance. It scores 4 rather than 5-6 because litigation accrual changes can materially affect period earnings and cash flows.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "For example, the Company is a defendant in numerous lawsuits arising out of the use of body powders containing talc, primarily JOHNSON’S Baby Powder.",
+                "char_start": 13526,
+                "char_end": 13675,
+                "context": {
+                  "before": "The Company is subject to significant legal proceedings that can result in significant expenses, fines and reputational damage.",
+                  "paragraph": "In the ordinary course of business, Johnson & Johnson and its subsidiaries are subject to numerous claims and lawsuits involving various issues such as product liability, patent disputes and claims that their product sales, marketing and pricing practices violate various antitrust, unfair trade practices and/or consumer protection laws. The Company’s more significant legal proceedings are described in Note 19 Legal proceedings under Notes to the Consolidated Financial Statements included in Item 8 of this Report. Litigation, in general, and securities, derivative action, class action and multi-district litigation, in particular, can be expensive and disruptive. Some of these matters may include thousands of plaintiffs, may involve parties seeking large and/or indeterminate amounts, including punitive or exemplary damages, and may remain unresolved for several years. For example, the Company is a defendant in numerous lawsuits arising out of the use of body powders containing talc, primarily JOHNSON’S Baby Powder. While the Company believes it has substantial defenses in these matters, it is not feasible to predict the ultimate outcome of litigation. The Company has been and could in the future be required to pay significant amounts as a result of settlements or judgments in these matters, potentially in excess of accruals, including matters where the Company could be held jointly and severally liable among other defendants. The resolution of, or increase in accruals for, one or more of these matters in any reporting period could have a material adverse effect on the Company’s results of operations and cash flows for that period. The Company does not purchase third-party product liability insurance; however, the Company utilizes a wholly owned captive insurance company subject to certain limits.",
+                  "after": "Product reliability, safety and effectiveness concerns can have significant negative impacts on sales and results of operations, lead to litigation and cause reputational damage.",
+                  "quote_start_in_paragraph": 879,
+                  "quote_end_in_paragraph": 1028
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The fiscal year 2025 includes the reversal of approximately $7.0 billion, a significant portion of the previously accrued talc reserve and an expense of $0.8 billion for the Auris shareholder litigation.",
+                "char_start": 26953,
+                "char_end": 27156,
+                "context": {
+                  "before": "Total Other (Income) Expense, Net | $ | (7.2) | 4.7 | (11.9)",
+                  "paragraph": "(1)The fiscal year 2025 includes the reversal of approximately $7.0 billion, a significant portion of the previously accrued talc reserve and an expense of $0.8 billion for the Auris shareholder litigation. The fiscal year 2024 includes charges of approximately $5.1 billion for talc matters (See Note 19 to the Consolidated Financial Statements for additional details).",
+                  "after": "(2)The fiscal year 2024 includes the loss of $0.4 billion on the completion of the debt for equity exchange of the retained stake in Kenvue.",
+                  "quote_start_in_paragraph": 3,
+                  "quote_end_in_paragraph": 206
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "the ultimate outcome of legal proceedings, net of liabilities accrued in the Company's balance sheet, is not expected to have a material adverse effect on the Company's financial position.",
+                "char_start": 66320,
+                "char_end": 66508,
+                "context": {
+                  "before": "…ich a loss is probable or reasonably possible, the Company is unable to estimate the possible loss or range of loss beyond the amounts accrued. Amounts accrued for legal contingencies often result from a complex series of judgments about future events and uncertainties that rely heavily on estimates and assumptions including timing of related payments. The ability to make such estimates and judgments can be affected by various factors including, among other things, whether damages sought in the proceedings are unsubstantiated or indeterminate; scientific and legal discovery has not commenced or is not complete; proceedings are in early stages; matters present legal uncertainties; there are significant facts in dispute; procedural or jurisdictional issues; the uncertainty and unpredictability of the number of potential claims; ability to achieve comprehensive multi-party settlements; complexity of related cross-claims and counterclaims; and/or there are numerous parties involved. To the extent adverse awards, judgments or verdicts have been rendered against the Company, the Company does not record an accrual until a loss is determined to be probable and can be reasonably estimated.",
+                  "paragraph": "In the Company's opinion, based on its examination of these matters, its experience to date and discussions with counsel, the ultimate outcome of legal proceedings, net of liabilities accrued in the Company's balance sheet, is not expected to have a material adverse effect on the Company's financial position. However, the resolution of, or increase in accruals for, one or more of these matters in any reporting period may have a material adverse effect on the Company's results of operations and cash flows for that period.",
+                  "after": "See Note 19 to the Consolidated Financial Statements included in Item 8 of this report for further information regarding legal proceedings.",
+                  "quote_start_in_paragraph": 122,
+                  "quote_end_in_paragraph": 310
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:14+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 8,
+            "summary": "Innovation is central to JNJ's strategy, supported by $14.7 billion in 2025 R&D spending (15.6% of sales) and ~25% of revenue generated from products introduced within the past five years. It scores 8 rather than 9-10 because reported R&D expense fell 14.9% year-over-year and a clinical pipeline table is not included in the excerpts.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "New products introduced within the past five years accounted for approximately 25% of 2025 sales. In 2025, $14.7 billion was invested in research and development",
+                "char_start": 3318,
+                "char_end": 3479,
+                "context": {
+                  "before": "With Our Credo as the foundation, the Company believes health is everything. The Company's strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through the Company's expertise in Innovative Medicine and MedTech, the Company is uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity.",
+                  "paragraph": "New products introduced within the past five years accounted for approximately 25% of 2025 sales. In 2025, $14.7 billion was invested in research and development reflecting management’s commitment to create life-enhancing innovations and to create value through partnerships that will profoundly impact of health for humanity.",
+                  "after": "Our approximately 138,200 employees are critical drivers of the Company’s success. Employees are empowered and inspired to lead with Our Credo and purpose as guides. This allows every employee to use the Company’s reach and size to advance the Company’s purpose, and to also lead with agility and urgency. Leveraging the extensive resources across the enterprise enables the Company to innovate and execute with excellence. This ensures the Company can remain focused on addressing the unmet needs of society every day and invest for an enduring impact, ultimately delivering value to its patients, consumers and healthcare professionals, employees, communities and shareholders.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 161
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Research and development activities represent a significant part of the Company's business.",
+                "char_start": 24243,
+                "char_end": 24334,
+                "context": {
+                  "before": "*As a percent to segment sales",
+                  "paragraph": "Research and development activities represent a significant part of the Company's business. These expenditures relate to the processes of discovering, testing and developing new products, upfront payments and developmental milestones, improving existing products, as well as ensuring product efficacy and regulatory compliance prior to launch. The Company remains committed to investing in research and development with the aim of delivering high quality and innovative products.",
+                  "after": "Research and Development decreased as a percent to sales primarily driven by:",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 91
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The development of new and innovative products, as well as protecting the underlying intellectual property of the Company’s product portfolio, is important to the Company's success in all areas of its business.",
+                "char_start": 14782,
+                "char_end": 14992,
+                "context": {
+                  "before": "Competition",
+                  "paragraph": "In all of their product lines, the Company's subsidiaries compete with companies both locally and globally. Competition exists in all product lines without regard to the number and size of the competing companies involved. Competition in research, both internally and externally sourced, involving the development and the improvement of new and existing products and processes, is particularly significant. The development of new and innovative products, as well as protecting the underlying intellectual property of the Company’s product portfolio, is important to the Company's success in all areas of its business. The competitive environment requires substantial investments in continuing research.",
+                  "after": "Environment",
+                  "quote_start_in_paragraph": 407,
+                  "quote_end_in_paragraph": 617
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:14+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 9,
+            "summary": "JNJ generated $24.5 billion in operating cash flow and ended 2025 with $20.1 billion in cash and marketable securities plus a $10 billion credit facility, funding the $14.5 billion Intra-Cellular acquisition and a 63rd consecutive annual dividend increase. It scores 9 rather than 10 because net debt rose to $27.8 billion.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Cash, cash equivalents and marketable securities totaled $20.1 billion at the end of 2025",
+                "char_start": 28166,
+                "char_end": 28255,
+                "context": {
+                  "before": "(3)The fiscal year 2025 is primarily related to the acquisitions of Intra-Cellular (CAPLYTA) and Halda Therapeutics partially offset by the reduction of the Abiomed contingent value right (CVR) liability. The fiscal year 2024 is primarily related to the acquisition of Shockwave.",
+                  "paragraph": "Interest (Income) Expense: Interest income in the fiscal year 2025 was $1.1 billion as compared to $1.3 billion in 2024. Interest income decreased as compared to the prior year driven by lower interest rates earned on cash balances. Interest expense in the fiscal year 2025 was $1.0 billion as compared to $0.8 billion in 2024. Interest expense was higher as compared to the prior year due to a higher average debt balance. Cash, cash equivalents and marketable securities totaled $20.1 billion at the end of 2025, and averaged $22.3 billion as compared to the cash, cash equivalents and marketable securities total of $24.5 billion and $23.7 billion average balance in 2024. The total debt balance at the end of 2025 was $47.9 billion with an average debt balance of $42.3 billion as compared to $36.6 billion at the end of 2024 and an average debt balance of $33.0 billion. The higher debt balance was due to the senior unsecured notes issued by the Company in the fiscal first quarter of 2025. The net proceeds from this offering were used to fund the Intra-Cellular Therapies, Inc. acquisition which closed on April 2, 2025 and for general corporate purposes.",
+                  "after": "Income before tax by segment",
+                  "quote_start_in_paragraph": 424,
+                  "quote_end_in_paragraph": 513
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The Company anticipates that operating cash flows, the ability to raise funds from external sources, borrowing capacity from existing committed credit facilities and access to the commercial paper markets will continue to provide sufficient resources",
+                "char_start": 39991,
+                "char_end": 40241,
+                "context": {
+                  "before": "$(5.5) | Net cash used for financing activities",
+                  "paragraph": "As of December 28, 2025, the Company's notes payable and long-term debt was in excess of cash, cash equivalents and marketable securities. As of December 28, 2025, the net debt position was $27.8 billion as compared to the prior year of $12.1 billion. The debt balance at the end of 2025 was $47.9 billion as compared to $36.6 billion in 2024. In the fiscal first quarter of 2025, the Company issued senior unsecured notes for a total of $9.2 billion. For additional details on borrowings, see Note 7 to the Consolidated Financial Statements. The net proceeds from this offering were used to fund the Intra-Cellular Therapies, Inc. acquisition for approximately $14.5 billion which closed on April 2, 2025, and for general corporate purposes. Considering recent market conditions, the Company has re-evaluated its operating cash flows and liquidity profile and does not foresee any significant incremental risk. The Company anticipates that operating cash flows, the ability to raise funds from external sources, borrowing capacity from existing committed credit facilities and access to the commercial paper markets will continue to provide sufficient resources to fund operating needs, including the Company’s reserve balance of approximately $3.4 billion related to talc matters, $2.0 billion related to the current portion of Corporate bonds due and the remaining",
+                  "after": "approximately $1.1 billion to settle opioid litigation (See Note 19 to the Consolidated Financial Statements for additional details). In addition, the Company monitors the global capital markets on an ongoing basis and from time to time may raise capital when market conditions are favorable.",
+                  "quote_start_in_paragraph": 912,
+                  "quote_end_in_paragraph": 1162
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The Company increased its dividend in 2025 for the 63rd consecutive year. Cash dividends paid were $5.14 per share in 2025 and $4.91 per share in 2024.",
+                "char_start": 45786,
+                "char_end": 45937,
+                "context": {
+                  "before": "Dividends",
+                  "paragraph": "The Company increased its dividend in 2025 for the 63rd consecutive year. Cash dividends paid were $5.14 per share in 2025 and $4.91 per share in 2024.",
+                  "after": "On January 2, 2026, the Board of Directors declared a regular cash dividend of $1.30 per share, payable on March 10, 2026 to shareholders of record as of February 24, 2026.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 151
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:14+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 7,
+            "summary": "Total borrowings increased to $47.9 billion (37.0% of total capital) following $9.2 billion in senior unsecured notes issued for the Intra-Cellular acquisition, but JNJ maintains investment-grade Moody's and S&P ratings, $10 billion in committed credit capacity, and $2.0 billion in current bonds due. It scores 7 rather than 9-10 due to the higher debt load.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Total borrowings at the end of 2025 and 2024 were $47.9 billion and $36.6 billion, respectively.",
+                "char_start": 44839,
+                "char_end": 44935,
+                "context": {
+                  "before": "2025 Annual Report | 35",
+                  "paragraph": "Total borrowings at the end of 2025 and 2024 were $47.9 billion and $36.6 billion, respectively. The increase in the borrowings was primarily due to the issuance of new debt in the fiscal first quarter of 2025. The Company issued senior unsecured notes for approximately $9.2 billion. The net proceeds from this offering were used to fund the Intra-Cellular Therapies, Inc. acquisition for approximately $14.5 billion which closed on April 2, 2025, and for general corporate purposes. In 2025, net debt (cash and current marketable securities, net of debt) was $27.8 billion compared to net debt of $12.1 billion in 2024. Total debt represented 37.0% of total capital (shareholders’ equity and total debt) in 2025 and 34.0% of total capital in 2024. Shareholders’ equity per share at the end of 2025 was $33.86 compared to $29.70 at year-end 2024.",
+                  "after": "A summary of borrowings can be found in Note 7 to the Consolidated Financial Statements.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 96
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Total debt represented 37.0% of total capital (shareholders’ equity and total debt) in 2025 and 34.0% of total capital in 2024.",
+                "char_start": 45461,
+                "char_end": 45588,
+                "context": {
+                  "before": "2025 Annual Report | 35",
+                  "paragraph": "Total borrowings at the end of 2025 and 2024 were $47.9 billion and $36.6 billion, respectively. The increase in the borrowings was primarily due to the issuance of new debt in the fiscal first quarter of 2025. The Company issued senior unsecured notes for approximately $9.2 billion. The net proceeds from this offering were used to fund the Intra-Cellular Therapies, Inc. acquisition for approximately $14.5 billion which closed on April 2, 2025, and for general corporate purposes. In 2025, net debt (cash and current marketable securities, net of debt) was $27.8 billion compared to net debt of $12.1 billion in 2024. Total debt represented 37.0% of total capital (shareholders’ equity and total debt) in 2025 and 34.0% of total capital in 2024. Shareholders’ equity per share at the end of 2025 was $33.86 compared to $29.70 at year-end 2024.",
+                  "after": "A summary of borrowings can be found in Note 7 to the Consolidated Financial Statements.",
+                  "quote_start_in_paragraph": 622,
+                  "quote_end_in_paragraph": 749
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We currently maintain investment grade credit ratings with Moody’s Investors Service and Standard & Poor’s Ratings Services.",
+                "char_start": 33124,
+                "char_end": 33248,
+                "context": {
+                  "before": "Weak financial performance, failure to maintain a satisfactory credit rating or disruptions in the financial markets could adversely affect our liquidity, capital position, borrowing costs and access to capital markets.",
+                  "paragraph": "We currently maintain investment grade credit ratings with Moody’s Investors Service and Standard & Poor’s Ratings Services. Rating agencies routinely evaluate us, and their ratings of our long-term and short-term debt are based on a number of factors. Any downgrade of our credit ratings by a credit rating agency, whether as a result of our actions or factors which are beyond our control, can increase the cost of borrowing under any indebtedness we may incur, reduce market capacity for our commercial paper or require the posting of additional collateral under our derivative contracts. There can be no assurance that we will be able to maintain our credit ratings, and any additional actual or anticipated changes or downgrades in our credit ratings, including any announcement that our ratings are under review for a downgrade, may have a negative impact on our liquidity, capital position and access to capital markets.",
+                  "after": "Risks related to the planned separation of our Orthopaedics business",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 124
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:14+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 6,
+            "summary": "JNJ generates $40.4 billion of international sales across virtually all countries, facing broad foreign-exchange, tariff, China volume-based procurement, FCPA, and conflict risks including Russia-Ukraine, the Middle East, and U.S.-China tensions. It scores 6 rather than 7-8 because international exposure is substantial (~43% of sales) with active tariff and China procurement headwinds.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Sales by international companies were $40.4 billion in 2025 and $38.5 billion in 2024.",
+                "char_start": 5632,
+                "char_end": 5718,
+                "context": {
+                  "before": "The net impact of acquisitions and divestitures on the worldwide sales growth was a positive impact of 1.1% in 2025, primarily related to CAPLYTA and Shockwave and a positive impact of 0.5% in 2024 primarily related to Shockwave.",
+                  "paragraph": "Sales by U.S. companies were $53.8 billion in 2025 and $50.3 billion in 2024. This represents increases of 6.9% in 2025 and 8.3% in 2024. In the fiscal year 2025, acquisitions and divestitures had a net positive impact of 2.0% on the U.S. sales growth primarily related to CAPLYTA and Shockwave. Sales by international companies were $40.4 billion in 2025 and $38.5 billion in 2024. This represents an increase of 5.0% in 2025, and a decrease of 0.5% in 2024. In fiscal 2025, acquisitions and divestitures had a net positive impact of 0.1% on the international operational* sales growth, primarily related to Shockwave. In the fiscal year 2025, the negative impact of the STELARA sales decline, due to biosimilar competition, was approximately 6.2%, 7.6% and 4.4% on worldwide, U.S. and international operational sales, respectively.",
+                  "after": "The five-year compound annual growth rates for worldwide, U.S. and international sales were 6.7%, 7.9% and 5.2%, respectively. The ten-year compound annual growth rates for worldwide, U.S. and international sales were 5.2%, 5.8% and 4.5%, respectively.",
+                  "quote_start_in_paragraph": 296,
+                  "quote_end_in_paragraph": 382
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Most recently, we have experienced, and expect to continue to experience, impacts to the Company's business resulting from the Russia-Ukraine war, conflict in the Middle East",
+                "char_start": 31118,
+                "char_end": 31292,
+                "context": {
+                  "before": "Due to the international nature of the Company's business, geopolitical or economic changes or events, including global tensions and war, could adversely affect our business, results of operations or financial condition.",
+                  "paragraph": "As described above, the Company has extensive operations and business activity throughout the world. Global tensions, conflict and/or war among any of the countries in which we conduct business or distribute our products may result in foreign currency volatility, decreased demand for our products in affected countries, and challenges to our global supply chain related to increased costs of materials and other inputs for our products and suppliers. Most recently, we have experienced, and expect to continue to experience, impacts to the Company's business resulting from the Russia-Ukraine war, conflict in the Middle East as well as increasing tensions between the U.S. and China. In response to heightened conflict, such as the Russia-Ukraine war, governments may impose export controls and broad financial and economic sanctions. Our business and operations may be further impacted by the imposition of tariffs, trade protection measures or other policies - including data localization laws and restrictions on data transfers - adopted by any country that favor domestic companies and technologies over foreign competitors. Additional sanctions or other measures may be imposed by the global community, including but not limited to limitations on our ability to file, prosecute and maintain patents, trademarks and other intellectual property rights. Furthermore, in some countries, action may be taken that allows companies and individuals to exploit inventions owned by patent holders from the United States and many other countries without consent or compensation and we may not be able to prevent third parties from practicing the Company's inventions or from selling or importing products. In addition, the U.S. government has imposed and/or announced the potential imposition of tariffs on products manufactured in other jurisdictions.",
+                  "after": "While certain of the announced tariffs have been delayed, the U.S. government may in the future pause, reimpose or increase tariffs, and countries subject to such tariffs have and in the future may impose reciprocal tariffs or other restrictive trade measures in response. Any of these actions could increase uncertainties and associated risks relating to the Company’s global operations.",
+                  "quote_start_in_paragraph": 452,
+                  "quote_end_in_paragraph": 626
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "This was partially offset by China volume-based procurement across all platforms and competitive pressures in Energy and Endocutters.",
+                "char_start": 19702,
+                "char_end": 19835,
+                "context": {
+                  "before": "* Percentage greater than 100% or not meaningful",
+                  "paragraph": "The Surgery franchise achieved sales of $10.1 billion in 2025, representing an increase of 3.0% from 2024. Growth in Advanced Surgery was primarily due to the strength of the portfolio and commercial execution in Biosurgery as well as new products in Endocutters. This was partially offset by China volume-based procurement across all platforms and competitive pressures in Energy and Endocutters. Growth in General Surgery was primarily driven by technology penetration and upgrades within the differentiated Wound Closure portfolio. This growth was partially offset by the impact from divestitures.",
+                  "after": "The Orthopaedics franchise achieved sales of $9.3 billion in 2025, representing an increase of 1.1% from 2024. All platforms were negatively impacted by revenue disruption from the previously announced Orthopaedics restructuring, which is now substantially complete, the negative impact of volume-based procurement in China and selling days. The growth in Hips was primarily due to new product launches. The growth in Knees was primarily driven by the ATTUNE portfolio, pull through related to the VELYS Robotic assisted solution. Growth in Trauma was driven by the adoption of recently launched products and commercial execution. The decline in Spine, Sports & Other was primarily driven by competitive pressures and price pressures in the U.S. Early Interventional segment partially offset by new product launches.",
+                  "quote_start_in_paragraph": 264,
+                  "quote_end_in_paragraph": 397
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:14+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 9,
+            "summary": "JNJ discloses comprehensive human capital programs for its ~138,200 employees—including J&J Learn, Global Learning Day, and J&J Flex—alongside measured results of 95% global Credo Survey participation and a low 5.8% voluntary turnover rate. It scores 9 rather than 10 because Item 1A flags intense competition for skilled healthcare talent.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "In 2025, 95% of global employees across 73 countries participated in Our Credo Survey which was offered in 36 languages.",
+                "char_start": 29076,
+                "char_end": 29196,
+                "context": {
+                  "before": "Culture and employee engagement",
+                  "paragraph": "At Johnson & Johnson, employees are guided by Our Credo, which sets forth the Company's responsibilities to patients, consumers, customers, healthcare professionals, employees, communities and shareholders. Employees worldwide must adhere to the Company’s Code of Business Conduct, which sets fundamental requirements and serves as a foundation for the Company policies, procedures and guidelines, all of which provide additional guidance on expected employee behaviors in every market where it operates. The Company conducts global surveys that offer its employees the ability to provide feedback and valuable insight to help address potential human resources risks and identify opportunities to improve. In 2025, 95% of global employees across 73 countries participated in Our Credo Survey which was offered in 36 languages.",
+                  "after": "Growth and development",
+                  "quote_start_in_paragraph": 706,
+                  "quote_end_in_paragraph": 826
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "In 2025, the Company's voluntary turnover rate was 5.8%.",
+                "char_start": 29340,
+                "char_end": 29396,
+                "context": {
+                  "before": "Growth and development",
+                  "paragraph": "To lead in the changing healthcare landscape, it is crucial that the Company continue to attract and retain top talent. In 2025, the Company's voluntary turnover rate was 5.8%. The Company believes that its employees must be equipped with the right knowledge and skills and be provided with opportunities to grow and develop in their careers. Accordingly, professional development programs and educational resources are available to all employees. The Company's objective is to foster a learning culture that helps shape each person’s unique career path while creating a robust pipeline of talent to deliver on the Company’s long-term strategies. In furtherance of this objective, the Company deploys a global approach to ensure development is for everyone, regardless of where they are on their career journey. To prioritize learning, the Company has an annual Global Learning Day in which employees are encouraged to set aside a full day to explore skill-building courses on its state-of-the-art learning platform, J&J Learn.",
+                  "after": "Our workforce",
+                  "quote_start_in_paragraph": 120,
+                  "quote_end_in_paragraph": 176
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "If we are less successful in our recruiting efforts, or if we cannot retain highly skilled workers and key leaders, our ability to develop and deliver successful products and services may be adversely affected.",
+                "char_start": 36956,
+                "char_end": 37166,
+                "context": {
+                  "before": "Our business depends on our ability to recruit and retain talented and highly skilled employees.",
+                  "paragraph": "Our continued growth requires us to recruit and retain talented employees representing many different backgrounds, experiences, and skill sets. The market for highly skilled workers and leaders in our industry is extremely competitive and our ability to compete depends on our ability to hire, develop and motivate highly skilled personnel in all areas of our organization. Maintaining our brand and reputation, as well as a credo-based work environment enables us to attract top talent. If we are less successful in our recruiting efforts, or if we cannot retain highly skilled workers and key leaders, our ability to develop and deliver successful products and services may be adversely affected. In addition, effective succession planning is important to our long-term success. Any unsuccessful implementation of our succession plans or failure to ensure effective transfer of knowledge and smooth transitions involving key employees could adversely affect our business, financial condition, or results of operations.",
+                  "after": "2025 Annual Report | 15",
+                  "quote_start_in_paragraph": 488,
+                  "quote_end_in_paragraph": 698
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:14+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 8,
+            "summary": "Management concluded disclosure controls and procedures were effective, reported no material fourth-quarter ICFR changes, referenced the independent auditor's ICFR attestation in Item 8, and disclosed a Code of Business Conduct & Ethics with prompt waiver disclosure rules. It scores 8 rather than 9-10 because Item 10 governance details and Item 8 attestation text are incorporated by reference.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "Based on this evaluation, Messrs. Duato and Wolk concluded that, as of the end of the period covered by this Report, the Company’s disclosure controls and procedures were effective.",
+                "char_start": 1172,
+                "char_end": 1353,
+                "context": {
+                  "before": "Item 9A. Controls and procedures",
+                  "paragraph": "Disclosure controls and procedures. At the end of the period covered by this Report, the Company evaluated the effectiveness of the design and operation of its disclosure controls and procedures. The Company’s disclosure controls and procedures are designed to ensure that information required to be disclosed by the Company in the reports that it files or submits under the Exchange Act is recorded, processed, summarized and reported within the time periods specified in the SEC’s rules and forms. Disclosure controls and procedures include, without limitation, controls and procedures designed to ensure that information required to be disclosed by the Company in the reports that it files or submits under the Exchange Act is accumulated and communicated to the Company’s management, including its principal executive and principal financial officers, or persons performing similar functions, as appropriate to allow timely decisions regarding required disclosure. Joaquin Duato, Chairman and Chief Executive Officer, and Joseph J. Wolk, Executive Vice President, Chief Financial Officer, reviewed and participated in this evaluation. Based on this evaluation, Messrs. Duato and Wolk concluded that, as of the end of the period covered by this Report, the Company’s disclosure controls and procedures were effective.",
+                  "after": "Reports on internal control over financial reporting. The information called for by this item is incorporated herein by reference to Management’s report on internal control over financial reporting, and the attestation regarding internal controls over financial reporting included in the report of independent registered public accounting firm included in Item 8 of this Report.",
+                  "quote_start_in_paragraph": 1139,
+                  "quote_end_in_paragraph": 1320
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "and the attestation regarding internal controls over financial reporting included in the report of independent registered public accounting firm included in Item 8 of this Report.",
+                "char_start": 1553,
+                "char_end": 1732,
+                "context": {
+                  "before": "…ess of the design and operation of its disclosure controls and procedures. The Company’s disclosure controls and procedures are designed to ensure that information required to be disclosed by the Company in the reports that it files or submits under the Exchange Act is recorded, processed, summarized and reported within the time periods specified in the SEC’s rules and forms. Disclosure controls and procedures include, without limitation, controls and procedures designed to ensure that information required to be disclosed by the Company in the reports that it files or submits under the Exchange Act is accumulated and communicated to the Company’s management, including its principal executive and principal financial officers, or persons performing similar functions, as appropriate to allow timely decisions regarding required disclosure. Joaquin Duato, Chairman and Chief Executive Officer, and Joseph J. Wolk, Executive Vice President, Chief Financial Officer, reviewed and participated in this evaluation. Based on this evaluation, Messrs. Duato and Wolk concluded that, as of the end of the period covered by this Report, the Company’s disclosure controls and procedures were effective.",
+                  "paragraph": "Reports on internal control over financial reporting. The information called for by this item is incorporated herein by reference to Management’s report on internal control over financial reporting, and the attestation regarding internal controls over financial reporting included in the report of independent registered public accounting firm included in Item 8 of this Report.",
+                  "after": "Changes in internal control over financial reporting. During the fiscal quarter ended December 28, 2025, there were no changes in the Company’s internal control over financial reporting identified in connection with the evaluation required under Rules 13a-15 and 15d-15 under the Exchange Act that have materially affected, or are reasonably likely to materially affect, the Company’s internal control over financial reporting. The Company continues to monitor and assess the effectiveness of the design and operation of its disclosure controls and procedures.",
+                  "quote_start_in_paragraph": 199,
+                  "quote_end_in_paragraph": 378
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "there were no changes in the Company’s internal control over financial reporting identified in connection with the evaluation required under Rules 13a-15 and 15d-15 under the Exchange Act that have materially affected",
+                "char_start": 1838,
+                "char_end": 2055,
+                "context": {
+                  "before": "Reports on internal control over financial reporting. The information called for by this item is incorporated herein by reference to Management’s report on internal control over financial reporting, and the attestation regarding internal controls over financial reporting included in the report of independent registered public accounting firm included in Item 8 of this Report.",
+                  "paragraph": "Changes in internal control over financial reporting. During the fiscal quarter ended December 28, 2025, there were no changes in the Company’s internal control over financial reporting identified in connection with the evaluation required under Rules 13a-15 and 15d-15 under the Exchange Act that have materially affected, or are reasonably likely to materially affect, the Company’s internal control over financial reporting. The Company continues to monitor and assess the effectiveness of the design and operation of its disclosure controls and procedures.",
+                  "after": "The Company is implementing a multi-year, enterprise-wide initiative to integrate, simplify and standardize processes and systems for the human resources, information technology, procurement, supply chain and finance functions. These are enhancements to support the growth of the Company’s financial shared service capabilities and standardize financial systems. This initiative is not in response to any identified deficiency or weakness in the Company’s internal control over financial reporting. In response to this initiative, the Company has and will continue to align and streamline the design and operation of its financial control environment.",
+                  "quote_start_in_paragraph": 105,
+                  "quote_end_in_paragraph": 322
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:14+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2024,

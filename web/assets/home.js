@@ -237,7 +237,9 @@ async function setupLocalFeatures() {
 
   const closeModal = () => { modal.hidden = true; };
   openBtn.addEventListener("click", () => {
-    statusEl.textContent = "";
+    statusEl.textContent = !status.api_version
+      ? "Note: restart glaza serve in Terminal (Ctrl+C, then .venv/bin/glaza serve) to enable the latest features."
+      : "";
     input.value = "";
     syncEmailUi();
     modal.hidden = false;
@@ -274,20 +276,28 @@ async function setupLocalFeatures() {
         const tRes = await fetch(`/api/tasks/${encodeURIComponent(task.task_id)}`);
         const t = await tRes.json();
         if (t.status === "done") {
-          statusEl.textContent = `Added ${ticker}: ${t.result.filings_downloaded} downloaded, ${t.result.filings_reused_from_cache} reused from cache.`;
+          const r = t.result;
+          const aiNote = r.auto_scored
+            ? `FY${r.latest_fiscal_year} scored automatically!`
+            : `FY${r.latest_fiscal_year ?? ""} queued for Antigravity ($0 API).`.trim();
+          statusEl.textContent = `Added ${ticker}: ${r.filings_downloaded} downloaded, ${r.filings_reused_from_cache} reused from cache. ${aiNote}`;
           [index, summary, measures] = await Promise.all([loadIndex(), loadSummary(), loadMeasures()]);
           statTiles(index);
           renderTable();
           submitBtn.disabled = false;
-          setTimeout(closeModal, 900);
+          setTimeout(closeModal, 1200);
           return;
         }
         if (t.status === "error") throw new Error(t.error);
-        statusEl.textContent = `Fetching & caching ${ticker}… (${(i + 1) * 2}s)`;
+        const stepMsg = t.progress || `Fetching & caching ${ticker}…`;
+        statusEl.textContent = `${stepMsg} (${(i + 1) * 2}s)`;
       }
       throw new Error("Timed out waiting for background task.");
     } catch (err) {
-      statusEl.innerHTML = `<span class="form-error">${esc(err.message)}</span>`;
+      const msg = (!status.api_version || String(err.message).includes("unknown action"))
+        ? "Your local glaza serve process is outdated — restart it in Terminal (Ctrl+C, then .venv/bin/glaza serve)."
+        : err.message;
+      statusEl.innerHTML = `<span class="form-error">${esc(msg)}</span>`;
       submitBtn.disabled = false;
     }
   });

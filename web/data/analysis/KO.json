@@ -271,7 +271,680 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-03T10:49:16+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 10,
+            "summary": "Coca-Cola discloses NIST framework alignment, external penetration tests and tabletop exercises, a CISO with over 25 years of experience chairing a quarterly oversight council, Audit Committee reporting, third-party and bottler risk programs, and an explicit no-material-impact statement. Every criterion for the 9-10 band is met in full.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "Our practices are generally developed from, and benchmarked against, recognized cybersecurity frameworks, such as the National Institute of Standards and Technology Cybersecurity Framework.",
+                "char_start": 1408,
+                "char_end": 1597,
+                "context": {
+                  "before": "We face various cybersecurity risks, including, but not limited to, risks related to unauthorized access, misuse, data theft, computer viruses, system disruptions, ransomware, malicious software and other intrusions. We utilize a multilayered, proactive approach to identify, evaluate, mitigate and prevent potential cybersecurity and information security threats through our cybersecurity risk management program. Our cybersecurity risk management program is integrated into our broader Enterprise Risk Management (“ERM”) program, which is designed to identify, assess, prioritize and mitigate risks across the organization to enhance our resilience and support the achievement of our strategic objectives. This integrated approach helps ensure that cyber risks are not viewed in isolation, but are assessed, prioritized and managed in alignment with the Company’s operational, financial and strategic risks, assisting the Company in more effectively managing interdependencies among risks and enhancing risk mitigation strategies.",
+                  "paragraph": "We devote significant resources to protecting the security of our computer systems, software, networks and other technology assets. Our efforts are designed to adapt with the evolution of information security risks and appropriate best practices and include physical, administrative and technical safeguards. Our practices are generally developed from, and benchmarked against, recognized cybersecurity frameworks, such as the National Institute of Standards and Technology Cybersecurity Framework. Our acquired businesses and consolidated bottling operations maintain separate cybersecurity systems and environments that may differ in scope and complexity from our own. However, for all consolidated entities, our cybersecurity risk management program is designed to help coordinate the Company’s identification of, response to and recovery from cybersecurity incidents and includes processes to triage, assess the severity of, escalate, contain, investigate and remediate incidents, as well as to comply with applicable legal obligations.",
+                  "after": "Our internal audit team assesses the effectiveness of our internal controls relating to cybersecurity. Our management team also engages certain outside advisors and consultants to assist in the identification, oversight, evaluation and management of cybersecurity risks on a regular basis, as well as to advise on specific topics. For example, we conduct tests that help discover potential vulnerabilities, including external penetration testing and tabletop and other exercises, to evaluate our core information systems and cybersecurity practices that enable improved decision-making and prioritization, as well as to promote monitoring and reporting across compliance functions. As part of our overall risk mitigation strategy, the Company also maintains cybersecurity insurance coverage; however, such insurance may not be sufficient in type or amount to cover us against claims related to security breaches, cyberattacks and other related incidents.",
+                  "quote_start_in_paragraph": 309,
+                  "quote_end_in_paragraph": 498
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "Our current CISO received his Master of Business Administration degree from Columbia University and has over 25 years of cybersecurity experience, including relevant prior senior leadership positions held with three other large companies.",
+                "char_start": 5094,
+                "char_end": 5332,
+                "context": {
+                  "before": "Cybersecurity Governance and Oversight",
+                  "paragraph": "The Company’s cybersecurity risk management program is supervised by our CISO, who reports directly to the Company’s Chief Information Officer (“CIO”). The CISO and his team are responsible for leading enterprise-wide cybersecurity strategy, policy, standards, architecture and processes. Our current CISO received his Master of Business Administration degree from Columbia University and has over 25 years of cybersecurity experience, including relevant prior senior leadership positions held with three other large companies.",
+                  "after": "The CISO chairs the Company’s Cybersecurity Oversight Council, a cross-functional management committee that drives awareness, ownership and alignment across broad governance and risk stakeholder groups for effective cybersecurity risk management. The Cybersecurity Oversight Council is sponsored by the Company’s Global General Counsel and CIO and is composed of senior leaders from our privacy, legal, information technology, cybersecurity, internal audit, and global security and asset protection functions, among others. Subject matter experts are also invited, as appropriate. The Cybersecurity Oversight Council meets at least quarterly and has responsibility for oversight and validation of the Company’s cybersecurity strategic direction, risks, threats and priorities. The Cybersecurity Oversight Council acts in alignment with the Company’s Risk Steering Committee, another cross-functional management committee, which provides strategic direction and oversight over the Company’s ERM program. The CISO and his team are informed about and monitor the prevention, detection, mitigation and remediation of cybersecurity incidents in accordance with the Company’s cyber incident response plan.",
+                  "quote_start_in_paragraph": 289,
+                  "quote_end_in_paragraph": 527
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "We do not believe that there are currently any risks from known cybersecurity threats that have materially affected or are reasonably likely to materially affect the Company",
+                "char_start": 3983,
+                "char_end": 4156,
+                "context": {
+                  "before": "In order to oversee and identify risks from cybersecurity threats associated with the Company’s independent bottling partners, distributors, wholesalers, retailers and other business partners, as well as our use of third-party service providers, we maintain a third-party risk management program designed to help protect against the misuse of information technology. We have various processes and procedures to evaluate cybersecurity threats associated with third parties, including requiring key third-party service providers to complete initial and periodic security assessments. In addition, our Global Chief Information Security Officer (“CISO”) and other senior leaders regularly meet with key bottling partners to discuss cybersecurity risks and mitigation programs in order to advance risk management capabilities and proactively share cybersecurity guidelines and best practices.",
+                  "paragraph": "We do not believe that there are currently any risks from known cybersecurity threats that have materially affected or are reasonably likely to materially affect the Company, including our business strategy, results of operations or financial condition. However, we have been the target of cyberattacks and expect them to continue as cybersecurity threats have been rapidly evolving in sophistication and becoming more prevalent in the industry. We cannot eliminate all risks from cybersecurity threats or provide assurances that we have not experienced an undetected cybersecurity incident in the past or that we will not experience such an incident in the future. For more information on the risks from cybersecurity threats that we face, refer to Part I, “Item 1A. Risk Factors.”",
+                  "after": "Cybersecurity Governance and Oversight",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 173
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 6,
+            "summary": "The filing details named sustainability and social programs across E, S, and G—such as Done Sustainably, recycled packaging, renewable energy, Thrive, pay equity reviews, and board sustainability oversight. However, it stays in the 5-6 band rather than 7-8 because no specific quantitative ESG goals or progress metrics are reported in the 10-K.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Done Sustainably. We grow our business with an aim to achieve positive change and build a more sustainable future.",
+                "char_start": 1778,
+                "char_end": 1892,
+                "context": {
+                  "before": "•Loved Brands. We craft meaningful brands and a choice of drinks that people love and enjoy and that refresh them in body and spirit.",
+                  "paragraph": "•Done Sustainably. We grow our business with an aim to achieve positive change and build a more sustainable future.",
+                  "after": "•For a Better Shared Future. We invest to improve people’s lives, from our employees to our suppliers and customers, to our investors, and to the communities we call home.",
+                  "quote_start_in_paragraph": 1,
+                  "quote_end_in_paragraph": 115
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We have established and publicly announced sustainability goals and aspirations. These voluntary goals reflect our current plans and aspirations, are not guarantees that we will be able to achieve them",
+                "char_start": 79592,
+                "char_end": 79793,
+                "context": {
+                  "before": "Our business is subject to evolving sustainability regulatory requirements and expectations, which exposes us to increased costs and legal and reputational risks.",
+                  "paragraph": "We have established and publicly announced sustainability goals and aspirations. These voluntary goals reflect our current plans and aspirations, are not guarantees that we will be able to achieve them, and are subject to change. Our ability to achieve our sustainability goals and aspirations and to accurately and transparently report our progress presents numerous operational, financial, legal and other risks and is dependent on the actions of our bottling partners, suppliers and other third parties, some of which are outside of our control, and certain of our goals may also require collaboration with industry peers, local governments and civil society. If we are unable to meet our goals or evolving stakeholder expectations and industry standards, or if we are perceived to have not responded appropriately to the growing concern for sustainability issues, our reputation, and therefore our ability to sell products, could be negatively impacted. In addition, in recent years, investor advocacy groups and certain institutional investors have placed increasing importance on sustainability. If, as a result of their assessment of our sustainability practices, certain investors are unsatisfied with our actions or progress, they may reconsider their investment in our Company. At the same time, there also exists “anti-ESG” sentiment among certain stakeholders and government entities, which may result",
+                  "after": "in scrutiny, reputational risk, product boycotts, lawsuits or market access restrictions from these parties regarding our sustainability policies, practices or initiatives.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 201
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "Coca-Cola discloses concrete physical and transition risks—water scarcity and quality for bottling, weather impacts on citrus and agricultural inputs, and carbon and plastic-packaging regulations—partially mitigated by recycling and renewable energy actions. This ordinary but real exposure fits the 5-6 band rather than 3-4 or 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Climate change may also exacerbate extreme weather, resulting in water scarcity or flooding, and cause a further deterioration of water quality in affected regions",
+                "char_start": 89890,
+                "char_end": 90053,
+                "context": {
+                  "before": "Climate change and legal or regulatory responses thereto may have a long-term adverse impact on our business and results of operations.",
+                  "paragraph": "There is ongoing concern that a gradual increase in global average temperatures due to increased concentration of carbon dioxide and other greenhouse gases in the atmosphere is causing significant changes in weather patterns around the globe and an increase in the frequency and severity of natural disasters. Decreased agricultural productivity in certain regions of the world as a result of changing weather patterns may limit the availability or increase the cost of key agricultural commodities, such as sugarcane, corn, sugar beets, citrus and other fruits, coffee and tea, which are important ingredients for our products, and could impact the food security of communities around the world. Climate change may also exacerbate extreme weather, resulting in water scarcity or flooding, and cause a further deterioration of water quality in affected regions, which could limit water availability for the Coca-Cola system’s bottling operations. Increased frequency or duration of extreme weather conditions could also impair production capabilities, disrupt our supply chain or impact demand for our products. Ongoing concern over climate change also may result in additional legal or regulatory requirements designed to reduce or mitigate the effects of carbon dioxide and other greenhouse gas emissions on the environment, and/or may result in increased disclosure obligations. Increased energy or compliance costs and expenses due to increased legal or regulatory requirements may cause disruptions in, or an increase in the costs associated with, the manufacturing and distribution of our beverage products. The physical effects and transition costs of climate change and legal, regulatory or market initiatives to address climate change could have a long-term adverse impact on our business and results of operations. In addition, we and our bottling partners have taken, and continue to take, actions to reduce the Coca-Cola system’s carbon footprint, for example, by increasing our use of recycled packaging materials, expanding our renewable energy usage, and participating in environmental and sustainability programs and initiatives organized or sponsored by nongovernmental organizations and other groups to reduce greenhouse gas emissions industrywide. If we fail to achieve or improperly report on our progress toward achieving our emission reduction goals, or if we and our bottling partners discontinue our sustainability initiatives to reduce the Coca-Cola system’s carbon footprint, the resulting negative publicity could adversely affect consumer preference for our beverage products.",
+                  "after": "Adverse weather conditions could reduce the demand for our products.",
+                  "quote_start_in_paragraph": 697,
+                  "quote_end_in_paragraph": 860
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "The physical effects and transition costs of climate change and legal, regulatory or market initiatives to address climate change could have a long-term adverse impact on our business and results of operations.",
+                "char_start": 90807,
+                "char_end": 91017,
+                "context": {
+                  "before": "Climate change and legal or regulatory responses thereto may have a long-term adverse impact on our business and results of operations.",
+                  "paragraph": "There is ongoing concern that a gradual increase in global average temperatures due to increased concentration of carbon dioxide and other greenhouse gases in the atmosphere is causing significant changes in weather patterns around the globe and an increase in the frequency and severity of natural disasters. Decreased agricultural productivity in certain regions of the world as a result of changing weather patterns may limit the availability or increase the cost of key agricultural commodities, such as sugarcane, corn, sugar beets, citrus and other fruits, coffee and tea, which are important ingredients for our products, and could impact the food security of communities around the world. Climate change may also exacerbate extreme weather, resulting in water scarcity or flooding, and cause a further deterioration of water quality in affected regions, which could limit water availability for the Coca-Cola system’s bottling operations. Increased frequency or duration of extreme weather conditions could also impair production capabilities, disrupt our supply chain or impact demand for our products. Ongoing concern over climate change also may result in additional legal or regulatory requirements designed to reduce or mitigate the effects of carbon dioxide and other greenhouse gas emissions on the environment, and/or may result in increased disclosure obligations. Increased energy or compliance costs and expenses due to increased legal or regulatory requirements may cause disruptions in, or an increase in the costs associated with, the manufacturing and distribution of our beverage products. The physical effects and transition costs of climate change and legal, regulatory or market initiatives to address climate change could have a long-term adverse impact on our business and results of operations. In addition, we and our bottling partners have taken, and continue to take, actions to reduce the Coca-Cola system’s carbon footprint, for example, by increasing our use of recycled packaging materials, expanding our renewable energy usage, and participating in environmental and sustainability programs and initiatives organized or sponsored by nongovernmental organizations and other groups to reduce greenhouse gas emissions industrywide. If we fail to achieve or improperly report on our progress toward achieving our emission reduction goals, or if we and our bottling partners discontinue our sustainability initiatives to reduce the Coca-Cola system’s carbon footprint, the resulting negative publicity could adversely affect consumer preference for our beverage products.",
+                  "after": "Adverse weather conditions could reduce the demand for our products.",
+                  "quote_start_in_paragraph": 1614,
+                  "quote_end_in_paragraph": 1824
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 7,
+            "summary": "Management expresses confidence that the company is well positioned to create value, citing operating cash flow as a fundamental strength and pricing power against inflation. It remains in 7-8 rather than 9-10 because it factually notes mixed regional volumes, a 12% FX hit to operating income, and trademark valuation sensitivity.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Despite the dynamic world in which we are currently operating, we believe we are well positioned to create value for our Company and our stakeholders.",
+                "char_start": 6616,
+                "char_end": 6766,
+                "context": {
+                  "before": "We operate in the highly competitive commercial beverage industry. We face strong competition from numerous other general and specialty beverage companies. We, along with other beverage companies, are affected by a number of factors, including, but not limited to, the cost to manufacture and distribute products, consumer spending, economic conditions, availability and quality of water, consumer preferences, inflation, geopolitical conditions (including international conflicts), local and national laws and regulations, foreign currency exchange rate fluctuations, fuel prices, weather patterns and health crises.",
+                  "paragraph": "Despite the dynamic world in which we are currently operating, we believe we are well positioned to create value for our Company and our stakeholders. In an effort to support our future growth, we are continuing to invest in our portfolio of brands, our strategic capabilities and our people. We are focused on the following growth pillars: shaping a portfolio of loved brands; transforming our marketing and innovation agenda; optimizing the Coca-Cola ecosystem; building talent and capabilities; and enhancing our license to win.",
+                  "after": "Challenges and Risks",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 150
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "In 2025, fluctuations in foreign currency exchange rates, including the effects of our hedging activities, unfavorably impacted consolidated operating income by 12% due to a stronger U.S. dollar compared to certain foreign currencies",
+                "char_start": 64820,
+                "char_end": 65053,
+                "context": {
+                  "before": "Operating income was $13,762 million in 2025, compared to $9,992 million in 2024, an increase of $3,770 million, or 38%. The increases in operating income and operating margin were primarily driven by lower other operating charges, due to the prior year remeasurement of our contingent consideration liability to fair value in conjunction with the fairlife acquisition, concentrate sales volume growth of 1% and favorable pricing initiatives. These items were partially offset by higher commodity costs and an unfavorable foreign currency exchange rate impact.",
+                  "paragraph": "In 2025, fluctuations in foreign currency exchange rates, including the effects of our hedging activities, unfavorably impacted consolidated operating income by 12% due to a stronger U.S. dollar compared to certain foreign currencies, including the Mexican peso, Argentine peso, Brazilian real and Turkish lira, which had an unfavorable impact on our Latin America and EMEA operating segments. The unfavorable impact of a stronger U.S. dollar compared to the currencies listed above was partially offset by the impact of a weaker U.S. dollar compared to certain other foreign currencies, including the euro and British pound, which had a favorable impact on our EMEA operating segment. Refer to the heading “Liquidity, Capital Resources and Financial Position — Foreign Exchange” below.",
+                  "after": "The Company’s EMEA operating segment reported operating income of $4,298 million and $4,255 million for the years ended December 31, 2025 and 2024, respectively. The increase in operating income was primarily driven by an increase in concentrate sales volume of 4% and favorable pricing initiatives, partially offset by higher commodity costs, increased marketing spending, higher operating expenses, an unfavorable foreign currency exchange rate impact of 5% and the impact of divestiture activity.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 233
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 8,
+            "summary": "Coca-Cola articulates five clear growth pillars, a capital allocation hierarchy including approximately $2.2 billion in 2026 capex, bottling refranchising, and digital e-commerce investments. It stops short of 9-10 because multi-year quantitative operating targets or milestones are not specified.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "We are focused on the following growth pillars: shaping a portfolio of loved brands; transforming our marketing and innovation agenda; optimizing the Coca-Cola ecosystem; building talent and capabilities; and enhancing our license to win.",
+                "char_start": 6909,
+                "char_end": 7147,
+                "context": {
+                  "before": "We operate in the highly competitive commercial beverage industry. We face strong competition from numerous other general and specialty beverage companies. We, along with other beverage companies, are affected by a number of factors, including, but not limited to, the cost to manufacture and distribute products, consumer spending, economic conditions, availability and quality of water, consumer preferences, inflation, geopolitical conditions (including international conflicts), local and national laws and regulations, foreign currency exchange rate fluctuations, fuel prices, weather patterns and health crises.",
+                  "paragraph": "Despite the dynamic world in which we are currently operating, we believe we are well positioned to create value for our Company and our stakeholders. In an effort to support our future growth, we are continuing to invest in our portfolio of brands, our strategic capabilities and our people. We are focused on the following growth pillars: shaping a portfolio of loved brands; transforming our marketing and innovation agenda; optimizing the Coca-Cola ecosystem; building talent and capabilities; and enhancing our license to win.",
+                  "after": "Challenges and Risks",
+                  "quote_start_in_paragraph": 293,
+                  "quote_end_in_paragraph": 531
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Our current capital allocation priorities are as follows: investing wisely to support our business operations, continuing to grow our dividend payment, enhancing our beverage portfolio and capabilities through consumer-centric acquisitions",
+                "char_start": 81668,
+                "char_end": 81907,
+                "context": {
+                  "before": "The Company has a trade accounts receivable factoring program in certain countries. Under this program, we can elect to sell trade accounts receivables to unaffiliated financial institutions at a discount. In these factoring arrangements, for ease of administration, the Company collects customer payments related to the factored receivables and remits those payments to the financial institutions. The Company sold $14,710 million and $21,873 million of trade accounts receivables under this program during the years ended December 31, 2025 and 2024, respectively. The costs of factoring such receivables were $60 million and $114 million for the years ended December 31, 2025 and 2024, respectively. The cash received from the financial institutions is classified within the operating activities section in our consolidated statement of cash flows.",
+                  "paragraph": "Our current capital allocation priorities are as follows: investing wisely to support our business operations, continuing to grow our dividend payment, enhancing our beverage portfolio and capabilities through consumer-centric acquisitions, and using excess cash to repurchase shares over time. We currently expect 2026 capital expenditures to be approximately $2.2 billion. During 2026, we also expect to repurchase shares to offset dilution resulting from employee stock-based compensation plans.",
+                  "after": "We are currently in litigation with the IRS for tax years 2007 through 2009. On November 18, 2020, the Tax Court issued the Opinion in which it predominantly sided with the IRS. On November 8, 2023, the Tax Court issued a supplemental opinion, siding with the IRS in concluding both that certain U.S. tax regulations (known as the blocked-income regulations) that address the effect of certain Brazilian legal restrictions on royalty payments by the Company’s licensee in Brazil apply to the Company’s operations and that the Tax Court opinion in the 3M case controlled as to the validity of those regulations. On October 1, 2025, the U.S. Court of Appeals for the Eighth Circuit issued an opinion reversing the judgment of the Tax Court in the 3M case. In its decision, the court concluded that the blocked-income regulation was inconsistent with IRC Section 482 and that the IRS therefore could not reallocate income from 3M’s subsidiary in Brazil to 3M in contravention of Brazilian restrictions on the payment of royalties. Further, the U.S. Court of Appeals for the Eighth Circuit specifically rejected the IRS’ argument that the ability of 3M’s subsidiary in Brazil to pay dividends, rather th…",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 239
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 9,
+            "summary": "Commanding 2.2 billion of 65 billion daily beverage servings across 200+ countries, Coca-Cola pairs iconic brands and trade-secret formulas with a worldwide bottler distribution system. Competitive threats from global peers, microbrands, and concentrated retailers keep it at 9 rather than 10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Beverages bearing trademarks owned by or licensed to the Company account for 2.2 billion of the estimated 65 billion servings of all beverages consumed worldwide every day.",
+                "char_start": 1064,
+                "char_end": 1236,
+                "context": {
+                  "before": "The Coca-Cola Company is a total beverage company, and beverage products bearing our trademarks, sold in the United States since 1886, are now sold in more than 200 countries and territories. We own or license and market numerous beverage brands, which we group into the following categories: Trademark Coca-Cola; sparkling flavors; water, sports, coffee and tea; juice, value-added dairy and plant-based beverages; and emerging beverages. We own and market several of the world’s largest nonalcoholic sparkling soft drink brands, including Coca-Cola, Sprite, Coca-Cola Zero Sugar, Fanta and Diet Coke/Coca-Cola Light.",
+                  "paragraph": "We make our branded beverage products available to consumers throughout the world through our network of independent bottling partners, distributors, wholesalers and retailers as well as our consolidated bottling and distribution operations. Beverages bearing trademarks owned by or licensed to the Company account for 2.2 billion of the estimated 65 billion servings of all beverages consumed worldwide every day.",
+                  "after": "We believe our success depends on our ability to connect with consumers by providing them with a wide variety of beverage options to meet their desires, needs and lifestyles. Our success further depends on the ability of our people to execute effectively, every day.",
+                  "quote_start_in_paragraph": 242,
+                  "quote_end_in_paragraph": 414
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Our competitive strengths include leading brands with high levels of consumer recognition and loyalty; a worldwide network of bottlers and distributors of Company products; sophisticated marketing capabilities; and a talented group of dedicated employees.",
+                "char_start": 29570,
+                "char_end": 29825,
+                "context": {
+                  "before": "Competitive factors impacting our business include, but are not limited to, pricing, advertising, sales promotion programs, in-store displays and point-of-sale marketing, digital marketing, product and ingredient innovation, availability, increased efficiency in production techniques, the introduction of new packaging as well as new vending and dispensing equipment, contracting with marketing assets (theaters, sports arenas, universities, etc.), and brand and trademark development and protection.",
+                  "paragraph": "Our competitive strengths include leading brands with high levels of consumer recognition and loyalty; a worldwide network of bottlers and distributors of Company products; sophisticated marketing capabilities; and a talented group of dedicated employees. Our competitive challenges include strong competitors in all geographic regions; in many countries, a concentrated retail sector with powerful buyers able to freely choose among Company products, products of competitive beverage suppliers and individual retailers’ own store or private-label beverage brands; new industry entrants; and dramatic shifts in consumer shopping methods and patterns due to a rapidly evolving digital landscape.",
+                  "after": "Raw Materials",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 255
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 5,
+            "summary": "One independent bottler accounted for 10% of 2025 net operating revenues, and the company relies heavily on independent bottling partners as its primary concentrate sales channel. This 10% customer threshold and channel reliance align directly with the 5-6 band rather than 7-8 or 3-4.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "For the year ended December 31, 2025, one bottler accounted for 10% of our net operating revenues, which are reflected in our EMEA and Asia Pacific operating segments.",
+                "char_start": 39230,
+                "char_end": 39397,
+                "context": {
+                  "before": "We rely on our bottling partners for a significant portion of our business. If we are unable to maintain good relationships with our bottling partners, our business could suffer.",
+                  "paragraph": "We generate a significant portion of our net operating revenues by selling concentrates and syrups to independent bottling partners. For the year ended December 31, 2025, one bottler accounted for 10% of our net operating revenues, which are reflected in our EMEA and Asia Pacific operating segments. As independent companies, our bottling partners, some of which are publicly traded companies, make their own business decisions that may not always align with our interests. In addition, some of our bottling partners have the right to manufacture or distribute their own products or certain products of other beverage companies. If we are unable to maintain operating and strategic alignment or agree on appropriate pricing and marketing and advertising support, or if our bottling partners are not satisfied with our brand innovation and development efforts, they may take actions that, while maximizing their own short-term profits, may be detrimental to our Company or our brands, or they may devote more of their resources to business opportunities or products other than those of the Company. Further, actions by our bottling partners, including related to product quality, safety, marketing practices, labor relations, regulatory compliance, sustainability, or other matters could adversely affect the reputation, consumer perception, or value of our brands, even if we are not directly responsible for such actions. Such actions could, in the long term, have an adverse effect on our profitability.",
+                  "after": "If our bottling partners’ financial condition deteriorates, our business and financial results could be affected.",
+                  "quote_start_in_paragraph": 133,
+                  "quote_end_in_paragraph": 300
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "we therefore derive a significant portion of our net operating revenues from sales of concentrates and syrups to independent bottling partners.",
+                "char_start": 40831,
+                "char_end": 40974,
+                "context": {
+                  "before": "If our bottling partners’ financial condition deteriorates, our business and financial results could be affected.",
+                  "paragraph": "In the vast majority of our markets, our products are sold and distributed by independent bottling partners, and we therefore derive a significant portion of our net operating revenues from sales of concentrates and syrups to independent bottling partners. Accordingly, the success of our business depends in part on our bottling partners’ financial strength and profitability. While under our agreements with our bottling partners we generally have the right to unilaterally change the prices we charge for our concentrates and syrups, our ability to do so may be materially limited by our bottling partners’ financial condition and their ability to pass price increases along to their customers. In addition, we have investments in certain of our bottling partners, which we account for under the equity method, and our operating results include our proportionate share of such bottling partners’ income or loss. Our bottling partners’ financial condition is affected in large part by conditions and events that are beyond our and their control, including competitive and general market conditions; the availability of capital and other financing resources on reasonable terms; loss of major customers; changes in or additional regulations; or disruptions of bottling operations that may be caused by strikes, work stoppages, labor unrest, natural disasters, international conflicts, acts of war, health epidemics, pandemics or other catastrophic events. A deterioration of the financial condition or results of operations of one or more of our major bottling partners could adversely affect our net operating revenues from sales of concentrates and syrups; and, if such deterioration involves one or more of our equity method investee bottling partners, it could also result in a decrease in our equity income and/or impairments of our equity method investments.",
+                  "after": "We may from time to time engage in refranchising activities or divestitures of certain brands or businesses, which could adversely affect our business and results of operations.",
+                  "quote_start_in_paragraph": 113,
+                  "quote_end_in_paragraph": 256
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "While major nutritive sweeteners are widely available, critical inputs such as sucralose (mainly U.S. and China), orange juice (primarily Florida and Brazil via Cutrale), and aluminum cans depend on limited or sole suppliers and face weather and disease risks. This fits 5-6 rather than 7-8 or 3-4.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We purchase sucralose, which we consider a critical raw material, from suppliers mainly in the United States and also China.",
+                "char_start": 33100,
+                "char_end": 33224,
+                "context": {
+                  "before": "…ch key ingredients for our products are derived and manufactured. For example, drought conditions in certain parts of the United States or in other major corn-producing areas of the world may negatively affect the supply of corn, which in turn may result in shortages of and higher prices for HFCS. The principal nutritive sweetener used by our business outside the United States is sucrose (i.e., table sugar), which is also available from numerous sources and has historically been subject to fluctuations in its market price. Our Company generally has not experienced any difficulties in obtaining its requirements for nutritive sweeteners. In the United States, our bottlers, with the assistance of Coca-Cola Bottlers’ Sales & Services Company LLC (“CCBSS”) and based on terms that the Company negotiates, purchase HFCS to meet our and our bottlers’ requirements. CCBSS is a limited liability company that is owned by authorized Coca-Cola bottlers doing business in the United States and Canada. Among other things, CCBSS provides procurement services to our North American operations and to our U.S. and Canadian bottling partners for the purchase of various goods and services, including HFCS.",
+                  "paragraph": "The principal non-nutritive sweeteners we use in our business are aspartame, acesulfame potassium, sucralose, saccharin, cyclamate and steviol glycosides. Generally, these raw materials are readily available from numerous sources. We purchase sucralose, which we consider a critical raw material, from suppliers mainly in the United States and also China. Our Company generally has not experienced major difficulties in obtaining its requirements for non-nutritive sweeteners.",
+                  "after": "Juice and juice concentrate from various fruits, particularly orange juice and orange juice concentrate, are the principal raw materials for our juice and juice drink products. We source our orange juice and orange juice concentrate from Florida and the Southern Hemisphere, with Brazil representing our primary sourcing location. We work closely with Cutrale Citrus Juices U.S.A., Inc., our primary supplier of orange juice from Florida and Brazil, to ensure an adequate supply of orange juice and orange juice concentrate that meets our Company’s standards. However, the citrus industry is impacted by citrus greening disease and the variability of weather conditions that can affect the quality and supply of orange juice and orange juice concentrate. In particular, freezing weather or hurricanes in central Florida may result in shortages and higher prices for orange juice and orange juice concentrate throughout the industry. In addition, changing weather patterns are adversely affecting citrus production, contributing to challenges such as citrus greening disease and droughts, which have resulted in a reduced number of citrus trees and increased grower costs and prices.",
+                  "quote_start_in_paragraph": 231,
+                  "quote_end_in_paragraph": 355
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Some of the raw materials and supplies used in the production of our products are available from a limited number of suppliers, or from a sole supplier",
+                "char_start": 13348,
+                "char_end": 13499,
+                "context": {
+                  "before": "Disruption of our supply chain, including increased commodity, raw material, packaging, energy, transportation and other input costs, may adversely affect our financial condition or results of operations.",
+                  "paragraph": "At times, we have experienced, and could continue to experience, disruptions in our manufacturing operations and supply chain. In connection with our manufacturing and bottling operations, we and our bottling partners are dependent upon, among other things, various ingredients and other raw materials and packaging materials. For additional information on the raw materials and supplies we use in our business, refer to the heading “Raw Materials” set forth in Part I, “Item 1. Business” of this report. Some of the raw materials and supplies used in the production of our products are available from a limited number of suppliers, or from a sole supplier, or are in short supply when seasonal demand is at its peak. We and our bottling partners may not be able to maintain favorable arrangements and relationships with these suppliers, and our contingency plans may not be effective in preventing disruptions that may arise from shortages of any ingredients or other raw materials. Furthermore, some of our suppliers are located in countries experiencing political instability or other risks and/or unfavorable economic conditions. In addition, adverse and extreme weather conditions may affect the supply of agricultural commodities from which key ingredients for our products are derived and manufactured. Any sustained or significant disruption to the manufacturing or sourcing of products or materials could increase costs and interrupt product supply, which could adversely impact our business.",
+                  "after": "We and our independent bottlers operate a large fleet of trucks and other motor vehicles to distribute beverage products to customers. In addition, we and our independent bottlers use a significant amount of electricity, natural gas and other energy sources to operate production plants, bottling plants and distribution facilities. Increases in energy demand have in the past resulted, and could in the future result, in higher energy prices, impacting us and our independent bottlers.",
+                  "quote_start_in_paragraph": 505,
+                  "quote_end_in_paragraph": 656
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "Coca-Cola operates under extensive global food, environmental, packaging, privacy, and tax regulations and discloses ongoing IRS litigation for tax years 2007–2009 alongside ordinary-course lawsuits. Because management expects to manage litigation outcomes and existing rules have not been materially adverse, it sits in 5-6 rather than 3-4 or 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "We are currently in litigation with the IRS for tax years 2007 through 2009. Refer to Note 12 of Notes to Consolidated Financial Statements for additional information on the tax litigation.",
+                "char_start": 74887,
+                "char_end": 75076,
+                "context": {
+                  "before": "Our effective tax rate reflects the tax impact of having significant operations outside the United States, which are generally taxed at rates different than the statutory U.S. federal tax rate. As a result of employment actions and capital investments made by the Company, certain tax jurisdictions provide income tax incentive grants, including Brazil, Costa Rica, Singapore and Eswatini. The terms of these grants expire from 2031 to 2045. We anticipate that we will be able to extend or renew the grants in these locations. The decision of whether we decide to pursue the renewal of these grants and the impact of the grants going forward is dependent on various factors. Tax incentive grants favorably impacted our income tax expense by $383 million and $346 million for the years ended December 31, 2025 and 2024, respectively. In addition, our effective tax rate reflects the benefits of having significant earnings generated in investments accounted for under the equity method. Also included in our effective tax rate is the tax impact associated with several countries enacting global minimum tax regulations.",
+                  "paragraph": "We are currently in litigation with the IRS for tax years 2007 through 2009. Refer to Note 12 of Notes to Consolidated Financial Statements for additional information on the tax litigation.",
+                  "after": "As of December 31, 2025, the gross amount of unrecognized tax benefits was $857 million. If the Company were to prevail on all uncertain tax positions, the net effect would be a benefit of $581 million, exclusive of any benefits related to interest and penalties. The remaining $276 million primarily represents tax benefits that would be received in different tax jurisdictions in the event the Company did not prevail on all uncertain tax positions. Refer to Note 15 of Notes to Consolidated Financial Statements for additional information.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 189
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We are party to various litigation claims and legal proceedings in the ordinary course of business, including, but not limited to, those arising out of our advertising and marketing practices, product claims and labels, competition",
+                "char_start": 54945,
+                "char_end": 55176,
+                "context": {
+                  "before": "Litigation claims or legal proceedings could expose us to significant liabilities and damage our reputation.",
+                  "paragraph": "We are party to various litigation claims and legal proceedings in the ordinary course of business, including, but not limited to, those arising out of our advertising and marketing practices, product claims and labels, competition, distribution and pricing, ingredients or processing, personal data protection and privacy, intellectual property and commercial disputes, tax disputes, and environmental and employment matters. We evaluate these litigation claims and legal proceedings to assess the likelihood of unfavorable outcomes and to estimate, if possible, the amount of potential losses. Based on these assessments and estimates, we establish reserves and/or disclose the relevant litigation claims or legal proceedings, as appropriate. These assessments and estimates are based on the information available to management at the time and involve a significant amount of management judgment. Actual outcomes or losses may differ materially from our current assessments and estimates.",
+                  "after": "We conduct business in markets with high-risk legal compliance environments, which exposes us to increased legal and reputational risk.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 231
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 5,
+            "summary": "The filing highlights R&D partnerships for noncaloric sweeteners and flavors, packaging innovation, and e-commerce transformation, organized through global marketing category teams. However, it scores 5 rather than 7-8 because no R&D spending figures or quantitative pipeline metrics are disclosed.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "We remain committed to innovation and to partnering with suppliers to invest in research and development of new noncaloric sweeteners and flavors",
+                "char_start": 8388,
+                "char_end": 8533,
+                "context": {
+                  "before": "•market responsibly, including no advertising targeted to children under 13.",
+                  "paragraph": "We remain committed to innovation and to partnering with suppliers to invest in research and development of new noncaloric sweeteners and flavors that help us create great tasting beverages, including options with low or no calories.",
+                  "after": "Evolving Consumer Product Preferences",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 145
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The operating units work closely with the global marketing category leadership teams to stay close to the consumer, accelerate the impact of innovation, and better integrate the business end-to-end across markets.",
+                "char_start": 3590,
+                "char_end": 3803,
+                "context": {
+                  "before": "•Bottling Investments",
+                  "paragraph": "Additionally, our operating structure includes operating units, which sit under our four geographic operating segments. The operating units are focused on regional and local execution and are highly interconnected, with the goal of eliminating duplication of resources and scaling new products more quickly. The operating units work closely with the global marketing category leadership teams to stay close to the consumer, accelerate the impact of innovation, and better integrate the business end-to-end across markets.",
+                  "after": "Our operating structure also includes Corporate, which consists of two components: (1) a center focusing on strategic initiatives, policy, governance and scaling global initiatives, and (2) a platform services organization supporting the operating units, global marketing category leadership teams and the center by providing efficient and scaled global services and capabilities, including, but not limited to, transactional work, data management, consumer analytics, digital commerce and social/digital hubs.",
+                  "quote_start_in_paragraph": 308,
+                  "quote_end_in_paragraph": 521
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 9,
+            "summary": "Coca-Cola describes operating cash generation as a fundamental strength, backed by $15.8 billion in cash and marketable securities, $6.2 billion in unused credit lines, and $8.8 billion in 2025 dividends plus ongoing dilution-offsetting buybacks. It scores 9 rather than 10 given current liabilities exceeding current assets under its cash/debt posture.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "We believe our ability to generate cash flows from operating activities is one of the fundamental strengths of our business.",
+                "char_start": 78837,
+                "char_end": 78961,
+                "context": {
+                  "before": "LIQUIDITY, CAPITAL RESOURCES AND FINANCIAL POSITION",
+                  "paragraph": "We believe our ability to generate cash flows from operating activities is one of the fundamental strengths of our business. Refer to the heading “Cash Flows from Operating Activities” below. The Company does not typically raise capital through the issuance of stock. Instead, we use debt financing to lower our overall cost of capital and increase our return on shareowners’ equity. Refer to the heading “Cash Flows from Financing Activities” below. We have a history of borrowing funds both domestically and internationally at reasonable interest rates, and we expect to be able to continue to borrow funds at reasonable rates over the long term. Our debt financing also includes the use of a commercial paper program. We currently have the ability to borrow funds in this market at levels that are consistent with our debt financing strategy, and we expect to continue to be able to do so in the future. The Company regularly reviews its optimal mix of short-term and long-term debt.",
+                  "after": "The Company’s cash, cash equivalents, short-term investments and marketable securities totaled $15.8 billion as of December 31, 2025. In addition to these funds, our commercial paper program, and our ability to issue long-term debt, we had $6.2 billion in unused backup lines of credit for general corporate purposes as of December 31, 2025. These backup lines of credit expire at various times through 2030.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 124
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The Company’s cash, cash equivalents, short-term investments and marketable securities totaled $15.8 billion as of December 31, 2025.",
+                "char_start": 79824,
+                "char_end": 79957,
+                "context": {
+                  "before": "We believe our ability to generate cash flows from operating activities is one of the fundamental strengths of our business. Refer to the heading “Cash Flows from Operating Activities” below. The Company does not typically raise capital through the issuance of stock. Instead, we use debt financing to lower our overall cost of capital and increase our return on shareowners’ equity. Refer to the heading “Cash Flows from Financing Activities” below. We have a history of borrowing funds both domestically and internationally at reasonable interest rates, and we expect to be able to continue to borrow funds at reasonable rates over the long term. Our debt financing also includes the use of a commercial paper program. We currently have the ability to borrow funds in this market at levels that are consistent with our debt financing strategy, and we expect to continue to be able to do so in the future. The Company regularly reviews its optimal mix of short-term and long-term debt.",
+                  "paragraph": "The Company’s cash, cash equivalents, short-term investments and marketable securities totaled $15.8 billion as of December 31, 2025. In addition to these funds, our commercial paper program, and our ability to issue long-term debt, we had $6.2 billion in unused backup lines of credit for general corporate purposes as of December 31, 2025. These backup lines of credit expire at various times through 2030.",
+                  "after": "Our current payment terms with the majority of our suppliers are 120 days. Certain financial institutions offer a voluntary supply chain finance (“SCF”) program which enables our suppliers, at their sole discretion, to sell their receivables from the Company to these financial institutions on a non-recourse basis at a rate that leverages our credit rating and thus may be more beneficial to them. We do not believe there is a risk that our payment terms will be shortened in the near future. Refer to Note 9 of Notes to Consolidated Financial Statements for additional information.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 133
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The Company paid dividends of $8,779 million and $8,359 million during the years ended December 31, 2025 and 2024, respectively.",
+                "char_start": 98144,
+                "char_end": 98272,
+                "context": {
+                  "before": "Dividends",
+                  "paragraph": "The Company paid dividends of $8,779 million and $8,359 million during the years ended December 31, 2025 and 2024, respectively.",
+                  "after": "At its February 2026 meeting, our Board of Directors increased our regular quarterly dividend to $0.53 per share, equivalent to a full year dividend of $2.12 per share in 2026. This is our 64th consecutive annual increase. Our annualized common stock dividend was $2.04 per share and $1.94 per share in 2025 and 2024, respectively.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 128
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 7,
+            "summary": "Strong investment-grade ratings (A+ from S&P, A1 from Moody's, A-1/P-1 commercial paper) give Coca-Cola low-cost capital market access. It scores 7 rather than 9-10 due to substantial active short- and long-term debt, rating linkage to major bottlers, and a $120 million interest-expense sensitivity to a 1% rate rise.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "As of December 31, 2025, our long-term debt was rated “A+” by Standard & Poor’s and “A1” by Moody’s. Our commercial paper program was rated “A-1” by Standard & Poor’s and “P-1” by Moody’s.",
+                "char_start": 92653,
+                "char_end": 92841,
+                "context": {
+                  "before": "Our Company maintains debt levels we consider prudent based on our cash flows, interest coverage ratio and percentage of debt to capital. We use debt financing to lower our overall cost of capital, which increases our return on shareowners’ equity. This exposes us to adverse changes in interest rates. Our interest expense may also be affected by our credit ratings.",
+                  "paragraph": "As of December 31, 2025, our long-term debt was rated “A+” by Standard & Poor’s and “A1” by Moody’s. Our commercial paper program was rated “A-1” by Standard & Poor’s and “P-1” by Moody’s. In assessing our credit strength, both rating agencies consider our capital structure (including the amount and maturity dates of our debt) and financial policies as well as the consolidated balance sheet and other financial information of the Company. In addition, certain rating agencies also consider the financial information of certain bottlers, including CCEP, Coke Consolidated, Coca-Cola FEMSA and CCHBC. While the Company has no legal obligation for the debt of these bottlers, the rating agencies believe the strategic importance of the bottlers to the Company’s business model provides the Company with an incentive to keep these bottlers viable. It is our expectation that these rating agencies will continue using this methodology. If our credit ratings were to be downgraded as a result of changes in our capital structure, our major bottlers’ financial performance, changes in the credit rating agencies’ methodology in assessing our credit strength, or for any other reason, our cost of borrowing could increase. Additionally, if the credit ratings of certain bottlers in which we have equity method investments were to decline, the Company’s equity income could be reduced as a result of the potential increase in interest expense for those bottlers.",
+                  "after": "We monitor our financial ratios and, as indicated above, the rating agencies consider these ratios in assessing our credit ratings. Each rating agency employs a different aggregation methodology and has different thresholds for the various financial ratios. These thresholds are not necessarily permanent, nor are they always fully disclosed to our Company.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 188
+                }
+              },
+              {
+                "section_id": "item_7a",
+                "quote": "we estimate that a 1 percentage point increase in interest rates would have increased interest expense by $120 million in 2025.",
+                "char_start": 3490,
+                "char_end": 3617,
+                "context": {
+                  "before": "The Company is subject to interest rate volatility with regard to existing and future issuances of debt. We monitor our mix of fixed-rate and variable-rate debt as well as our mix of short-term debt and long-term debt. From time to time, we enter into interest rate swap agreements to manage our exposure to interest rate fluctuations.",
+                  "paragraph": "Based on the Company’s variable-rate debt and derivative instruments outstanding as of December 31, 2025, we estimate that a 1 percentage point increase in interest rates would have increased interest expense by $120 million in 2025. However, this increase in interest expense would have been partially offset by the increase in interest income due to higher interest rates.",
+                  "after": "The Company is subject to interest rate risk related to its investments in highly liquid debt securities. These investments are primarily managed by external managers within the guidelines of the Company’s investment policy. Our policy requires these",
+                  "quote_start_in_paragraph": 106,
+                  "quote_end_in_paragraph": 233
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 4,
+            "summary": "With $28.8 billion of net operating revenues outside the U.S. across 200+ countries, Coca-Cola faced operational disruptions from international conflicts in 2025, political boycotts, tariff risks, and a 12% unfavorable FX hit to operating income. These active impacts place it in 3-4 rather than 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Throughout 2025, the Company faced disruption to our operations due to international conflicts.",
+                "char_start": 2598,
+                "char_end": 2693,
+                "context": {
+                  "before": "…ion or economic slowdown, trade policies, foreign currency exchange rates, changing policy positions or priorities, governmental rules and approaches to taxation, levels of government spending and deficits, and actual or anticipated default on sovereign debt. Many of the jurisdictions in which our products are sold have experienced, and could continue to experience, unfavorable changes in economic conditions, which could negatively affect the affordability of, and consumer demand for, our beverages, and certain markets in which our products are sold experienced high rates of inflation throughout 2025, which may continue in 2026. Under difficult economic conditions, consumers may seek to reduce discretionary spending by forgoing purchases of our products or by shifting away from our beverages to lower-priced products offered by other companies, including private-label brands, which could reduce our profitability and negatively affect our overall financial performance. In addition, the occurrence of global or regional health events, and any related governmental, private sector and individual consumer responses, could contribute to a recession, depression or global economic downturn.",
+                  "paragraph": "Other financial uncertainties in our major markets and unstable geopolitical conditions or events in certain markets, including international conflicts, civil unrest, acts of war, terrorism, governmental changes, or changes in international relations, could undermine global consumer confidence and reduce consumers’ purchasing power, thereby reducing demand for our products. Throughout 2025, the Company faced disruption to our operations due to international conflicts. Geopolitical instability has in the past led, and may in the future lead, to logistical, transportation and supply chain disruptions; business disruptions (including labor shortages); increased risk of cybersecurity incidents or other disruptions to our information systems; reduced availability and increased costs of transportation, energy, packaging, raw materials and other input costs; and heightened security risk, impacting employee safety and/or damage to infrastructure or our assets. At times, we have faced product boycotts resulting from political activism, which have reduced demand for our products. Restrictions on our ability to transfer earnings or capital across borders; price controls; limitations on profits; the negotiation of new trade agreements; new, expanded or retaliatory tariffs, including tariffs that increase suppliers’ sourcing costs; import authorization requirements; and other restrictions on business activities, which have been or may be imposed or expanded as a result of political and economic instability, deterioration of economic relations between countries or otherwise, could impact our profitability. In addition, U.S. trade sanctions against countries designated by the U.S. government as state sponsors of terrorism and/or financial institutions accepting transactions for commerce within such countries could increase significantly, which could make it difficult, or even impossible, for us to continue to make sales to bottlers in such countries. The imposition of retaliatory sanctions against U.S. multinational corporations by countries that are or may become subject to U.S. trade sanctions, or the delisting of our branded products by retailers in various countries in reaction to U.S. trade sanctions or other governmental actions or policies, could also negatively affect our business.",
+                  "after": "Increased competition could hurt our business.",
+                  "quote_start_in_paragraph": 377,
+                  "quote_end_in_paragraph": 472
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "In 2025, we derived $28.8 billion of net operating revenues from operations outside the United States.",
+                "char_start": 62008,
+                "char_end": 62110,
+                "context": {
+                  "before": "Fluctuations in foreign currency exchange rates could have a material adverse effect on our financial results.",
+                  "paragraph": "We earn revenues, pay expenses, own assets and incur liabilities in countries using many currencies other than the U.S. dollar. In 2025, we derived $28.8 billion of net operating revenues from operations outside the United States. Because our consolidated financial statements are presented in U.S. dollars, we must translate revenues, income and expenses, as well as assets and liabilities, into U.S. dollars at exchange rates in effect during or at the end of each reporting period. Therefore, increases or decreases in the value of the U.S. dollar against other currencies affect our net operating revenues, operating income and the value of balance sheet items denominated in foreign currencies. Global events, including political instability, international conflicts, trade disputes, tariffs, economic sanctions, inflation, increasing interest rates and emerging market volatility, and the resulting uncertainties, may cause currencies to fluctuate in relation to the U.S. dollar. Due to the geographic diversity of our operations, weakness in some currencies may be offset by strength in other currencies over time. We also use derivative financial instruments to further reduce our net exposure to foreign currency exchange rate fluctuations. However, fluctuations in foreign currency exchange rates, particularly the strengthening of the U.S. dollar against major currencies or the currencies of large developing countries, could materially affect our financial results.",
+                  "after": "If interest rates increase, our net income could be negatively affected.",
+                  "quote_start_in_paragraph": 128,
+                  "quote_end_in_paragraph": 230
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "At times, we have faced product boycotts resulting from political activism, which have reduced demand for our products.",
+                "char_start": 3188,
+                "char_end": 3307,
+                "context": {
+                  "before": "…ion or economic slowdown, trade policies, foreign currency exchange rates, changing policy positions or priorities, governmental rules and approaches to taxation, levels of government spending and deficits, and actual or anticipated default on sovereign debt. Many of the jurisdictions in which our products are sold have experienced, and could continue to experience, unfavorable changes in economic conditions, which could negatively affect the affordability of, and consumer demand for, our beverages, and certain markets in which our products are sold experienced high rates of inflation throughout 2025, which may continue in 2026. Under difficult economic conditions, consumers may seek to reduce discretionary spending by forgoing purchases of our products or by shifting away from our beverages to lower-priced products offered by other companies, including private-label brands, which could reduce our profitability and negatively affect our overall financial performance. In addition, the occurrence of global or regional health events, and any related governmental, private sector and individual consumer responses, could contribute to a recession, depression or global economic downturn.",
+                  "paragraph": "Other financial uncertainties in our major markets and unstable geopolitical conditions or events in certain markets, including international conflicts, civil unrest, acts of war, terrorism, governmental changes, or changes in international relations, could undermine global consumer confidence and reduce consumers’ purchasing power, thereby reducing demand for our products. Throughout 2025, the Company faced disruption to our operations due to international conflicts. Geopolitical instability has in the past led, and may in the future lead, to logistical, transportation and supply chain disruptions; business disruptions (including labor shortages); increased risk of cybersecurity incidents or other disruptions to our information systems; reduced availability and increased costs of transportation, energy, packaging, raw materials and other input costs; and heightened security risk, impacting employee safety and/or damage to infrastructure or our assets. At times, we have faced product boycotts resulting from political activism, which have reduced demand for our products. Restrictions on our ability to transfer earnings or capital across borders; price controls; limitations on profits; the negotiation of new trade agreements; new, expanded or retaliatory tariffs, including tariffs that increase suppliers’ sourcing costs; import authorization requirements; and other restrictions on business activities, which have been or may be imposed or expanded as a result of political and economic instability, deterioration of economic relations between countries or otherwise, could impact our profitability. In addition, U.S. trade sanctions against countries designated by the U.S. government as state sponsors of terrorism and/or financial institutions accepting transactions for commerce within such countries could increase significantly, which could make it difficult, or even impossible, for us to continue to make sales to bottlers in such countries. The imposition of retaliatory sanctions against U.S. multinational corporations by countries that are or may become subject to U.S. trade sanctions, or the delisting of our branded products by retailers in various countries in reaction to U.S. trade sanctions or other governmental actions or policies, could also negatively affect our business.",
+                  "after": "Increased competition could hurt our business.",
+                  "quote_start_in_paragraph": 967,
+                  "quote_end_in_paragraph": 1086
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 7,
+            "summary": "Coca-Cola details board committee oversight, the Thrive career program, pay equity analyses, inclusion networks, and generally satisfactory collective bargaining relations. Competition for AI/digital talent and unionized manufacturing/bottler strike risks keep it in 7-8 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Our global career strategy program, called Thrive, is designed to provide clarity to employees on what it means to have a career at the Company.",
+                "char_start": 49297,
+                "char_end": 49441,
+                "context": {
+                  "before": "Through our comprehensive global talent and development programs, we continuously invest in our talent for growth in our networked organization. We believe in providing challenging and diverse experiences and opportunities to our people to help them develop and grow.",
+                  "paragraph": "Our global career strategy program, called Thrive, is designed to provide clarity to employees on what it means to have a career at the Company. Through our people-centered approach, we strive to create an integrated, streamlined and inspiring career experience. We believe that development is anchored in acquiring skills and work experiences. We focus on investing in inspirational leadership, capability development, and providing learning opportunities to equip our global workforce with the skills they need for the future and to improve employee engagement and retention. We provide a range of formal and informal learning and leadership development programs, which are designed to help all of our employees continuously grow and strengthen their skills throughout their careers. We provide online learning through a robust catalog of digital content as well as experiential learning opportunities, and we are continually identifying opportunities to provide access to capability development content for all of our employees. We also have Thrive Opportunity Marketplace, a technology solution that helps connect project opportunities to interested employees who have the capacity, skills and interest in short-term experiences and assignments. Additionally, we offer comprehensive Company-wide onboarding, coaching and mentoring programs that support leadership and employee development at all levels in our organization.",
+                  "after": "We also believe that talent thrives in a growth-oriented environment where high performance and leadership effectiveness are valued. Our talent practices rely on data and feedback from multiple sources to help our employees get the transparent and timely feedback they need to be successful.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 144
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We review our compensation programs regularly to help ensure fairness, including conducting pay equity analyses.",
+                "char_start": 51418,
+                "char_end": 51530,
+                "context": {
+                  "before": "We also believe that talent thrives in a growth-oriented environment where high performance and leadership effectiveness are valued. Our talent practices rely on data and feedback from multiple sources to help our employees get the transparent and timely feedback they need to be successful.",
+                  "paragraph": "Through comprehensive and competitive compensation and benefits, ongoing employee learning and development, and a focus on health and well-being, we strive to support our employees in all aspects of their lives. Our compensation programs are designed to reinforce our growth agenda and our talent strategy as well as drive a strong connection between the contributions of our employees and their pay. We review our compensation programs regularly to help ensure fairness, including conducting pay equity analyses.",
+                  "after": "We believe our compensation packages provide the appropriate incentives to attract, retain and motivate our employees. We provide base pay that is competitive and that aligns with employee positions, skill levels, experience and geographic location. In addition to base pay, we seek to reward employees, based on performance, with annual incentive awards, recognition programs and equity awards for employees at certain job levels.",
+                  "quote_start_in_paragraph": 401,
+                  "quote_end_in_paragraph": 513
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "While we generally have been able to renegotiate collective bargaining agreements on satisfactory terms when they expire and regard our relations with employees and their representatives as generally satisfactory",
+                "char_start": 22009,
+                "char_end": 22221,
+                "context": {
+                  "before": "If we are unable to renew collective bargaining agreements on satisfactory terms, or if we or our bottling partners experience strikes, work stoppages or labor unrest, our business could suffer.",
+                  "paragraph": "Many of our employees at our key manufacturing locations and bottling plants are covered by collective bargaining agreements. While we generally have been able to renegotiate collective bargaining agreements on satisfactory terms when they expire and regard our relations with employees and their representatives as generally satisfactory, negotiations may nevertheless be challenging, as the Company must have competitive cost structures in each market while meeting the compensation and benefits needs of our employees. If we are unable to renew collective bargaining agreements on satisfactory terms, our labor costs could increase, which could affect our profit margins. In addition, many of our bottling partners’ employees are represented by labor unions. Strikes, work stoppages or other forms of labor unrest at any of our major manufacturing facilities or at our bottling operations or our major bottlers’ plants could impair our ability to supply concentrates and syrups to our bottling partners or our bottlers’ ability to supply finished beverages to customers, which could reduce our net operating revenues and could expose us to customer claims. Furthermore, from time to time we and our bottling partners restructure manufacturing and other operations to improve productivity, which may have negative impacts on employee morale and work performance, result in escalation of grievances and adversely affect the negotiation of collective bargaining agreements. If these labor relations are not effectively managed at the local level, they could escalate in the form of corporate campaigns supported by the labor organizations and could negatively affect our Company’s overall reputation and brand image, which in turn could have a negative impact on our products’ acceptance by consumers.",
+                  "after": "RISKS RELATED TO CONSUMER DEMAND FOR OUR PRODUCTS",
+                  "quote_start_in_paragraph": 126,
+                  "quote_end_in_paragraph": 338
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 7,
+            "summary": "Management concluded disclosure controls were effective at year-end 2025 with no Q4 changes and references its ICFR report and independent auditor attestation in Item 8. It scores 7 rather than 9-10 because Item 10 details are omitted and Item 1A flags control integration risks from acquisitions and restructuring.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "Based on that evaluation, the Chief Executive Officer and the Chief Financial Officer concluded that the Company’s disclosure controls and procedures were effective as of December 31, 2025.",
+                "char_start": 450,
+                "char_end": 639,
+                "context": {
+                  "before": "Evaluation of Disclosure Controls and Procedures",
+                  "paragraph": "The Company, under the supervision and with the participation of its management, including the Chief Executive Officer and the Chief Financial Officer, evaluated the effectiveness of the design and operation of the Company’s “disclosure controls and procedures” (as defined in Rule 13a-15(e) under the Exchange Act) as of the end of the period covered by this report. Based on that evaluation, the Chief Executive Officer and the Chief Financial Officer concluded that the Company’s disclosure controls and procedures were effective as of December 31, 2025.",
+                  "after": "Report of Management on Internal Control Over Financial Reporting and Attestation Report of Independent Registered Public Accounting Firm",
+                  "quote_start_in_paragraph": 368,
+                  "quote_end_in_paragraph": 557
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "The report of management on our internal control over financial reporting as of December 31, 2025 and the attestation report of our independent registered public accounting firm",
+                "char_start": 778,
+                "char_end": 955,
+                "context": {
+                  "before": "Report of Management on Internal Control Over Financial Reporting and Attestation Report of Independent Registered Public Accounting Firm",
+                  "paragraph": "The report of management on our internal control over financial reporting as of December 31, 2025 and the attestation report of our independent registered public accounting firm on our internal control over financial reporting are set forth in Part II, “Item 8. Financial Statements and Supplementary Data” in this report.",
+                  "after": "Changes in Internal Control Over Financial Reporting",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 177
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2024,

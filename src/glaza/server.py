@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import functools
+import inspect
 import json
 import os
 import threading
@@ -32,12 +33,13 @@ TASKS: dict[str, dict[str, Any]] = {}
 
 
 def spawn_background_task(name: str, fn) -> dict[str, Any]:
-    """Launch ``fn()`` in a daemon thread and return a task handle immediately."""
+    """Launch ``fn()`` or ``fn(progress_cb)`` in a daemon thread and return a task handle."""
     task_id = f"{name}-{uuid.uuid4().hex[:8]}"
     entry: dict[str, Any] = {
         "task_id": task_id,
         "name": name,
         "status": "running",
+        "progress": "Starting…",
         "started_at": now(),
         "finished_at": None,
         "result": None,
@@ -46,19 +48,32 @@ def spawn_background_task(name: str, fn) -> dict[str, Any]:
     with TASKS_LOCK:
         TASKS[task_id] = entry
 
+    def report_progress(message: str) -> None:
+        with TASKS_LOCK:
+            if task_id in TASKS:
+                TASKS[task_id]["progress"] = message
+
+    accepts_progress = len(inspect.signature(fn).parameters) >= 1
+
     def runner() -> None:
         try:
             with WRITE_LOCK:
-                res = fn()
+                res = fn(report_progress) if accepts_progress else fn()
             with TASKS_LOCK:
                 TASKS[task_id].update(
-                    {"status": "done", "finished_at": now(), "result": res}
+                    {
+                        "status": "done",
+                        "progress": "Complete",
+                        "finished_at": now(),
+                        "result": res,
+                    }
                 )
         except Exception as exc:
             with TASKS_LOCK:
                 TASKS[task_id].update(
                     {
                         "status": "error",
+                        "progress": "Failed",
                         "finished_at": now(),
                         "error": f"{type(exc).__name__}: {exc}",
                     }
@@ -124,9 +139,13 @@ class Handler(SimpleHTTPRequestHandler):
                         scored_cos += 1
                 self.reply(
                     {
+                        "api_version": 2,
                         "runner": cfg.llm.runner,
                         "scoring_model": cfg.ai.scoring_model or cfg.ai.api_model,
                         "jobs_waiting": len(list_jobs(paths)),
+                        "queued_tickers": sorted(
+                            {j["ticker"] for j in list_jobs(paths) if j.get("kind") == "score"}
+                        ),
                         "coverage": coverage(cfg.universe.tickers),
                         "companies_total": len(cfg.universe.tickers),
                         "companies_scored": scored_cos,
@@ -246,7 +265,7 @@ class Handler(SimpleHTTPRequestHandler):
                 )
                 task = spawn_background_task(
                     f"add_{ticker}",
-                    lambda: add_ticker(ticker, cfg, client, paths),
+                    lambda progress: add_ticker(ticker, cfg, client, paths, progress=progress),
                 )
                 self.reply(task, 202)
                 return

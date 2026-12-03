@@ -271,7 +271,810 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-03T10:49:11+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 8,
+            "summary": "Costco discloses Audit Committee oversight, an experienced CISO (>20 years) reporting via the CIDO to the CEO, third-party NIST CSF and CIS 18 assessments, executive tabletop exercises, third-party reviews, and no material incident, placing it above 5-6. Lack of a fixed board reporting frequency, recent Dec 2025 CISO onboarding, and logging caveats keep it below 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "We undertake regular NIST CSF and CIS 18 Critical Security Controls assessments, conducted by a third-party, to measure program maturity.",
+                "char_start": 728,
+                "char_end": 865,
+                "context": {
+                  "before": "We have implemented processes, technologies, and controls to seek to assess, identify, and manage risks associated with cybersecurity threats. Management considers cybersecurity risks within our overall approach to enterprise risk management. We evaluate these risks based on several frameworks, including the National Institute of Standards and Technology (NIST) Cybersecurity Framework (CSF), Center for Internet Security (CIS) 18 Critical Security Controls, and the Payment Card Industry Data Security Standard. Our governance policies, including our Information Security Policy, outline high-level objectives designed to meet compliance and regulatory requirements.",
+                  "paragraph": "We undertake regular NIST CSF and CIS 18 Critical Security Controls assessments, conducted by a third-party, to measure program maturity. We have implemented a variety of technologies, leveraging third-party security providers for some, and engage in multiple activities to seek to identify and mitigate vulnerabilities and risks. These include, among other activities, scanning for common vulnerabilities and exposures, penetration tests on internal and external networks, code scans on applications, allowed application listing, configuration management tools, employee awareness and training, and internal and external audits. We also review with various frequencies and on a risk-based priority select third parties with whom we do business, in an effort to reduce the likelihood of security incidents or business interruptions. We maintain cybersecurity insurance that would apply to certain losses arising from significant security incidents.",
+                  "after": "We maintain a security operations center, supported by external providers and our employees, which provides threat detection and incident response capabilities. We maintain cyber incident response plans and related playbooks in coordination with stakeholders (including legal counsel). Significant incidents are prescribed to be escalated to a Cybersecurity Materiality Committee to assess materiality based on qualitative and quantitative factors and evaluate disclosure and corrective action. The Committee is composed of a cross-divisional group of executives representing the core business functions of Information Technology and Security, Operations, Administration, Finance and Accounting, and Legal. We conduct periodic tabletop exercises, including at the executive level, to review our response processes and incident management procedures.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 137
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "Our information security organization is led by our CISO, who joined us in December 2025 and brings over 20 years of relevant cybersecurity and leadership experiences across various industries",
+                "char_start": 3486,
+                "char_end": 3678,
+                "context": {
+                  "before": "Our Board of Directors has delegated certain responsibilities to the Audit Committee of the Board. The Audit Committee reviews and discusses with management the identification and mitigation of cybersecurity risks, including (among other things) the effectiveness of risk-management policies and practices designed to help safeguard our operations, financial systems, and data. Our Chief Information and Digital Officer (CIDO) and his executive team, including the Vice President of Information Security and Chief Information Security Officer (CISO), present cybersecurity-related topics, including program maturity progress, regularly to the Audit Committee. The Internal Audit team, in its periodic compliance and risk assessment updates to the Audit Committee, also reports on its reviews of certain of our cybersecurity risk exposures, controls, and management actions. The full Board also receives cybersecurity evaluations from time to time.",
+                  "paragraph": "Our information security organization is led by our CISO, who joined us in December 2025 and brings over 20 years of relevant cybersecurity and leadership experiences across various industries, primarily pharmacy, finance, and consulting. The CISO is responsible for cybersecurity engineering and architecture, cybersecurity operations, incident response, threat intelligence, identity and access management, cybersecurity risk and compliance, and vulnerability management. Our CISO reports to our CIDO, who has more than 30 years of experience in which he has led global digital responsibilities, including leading global cyber teams. Our CIDO reports to the Chief Executive Officer.",
+                  "after": "Risks from Material Cybersecurity Threats",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 192
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "we are not aware of any risks from actual cybersecurity incidents that have materially affected us or are reasonably likely to materially affect us, including our business strategy, results of operations, or financial condition.",
+                "char_start": 4393,
+                "char_end": 4621,
+                "context": {
+                  "before": "Risks from Material Cybersecurity Threats",
+                  "paragraph": "We and our third-party service and merchandise providers have experienced cybersecurity incidents and threats. Based on the information available as of the date of this Form 10-K, we are not aware of any risks from actual cybersecurity incidents that have materially affected us or are reasonably likely to materially affect us, including our business strategy, results of operations, or financial condition. It is possible that there have been intrusions into our systems that have not been identified by our controls and procedures and that might manifest in significant events at a later time. There can be no guarantee that the actions and controls we and our third-party service providers have implemented and are implementing will be sufficient to protect our systems, information, or other property. See “Risk Factors” in Item 1A of this Form 10-K for more information on our cybersecurity-related risks.",
+                  "after": "",
+                  "quote_start_in_paragraph": 180,
+                  "quote_end_in_paragraph": 408
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 7,
+            "summary": "Costco discloses concrete Social and Governance programs and results (94% retention, >8,100 SIT course graduates, >=50% full-time target) and notes public sustainability targets in Item 1A, placing it in 7-8 above 5-6. Deferring specific environmental goals and progress to its corporate website keeps it below 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "“Take Care of Our Employees,” is a key component of our code of ethics and is fundamental to our commitment to “Take Care of Our Members.”",
+                "char_start": 9051,
+                "char_end": 9189,
+                "context": {
+                  "before": "Human Capital",
+                  "paragraph": "“Take Care of Our Employees,” is a key component of our code of ethics and is fundamental to our commitment to “Take Care of Our Members.” Compensation and benefits for employees is our largest expense after the cost of merchandise and is carefully monitored.",
+                  "after": "Employee Base",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 138
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "In 2026, in the U.S. and Canada that rate was approximately 94% for employees who have been with us for at least one year.",
+                "char_start": 10388,
+                "char_end": 10510,
+                "context": {
+                  "before": "Growth and Engagement",
+                  "paragraph": "We believe that our warehouses are among the most productive in the retail industry, owing largely to the commitment and efficiency of our employees. We seek to provide them not merely with employment but careers. Many attributes of our business contribute to this objective. The more significant include: competitive compensation and benefits; a commitment to employee development and promoting from within; and a target ratio of at least 50% of our base being full-time employees. These attributes contribute to what we consider, especially for the industry, a high retention rate. In 2026, in the U.S. and Canada that rate was approximately 94% for employees who have been with us for at least one year.",
+                  "after": "Inclusion",
+                  "quote_start_in_paragraph": 584,
+                  "quote_end_in_paragraph": 706
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Costco has set public targets and disclosed intentions for future action regarding sustainability.",
+                "char_start": 40135,
+                "char_end": 40233,
+                "context": {
+                  "before": "Failure or perceived failure to meet our environmental, social or governance (ESG) goals or expectations set by changing public interest and government regulation of ESG topics could result in reputational harm or adversely affect our business.",
+                  "paragraph": "We are committed to doing what is right for the business, our members, employees, and shareholders over the long-term. Costco has set public targets and disclosed intentions for future action regarding sustainability. There are dependencies outside of our control impacting our ability to meet our goals, including but not limited to: economic conditions, ability to access technology at an appropriate cost or scale, the ability to procure sufficient clean energy at competitive market rates to meet future operational and supplier needs, unforeseen operational and implementation challenges, termination or contraction of policies or systems which support our capital investments, and collaboration with third parties. We may not make adequate and timely investments or successfully implement strategies that will effectively achieve our sustainability-related goals. Furthermore, international, federal, state, and local regulatory authorities, private organizations and individuals may challenge our approach to ESG issues, including allegations that we failed in our efforts, should not have undertaken such efforts, or that we improperly engaged other entities in our approach to ESG issues. A failure or perceived failure to meet our goals or otherwise meet evolving and diverse stakeholder expectations could lead to reputational harm. Multiple states have enacted or proposed extended producer responsibility laws requiring us to enact policies and processes and will increase expenses in the form of fees paid to the state governments, or subject us to fines and penalties, among other effects.",
+                  "after": "Our operations require the treatment and disposal of wastewater, stormwater, and agricultural and food processing wastes, the use and maintenance of refrigeration systems, noise, odor, and dust management, the operation of mechanized processing equipment, and other operations that potentially could affect the environment and public health and safety. Failure to comply with current and future environmental, health and safety standards could result in the imposition of fines and penalties, illness or injury of our employees, and claims or lawsuits related to such illnesses or injuries, and temporary closures or limits on the operations of facilities.",
+                  "quote_start_in_paragraph": 119,
+                  "quote_end_in_paragraph": 217
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "Costco faces transition exposures from substantial gasoline sales, GHG/fuel-economy rules, and state packaging EPR fees plus physical extreme-weather and utility/water risks, placing it below 7-8. Broad geographic footprint and catastrophic insurance coverage partly mitigate these exposures, avoiding 3-4.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "We sell a substantial amount of gasoline, the demand for which could be impacted by concerns and regulation about climate change.",
+                "char_start": 7911,
+                "char_end": 8040,
+                "context": {
+                  "before": "We may not timely identify or effectively respond to consumer tastes and preferences, which could negatively affect our relationship with our members, the demand for our products and services, and our market share.",
+                  "paragraph": "It is difficult to consistently and successfully predict the products and services that our members will desire. Our success depends, in part, on our ability to identify and respond to trends in demographics and consumer preferences. Failure to identify timely or effectively respond to changing consumer tastes, preferences and spending patterns including those related to resource efficiency, environmental protection, human rights, and the transition to a low-carbon economy could negatively affect our relationship with our members, the demand for our products and services, and our market share. We sell a substantial amount of gasoline, the demand for which could be impacted by concerns and regulation about climate change.",
+                  "after": "If we are not successful at predicting our sales trends and adjusting our purchases accordingly, we may have excess inventory, which could result in additional markdowns, or we may experience out-of-stock positions and delivery delays, which could result in higher costs, both of which would reduce our operating performance. This could have an adverse effect on net sales, gross margin and operating income.",
+                  "quote_start_in_paragraph": 601,
+                  "quote_end_in_paragraph": 730
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "With continued growth in global demand for electricity and water stress in certain regions, we may have difficulty securing long-term utility contracts for new buildings",
+                "char_start": 2957,
+                "char_end": 3126,
+                "context": {
+                  "before": "We may be unsuccessful implementing our growth strategy, including expanding our business in existing markets and new markets, and integrating acquisitions, which could have an adverse impact on our business, financial condition and results of operations.",
+                  "paragraph": "Our growth is dependent, in part, on our ability to acquire property and build or lease new warehouses and depots. We compete with other retailers and businesses for suitable locations. Local land use and other regulations restricting the construction and operation of our warehouses and depots, as well as local community actions opposed to the location of our warehouses or depots at specific sites and the adoption of local laws restricting our operations and environmental regulations, may impact our ability to find suitable locations and increase the cost of sites and of constructing, leasing and operating warehouses and depots. We also may have difficulty negotiating leases or purchase agreements on acceptable terms. With continued growth in global demand for electricity and water stress in certain regions, we may have difficulty securing long-term utility contracts for new buildings or incur additional costs due to onsite generation and storage requirements. In addition, certain jurisdictions have enacted or proposed laws and regulations that would prevent or restrict the operation or expansion plans of certain large retailers and warehouse clubs, including us. Failure to effectively manage these and other similar factors may affect our ability to timely build or lease and operate new warehouses and depots, which could have a material adverse effect on our future growth and profitability.",
+                  "after": "We seek to expand in existing markets to attain a greater overall market share. A new warehouse may draw members away from our existing warehouses and adversely affect their comparable sales performance, member traffic, and profitability.",
+                  "quote_start_in_paragraph": 728,
+                  "quote_end_in_paragraph": 897
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Government regulations limiting carbon dioxide and other greenhouse gas emissions and other environmental restrictions may increase compliance, operations, and merchandise costs",
+                "char_start": 42398,
+                "char_end": 42575,
+                "context": {
+                  "before": "Our operations require the treatment and disposal of wastewater, stormwater, and agricultural and food processing wastes, the use and maintenance of refrigeration systems, noise, odor, and dust management, the operation of mechanized processing equipment, and other operations that potentially could affect the environment and public health and safety. Failure to comply with current and future environmental, health and safety standards could result in the imposition of fines and penalties, illness or injury of our employees, and claims or lawsuits related to such illnesses or injuries, and temporary closures or limits on the operations of facilities.",
+                  "paragraph": "Natural gas, diesel fuel, gasoline, and electricity are used in our operations, distribution channels, and value chain. Government regulations limiting carbon dioxide and other greenhouse gas emissions and other environmental restrictions may increase compliance, operations, and merchandise costs, and other regulations affecting energy inputs could materially affect our profitability.",
+                  "after": "More stringent fuel economy standards, changing public policies aimed at increasing the adoption of zero-emission and alternative fuel vehicles, and other regulations related to climate change may affect our future operations, adversely impact certain elements of our profitability, and require significant capital expenditures.",
+                  "quote_start_in_paragraph": 120,
+                  "quote_end_in_paragraph": 297
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 8,
+            "summary": "Management emphasizes strong 10% net sales growth, 8% comparable sales (+5% ticket, +3% frequency), 25 net new warehouses, a 13% dividend increase, and IEEPA tariff refunds reinvested in member value, exceeding 5-6. Acknowledgment of tariff headwinds, warehouse cannibalization, and slightly lower digital renewal rates keeps it below 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Net sales increased $27,335 or 10% during 2026. The improvement was primarily attributable to an increase in comparable sales of $22,457 or 8%.",
+                "char_start": 13459,
+                "char_end": 13602,
+                "context": {
+                  "before": "(1)Comparable sales for 2024 were calculated using comparable retail weeks.",
+                  "paragraph": "Net sales increased $27,335 or 10% during 2026. The improvement was primarily attributable to an increase in comparable sales of $22,457 or 8%. Comparable sales were positively impacted by increases of 5% in average ticket and 3% in shopping frequency. The remaining increase in net sales was driven by sales at the 25 net new warehouses opened since the end of 2025.",
+                  "after": "Digitally-enabled comparable sales increased 21% during 2026, both as reported and excluding the impact of changes in foreign currencies.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 143
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "In April, the Board of Directors approved a 13% increase in the quarterly cash dividend.",
+                "char_start": 11349,
+                "char_end": 11437,
+                "context": {
+                  "before": "•Net income increased 14% to $9,226, $20.76 per diluted share, compared to $8,099, $18.21 per diluted share in 2025; and",
+                  "paragraph": "•In April, the Board of Directors approved a 13% increase in the quarterly cash dividend.",
+                  "after": "Tariff Impacts",
+                  "quote_start_in_paragraph": 1,
+                  "quote_end_in_paragraph": 89
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Higher tariffs are more likely to adversely impact rather than improve our results.",
+                "char_start": 5447,
+                "char_end": 5530,
+                "context": {
+                  "before": "net sales (gross margin percentage) in the near term. Gross margin is also impacted by our digitally-enabled businesses, domestically and internationally, some of which have a lower gross-margin percentage than our warehouse operations.",
+                  "paragraph": "Government actions in various countries relating to tariffs affect the costs of some of our merchandise. The degree of our exposure is dependent on (among other things) the type of goods, rates imposed, and timing of the tariffs. Higher tariffs are more likely to adversely impact rather than improve our results.",
+                  "after": "We believe our gasoline business enhances traffic in our warehouses; it generally has a lower gross margin percentage and lower SG&A expense relative to our non-gasoline businesses. A higher penetration of gasoline sales will generally lower our gross margin percentage. Generally, rising gasoline prices benefit net sales growth which, given the higher sales base, negatively impacts our gross margin percentage but decreases our SG&A expenses as a percentage of net sales. A decline in gasoline prices has the inverse effect.",
+                  "quote_start_in_paragraph": 230,
+                  "quote_end_in_paragraph": 313
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 8,
+            "summary": "Costco clearly defines its low-SKU (<4,000), cross-docking, \"pricing authority,\" membership renewal, and Kirkland Signature strategy alongside a $7.5B FY27 capex and up-to-33-warehouse expansion plan, exceeding 5-6. Lack of quantified multi-year revenue or margin targets keeps it in 7-8 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We carry less than 4,000 active stock keeping units (SKUs) per warehouse in our core warehouse business, significantly less than other broadline retailers.",
+                "char_start": 4019,
+                "char_end": 4174,
+                "context": {
+                  "before": "Our operating hours are shorter than many other retailers, and due to other efficiencies inherent in a warehouse club operation, we believe labor costs are lower relative to the volume of sales. In the U.S., we offer exclusive shopping hours for our Executive members and our gasoline operations generally have extended hours. Merchandise is generally stored on racks above the sales floor and displayed on pallets containing large quantities, reducing labor required. In general, with variations by country, our warehouses accept certain credit cards, including Costco co-branded cards, debit cards, cash and checks, Executive member reward certificates, co-brand cardholder rebates, and our proprietary stored-value card (shop card).",
+                  "paragraph": "Our strategy is to provide our members with a broad range of high-quality merchandise at prices we believe are consistently lower than elsewhere. We seek to limit most items to fast-selling models, sizes, and colors. We carry less than 4,000 active stock keeping units (SKUs) per warehouse in our core warehouse business, significantly less than other broadline retailers. We average from 9,000 to 11,000 SKUs online, some of which are available in our warehouses. Many consumable products are offered for sale in case, carton, or multiple-pack quantities only.",
+                  "after": "To promote member satisfaction, we generally accept returns of merchandise. On certain electronic items, we have a 90-day return policy and provide, free of charge, technical support services, as well as an extended warranty. Additional third-party warranty coverage is sold on certain electronic items and major appliances.",
+                  "quote_start_in_paragraph": 217,
+                  "quote_end_in_paragraph": 372
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The membership format is integral to our business and profitability. This format is designed to reinforce member loyalty and provide continuing fee revenue.",
+                "char_start": 6667,
+                "char_end": 6823,
+                "context": {
+                  "before": "We also achieve net sales growth by opening new warehouses. As our warehouse base grows and available and desirable sites become more difficult to secure, square footage growth becomes a comparatively less substantial component of growth. Negative aspects of such growth include lower initial operating profitability relative to existing warehouses and cannibalization of sales at existing warehouses when openings occur in existing markets. Our rate of square footage growth is generally higher in many of our international markets, due to the smaller base in those markets, and we expect that to continue.",
+                  "paragraph": "The membership format is integral to our business and profitability. This format is designed to reinforce member loyalty and provide continuing fee revenue. The extent to which we achieve growth in our membership base, increase the penetration of Executive memberships, and sustain high renewal rates materially influences our profitability. Our renewal rate, which excludes affiliates of Business members, is a trailing calculation that captures renewals during the period seven to eighteen months prior to the reporting date. Our paid-membership growth rate may be adversely impacted when warehouse openings occur in existing markets as compared to new markets. Our worldwide renewal rate is adversely impacted by membership growth in certain international markets and a higher penetration of memberships sold online, including through digital membership promotions, which renew at a slightly lower rate on average.",
+                  "after": "Our financial performance depends heavily on controlling costs. While we believe that we have achieved successes in this area, some significant costs are partially outside our control, particularly health care and utility expenses. With respect to the compensation of our employees, our philosophy is not to seek to minimize their wages and benefits. Rather, we believe that achieving our longer-term objectives of reducing employee turnover, increasing productivity, and enhancing employee satisfaction requires maintaining compensation levels that are better than the industry average for much of our workforce. This may cause us, for example, to absorb costs that other employers might seek to pass through to their workforces. Because our business operates on very low margins, modest changes in various items in the consolidated statements of income, particularly merchandise costs and SG&A expenses, can have substantial impacts on net income.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 156
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027.",
+                "char_start": 22751,
+                "char_end": 22882,
+                "context": {
+                  "before": "Capital Expenditure Plans",
+                  "paragraph": "Our primary requirements for capital are acquiring land, buildings, and equipment for new and remodeled warehouses, information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed with cash from operations, cash and cash equivalents, and short-term investments. We opened 28 new warehouses, including three relocations, in 2026, and plan to open up to 33 new warehouses, including five relocations, in 2027. There can be no assurance that current expectations will be realized, and plans are subject to change upon further review of our capital expenditure needs and the economic environment.",
+                  "after": "Cash Flows from Financing Activities",
+                  "quote_start_in_paragraph": 184,
+                  "quote_end_in_paragraph": 315
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 8,
+            "summary": "High volumes, rapid inventory turnover, cross-docking depots, membership loyalty, high employee productivity, and the higher-margin Kirkland Signature brand allow Costco to operate profitably at lower gross margins than rivals, placing it above 5-6. Vigorous competition and faster AI/tech adoption by some peers prevent a 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "these volumes and turnover enable us to operate profitably at significantly lower gross margins (net sales less merchandise costs) than most other retailers.",
+                "char_start": 1707,
+                "char_end": 1864,
+                "context": {
+                  "before": "General",
+                  "paragraph": "We operate membership warehouses and e-commerce sites based on the concept that offering low prices on a limited selection of nationally-branded and private-label products in a wide range of categories will produce high sales volumes and rapid inventory turnover. When combined with the operating efficiencies achieved by volume purchasing, efficient distribution and reduced handling of merchandise in no-frills, self-service warehouse facilities, these volumes and turnover enable us to operate profitably at significantly lower gross margins (net sales less merchandise costs) than most other retailers. We often sell inventory before we are required to pay for it, even while taking advantage of early payment discounts.",
+                  "after": "We buy most of our merchandise directly from suppliers and route it to cross-docking consolidation points (depots) or directly to our warehouses. Our depots receive large shipments from suppliers and quickly",
+                  "quote_start_in_paragraph": 449,
+                  "quote_end_in_paragraph": 606
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We believe that Kirkland Signature products are high quality, offered at prices that are generally lower than national brands, and help lower costs, differentiate our merchandise offerings, and generally earn higher margins.",
+                "char_start": 13497,
+                "char_end": 13721,
+                "context": {
+                  "before": "Intellectual Property",
+                  "paragraph": "We believe that, to varying degrees, our trademarks, trade names, copyrights, proprietary processes, trade secrets, trade dress, domain names, and similar intellectual property add significant value to our business and are important to our success. We have invested significantly in the development and protection of our well-recognized brands, including the Costco Wholesale trademarks and our private-label brand, Kirkland Signature. We believe that Kirkland Signature products are high quality, offered at prices that are generally lower than national brands, and help lower costs, differentiate our merchandise offerings, and generally earn higher margins. We expect to continue to increase the sales penetration of our private-label items.",
+                  "after": "We rely on trademark and copyright laws, trade-secret protection, and confidentiality, license and other agreements with our suppliers, employees and others to protect our intellectual property. The availability and duration of trademark registrations vary by country; however, trademarks are generally valid and may be renewed indefinitely as long as they are in use and registrations are maintained.",
+                  "quote_start_in_paragraph": 436,
+                  "quote_end_in_paragraph": 660
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Some competitors have greater technology capabilities, including the faster adoption of AI technologies, and greater market penetration than we do.",
+                "char_start": 23793,
+                "char_end": 23940,
+                "context": {
+                  "before": "We face strong competition from other retailers and warehouse club operators, which could adversely affect our business, financial condition and results of operations.",
+                  "paragraph": "The retail business is highly competitive. We compete for members, employees, sites, products and services, and in other important respects with a wide range of local, regional and national wholesalers and retailers, both in the United States and in foreign countries, including other warehouse-club operators, supermarkets, supercenters, online retailers, gasoline stations, pharmacies, hard discounters, department and specialty stores and operators selling a single category or narrow range of merchandise or services. Such retailers and warehouse club operators compete vigorously and in a variety of ways, including pricing, selection and availability, services, location, convenience, store hours, and the attractiveness, and ease of use of websites and mobile applications. The evolution of retailing in online and mobile channels has improved the ability of customers to comparison shop, which has enhanced competition. Additionally, the emergence of AI tools may change consumer shopping habits and increase the competition we face. AI may also present inaccurate pricing or product data, or fail to capture the full value of our membership offering, impacting member purchasing decisions by prioritizing immediate or inaccurate price comparison or logistics over member loyalty. Some competitors have greater technology capabilities, including the faster adoption of AI technologies, and greater market penetration than we do. Our inability to respond effectively to competitive pressures, changes in the retail markets or customer expectations could result in lost market share and negatively affect our financial results.",
+                  "after": "General economic factors, domestically and internationally, may adversely affect our business, financial condition, and results of operations.",
+                  "quote_start_in_paragraph": 1289,
+                  "quote_end_in_paragraph": 1436
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 9,
+            "summary": "Costco serves a mass-market membership base across 939 global warehouses and e-commerce sites in multiple countries with no disclosed customer concentration, fitting 9-10 over 7-8. It scores 9 rather than 10 because no explicit single-customer percentage threshold is stated.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Costco operated 939, 914, and 890 warehouses worldwide at August 30, 2026, August 31, 2025, and September 1, 2024.",
+                "char_start": 386,
+                "char_end": 500,
+                "context": {
+                  "before": "Item 1—Business",
+                  "paragraph": "Costco Wholesale Corporation and its subsidiaries (Costco or the Company) began operations in 1983, in Seattle, Washington. We are principally engaged in the operation of membership warehouses in the United States (U.S.) and Puerto Rico, Canada, Mexico, Japan, the United Kingdom (U.K.), Korea, Australia, Taiwan, China, Spain, France, Sweden, Iceland, and New Zealand. Costco operated 939, 914, and 890 warehouses worldwide at August 30, 2026, August 31, 2025, and September 1, 2024. The Company operates e-commerce sites in the U.S., Canada, Mexico, the U.K., Korea, Taiwan, Japan, Australia, and China. Our common stock trades on the NASDAQ Global Select Market, under the symbol “COST.”",
+                  "after": "We report on a 52/53-week fiscal year, consisting of thirteen four-week periods and ending on the Sunday nearest the end of August. The first three quarters consist of three periods each, and the fourth quarter consists of four periods (five weeks in the thirteenth period in a 53-week year). The material seasonal impact in our operations is increased net sales and earnings during the winter holiday season. References to 2026, 2025, and 2024 relate to the 52-week fiscal years ended August 30, 2026, August 31, 2025, and September 1, 2024.",
+                  "quote_start_in_paragraph": 370,
+                  "quote_end_in_paragraph": 484
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We operate membership warehouses and e-commerce sites based on the concept that offering low prices on a limited selection of nationally-branded and private-label products in a wide range of categories will produce high sales volumes",
+                "char_start": 1258,
+                "char_end": 1491,
+                "context": {
+                  "before": "General",
+                  "paragraph": "We operate membership warehouses and e-commerce sites based on the concept that offering low prices on a limited selection of nationally-branded and private-label products in a wide range of categories will produce high sales volumes and rapid inventory turnover. When combined with the operating efficiencies achieved by volume purchasing, efficient distribution and reduced handling of merchandise in no-frills, self-service warehouse facilities, these volumes and turnover enable us to operate profitably at significantly lower gross margins (net sales less merchandise costs) than most other retailers. We often sell inventory before we are required to pay for it, even while taking advantage of early payment discounts.",
+                  "after": "We buy most of our merchandise directly from suppliers and route it to cross-docking consolidation points (depots) or directly to our warehouses. Our depots receive large shipments from suppliers and quickly",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 233
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 7,
+            "summary": "Costco explicitly does not rely on any single supplier for a significant share of merchandise and actively pursues supply-chain diversification and in-country production, placing it in 7-8 above 5-6. Limited supply for certain high-standard food items and reliance on third-party e-commerce logistics keep it from 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We do not obtain a significant portion of merchandise from any one supplier. When sources of supply become unavailable, we seek alternative sources or items.",
+                "char_start": 6578,
+                "char_end": 6735,
+                "context": {
+                  "before": "Our other businesses sell products and services that largely complement our warehouse operations. Our business centers carry items tailored for food services, convenience stores, and offices, and offer walk-in shopping and deliveries. Business centers are included in our total warehouse count. Our e-commerce operations give members convenience and a broader selection of goods and services. Costco Travel offers vacation packages, car rentals, cruises and other travel products exclusively for Costco members in varying degrees in the U.S., Canada, the U.K., and Australia. Digitally-enabled sales, which represents sales that are initiated through a digital device, whether fulfilled through a warehouse or distribution center, as well as Costco Travel, represented 11% of total net sales in 2026.",
+                  "paragraph": "We have direct relationships with many producers of brand-name merchandise. We do not obtain a significant portion of merchandise from any one supplier. When sources of supply become unavailable, we seek alternative sources or items. We pursue diversification in our supply-chain and seek to expand in-country production. We also purchase and manufacture private-label merchandise, where quality and member demand are high and the value to our members is significant.",
+                  "after": "Certain financial information for our segments and geographic areas is included in Note 11 to the consolidated financial statements included in Item 8 of this Report.",
+                  "quote_start_in_paragraph": 76,
+                  "quote_end_in_paragraph": 233
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We pursue diversification in our supply-chain and seek to expand in-country production.",
+                "char_start": 6736,
+                "char_end": 6823,
+                "context": {
+                  "before": "Our other businesses sell products and services that largely complement our warehouse operations. Our business centers carry items tailored for food services, convenience stores, and offices, and offer walk-in shopping and deliveries. Business centers are included in our total warehouse count. Our e-commerce operations give members convenience and a broader selection of goods and services. Costco Travel offers vacation packages, car rentals, cruises and other travel products exclusively for Costco members in varying degrees in the U.S., Canada, the U.K., and Australia. Digitally-enabled sales, which represents sales that are initiated through a digital device, whether fulfilled through a warehouse or distribution center, as well as Costco Travel, represented 11% of total net sales in 2026.",
+                  "paragraph": "We have direct relationships with many producers of brand-name merchandise. We do not obtain a significant portion of merchandise from any one supplier. When sources of supply become unavailable, we seek alternative sources or items. We pursue diversification in our supply-chain and seek to expand in-country production. We also purchase and manufacture private-label merchandise, where quality and member demand are high and the value to our members is significant.",
+                  "after": "Certain financial information for our segments and geographic areas is included in Note 11 to the consolidated financial statements included in Item 8 of this Report.",
+                  "quote_start_in_paragraph": 234,
+                  "quote_end_in_paragraph": 321
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Because of our efforts to adhere to high-quality standards for which available supply may be limited, particularly for certain food items, the large volumes we demand may not be consistently available.",
+                "char_start": 27535,
+                "char_end": 27736,
+                "context": {
+                  "before": "We depend heavily on our ability to purchase quality merchandise in sufficient quantities at competitive prices. As the quantities we require continue to grow, we have no assurances of continued supply, appropriate pricing or access to new products, and any supplier has the ability to change the terms upon which they sell to us or discontinue selling to us. Member demands may lead to out-of-stock positions causing a loss of sales and profits.",
+                  "paragraph": "We buy from numerous domestic and foreign suppliers and importers. Our inability to acquire suitable merchandise on acceptable terms or the loss of key suppliers could negatively affect us. We may not be able to develop relationships with new suppliers, and products from alternative sources, if any, may be of a lesser quality or more expensive. Because of our efforts to adhere to high-quality standards for which available supply may be limited, particularly for certain food items, the large volumes we demand may not be consistently available. Our efforts to secure supply could lead to commitments that prove to be unsuccessful in the short and long-term.",
+                  "after": "Our suppliers (and those they depend upon for materials and services) are subject to risks, including labor disputes, union organizing activities, human rights violations, animal welfare violations, financial liquidity, climate change, natural disasters, extreme weather conditions, environmental degradation, public health emergencies, supply constraints, and general economic and political conditions and other risks similar to those we face that could limit their ability to timely provide us with acceptable merchandise. One or more of our suppliers might not adhere to our quality control, packaging, legal, regulatory, labor, human rights, environmental, or animal welfare standards. These deficiencies may delay or preclude delivery of merchandise to us and might not be identified before we sell such merchandise to our members. This failure could lead to recalls and litigation and otherwise damage our reputation and our brands, increase costs, and otherwise adversely impact our business.",
+                  "quote_start_in_paragraph": 347,
+                  "quote_end_in_paragraph": 548
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 6,
+            "summary": "Costco is subject to wide-ranging global regulations (food safety, privacy, AI, environmental/EPR, labor, customs) and discloses general exposure to audits, grand jury/agency investigations, and litigation, placing it in 5-6 rather than 7-8. No specific existential or model-threatening cases are highlighted, avoiding 3-4.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "We are subject to a wide and growing array of federal, state, local, and international laws and regulations relating to (among other things), product and food safety, marketing, information security and privacy, pricing, AI",
+                "char_start": 33741,
+                "char_end": 33964,
+                "context": {
+                  "before": "Changes in or failure to comply with laws and regulations could adversely impact our business, financial condition and results of operations.",
+                  "paragraph": "We are subject to a wide and growing array of federal, state, local, and international laws and regulations relating to (among other things), product and food safety, marketing, information security and privacy, pricing, AI, labor and employment, imports and customs, transportation, intellectual property, anti-corruption, and environmental or social matters. These laws and regulations may expand mandatory reporting, increase the scope and complexity of matters that we are required to regulate, assess, and disclose, potentially limit our sourcing flexibility, or require extensive system or other changes that could increase the cost of doing business. Failure to comply could result in harm to our members, employees, workers in the value chain, or others, significant costs to satisfy environmental compliance, remediation or compensatory requirements, or the imposition of severe penalties or restrictions on operations by governmental agencies or courts that could adversely affect our business, financial condition and results of operations.",
+                  "after": "The impact of changes to or the introduction of new laws, regulations, and policies and enforcement practices, can be unpredictable. These may require extensive system and operational changes, be difficult to implement, increase the cost of doing business, require significant capital expenditures, adversely impact the products or services we offer, or result in adverse publicity and harm to our reputation. If we fail to comply or respond adequately to changes in laws and regulations, our business, operations and financial performance may be adversely affected.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 223
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We are or may become involved in a number of legal proceedings and audits, including grand jury investigations, government and agency investigations, and consumer, employment, tort, unclaimed property laws, and other litigation.",
+                "char_start": 43380,
+                "char_end": 43608,
+                "context": {
+                  "before": "We are involved in a number of legal proceedings and audits and some of these outcomes could adversely affect our business, financial condition and results of operations.",
+                  "paragraph": "Our business requires compliance with many laws and regulations. Failure to achieve compliance could subject us to lawsuits and other proceedings and lead to damage awards, fines, penalties, and remediation costs. We are or may become involved in a number of legal proceedings and audits, including grand jury investigations, government and agency investigations, and consumer, employment, tort, unclaimed property laws, and other litigation. We cannot predict with certainty the outcomes of these proceedings and other contingencies, including environmental remediation and other proceedings commenced by governmental authorities. The outcome of some of these proceedings, audits, unclaimed property laws, and other contingencies could require us to take, or refrain from taking, actions which could negatively affect our operations or could require us to pay substantial amounts of money, adversely affecting our financial condition and results of operations. Additionally, defending against these lawsuits and proceedings may involve significant expense and diversion of management's attention and resources.",
+                  "after": "",
+                  "quote_start_in_paragraph": 214,
+                  "quote_end_in_paragraph": 442
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "In February 2026, the U.S. Supreme Court ruled that the IEEPA tariffs were unlawful. Following this ruling, the government launched a program to administer IEEPA refunds.",
+                "char_start": 11712,
+                "char_end": 11882,
+                "context": {
+                  "before": "Tariff Impacts",
+                  "paragraph": "Beginning in February 2025, the United States imposed tariffs under the International Emergency Economic Powers Act (IEEPA) on certain goods, materials, and products imported into the United States. We paid the government approximately $500 in IEEPA tariffs. In February 2026, the U.S. Supreme Court ruled that the IEEPA tariffs were unlawful. Following this ruling, the government launched a program to administer IEEPA refunds.",
+                  "after": "We applied the gain contingency model, in accordance with Accounting Standards Codification (ASC) 450-30, “Gain Contingencies,” recognizing recoveries in our consolidated statements of operations only as they were realized. During 2026, we began filing for refunds and received $184, made up of $174 in refunds, recorded as a reduction to merchandise costs, and $10 recorded as interest income. A portion of these refunds was invested in reducing prices for members. Subsequent to 2026, we received $155 in additional refunds and we intend to continue to invest the majority of the refunds in increased value for the member. For a small percentage of transactions where corrections are required, refunds may be delayed as the government continues to implement the IEEPA refund process.",
+                  "quote_start_in_paragraph": 259,
+                  "quote_end_in_paragraph": 429
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 4,
+            "summary": "Within Item 1 and Item 7, Costco focuses on warehouse merchandising, Kirkland Signature private-label items, and information systems capex rather than R&D programs, fitting 3-4 rather than 5-6. An $83M R&D tax credit benefit in Item 7 and IT capex show some technical activity above 0-2, though no R&D programs or amounts are detailed.",
+            "confidence": "medium",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We also purchase and manufacture private-label merchandise, where quality and member demand are high and the value to our members is significant.",
+                "char_start": 6824,
+                "char_end": 6969,
+                "context": {
+                  "before": "Our other businesses sell products and services that largely complement our warehouse operations. Our business centers carry items tailored for food services, convenience stores, and offices, and offer walk-in shopping and deliveries. Business centers are included in our total warehouse count. Our e-commerce operations give members convenience and a broader selection of goods and services. Costco Travel offers vacation packages, car rentals, cruises and other travel products exclusively for Costco members in varying degrees in the U.S., Canada, the U.K., and Australia. Digitally-enabled sales, which represents sales that are initiated through a digital device, whether fulfilled through a warehouse or distribution center, as well as Costco Travel, represented 11% of total net sales in 2026.",
+                  "paragraph": "We have direct relationships with many producers of brand-name merchandise. We do not obtain a significant portion of merchandise from any one supplier. When sources of supply become unavailable, we seek alternative sources or items. We pursue diversification in our supply-chain and seek to expand in-country production. We also purchase and manufacture private-label merchandise, where quality and member demand are high and the value to our members is significant.",
+                  "after": "Certain financial information for our segments and geographic areas is included in Note 11 to the consolidated financial statements included in Item 8 of this Report.",
+                  "quote_start_in_paragraph": 322,
+                  "quote_end_in_paragraph": 467
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The effective tax rate for 2026 was favorably impacted by net discrete tax benefits of $83 and $72 related to research and development credits and stock compensation.",
+                "char_start": 18844,
+                "char_end": 19010,
+                "context": {
+                  "before": "Effective tax rate | 24.7 | % | 25.1 | % | 24.4 | %",
+                  "paragraph": "The effective tax rate for 2026 was favorably impacted by net discrete tax benefits of $83 and $72 related to research and development credits and stock compensation. The effective tax rate for 2025 was favorably impacted by discrete tax benefits of $100 related to stock compensation",
+                  "after": "The Organization of Economic Cooperation and Development (OECD) introduced a framework to implement a global minimum corporate tax of 15% (referred to as Pillar 2), which was effective for fiscal 2025. Pillar 2 did not have a material impact on our consolidated financial statements.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 166
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Our primary requirements for capital are acquiring land, buildings, and equipment for new and remodeled warehouses, information systems, and manufacturing and distribution facilities.",
+                "char_start": 22567,
+                "char_end": 22750,
+                "context": {
+                  "before": "Capital Expenditure Plans",
+                  "paragraph": "Our primary requirements for capital are acquiring land, buildings, and equipment for new and remodeled warehouses, information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed with cash from operations, cash and cash equivalents, and short-term investments. We opened 28 new warehouses, including three relocations, in 2026, and plan to open up to 33 new warehouses, including five relocations, in 2027. There can be no assurance that current expectations will be realized, and plans are subject to change upon further review of our capital expenditure needs and the economic environment.",
+                  "after": "Cash Flows from Financing Activities",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 183
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 9,
+            "summary": "Costco holds $21.3B in cash and short-term investments, generated $15.8B in operating cash flow, raised its quarterly dividend 13% ($2.5B declared), and executed $847M in buybacks, placing it in 9-10 above 7-8. Modest share repurchases relative to cash generation keep it at 9 rather than 10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Cash and cash equivalents and short-term investments were $21,301 and $15,284 at August 30, 2026, and August 31, 2025.",
+                "char_start": 19896,
+                "char_end": 20014,
+                "context": {
+                  "before": "Net cash used in financing activities | (3,355) | (3,775) | (10,764)",
+                  "paragraph": "Our primary sources of liquidity are cash flows from operations, cash and cash equivalents, and short-term investments. Cash and cash equivalents and short-term investments were $21,301 and $15,284 at August 30, 2026, and August 31, 2025. Of these balances, unsettled credit and debit card receivables represented $2,842 and $2,670. These receivables generally settle within four days.",
+                  "after": "Material contractual obligations arising in the normal course of business primarily consist of purchase obligations, long-term debt and related interest payments, leases, and construction and land purchase obligations. See Notes 4 and 5 to the consolidated financial statements included in Item 8 of this Report for amounts outstanding on August 30, 2026, related to debt and leases.",
+                  "quote_start_in_paragraph": 120,
+                  "quote_end_in_paragraph": 238
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Net cash provided by operating activities totaled $15,817 in 2026, compared to $13,335 in 2025.",
+                "char_start": 21953,
+                "char_end": 22048,
+                "context": {
+                  "before": "Cash Flows from Operating Activities",
+                  "paragraph": "Our cash flow provided by operations is primarily from net sales and membership fees. Cash flow used in operations generally consists of payments to merchandise suppliers, warehouse operating costs, including wages and employee benefits, utilities, credit and debit card processing fees, and operating leases. Cash used in operations also includes payments for income taxes. Changes in our net investment in merchandise inventories (the difference between merchandise inventories and accounts payable) is impacted by several factors, including inventory levels and turnover, payment terms with suppliers, and early payments to obtain discounts. Net cash provided by operating activities totaled $15,817 in 2026, compared to $13,335 in 2025. The increase was primarily due to higher operating income, as well as reduced net investment in merchandise inventories. The latter was a result of faster inventory turns and improved payment terms with suppliers.",
+                  "after": "Cash Flows from Investing Activities",
+                  "quote_start_in_paragraph": 645,
+                  "quote_end_in_paragraph": 740
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We believe that our cash and investment positions and operating cash flow, with capacity under existing and available credit agreements, will be sufficient to meet our liquidity and capital requirements for the foreseeable future",
+                "char_start": 20931,
+                "char_end": 21160,
+                "context": {
+                  "before": "Purchase obligations consist of contracts primarily related to merchandise, equipment, and third-party services, the majority of which are due in the next 12 months. Construction and land-purchase obligations consist of contracts primarily related to the development and opening of new and relocated warehouses, the majority of which (other than leases) are due in the next 12 months.",
+                  "paragraph": "We believe that our cash and investment positions and operating cash flow, with capacity under existing and available credit agreements, will be sufficient to meet our liquidity and capital requirements for the foreseeable future and that our U.S. current and projected asset position is sufficient to meet our U.S. liquidity requirements.",
+                  "after": "Cash Flows from Operating Activities",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 229
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 9,
+            "summary": "Fixed-rate long-term debt of $6,175M is easily covered by $21.3B in cash and short-term investments and $15.8B in operating cash flow, with zero short-term bank borrowings and expanded $2.1B credit capacity, fitting 9-10 rather than 7-8. Carrying ~$6.2B of senior notes keeps it at 9 rather than 10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7a",
+                "quote": "As of the end of 2026, long-term debt with fixed interest rates was $6,175.",
+                "char_start": 2072,
+                "char_end": 2147,
+                "context": {
+                  "before": "A 100 basis point change in interest rates as of the end of 2026 would have had an immaterial incremental change in fair market value. For those investments that are classified as available-for-sale, the unrealized gains or losses related to fluctuations in market volatility and interest rates are reflected within stockholders’ equity in accumulated other comprehensive income in the consolidated balance sheets.",
+                  "paragraph": "The nature and amount of our long-term debt may vary as a result of business requirements, market conditions, and other factors. As of the end of 2026, long-term debt with fixed interest rates was $6,175. Fluctuations in interest rates may affect the fair value of the fixed-rate debt. See Note 4 to the consolidated financial statements included in Item 8 of this Report for more information on our long-term debt.",
+                  "after": "Foreign-Currency Risk",
+                  "quote_start_in_paragraph": 129,
+                  "quote_end_in_paragraph": 204
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "At August 30, 2026, we had borrowing capacity under these facilities of $2,118, compared to $1,220 at the end of 2025.",
+                "char_start": 25326,
+                "char_end": 25444,
+                "context": {
+                  "before": "Bank Credit Facilities and Commercial Paper Programs",
+                  "paragraph": "We maintain bank credit facilities for working capital and general corporate purposes. At August 30, 2026, we had borrowing capacity under these facilities of $2,118, compared to $1,220 at the end of 2025. This increase was primarily driven by the renewal and expansion of our U.S. revolving credit facility in August 2026, which increased total borrowing capacity from $400 to $1,000 and extended the maturity date to August 2027, as well as credit facility expansions in our Japan and Mexico subsidiaries. Our Canadian and Other International operations maintain $1,012 of this capacity under bank credit facilities, of which $333 is guaranteed by the Company. There were no short-term borrowings outstanding under the bank credit facilities at the end of 2026. Short-term borrowings were immaterial at the end of 2025 and were included in other current liabilities on the consolidated balance sheets.",
+                  "after": "We have letter of credit facilities, for commercial and standby letters of credit, totaling $232. The outstanding commitments under these facilities at the end of 2026 totaled $210, most of which were standby letters of credit that do not expire or have expiration dates within one year. The bank credit facilities have various expiration dates, most within one year, and we generally intend to renew these facilities. The amount of borrowings available at any time under our bank credit facilities is reduced by the amount of standby and commercial letters of credit outstanding.",
+                  "quote_start_in_paragraph": 87,
+                  "quote_end_in_paragraph": 205
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "There were no short-term borrowings outstanding under the bank credit facilities at the end of 2026.",
+                "char_start": 25902,
+                "char_end": 26002,
+                "context": {
+                  "before": "Bank Credit Facilities and Commercial Paper Programs",
+                  "paragraph": "We maintain bank credit facilities for working capital and general corporate purposes. At August 30, 2026, we had borrowing capacity under these facilities of $2,118, compared to $1,220 at the end of 2025. This increase was primarily driven by the renewal and expansion of our U.S. revolving credit facility in August 2026, which increased total borrowing capacity from $400 to $1,000 and extended the maturity date to August 2027, as well as credit facility expansions in our Japan and Mexico subsidiaries. Our Canadian and Other International operations maintain $1,012 of this capacity under bank credit facilities, of which $333 is guaranteed by the Company. There were no short-term borrowings outstanding under the bank credit facilities at the end of 2026. Short-term borrowings were immaterial at the end of 2025 and were included in other current liabilities on the consolidated balance sheets.",
+                  "after": "We have letter of credit facilities, for commercial and standby letters of credit, totaling $232. The outstanding commitments under these facilities at the end of 2026 totaled $210, most of which were standby letters of credit that do not expire or have expiration dates within one year. The bank credit facilities have various expiration dates, most within one year, and we generally intend to renew these facilities. The amount of borrowings available at any time under our bank credit facilities is reduced by the amount of standby and commercial letters of credit outstanding.",
+                  "quote_start_in_paragraph": 663,
+                  "quote_end_in_paragraph": 763
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 5,
+            "summary": "International operations represent 27% of net sales, 35% of operating income, and 31% of warehouses across 14 foreign markets, exposing Costco to FX swings, foreign regulations, and trade policy (~$500M IEEPA tariffs paid before refunds), fitting 5-6. Broad market spread prevents 3-4, while its substantial international earnings share precludes 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "During 2026, our international operations, including Canada, generated 27% and 35% of our net sales and operating income.",
+                "char_start": 28937,
+                "char_end": 29058,
+                "context": {
+                  "before": "Fluctuations in foreign-exchange rates may adversely affect our results of operations.",
+                  "paragraph": "During 2026, our international operations, including Canada, generated 27% and 35% of our net sales and operating income. Our international operations have accounted for an increasing portion of our warehouses, and we plan to continue international growth. To prepare our consolidated financial statements, we translate the financial statements of our international operations from local currencies into U.S. dollars using current exchange rates. Future fluctuations in exchange rates that are unfavorable to us may adversely affect the financial performance of our Canadian and Other International operations and have a corresponding adverse effect on our results of operations. As we continue to expand internationally, our exposure to fluctuations in foreign-exchange rates may increase.",
+                  "after": "A portion of the products we purchase is paid for in a currency other than the local currency of the country in which the goods are sold. Currency fluctuations may increase our merchandise costs and may not be passed on to members and thus may adversely affect our results of operations.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 121
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "At the end of 2026, we operated 292 warehouses outside of the U.S. (31% of all warehouse locations), and we plan to continue expanding our international operations.",
+                "char_start": 35613,
+                "char_end": 35777,
+                "context": {
+                  "before": "We are subject to risks associated with the legislative, judicial, accounting, regulatory, political and economic factors specific to the places where we operate, which could adversely affect our business, financial condition and results of operations.",
+                  "paragraph": "At the end of 2026, we operated 292 warehouses outside of the U.S. (31% of all warehouse locations), and we plan to continue expanding our international operations. Future operating results internationally could be negatively affected by a variety of factors, many similar to those we face in the U.S., certain of which are beyond our control. These factors include political and economic conditions, regulatory constraints, currency regulations, policy changes, and other matters where we operate, now or in the future. Other factors that may impact international operations include foreign trade (including tariffs and trade sanctions), monetary and fiscal policies, and the laws and regulations of the U.S. and foreign governments, agencies and similar organizations, international conflicts, and risks associated with having major facilities in locations which have been historically less stable than the U.S. Risks inherent in international operations also include, among others, the costs and difficulties of managing international operations, adverse tax consequences, and difficulty in enforcing intellectual property rights. New reporting obligations globally are increasing the cost and complexity of doing business.",
+                  "after": "Changes in accounting standards and subjective assumptions, estimates and judgments by management related to complex accounting matters could significantly affect our financial condition and results of operations.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 164
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We paid the government approximately $500 in IEEPA tariffs.",
+                "char_start": 11652,
+                "char_end": 11711,
+                "context": {
+                  "before": "Tariff Impacts",
+                  "paragraph": "Beginning in February 2025, the United States imposed tariffs under the International Emergency Economic Powers Act (IEEPA) on certain goods, materials, and products imported into the United States. We paid the government approximately $500 in IEEPA tariffs. In February 2026, the U.S. Supreme Court ruled that the IEEPA tariffs were unlawful. Following this ruling, the government launched a program to administer IEEPA refunds.",
+                  "after": "We applied the gain contingency model, in accordance with Accounting Standards Codification (ASC) 450-30, “Gain Contingencies,” recognizing recoveries in our consolidated statements of operations only as they were realized. During 2026, we began filing for refunds and received $184, made up of $174 in refunds, recorded as a reduction to merchandise costs, and $10 recorded as interest income. A portion of these refunds was invested in reducing prices for members. Subsequent to 2026, we received $155 in additional refunds and we intend to continue to invest the majority of the refunds in increased value for the member. For a small percentage of transactions where corrections are required, refunds may be delayed as the government continues to implement the IEEPA refund process.",
+                  "quote_start_in_paragraph": 199,
+                  "quote_end_in_paragraph": 258
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 8,
+            "summary": "Costco discloses strong retention (~94% at 1+ years in U.S./Canada), ~$33.00 average U.S. hourly wages, >=50% full-time target ratio, and >8,100 SIT leadership graduates, clearly exceeding 5-6. Standard Item 1A risks on wage/benefit inflation, union relations (~5%), and management succession keep it below 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "In 2026, in the U.S. and Canada that rate was approximately 94% for employees who have been with us for at least one year.",
+                "char_start": 10388,
+                "char_end": 10510,
+                "context": {
+                  "before": "Growth and Engagement",
+                  "paragraph": "We believe that our warehouses are among the most productive in the retail industry, owing largely to the commitment and efficiency of our employees. We seek to provide them not merely with employment but careers. Many attributes of our business contribute to this objective. The more significant include: competitive compensation and benefits; a commitment to employee development and promoting from within; and a target ratio of at least 50% of our base being full-time employees. These attributes contribute to what we consider, especially for the industry, a high retention rate. In 2026, in the U.S. and Canada that rate was approximately 94% for employees who have been with us for at least one year.",
+                  "after": "Inclusion",
+                  "quote_start_in_paragraph": 584,
+                  "quote_end_in_paragraph": 706
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "In March 2026, we increased the top of wage scales by $1.00 per hour in the U.S. and Canada, bringing our average rate at the end of 2026",
+                "char_start": 11358,
+                "char_end": 11495,
+                "context": {
+                  "before": "Well Being",
+                  "paragraph": "We strive to provide our employees with competitive wages and excellent benefits. In March 2026, we increased the top of wage scales by $1.00 per hour in the U.S. and Canada, bringing our average rate at the end of 2026 for hourly employees in the U.S. to approximately $33.00. We continue to offer expansive benefits in the U.S. that provide physical, emotional, mental, and financial well-being support for employees and their dependents at low cost to our employees. Globally, our policies and practices are designed to mirror our practices in the U.S. regarding compensation leadership, subject to local regulations, customs, and market conditions.",
+                  "after": "For more detailed information regarding our programs, see “Employees” within our Sustainability Commitment (located on our website). The Sustainability Commitment and other information on our website are not incorporated by reference into and do not form any part of this Annual Report.",
+                  "quote_start_in_paragraph": 82,
+                  "quote_end_in_paragraph": 219
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Our ability to control labor and benefit costs is subject to numerous internal and external factors, including regulatory changes, prevailing wage rates, union relations, and healthcare and other insurance costs.",
+                "char_start": 20501,
+                "char_end": 20713,
+                "context": {
+                  "before": "Inability to attract, train and retain qualified employees could adversely impact our business, financial condition and results of operations.",
+                  "paragraph": "Our success depends on the continued contributions of our employees, including members of our senior management and other key operations, IT, merchandising, and administrative personnel. Failure to identify and implement a succession plan for senior management could negatively impact our business. We must attract, train, and retain a large and growing number of qualified employees, while controlling related labor costs, preserving our culture, and maintaining our core values. Our ability to control labor and benefit costs is subject to numerous internal and external factors, including regulatory changes, prevailing wage rates, union relations, and healthcare and other insurance costs. We compete with other retail and non-retail businesses for these employees and invest significant resources in training and motivating them. There is no assurance that we will be able to attract or retain highly qualified employees in the future, which could have a material adverse effect on our business, financial condition and results of operations.",
+                  "after": "We may incur property, casualty or other losses not covered by our insurance.",
+                  "quote_start_in_paragraph": 481,
+                  "quote_end_in_paragraph": 693
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 7,
+            "summary": "Management concluded disclosure controls and ICFR (COSO 2013) were effective as of August 30, 2026 with KPMG LLP attestation and no Q4 changes, placing it in 7-8 above 5-6. Omission of Item 10 governance details in the excerpt and an Item 1A SOX 404/non-financial controls risk factor keep it at 7 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "Based on its assessment, management has concluded that our internal control over financial reporting was effective as of August 30, 2026.",
+                "char_start": 2857,
+                "char_end": 2994,
+                "context": {
+                  "before": "Under the supervision of and with the participation of our management, we assessed the effectiveness of our internal control over financial reporting as of August 30, 2026, using the criteria set forth by the Committee of Sponsoring Organizations of the Treadway Commission in Internal Control—Integrated Framework (2013).",
+                  "paragraph": "Based on its assessment, management has concluded that our internal control over financial reporting was effective as of August 30, 2026. The attestation of KPMG LLP, our independent registered public accounting firm, on the effectiveness of our internal control over financial reporting is included with the consolidated financial statements in Item 8 of this Report.",
+                  "after": "Changes in Internal Control Over Financial Reporting",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 137
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "The attestation of KPMG LLP, our independent registered public accounting firm, on the effectiveness of our internal control over financial reporting is included with the consolidated financial statements in Item 8 of this Report.",
+                "char_start": 2995,
+                "char_end": 3225,
+                "context": {
+                  "before": "Under the supervision of and with the participation of our management, we assessed the effectiveness of our internal control over financial reporting as of August 30, 2026, using the criteria set forth by the Committee of Sponsoring Organizations of the Treadway Commission in Internal Control—Integrated Framework (2013).",
+                  "paragraph": "Based on its assessment, management has concluded that our internal control over financial reporting was effective as of August 30, 2026. The attestation of KPMG LLP, our independent registered public accounting firm, on the effectiveness of our internal control over financial reporting is included with the consolidated financial statements in Item 8 of this Report.",
+                  "after": "Changes in Internal Control Over Financial Reporting",
+                  "quote_start_in_paragraph": 138,
+                  "quote_end_in_paragraph": 368
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Uncertainties around our developing systems concerning controls for non-financial reporting also create risks.",
+                "char_start": 38448,
+                "char_end": 38558,
+                "context": {
+                  "before": "We are exposed to risks relating to evaluations of controls required by Section 404 of the Sarbanes-Oxley Act and otherwise.",
+                  "paragraph": "Section 404 of the Sarbanes-Oxley Act of 2002 requires management assessments of the effectiveness of internal control over financial reporting and disclosure controls and procedures. If we are unable to maintain effective internal control over financial reporting or disclosure controls and procedures, our ability to record, process, and report financial information accurately and to prepare financial statements within required time periods could be adversely affected, which could subject us to litigation or investigations requiring management resources and payment of legal and other expenses, negatively affect investor confidence in our financial statements, and adversely impact our stock price. Uncertainties around our developing systems concerning controls for non-financial reporting also create risks.",
+                  "after": "Changes in federal, state and foreign tax rates and legislation, could adversely affect our financial condition and results of operations.",
+                  "quote_start_in_paragraph": 706,
+                  "quote_end_in_paragraph": 816
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2025,

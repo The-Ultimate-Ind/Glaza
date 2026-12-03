@@ -271,7 +271,692 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-03T10:49:26+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 9,
+            "summary": "ExxonMobil aligns with the NIST Cybersecurity Framework, conducts annual Audit Committee reviews and regular management reporting, performs third-party penetration testing and drills, screens vendors on a risk basis, and states no known threat or incident has had a material effect. It scores 9 rather than 10 because IT/OT operations managers are unnamed rather than a named CISO.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "The Corporation’s cybersecurity program includes multi-layered technological capabilities designed to prevent and detect cybersecurity disruptions and leverages industry standard frameworks, including the National Institute of Standards and Technology Cybersecurity Framework.",
+                "char_start": 1574,
+                "char_end": 1850,
+                "context": {
+                  "before": "IT management provides regular reports to the Corporation’s senior management throughout the year, and to the Audit Committee or the Board of Directors, as appropriate, in its annual cybersecurity review. Such reports typically address, among other things, the Corporation’s cybersecurity strategy, initiatives, key security metrics, penetration testing and benchmarking learnings, and business response plans as well as the evolving cybersecurity threat landscape.",
+                  "paragraph": "The Corporation’s cybersecurity program includes multi-layered technological capabilities designed to prevent and detect cybersecurity disruptions and leverages industry standard frameworks, including the National Institute of Standards and Technology Cybersecurity Framework. The cybersecurity program incorporates an incident response plan to engage cross-functionally across the Corporation and report cybersecurity incidents to appropriate levels of management, including senior management, and the Audit Committee or Board of Directors, based on potential impact. The Corporation conducts annual cybersecurity awareness training and routinely tests cybersecurity awareness and business preparedness for response and recovery, which are developed based on real-world threats. In addition, the Corporation exchanges threat information with governmental and industry groups and proactively engages independent, third-party cybersecurity experts to test, evaluate, and recommend improvements on the effectiveness and resiliency of its cybersecurity program through penetration testing, breach assessments, regular cybersecurity incident drill testing, threat information sharing, and industry benchmarking. The Corporation takes a risk-based approach with respect to its third-party service providers, tailoring processes according to the nature and sensitivity of the data or systems accessed by such third-party service providers, and performing additional risk screenings and procedures, as appropriate.",
+                  "after": "As of the date of this report, we have not identified any risks from known cybersecurity threats, including as a result of any prior cybersecurity incidents, that have materially affected, or are reasonably likely to materially affect the Corporation, including our business strategy, results of operations, or financial condition.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 276
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "The Corporation takes a risk-based approach with respect to its third-party service providers, tailoring processes according to the nature and sensitivity of the data or systems accessed by such third-party service providers",
+                "char_start": 2782,
+                "char_end": 3006,
+                "context": {
+                  "before": "IT management provides regular reports to the Corporation’s senior management throughout the year, and to the Audit Committee or the Board of Directors, as appropriate, in its annual cybersecurity review. Such reports typically address, among other things, the Corporation’s cybersecurity strategy, initiatives, key security metrics, penetration testing and benchmarking learnings, and business response plans as well as the evolving cybersecurity threat landscape.",
+                  "paragraph": "The Corporation’s cybersecurity program includes multi-layered technological capabilities designed to prevent and detect cybersecurity disruptions and leverages industry standard frameworks, including the National Institute of Standards and Technology Cybersecurity Framework. The cybersecurity program incorporates an incident response plan to engage cross-functionally across the Corporation and report cybersecurity incidents to appropriate levels of management, including senior management, and the Audit Committee or Board of Directors, based on potential impact. The Corporation conducts annual cybersecurity awareness training and routinely tests cybersecurity awareness and business preparedness for response and recovery, which are developed based on real-world threats. In addition, the Corporation exchanges threat information with governmental and industry groups and proactively engages independent, third-party cybersecurity experts to test, evaluate, and recommend improvements on the effectiveness and resiliency of its cybersecurity program through penetration testing, breach assessments, regular cybersecurity incident drill testing, threat information sharing, and industry benchmarking. The Corporation takes a risk-based approach with respect to its third-party service providers, tailoring processes according to the nature and sensitivity of the data or systems accessed by such third-party service providers, and performing additional risk screenings and procedures, as appropriate.",
+                  "after": "As of the date of this report, we have not identified any risks from known cybersecurity threats, including as a result of any prior cybersecurity incidents, that have materially affected, or are reasonably likely to materially affect the Corporation, including our business strategy, results of operations, or financial condition.",
+                  "quote_start_in_paragraph": 1208,
+                  "quote_end_in_paragraph": 1432
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "we have not identified any risks from known cybersecurity threats, including as a result of any prior cybersecurity incidents, that have materially affected, or are reasonably likely to materially affect the Corporation",
+                "char_start": 3113,
+                "char_end": 3332,
+                "context": {
+                  "before": "…porates an incident response plan to engage cross-functionally across the Corporation and report cybersecurity incidents to appropriate levels of management, including senior management, and the Audit Committee or Board of Directors, based on potential impact. The Corporation conducts annual cybersecurity awareness training and routinely tests cybersecurity awareness and business preparedness for response and recovery, which are developed based on real-world threats. In addition, the Corporation exchanges threat information with governmental and industry groups and proactively engages independent, third-party cybersecurity experts to test, evaluate, and recommend improvements on the effectiveness and resiliency of its cybersecurity program through penetration testing, breach assessments, regular cybersecurity incident drill testing, threat information sharing, and industry benchmarking. The Corporation takes a risk-based approach with respect to its third-party service providers, tailoring processes according to the nature and sensitivity of the data or systems accessed by such third-party service providers, and performing additional risk screenings and procedures, as appropriate.",
+                  "paragraph": "As of the date of this report, we have not identified any risks from known cybersecurity threats, including as a result of any prior cybersecurity incidents, that have materially affected, or are reasonably likely to materially affect the Corporation, including our business strategy, results of operations, or financial condition.",
+                  "after": "While the Corporation believes its cybersecurity program to be appropriate for managing constantly evolving cybersecurity risks, no program can fully protect against all possible adverse events. For additional information on these risks and potential consequences if the measures we are taking prove to be insufficient or if our proprietary data is otherwise not protected, see “Item 1A. Risk Factors: Operational and Other Factors -- Cybersecurity” in this report.",
+                  "quote_start_in_paragraph": 31,
+                  "quote_end_in_paragraph": 250
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:26+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 8,
+            "summary": "ExxonMobil discloses specific dated environmental targets—2030 emission-reduction plans, 2035 Permian Scope 1 and 2 net zero (reported on track), and 2050 operated net zero—alongside workforce diversity metrics and governance controls. It stays at 8 rather than 9-10 because dated quantitative goals and progress are concentrated in E rather than most of E, S, and G.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "ExxonMobil remains on track to achieve Scope 1 and 2 net zero greenhouse gas emissions in the integrated Permian Basin operated assets by 2035.",
+                "char_start": 41900,
+                "char_end": 42043,
+                "context": {
+                  "before": "Guyana: Liza Destiny, Liza Unity and Prosperity floating production, storage and offloading (FPSO) vessels continued to produce above investment basis capacity in 2025. Yellowtail entered service in August and progressed to ramp up throughout the fourth quarter achieving an average gross production of 240 kbd. The combined gross production from the four operating vessels exceeded 870 kbd in the fourth quarter of 2025. With start-up of a fourth vessel, Guyana achieved record annual production in 2025 of 715 kbd. Uaru, and Whiptail, the fifth and sixth developments on the Stabroek Block, respectively, are progressing on schedule and each has an investment basis capacity of approximately 250 kbd. In September 2025, ExxonMobil made a final investment decision for the Hammerhead development, after receiving the required regulatory approvals from the government of Guyana; Hammerhead is anticipated to come online in 2029. We anticipate eight FPSO vessels will be in operation on the Stabroek Block by year-end 2030.",
+                  "paragraph": "Permian: ExxonMobil delivered strong and efficient growth in Permian production volumes in 2025. Total production volumes averaged a record 1.6 Moebd in 2025, approximately 0.4 Moebd higher than the previous year. ExxonMobil operations continue to deliver industry-leading capital efficiency and cost performance by leveraging scale, integration, and technology. Examples include deploying ExxonMobil cube design and proprietary lightweight proppant as well as leading capabilities and technology in drilling and completions. ExxonMobil expects to increase production in the Permian Basin to approximately 2.5 Moebd by 2030. ExxonMobil remains on track to achieve Scope 1 and 2 net zero greenhouse gas emissions in the integrated Permian Basin operated assets by 2035.",
+                  "after": "LNG: ExxonMobil continued work on LNG growth projects in 2025. In Papua New Guinea (PNG), the Papua LNG project has been optimizing the development plan and enhancing project cost competitiveness. Force majeure was lifted in Mozambique, as the Rovuma LNG project continues with the front-end engineering and design stage, in support of a final investment decision in 2026 to develop the Area 4 offshore gas resources. Mechanical completion was achieved for the Golden Pass LNG project, with expected first LNG production in the first quarter of 2026.",
+                  "quote_start_in_paragraph": 625,
+                  "quote_end_in_paragraph": 768
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Actions needed to advance ExxonMobil’s 2030 greenhouse gas emission-reductions plans are incorporated into its medium-term business plans, which are updated annually.",
+                "char_start": 8198,
+                "char_end": 8364,
+                "context": {
+                  "before": "Energy demand models are forward-looking by nature and aim to replicate system dynamics of the global energy system, requiring simplifications. The reference to any scenario in this report, including any potential net-zero scenarios, does not imply ExxonMobil views any particular scenario as likely to occur. In addition, energy demand scenarios require assumptions on a variety of parameters. As such, the outcome of any given scenario using an energy demand model comes with a high degree of uncertainty. Third-party scenarios discussed in this report reflect the modeling assumptions and outputs of their respective authors, not ExxonMobil, and their use by ExxonMobil is not an endorsement by ExxonMobil of their underlying assumptions, likelihood, or probability. Investment decisions are made on the basis of ExxonMobil’s separate planning process. Any use of the modeling of a third-party organization within this report does not constitute or imply an endorsement by ExxonMobil of any or all of the positions or activities of such organization.",
+                  "paragraph": "Actions needed to advance ExxonMobil’s 2030 greenhouse gas emission-reductions plans are incorporated into its medium-term business plans, which are updated annually. The reference case for planning beyond 2030 is based on ExxonMobil’s Global Outlook (Outlook) research and publication. The Outlook is reflective of the existing global policy environment and an assumption of increasing policy stringency and technology improvement to 2050. Current trends for policy stringency and development of lower-emission solutions are not yet on a pathway to achieve net-zero by 2050. As such, the Outlook does not project the degree of required future policy and technology advancement and deployment for the world, or ExxonMobil, to meet net zero by 2050. As future policies and technology advancements emerge, they will be incorporated into the Outlook, and ExxonMobil’s business plans will be updated accordingly. References to projects or opportunities may not reflect investment decisions made by ExxonMobil or its affiliates. Individual projects or opportunities may advance based on a number of factors, including availability of stable and supportive policy, permitting, technological advancement for cost-effective abatement, insights from the Corporate planning process, and alignment with our partners and other stakeholders. Capital investment guidance in lower-emission investments is based on our Corporate Plan; however, actual investment levels will be subject to the availability of the opportunity set, public policy support, and focused on returns.",
+                  "after": "The term “project” as used in this report can refer to a variety of different activities and does not necessarily have the same meaning as in any government payment transparency reports.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 166
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "With over 59 percent of our global employees from outside the U.S. and more than 160 nationalities represented across the Company, we encourage and respect diversity of thought, ideas, and perspective from our workforce.",
+                "char_start": 3788,
+                "char_end": 4008,
+                "context": {
+                  "before": "Talent development begins with recruiting exceptional candidates and continues with individually planned experiences and training designed to facilitate broad development and a deep understanding of our business across the business cycle. Our career-oriented approach to talent development results in strong retention and an average length of service of about 30 years for our career employees. Compensation, benefits, and workplace programs support the Corporation's talent management approach, and are designed to attract and retain employees for a career through compensation that is market competitive, long-term oriented, and highly differentiated by individual performance.",
+                  "paragraph": "With over 59 percent of our global employees from outside the U.S. and more than 160 nationalities represented across the Company, we encourage and respect diversity of thought, ideas, and perspective from our workforce. We are focused on building an engaged, global workforce; grounded in meritocracy, we strive to have every employee reach their potential over a long-term career by providing unrivaled opportunities for personal and professional growth through impactful work meeting society's essential needs.",
+                  "after": "The number of regular employees was 58 thousand, 61 thousand, and 62 thousand at years ended 2025, 2024, and 2023, respectively. Regular employees are defined as active executive, management, professional, technical, administrative, and wage employees who work full time or part time for the Corporation and are covered by the Corporation’s benefit plans and programs.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 220
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:26+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 3,
+            "summary": "ExxonMobil faces direct transition threats to hydrocarbon demand and investment returns from carbon pricing, EV mandates, divestment pressures, and climate litigation, alongside hurricane risks to offshore and coastal assets. These material core-business exposures fit 3-4 rather than 5-6, partly mitigated by engineering standards and Low Carbon Solutions.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Depending on how policies are formulated and applied, such policies could negatively affect our investment returns, make our hydrocarbon-based products more expensive or less competitive, lengthen project implementation times, and reduce demand for hydrocarbons",
+                "char_start": 19873,
+                "char_end": 20134,
+                "context": {
+                  "before": "…ect many assumptions about the future, including supportive policy and technology advancements, and reflect substantial uncertainties. The Company seeks opportunities to play a leading role in the energy transition, including the Company’s announced ambition ultimately to achieve net zero with respect to Scope 1 and 2 emissions from our operated assets with continued technology development and government policy support, which carries risks that the transition, including underlying technologies, government policies, and markets as discussed in more detail below, will not be available or develop at the pace or in the manner expected by current net-zero scenarios. Without supportive policies and the innovations they drive, net zero will remain out of reach – for society and for ExxonMobil. Society’s progress continues to lag in these areas. The success of our strategy in a lower-emissions future will also depend on our ability to recognize key signposts of changes in the global energy system on a timely basis, and our corresponding ability to direct investment to the technologies and businesses, at the appropriate stage of development, to best capitalize on our competitive strengths.",
+                  "paragraph": "Greenhouse gas restrictions. Government actions intended to reduce greenhouse gas emissions include adoption of cap and trade regimes, carbon taxes, carbon accounting, carbon-based import duties or other trade tariffs, minimum renewable usage requirements, restrictive permitting, increased mileage and other efficiency standards, mandates for sales of electric vehicles, restrictions on sales of gasoline-only vehicles, mandates for disclosure of plans to reduce emissions or reduce the use or production of certain products, mandates for use of specific fuels or technologies, and other incentives or mandates designed to support certain technologies for transitioning to lower-emission energy sources. Political actors, non-governmental organizations, and their agents also increasingly seek to collectively advance climate change objectives indirectly, such as by seeking to reduce the availability or increase the cost of financing and investment in the oil and gas sector. These actions include delaying or blocking needed infrastructure, utilizing shareholder governance mechanisms against companies or their shareholders or financial institutions in an effort to deter investment in oil and gas activities, and taking other actions intended to promote changes in business strategy for oil and gas companies. Depending on how policies are formulated and applied, such policies could negatively affect our investment returns, make our hydrocarbon-based products more expensive or less competitive, lengthen project implementation times, and reduce demand for hydrocarbons, as well as shift hydrocarbon demand toward relatively lower-carbon alternatives. Current, pending, and potential greenhouse gas regulations or policies may also increase our compliance costs, such as for monitoring or sequestering emissions and complying with increased or mandatory disclosure or due diligence requirements and government-mandated energy transition plans.",
+                  "after": "Technology and lower-emission solutions. Achieving societal ambitions to reduce greenhouse gas emissions and ultimately achieve net zero will require new technologies and added infrastructure to reduce the cost and increase the scalability of solutions to reduce emissions, as well as technologies such as carbon capture and storage (CCS). CCS technologies, focused initially on capturing and sequestering CO2 emissions from high-carbon intensity industrial activities, can assist in meeting society’s objective to mitigate atmospheric greenhouse gas levels while also helping to ensure the availability of the reliable and affordable energy the world requires. ExxonMobil has established a Low Carbon Solutions (LCS) business unit and is continuing efforts in our existing businesses to advance the development and deployment of these technologies and projects, including CCS, hydrogen and ammonia, lower-emission fuels, ProxximaTM resin systems, advanced energy-saving materials, low-carbon data centers, lithium, and other technologies. The Company’s efforts include both in-house research and development as well as collaborative efforts with leading universities and with commercial partners in…",
+                  "quote_start_in_paragraph": 1316,
+                  "quote_end_in_paragraph": 1577
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "attempt to use the legal system to promote public policy agendas (including seeking to reduce the production and sale of hydrocarbon products through litigation targeting the Company or other industry participants)",
+                "char_start": 15164,
+                "char_end": 15378,
+                "context": {
+                  "before": "Legal remedies available to compensate us for expropriation or other takings may be inadequate.",
+                  "paragraph": "We also may be adversely affected by the outcome of litigation, including class actions or arbitrations, especially in countries such as the United States that permit large and unpredictable punitive and non-economic damage awards. Other jurisdictions adopting similar models to impose liability schemes on our products or operations may present similar risks. We also may be adversely affected by government investigations or enforcement proceedings alleging non-compliance with applicable laws or regulations, or by state and local government actors as well as private plaintiffs acting in parallel that attempt to use the legal system to promote public policy agendas (including seeking to reduce the production and sale of hydrocarbon products through litigation targeting the Company or other industry participants), gain political notoriety, or obtain monetary awards from the Company. The continued adoption of similar legal practices in the European Union or elsewhere would broaden this risk.",
+                  "after": "Security concerns. Successful operation of particular facilities or projects may be disrupted by civil unrest, military conflict, acts of sabotage, piracy, terrorism, cybersecurity attacks, the application of national security laws or policies that result in restricting our ability to do business in a particular jurisdiction or region, strikes or protests, and other local, national, regional, or global security concerns. Such concerns may be directed specifically at our Company, our industry, or as part of broader movements and may require us to incur greater costs for security or to shut down operations for a period of time.",
+                  "quote_start_in_paragraph": 606,
+                  "quote_end_in_paragraph": 820
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "For example, hurricanes may damage our offshore production facilities or coastal refining and petrochemical plants in vulnerable areas.",
+                "char_start": 31461,
+                "char_end": 31596,
+                "context": {
+                  "before": "…rs. See Item 1C in this report for information on ExxonMobil’s program for managing cybersecurity risks. If the measures we are taking to protect against cybersecurity disruptions prove to be insufficient or if our proprietary data is otherwise not protected, ExxonMobil, as well as our customers, employees, or third parties, could be adversely affected. We have limited ability to influence third parties, including our partners, suppliers, and service providers (including providers of cloud-hosting services for our data or applications), to implement strong cybersecurity controls and are exposed to potential harm from cybersecurity events that may affect their operations. Cybersecurity disruptions could cause physical harm to people or the environment; damage or destroy assets; compromise business systems; result in proprietary information being altered, lost, or stolen; result in employee, customer, or third-party information being compromised; or otherwise disrupt our business operations. We could incur significant costs to remedy the effects of a major cybersecurity disruption in addition to costs in connection with resulting regulatory actions, litigation, or reputational harm.",
+                  "paragraph": "Preparedness. Our operations may be disrupted by severe weather events, natural disasters, human error, and similar events. For example, hurricanes may damage our offshore production facilities or coastal refining and petrochemical plants in vulnerable areas. Our facilities are designed, engineered, constructed, and operated to withstand a variety of extreme climatic and other conditions, with safety factors built in to cover a number of uncertainties, including those associated with wave, wind, and current intensity, marine ice flow patterns, permafrost stability, storm surge magnitude, temperature extremes, extreme rainfall events, and earthquakes. Our consideration of changing weather conditions and inclusion of safety factors in design cover the engineering uncertainties that climate change and other events may potentially introduce. Our ability to mitigate the adverse impacts of these events depends in part upon the effectiveness of our robust facility engineering, our rigorous disaster preparedness and response, and business continuity planning.",
+                  "after": "Insurance limitations. The ability of the Corporation to insure against many of the risks it faces as described in this Item 1A is limited by the availability and cost of coverage, which may not be economic, as well as the capacity of the applicable insurance markets, which may not be sufficient.",
+                  "quote_start_in_paragraph": 124,
+                  "quote_end_in_paragraph": 259
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:26+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 7,
+            "summary": "Management highlights record 40-year-high Upstream production (4.7 Moebd), record Permian volumes, and views financial strength as a strategic advantage. It remains in 7-8 rather than 9-10 because it candidly reports lower earnings, weaker refining margins, and deeply bottom-of-cycle chemical margins.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "In 2025, Upstream production averaged 4.7 million oil-equivalent barrels per day (Moebd), our highest production in over 40 years.",
+                "char_start": 38318,
+                "char_end": 38448,
+                "context": {
+                  "before": "ExxonMobil has a diverse growth portfolio of exploration and development opportunities, which allows the Corporation to be selective in our investments, maximizing shareholder value, and mitigating political and technical risks. ExxonMobil’s competitive strengths enable the Upstream’s business strategy, which is focused on developing an industry-leading portfolio underpinned by advantaged growth projects, applying ExxonMobil’s technology to enhance value and improve development efficiency, and leveraging the unique capabilities of the Company's Global Projects organization to deliver projects on time and in line with budgets.",
+                  "paragraph": "The Upstream capital program is focused on low cost-of-supply opportunities. ExxonMobil has a strong pipeline of development projects, including continued growth in Guyana and the Permian Basin, as well as LNG expansion opportunities in Qatar, Mozambique, Papua New Guinea, and the United States. In 2025, Upstream production averaged 4.7 million oil-equivalent barrels per day (Moebd), our highest production in over 40 years. As future development projects and drilling activities bring new production online, the Corporation expects a shift in the geographic mix and in the type of opportunities from which volumes are produced. Based on the current investment plans, the proportion of oil-equivalent production from the Americas is generally expected to increase over the next several years. Currently about two thirds of the Corporation's global production comes from Permian, Guyana, and LNG resources. This proportion is generally expected to grow.",
+                  "after": "The Corporation anticipates several projects will come online over the next few years providing additional production capacity. However, actual volumes typically vary from year to year due to the timing of individual project start-ups, operational outages, reservoir performance, regulatory changes, the impact of fiscal and commercial terms, asset sales, weather events, price effects on production sharing contracts, changes in the amount and timing of capital investments that may vary depending on the oil and gas price environment, international trade patterns and relations, and other factors described in Item 1A.",
+                  "quote_start_in_paragraph": 297,
+                  "quote_end_in_paragraph": 427
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "In 2025, chemical industry margins remained deeply bottom-of-cycle, below the 10-year historical range (2010-2019), as capacity additions have far exceeded demand growth.",
+                "char_start": 58602,
+                "char_end": 58772,
+                "context": {
+                  "before": "Over the long term, worldwide demand for chemicals is expected to grow faster than the overall economy, driven by global population growth, an expanding middle class, and improving living standards. Chemical Products integration with refineries, performance product mix, and project execution capability improves returns on investments across a range of market environments.",
+                  "paragraph": "In 2025, chemical industry margins remained deeply bottom-of-cycle, below the 10-year historical range (2010-2019), as capacity additions have far exceeded demand growth. The Company optimized production across our global footprint to profitably meet customer demand. Our earnings benefited from solid reliability, record high-value products sales, and a large North American footprint where low ethane prices continue to provide a feed advantage.",
+                  "after": "Key Recent Events",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 170
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Management views the Corporation’s financial strength to be a competitive advantage of strategic importance.",
+                "char_start": 85260,
+                "char_end": 85368,
+                "context": {
+                  "before": "(1) Net debt is total debt less cash and cash equivalents excluding restricted cash. Net debt to capital ratio is net debt divided by net debt plus total equity. Total debt is the sum of notes and loans payable and long-term debt, as reported in the Consolidated Balance Sheet.",
+                  "paragraph": "Management views the Corporation’s financial strength to be a competitive advantage of strategic importance. The Corporation’s financial position gives it the opportunity to access the world’s capital markets across a range of market conditions and enables the Corporation to take on large, long-term capital commitments in the pursuit of maximizing shareholder value.",
+                  "after": "The Corporation's total debt level remained relatively flat in 2025, ending the year at $43.5 billion.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 108
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:26+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 9,
+            "summary": "ExxonMobil clearly links its annual Corporate Plan and Global Outlook to low-cost-of-supply growth in the Permian, Guyana, and LNG, backed by $27 billion to $29 billion in 2026 capex guidance, a 2.5 Moebd 2030 Permian target, and 2035 net-zero milestones. This meets all criteria for the 9-10 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "The Upstream capital program is focused on low cost-of-supply opportunities. ExxonMobil has a strong pipeline of development projects, including continued growth in Guyana and the Permian Basin",
+                "char_start": 38021,
+                "char_end": 38214,
+                "context": {
+                  "before": "ExxonMobil has a diverse growth portfolio of exploration and development opportunities, which allows the Corporation to be selective in our investments, maximizing shareholder value, and mitigating political and technical risks. ExxonMobil’s competitive strengths enable the Upstream’s business strategy, which is focused on developing an industry-leading portfolio underpinned by advantaged growth projects, applying ExxonMobil’s technology to enhance value and improve development efficiency, and leveraging the unique capabilities of the Company's Global Projects organization to deliver projects on time and in line with budgets.",
+                  "paragraph": "The Upstream capital program is focused on low cost-of-supply opportunities. ExxonMobil has a strong pipeline of development projects, including continued growth in Guyana and the Permian Basin, as well as LNG expansion opportunities in Qatar, Mozambique, Papua New Guinea, and the United States. In 2025, Upstream production averaged 4.7 million oil-equivalent barrels per day (Moebd), our highest production in over 40 years. As future development projects and drilling activities bring new production online, the Corporation expects a shift in the geographic mix and in the type of opportunities from which volumes are produced. Based on the current investment plans, the proportion of oil-equivalent production from the Americas is generally expected to increase over the next several years. Currently about two thirds of the Corporation's global production comes from Permian, Guyana, and LNG resources. This proportion is generally expected to grow.",
+                  "after": "The Corporation anticipates several projects will come online over the next few years providing additional production capacity. However, actual volumes typically vary from year to year due to the timing of individual project start-ups, operational outages, reservoir performance, regulatory changes, the impact of fiscal and commercial terms, asset sales, weather events, price effects on production sharing contracts, changes in the amount and timing of capital investments that may vary depending on the oil and gas price environment, international trade patterns and relations, and other factors described in Item 1A.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 193
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "ExxonMobil expects to increase production in the Permian Basin to approximately 2.5 Moebd by 2030.",
+                "char_start": 41801,
+                "char_end": 41899,
+                "context": {
+                  "before": "Guyana: Liza Destiny, Liza Unity and Prosperity floating production, storage and offloading (FPSO) vessels continued to produce above investment basis capacity in 2025. Yellowtail entered service in August and progressed to ramp up throughout the fourth quarter achieving an average gross production of 240 kbd. The combined gross production from the four operating vessels exceeded 870 kbd in the fourth quarter of 2025. With start-up of a fourth vessel, Guyana achieved record annual production in 2025 of 715 kbd. Uaru, and Whiptail, the fifth and sixth developments on the Stabroek Block, respectively, are progressing on schedule and each has an investment basis capacity of approximately 250 kbd. In September 2025, ExxonMobil made a final investment decision for the Hammerhead development, after receiving the required regulatory approvals from the government of Guyana; Hammerhead is anticipated to come online in 2029. We anticipate eight FPSO vessels will be in operation on the Stabroek Block by year-end 2030.",
+                  "paragraph": "Permian: ExxonMobil delivered strong and efficient growth in Permian production volumes in 2025. Total production volumes averaged a record 1.6 Moebd in 2025, approximately 0.4 Moebd higher than the previous year. ExxonMobil operations continue to deliver industry-leading capital efficiency and cost performance by leveraging scale, integration, and technology. Examples include deploying ExxonMobil cube design and proprietary lightweight proppant as well as leading capabilities and technology in drilling and completions. ExxonMobil expects to increase production in the Permian Basin to approximately 2.5 Moebd by 2030. ExxonMobil remains on track to achieve Scope 1 and 2 net zero greenhouse gas emissions in the integrated Permian Basin operated assets by 2035.",
+                  "after": "LNG: ExxonMobil continued work on LNG growth projects in 2025. In Papua New Guinea (PNG), the Papua LNG project has been optimizing the development plan and enhancing project cost competitiveness. Force majeure was lifted in Mozambique, as the Rovuma LNG project continues with the front-end engineering and design stage, in support of a final investment decision in 2026 to develop the Area 4 offshore gas resources. Mechanical completion was achieved for the Golden Pass LNG project, with expected first LNG production in the first quarter of 2026.",
+                  "quote_start_in_paragraph": 526,
+                  "quote_end_in_paragraph": 624
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The Corporation plans to invest in the range of $27 billion to $29 billion in 2026.",
+                "char_start": 76065,
+                "char_end": 76148,
+                "context": {
+                  "before": "Capital investments in the three Product Solutions businesses totaled $3.7 billion in 2025, a decrease of $0.8 billion from 2024, reflecting lower global project spending. Other spend of $0.6 billion primarily reflects investments in the Low Carbon Solutions business.",
+                  "paragraph": "The Corporation plans to invest in the range of $27 billion to $29 billion in 2026. The investment range for 2026 excludes advances and collections not related to capital expenditures or equity investments, for example, supply and marketing related advances and associated collections. Included in the 2026 capital spend range is $8.5 billion of firm capital commitments. An additional $8.0 billion of firm capital commitments have been made for years 2027 and beyond. Actual spending could vary depending on the progress of individual projects and property acquisitions. The Corporation has a large and diverse portfolio of development projects and exploration opportunities, which helps mitigate the overall political and technical risks of the Corporation’s Upstream segment and associated cash flow. Further, due to its financial strength and diverse portfolio of opportunities, the risk associated with failure or delay of any single project would not have a significant impact on the Corporation’s liquidity or ability to generate sufficient cash flows for operations and its fixed commitments.",
+                  "after": "The Corporation, as part of its ongoing asset management program, continues to evaluate its mix of assets for potential upgrade. Because of the ongoing nature of this program, dispositions will continue to be made from time to time which will result in either gains or losses. Additionally, the Corporation continues to evaluate opportunities to enhance its business portfolio through acquisitions of assets or companies and enters into such transactions from time to time. Key criteria for evaluating acquisitions include strategic fit, cost and other synergies, potential for future growth, low cost of supply, and attractive valuations. Acquisitions may be made with cash, shares of the Corporation’s common stock, or both.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 83
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:26+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 7,
+            "summary": "Supported by integrated global scale, over 8,000 active patents, and advantaged Upstream assets, ExxonMobil maintains a leading competitive position. It scores 7 rather than 9-10 due to intense competition from state-owned companies with non-financial objectives, service/AI technology diffusion, and subsidized energy alternatives.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "ExxonMobil held over 8 thousand active patents worldwide at the end of 2025.",
+                "char_start": 2504,
+                "char_end": 2580,
+                "context": {
+                  "before": "Operating data and industry segment information for the Corporation are contained in the Financial Section of this report under the following: “Management's Discussion and Analysis of Financial Condition and Results of Operations: Business Results” and Note 3. Information on oil and gas reserves is contained in the “Oil and Gas Reserves” part of the “Supplemental Information on Oil and Gas Exploration and Production Activities” portion of the Financial Section of this report.",
+                  "paragraph": "ExxonMobil has a long-standing commitment to the development of proprietary technology. We have a wide array of research programs designed to meet the needs identified in each of our businesses. ExxonMobil held over 8 thousand active patents worldwide at the end of 2025. Although technology is an important contributor to the overall operations and results of our Company, the profitability of each business segment is not dependent on any individual patent, trade secret, trademark, license, franchise, or concession.",
+                  "after": "ExxonMobil operates in a highly complex, competitive, and changing global energy business environment where decisions and risks play out over time horizons that are often decades in length. This long-term orientation underpins the Corporation's philosophy on talent development.",
+                  "quote_start_in_paragraph": 195,
+                  "quote_end_in_paragraph": 271
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We face competition not only from other private firms, but also from state-owned companies that are increasingly competing for opportunities outside of their home countries and as partners with other private firms.",
+                "char_start": 32806,
+                "char_end": 33020,
+                "context": {
+                  "before": "Insurance limitations. The ability of the Corporation to insure against many of the risks it faces as described in this Item 1A is limited by the availability and cost of coverage, which may not be economic, as well as the capacity of the applicable insurance markets, which may not be sufficient.",
+                  "paragraph": "Competition. As noted in Item 1 above, the energy and petrochemical industries are highly competitive. We face competition not only from other private firms, but also from state-owned companies that are increasingly competing for opportunities outside of their home countries and as partners with other private firms. In some cases, these state-owned companies may pursue opportunities in furtherance of strategic, national, or supranational objectives of their government owners, with less focus on financial returns than companies owned by private shareholders, such as ExxonMobil. Technology and expertise provided by industry service companies or AI may also enhance the competitiveness of firms that may not have the internal resources and capabilities of ExxonMobil or reduce the need for resource-owning countries to partner with private-sector oil and gas companies in order to monetize national resources. As described in more detail above, our hydrocarbon-based energy products are also subject to growing and, in many cases, government-supported competition from alternative energy sources. In addition, as we enter new markets in pursuit of lower-emission and other new business opportunities, we will need to compete effectively with established competitors in these markets, as well as with new market entrants seeking to capitalize on these opportunities, while successfully navigating changing market conditions or technologies.",
+                  "after": "Reputation. Our reputation is an important corporate asset. Factors that could have a negative impact on our reputation include an operating incident or significant cybersecurity disruption; changes in consumer views concerning our products; changes in consumer media preferences from traditional mainstream media to decentralized and personalized media; a perception by investors or others that the Corporation is making insufficient progress with respect to our ambition to play a leading role in the energy transition, or that pursuit of this ambition may result in allocation of capital to investments with reduced returns; divergent and evolving societal views and investor pressures regarding a future energy transition; and other adverse events such as those described in this Item 1A. Negative impacts on our reputation could in turn make it more difficult for us to compete successfully for new opportunities, obtain necessary regulatory approvals, obtain financing, and attract talent, or they could reduce customer or consumer demand for our branded products. ExxonMobil’s reputation may also be harmed by events which negatively affect the image of our industry as a whole.",
+                  "quote_start_in_paragraph": 103,
+                  "quote_end_in_paragraph": 317
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:26+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "not_disclosed",
+            "score": null,
+            "summary": "The provided filing excerpts do not disclose customer concentration metrics, major customer revenue shares, or reliance on specific customers or distribution channels.",
+            "confidence": "high",
+            "evidence": [],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:26+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "ExxonMobil's integrated global footprint provides diversification, yet major projects face dependencies on third-party drilling rigs, shipping routes, joint-venture operators, and global trade network disruptions. These ordinary but tangible operational dependencies fit 5-6 rather than 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "manage changes in operating conditions and costs, including costs of third-party equipment or services such as drilling rigs and shipping, supply chain disruptions, and inflationary cost pressures",
+                "char_start": 25563,
+                "char_end": 25759,
+                "context": {
+                  "before": "Exploration and development program. Our ability to maintain and grow our oil and gas production depends on the success of our exploration and development efforts. Among other factors, we must continuously improve our ability to identify the most promising resource prospects and apply our project management expertise to bring discovered resources online as scheduled and within budget.",
+                  "paragraph": "Project and portfolio management. The long-term success of ExxonMobil’s Upstream and Product Solutions businesses, as well as the future success of LCS and other emerging investments, depends on complex, long-term, capital-intensive projects. These projects in turn require a high degree of project management expertise to maximize efficiency. Specific factors that can affect the performance of major projects include our ability to: negotiate successfully with joint venturers, partners, governments, suppliers, customers, or others; protect and enforce our contractual and legal rights, including with our joint venture partners, host governments, and others; model and optimize reservoir performance and production reliability; develop markets for project outputs, whether through long-term contracts or the development of effective spot markets; qualify for certain incentives available under supportive government policies for emerging markets and technologies; manage changes in operating conditions and costs, including costs of third-party equipment or services such as drilling rigs and shipping, supply chain disruptions, and inflationary cost pressures; prevent, to the extent possible, and respond effectively to unforeseen technical difficulties that could delay project start-up, incur or escalate costs, or cause unscheduled project downtime; and influence the performance of project operators where ExxonMobil does not perform that role. In addition to the effective management of individual projects, ExxonMobil’s success, including our ability to mitigate risk and provide attractive returns to shareholders, depends on our ability to successfully manage our overall portfolio, including diversification among types and locations of our projects, products produced, and strategies to acquire or divest assets. We may not be able to acquire or divest assets at a price or on the timeline we contemplate in our strategies. Additionally, we may retain certain liabilities following a divestment and could be held liable for past use or for different liabilities than anticipated, including reversion of decommissioning or other liabilities upon bankruptcy or other default of successors in title.",
+                  "after": "The term “project” as used in this report can refer to a variety of different activities and does not necessarily have the same meaning as in any government payment transparency reports.",
+                  "quote_start_in_paragraph": 968,
+                  "quote_end_in_paragraph": 1164
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "disruption, realignment, or breaking of current or historical trade or military alliances or global trade or supply chain networks, changes in international trade patterns or shipping routes",
+                "char_start": 2686,
+                "char_end": 2876,
+                "context": {
+                  "before": "… and product prices and margins in turn depend on local, regional, and global events or conditions that affect supply and demand for the relevant commodity or product. Any material decline in oil or natural gas prices could have a material adverse effect on the Company’s operations, results, financial condition, and proved reserves, especially in the Upstream segment. On the other hand, a material increase in oil or natural gas prices could have a material adverse effect on the Company’s operations and results, especially in the Energy Products, Chemical Products, and Specialty Products segments. Our pursuit of lower-emission and other new business opportunities, including carbon capture and storage, hydrogen and ammonia, lower-emission fuels, ProxximaTM resin systems, carbon materials, low-carbon data centers, and lithium also depends on the growth and development of markets for those products and services, including implementation of supportive and stable government policies and developments in existing and new technology to enable those products and services to be provided on a cost-effective basis at commercial scale. See “Climate Change and Energy Transition” in this Item 1A.",
+                  "paragraph": "Economic conditions. The demand for energy and petrochemicals is generally linked closely with broad-based economic activities and levels of prosperity. The occurrence of economic downturns, recessions or other periods of low or negative economic growth will typically have a direct adverse impact on our results. Other factors that affect general economic conditions in the world or in a major region, such as changes in population growth rates or living standards, periods of civil unrest or armed hostilities, escalating geopolitical volatility, government regulation or austerity programs, national or regional trade tariffs, trade sanctions or trade controls, international monetary and currency exchange rate fluctuations, decoupling of economies, disruption, realignment, or breaking of current or historical trade or military alliances or global trade or supply chain networks, changes in international trade patterns or shipping routes, or a broader breakdown in global trade, security or public health, can also impact the supply and demand for energy and petrochemicals. Sovereign debt downgrades, defaults, extended government shutdowns, inability to access debt markets due to rating, banking, or legal constraints, liquidity crises, market bubbles and corrections, the breakup or restructuring of fiscal, monetary, or political systems such as the European Union, de-dollarization in global trade or the growth or use of alternative common currencies, and other events or conditions that impair the functioning of financial markets and institutions also pose risks to ExxonMobil, including risks to the safety of our financial assets and to the ability of our partners, suppliers, and customers to fulfill their commitments to ExxonMobil. Our future business, including earnings, cash flows, and financing needs, may also be affected by the occurrence, severity, pace, and rate of recovery of future public health epidemics or pandemics or other natural or human events beyond our control; the responsive actions taken by governments and others; and the resulting effects on regional and global markets and economies.",
+                  "after": "Other demand-related factors. Other factors that may affect the demand for oil, gas, petrochemicals or our other products, and therefore our results, include technological improvements in energy efficiency; seasonal weather patterns; increased competitiveness of, or government policy support for, alternative energy sources or potential substitutes for our products; changes in technology that alter fuel choices, such as technological advances in energy storage or other critical areas that make wind, solar, nuclear, or other alternatives more competitive for power generation; government actions to increase strategic reserves to enhance energy security; increased demand for artificial intelligence (AI), including the construction and expansion of AI data centers; changes in customer or consumer preferences for our products, including consumer demand for alternative-fueled or electric transportation or alternatives to plastic products; and broad-based changes in personal income levels. See also “Climate Change and Energy Transition” below.",
+                  "quote_start_in_paragraph": 754,
+                  "quote_end_in_paragraph": 944
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:26+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "ExxonMobil faces heavy global environmental, tax, and disclosure regulation as well as industry-targeted climate litigation and host-country legal uncertainty. However, management states no pending lawsuit or individual environmental remediation site is expected to have a material adverse effect, keeping the score in 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "attempt to use the legal system to promote public policy agendas (including seeking to reduce the production and sale of hydrocarbon products through litigation targeting the Company or other industry participants)",
+                "char_start": 15164,
+                "char_end": 15378,
+                "context": {
+                  "before": "Legal remedies available to compensate us for expropriation or other takings may be inadequate.",
+                  "paragraph": "We also may be adversely affected by the outcome of litigation, including class actions or arbitrations, especially in countries such as the United States that permit large and unpredictable punitive and non-economic damage awards. Other jurisdictions adopting similar models to impose liability schemes on our products or operations may present similar risks. We also may be adversely affected by government investigations or enforcement proceedings alleging non-compliance with applicable laws or regulations, or by state and local government actors as well as private plaintiffs acting in parallel that attempt to use the legal system to promote public policy agendas (including seeking to reduce the production and sale of hydrocarbon products through litigation targeting the Company or other industry participants), gain political notoriety, or obtain monetary awards from the Company. The continued adoption of similar legal practices in the European Union or elsewhere would broaden this risk.",
+                  "after": "Security concerns. Successful operation of particular facilities or projects may be disrupted by civil unrest, military conflict, acts of sabotage, piracy, terrorism, cybersecurity attacks, the application of national security laws or policies that result in restricting our ability to do business in a particular jurisdiction or region, strikes or protests, and other local, national, regional, or global security concerns. Such concerns may be directed specifically at our Company, our industry, or as part of broader movements and may require us to incur greater costs for security or to shut down operations for a period of time.",
+                  "quote_start_in_paragraph": 606,
+                  "quote_end_in_paragraph": 820
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "the Corporation does not believe the ultimate outcome of any currently pending lawsuit against ExxonMobil will have a material adverse effect upon the Corporation’s operations, financial condition, or financial statements taken as a whole.",
+                "char_start": 85989,
+                "char_end": 86228,
+                "context": {
+                  "before": "Litigation and Other Contingencies",
+                  "paragraph": "As discussed in Note 7, a variety of claims have been made against ExxonMobil and certain of its consolidated subsidiaries in a number of pending lawsuits. Based on a consideration of all relevant facts and circumstances, the Corporation does not believe the ultimate outcome of any currently pending lawsuit against ExxonMobil will have a material adverse effect upon the Corporation’s operations, financial condition, or financial statements taken as a whole. There are no events or uncertainties beyond those already included in reported financial information that would indicate a material change in future operating results or financial condition. Refer to Note 7 for additional information on legal proceedings and other contingencies.",
+                  "after": "TAXES",
+                  "quote_start_in_paragraph": 222,
+                  "quote_end_in_paragraph": 461
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:26+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 7,
+            "summary": "Proprietary technology is central to ExxonMobil's performance—spanning Permian cube design, lightweight proppant, over 8,000 patents, renewable diesel catalysts, Proxxima resins, and battery anode carbon materials. It scores 7 rather than 9-10 because total R&D dollar spending is not disclosed in Item 1 or Item 7.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "ExxonMobil has a long-standing commitment to the development of proprietary technology. We have a wide array of research programs designed to meet the needs identified in each of our businesses.",
+                "char_start": 2309,
+                "char_end": 2503,
+                "context": {
+                  "before": "Operating data and industry segment information for the Corporation are contained in the Financial Section of this report under the following: “Management's Discussion and Analysis of Financial Condition and Results of Operations: Business Results” and Note 3. Information on oil and gas reserves is contained in the “Oil and Gas Reserves” part of the “Supplemental Information on Oil and Gas Exploration and Production Activities” portion of the Financial Section of this report.",
+                  "paragraph": "ExxonMobil has a long-standing commitment to the development of proprietary technology. We have a wide array of research programs designed to meet the needs identified in each of our businesses. ExxonMobil held over 8 thousand active patents worldwide at the end of 2025. Although technology is an important contributor to the overall operations and results of our Company, the profitability of each business segment is not dependent on any individual patent, trade secret, trademark, license, franchise, or concession.",
+                  "after": "ExxonMobil operates in a highly complex, competitive, and changing global energy business environment where decisions and risks play out over time horizons that are often decades in length. This long-term orientation underpins the Corporation's philosophy on talent development.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 194
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Examples include deploying ExxonMobil cube design and proprietary lightweight proppant as well as leading capabilities and technology in drilling and completions.",
+                "char_start": 41638,
+                "char_end": 41800,
+                "context": {
+                  "before": "Guyana: Liza Destiny, Liza Unity and Prosperity floating production, storage and offloading (FPSO) vessels continued to produce above investment basis capacity in 2025. Yellowtail entered service in August and progressed to ramp up throughout the fourth quarter achieving an average gross production of 240 kbd. The combined gross production from the four operating vessels exceeded 870 kbd in the fourth quarter of 2025. With start-up of a fourth vessel, Guyana achieved record annual production in 2025 of 715 kbd. Uaru, and Whiptail, the fifth and sixth developments on the Stabroek Block, respectively, are progressing on schedule and each has an investment basis capacity of approximately 250 kbd. In September 2025, ExxonMobil made a final investment decision for the Hammerhead development, after receiving the required regulatory approvals from the government of Guyana; Hammerhead is anticipated to come online in 2029. We anticipate eight FPSO vessels will be in operation on the Stabroek Block by year-end 2030.",
+                  "paragraph": "Permian: ExxonMobil delivered strong and efficient growth in Permian production volumes in 2025. Total production volumes averaged a record 1.6 Moebd in 2025, approximately 0.4 Moebd higher than the previous year. ExxonMobil operations continue to deliver industry-leading capital efficiency and cost performance by leveraging scale, integration, and technology. Examples include deploying ExxonMobil cube design and proprietary lightweight proppant as well as leading capabilities and technology in drilling and completions. ExxonMobil expects to increase production in the Permian Basin to approximately 2.5 Moebd by 2030. ExxonMobil remains on track to achieve Scope 1 and 2 net zero greenhouse gas emissions in the integrated Permian Basin operated assets by 2035.",
+                  "after": "LNG: ExxonMobil continued work on LNG growth projects in 2025. In Papua New Guinea (PNG), the Papua LNG project has been optimizing the development plan and enhancing project cost competitiveness. Force majeure was lifted in Mozambique, as the Rovuma LNG project continues with the front-end engineering and design stage, in support of a final investment decision in 2026 to develop the Area 4 offshore gas resources. Mechanical completion was achieved for the Golden Pass LNG project, with expected first LNG production in the first quarter of 2026.",
+                  "quote_start_in_paragraph": 363,
+                  "quote_end_in_paragraph": 525
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "ExxonMobil is growing its carbon materials venture by applying proprietary process technology to capture attractive opportunities in the battery anode market.",
+                "char_start": 65174,
+                "char_end": 65332,
+                "context": {
+                  "before": "ProxximaTM Resin Systems: ExxonMobil's advanced polyolefin thermoset resin uses components of gasoline and catalyst technology to create a material that is lighter, stronger, and more durable than conventional products, providing alternatives for the construction, coatings, and transportation industries. These systems are designed to drive product substitutions in existing markets and enable expansion into new applications like structural composites and steel substitutes. In 2025, ExxonMobil more than tripled ProxximaTM resin blending capacity with plans to grow production to 200,000 tons per year by 2030.",
+                  "paragraph": "Carbon Materials venture: ExxonMobil is growing its carbon materials venture by applying proprietary process technology to capture attractive opportunities in the battery anode market. The Company has developed an advanced coke product by converting low-value, bottom-of-the-barrel molecules that can deliver a higher performance differentiated graphite. These carbon materials enable batteries that can provide up to 30 percent higher available capacity, 30 percent faster charging time, and extended battery life. In 2025, ExxonMobil acquired key technology and assets from Superior Graphite. This acquisition, which complements ExxonMobil's process technology and expertise, enables a faster scale-up and a swifter entry into the battery anode market with our differentiated graphite product.",
+                  "after": "Specialty Products Financial Results",
+                  "quote_start_in_paragraph": 26,
+                  "quote_end_in_paragraph": 184
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:26+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 10,
+            "summary": "Operating cash flow of $52.0 billion funded $29.0 billion in cash capex and $37.5 billion in dividends and share repurchases, supported by $10.7 billion in cash and $8.3 billion in undrawn credit lines. Single-project delays are noted as immaterial to liquidity, placing ExxonMobil at the top of 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Cash provided by operating activities totaled $52.0 billion in 2025, $3.1 billion lower than 2024.",
+                "char_start": 77934,
+                "char_end": 78032,
+                "context": {
+                  "before": "2025",
+                  "paragraph": "Cash provided by operating activities totaled $52.0 billion in 2025, $3.1 billion lower than 2024. The major source of funds was net income including noncontrolling interests of $29.8 billion, a decrease of $5.3 billion. The noncash provision for depreciation and depletion was $26.0 billion, up $2.6 billion from the prior year. The adjustment for the net gain on asset sales was $1.1 billion, a decrease of $0.1 billion. The adjustment for dividends received less than equity in current earnings of equity companies was an increase of $3.0 billion, compared to an increase of $0.2 billion in 2024. Changes in operational working capital, excluding cash and debt, decreased cash in 2025 by $7.7 billion.",
+                  "after": "2024",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 98
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The major uses of funds included spending for additions to property, plant, and equipment of $28.4 billion; dividends to shareholders of $17.2 billion; the purchase of ExxonMobil stock of $20.3 billion",
+                "char_start": 71146,
+                "char_end": 71347,
+                "context": {
+                  "before": "Total cash and cash equivalents (December 31) | 10,681 | 23,187 | 31,568",
+                  "paragraph": "Total cash and cash equivalents were $10.7 billion at the end of 2025, down $12.5 billion from the prior year. The major sources of funds in 2025 were net income including noncontrolling interests of $29.8 billion, the adjustment for the noncash provision of $26.0 billion for depreciation and depletion, proceeds from asset sales of $3.2 billion, and other investing activities of $3.4 billion. The major uses of funds included spending for additions to property, plant, and equipment of $28.4 billion; dividends to shareholders of $17.2 billion; the purchase of ExxonMobil stock of $20.3 billion; additional investments and advances of $4.1 billion; and a change in working capital of $7.7 billion.",
+                  "after": "Total cash and cash equivalents were $23.2 billion at the end of 2024, down $8.4 billion from the prior year. The major sources of funds in 2024 were net income including noncontrolling interests of $35.1 billion, the adjustment for the noncash provision of $23.4 billion for depreciation and depletion, proceeds from asset sales of $5.0 billion, and other investing activities of $1.9 billion, and cash acquired from mergers and acquisitions of $0.8 billion. The major uses of funds included spending for additions to property, plant, and equipment of $24.3 billion; dividends to shareholders of $16.7 billion; the purchase of ExxonMobil stock of $19.6 billion; debt repayment of $5.9 billion; additional investments and advances of $3.3 billion; and a change in working capital of $1.8 billion.",
+                  "quote_start_in_paragraph": 396,
+                  "quote_end_in_paragraph": 597
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "On December 31, 2025, the Corporation had undrawn short-term committed lines of credit of $7.3 billion and undrawn long-term lines of credit of $1.0 billion.",
+                "char_start": 72740,
+                "char_end": 72897,
+                "context": {
+                  "before": "Total cash and cash equivalents were $23.2 billion at the end of 2024, down $8.4 billion from the prior year. The major sources of funds in 2024 were net income including noncontrolling interests of $35.1 billion, the adjustment for the noncash provision of $23.4 billion for depreciation and depletion, proceeds from asset sales of $5.0 billion, and other investing activities of $1.9 billion, and cash acquired from mergers and acquisitions of $0.8 billion. The major uses of funds included spending for additions to property, plant, and equipment of $24.3 billion; dividends to shareholders of $16.7 billion; the purchase of ExxonMobil stock of $19.6 billion; debt repayment of $5.9 billion; additional investments and advances of $3.3 billion; and a change in working capital of $1.8 billion.",
+                  "paragraph": "The Corporation has access to significant capacity of long-term and short-term liquidity. Internally generated funds are expected to cover the majority of financial requirements, supplemented by long-term and short-term debt. Commercial paper is used to balance short-term liquidity requirements and is reflected in \"Notes and loans payable\" on the Consolidated Balance Sheet, with changes in outstanding commercial paper between periods included in the Consolidated Statement of Cash Flows. On December 31, 2025, the Corporation had undrawn short-term committed lines of credit of $7.3 billion and undrawn long-term lines of credit of $1.0 billion. In the fourth quarter of 2025, the Corporation established a 364-day revolving credit facility of $7.0 billion to provide short-term borrowing capacity for general corporate purposes.",
+                  "after": "To support cash flows in future periods, the Corporation will need to continually find or acquire and develop new fields, and continue to develop and apply new technologies and recovery processes to existing fields, in order to maintain or increase production. After a period of production at plateau rates, it is the nature of oil and gas fields to eventually produce at declining rates for the remainder of their economic life. Decline rates can vary widely by individual field due to a number of factors, including, but not limited to, the type of reservoir, fluid properties, recovery mechanisms, work activity, and age of the field. In particular, the Corporation’s key tight-oil plays have higher initial decline rates which tend to moderate over time. Furthermore, the Corporation’s net interest in production for individual fields can vary with price and the impact of fiscal and commercial terms.",
+                  "quote_start_in_paragraph": 492,
+                  "quote_end_in_paragraph": 649
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:26+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 7,
+            "summary": "Total debt ended 2025 flat at $43.5 billion—less than one year of operating cash flow—with immaterial 100-basis-point interest rate exposure and $8.3 billion in undrawn credit lines. It scores 7 rather than 9-10 because absolute debt is substantial and credit ratings or maturity schedules are not detailed in the excerpt.",
+            "confidence": "medium",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "The Corporation's total debt level remained relatively flat in 2025, ending the year at $43.5 billion.",
+                "char_start": 85629,
+                "char_end": 85731,
+                "context": {
+                  "before": "Management views the Corporation’s financial strength to be a competitive advantage of strategic importance. The Corporation’s financial position gives it the opportunity to access the world’s capital markets across a range of market conditions and enables the Corporation to take on large, long-term capital commitments in the pursuit of maximizing shareholder value.",
+                  "paragraph": "The Corporation's total debt level remained relatively flat in 2025, ending the year at $43.5 billion.",
+                  "after": "Litigation and Other Contingencies",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 102
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The impact of a 100-basis-point change in interest rates affecting the Corporation’s debt would not be material to earnings or cash flow.",
+                "char_start": 95921,
+                "char_end": 96058,
+                "context": {
+                  "before": "…c diversity, and the complementary nature of its business segments reduce the Corporation’s enterprise-wide risk from changes in commodity prices, currency rates, and interest rates. In addition, the Corporation uses commodity-based contracts, including derivatives, to manage commodity price risk and to generate returns from trading. The Corporation’s commodity derivatives are not accounted for under hedge accounting. At times, the Corporation also enters into currency and interest rate derivatives, none of which are material to the Corporation’s financial position as of December 31, 2025 and 2024, or results of operations for the years ended 2025, 2024, and 2023. Credit risk associated with the Corporation’s derivative position is mitigated by several factors, including the use of derivative clearing exchanges and the quality of and financial limits placed on derivative counterparties. No material market or credit risks to the Corporation’s financial position, results of operations, or liquidity exist as a result of the derivatives described in Note 6. The Corporation maintains a system of controls that includes the authorization, reporting, and monitoring of derivative activity.",
+                  "paragraph": "The Corporation is exposed to changes in interest rates, primarily on its short-term debt and the portion of long-term debt that carries floating interest rates. The impact of a 100-basis-point change in interest rates affecting the Corporation’s debt would not be material to earnings or cash flow. The Corporation has access to significant capacity of long-term and short-term liquidity. Internally generated funds are generally expected to cover financial requirements, supplemented by long-term and short-term debt as required. Commercial paper is used to balance short-term liquidity requirements. Some joint-venture partners are dependent on the credit markets, and their funding ability may impact the development pace of joint-venture projects.",
+                  "after": "The Corporation conducts business in many foreign currencies and is subject to exchange rate risk on cash flows related to sales, expenses, financing, and investment transactions. Fluctuations in exchange rates are often offsetting and the impacts on ExxonMobil’s geographically and functionally diverse operations are varied. The Corporation makes limited use of currency exchange contracts to mitigate the impact of changes in currency values, and exposures related to the Corporation’s use of these contracts are not material.",
+                  "quote_start_in_paragraph": 162,
+                  "quote_end_in_paragraph": 299
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:26+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 5,
+            "summary": "ExxonMobil faces broad international exposure to unstable legal regimes, sanctions, tariffs, and shipping-route risks, though management expects no material near-term tariff impact and roughly two-thirds of production is anchored in the Permian, Guyana, and LNG. This balance fits 5-6 rather than 3-4 or 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Some countries in which we do, or seek to do, business lack well-developed legal systems, lack political or governmental stability, may be subject to regime changes, have not yet adopted clear legal frameworks",
+                "char_start": 10028,
+                "char_end": 10237,
+                "context": {
+                  "before": "Restrictions on doing business. ExxonMobil is subject to laws and sanctions imposed by the United States and by other jurisdictions where we do business that may prohibit ExxonMobil or its affiliates from doing business in certain countries or with certain counterparties or restrict or impede the kind of business that may be conducted, including acquiring and divesting certain assets or importing or exporting certain materials or products. Such restrictions may provide a competitive advantage to competitors who may not be subject to comparable restrictions.",
+                  "paragraph": "Lack of legal certainty. Some countries in which we do, or seek to do, business lack well-developed legal systems, lack political or governmental stability, may be subject to regime changes, have not yet adopted clear legal frameworks, may be unable to maintain clear regulatory frameworks in the face of pressure on their systems from well-funded local or international groups opposing development of their resources, or may have evolving and unharmonized standards that vary or conflict across jurisdictions. Lack of legal certainty exposes us to increased risk of adverse or unpredictable actions by government officials, may reduce our ability to comply timely or cost-effectively with evolving standards or requirements, and also makes it more difficult for us to enforce our contracts. In some cases, these risks can be partially offset by agreements to arbitrate disputes in an international forum, but the adequacy of this remedy may still depend on the local legal system to enforce an award.",
+                  "after": "Regulatory and litigation risks. Even in countries with well-developed legal systems where ExxonMobil does business, we remain exposed to changes in law or interpretation or enforcement of settled law, including changes that result from concerted efforts to increase our legal exposure by groups opposed to the products we provide or international treaties and accords or changes by local jurisdictions encroaching on national regulatory frameworks or global issues or changes resulting from imposition of extraterritorial laws and regulations, and changes in government policy or priorities that could adversely affect our results, such as:",
+                  "quote_start_in_paragraph": 25,
+                  "quote_end_in_paragraph": 234
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Currently about two thirds of the Corporation's global production comes from Permian, Guyana, and LNG resources. This proportion is generally expected to grow.",
+                "char_start": 38817,
+                "char_end": 38976,
+                "context": {
+                  "before": "ExxonMobil has a diverse growth portfolio of exploration and development opportunities, which allows the Corporation to be selective in our investments, maximizing shareholder value, and mitigating political and technical risks. ExxonMobil’s competitive strengths enable the Upstream’s business strategy, which is focused on developing an industry-leading portfolio underpinned by advantaged growth projects, applying ExxonMobil’s technology to enhance value and improve development efficiency, and leveraging the unique capabilities of the Company's Global Projects organization to deliver projects on time and in line with budgets.",
+                  "paragraph": "The Upstream capital program is focused on low cost-of-supply opportunities. ExxonMobil has a strong pipeline of development projects, including continued growth in Guyana and the Permian Basin, as well as LNG expansion opportunities in Qatar, Mozambique, Papua New Guinea, and the United States. In 2025, Upstream production averaged 4.7 million oil-equivalent barrels per day (Moebd), our highest production in over 40 years. As future development projects and drilling activities bring new production online, the Corporation expects a shift in the geographic mix and in the type of opportunities from which volumes are produced. Based on the current investment plans, the proportion of oil-equivalent production from the Americas is generally expected to increase over the next several years. Currently about two thirds of the Corporation's global production comes from Permian, Guyana, and LNG resources. This proportion is generally expected to grow.",
+                  "after": "The Corporation anticipates several projects will come online over the next few years providing additional production capacity. However, actual volumes typically vary from year to year due to the timing of individual project start-ups, operational outages, reservoir performance, regulatory changes, the impact of fiscal and commercial terms, asset sales, weather events, price effects on production sharing contracts, changes in the amount and timing of capital investments that may vary depending on the oil and gas price environment, international trade patterns and relations, and other factors described in Item 1A.",
+                  "quote_start_in_paragraph": 796,
+                  "quote_end_in_paragraph": 955
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:26+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 8,
+            "summary": "ExxonMobil's career-oriented talent model yields strong retention with an average service length of about 30 years for career employees and representation across 160+ nationalities. Minor references to potential strikes or protests and ongoing hiring needs keep it in 7-8 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Our career-oriented approach to talent development results in strong retention and an average length of service of about 30 years for our career employees.",
+                "char_start": 3347,
+                "char_end": 3502,
+                "context": {
+                  "before": "ExxonMobil operates in a highly complex, competitive, and changing global energy business environment where decisions and risks play out over time horizons that are often decades in length. This long-term orientation underpins the Corporation's philosophy on talent development.",
+                  "paragraph": "Talent development begins with recruiting exceptional candidates and continues with individually planned experiences and training designed to facilitate broad development and a deep understanding of our business across the business cycle. Our career-oriented approach to talent development results in strong retention and an average length of service of about 30 years for our career employees. Compensation, benefits, and workplace programs support the Corporation's talent management approach, and are designed to attract and retain employees for a career through compensation that is market competitive, long-term oriented, and highly differentiated by individual performance.",
+                  "after": "With over 59 percent of our global employees from outside the U.S. and more than 160 nationalities represented across the Company, we encourage and respect diversity of thought, ideas, and perspective from our workforce. We are focused on building an engaged, global workforce; grounded in meritocracy, we strive to have every employee reach their potential over a long-term career by providing unrivaled opportunities for personal and professional growth through impactful work meeting society's essential needs.",
+                  "quote_start_in_paragraph": 239,
+                  "quote_end_in_paragraph": 394
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The number of regular employees was 58 thousand, 61 thousand, and 62 thousand at years ended 2025, 2024, and 2023, respectively.",
+                "char_start": 4302,
+                "char_end": 4430,
+                "context": {
+                  "before": "With over 59 percent of our global employees from outside the U.S. and more than 160 nationalities represented across the Company, we encourage and respect diversity of thought, ideas, and perspective from our workforce. We are focused on building an engaged, global workforce; grounded in meritocracy, we strive to have every employee reach their potential over a long-term career by providing unrivaled opportunities for personal and professional growth through impactful work meeting society's essential needs.",
+                  "paragraph": "The number of regular employees was 58 thousand, 61 thousand, and 62 thousand at years ended 2025, 2024, and 2023, respectively. Regular employees are defined as active executive, management, professional, technical, administrative, and wage employees who work full time or part time for the Corporation and are covered by the Corporation’s benefit plans and programs.",
+                  "after": "As discussed in Item 1A in this report, compliance with existing and potential future government regulations, including taxes, environmental regulations, and other government regulations and policies that directly or indirectly affect the production and sale of our products, may have material effects on the capital expenditures, earnings, and competitive position of ExxonMobil. For additional information on the Corporation's worldwide environmental expenditures, see \"Management's Discussion and Analysis of Financial Condition and Results of Operations: Environmental Matters\" in the Financial Section of this report.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 128
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:26+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 8,
+            "summary": "Disclosure controls and COSO-based internal control over financial reporting were concluded effective as of December 31, 2025, audited by PricewaterhouseCoopers LLP with no Q4 changes, and Item 10 incorporates detailed proxy governance. Risk-factor caveats about potential control failures keep it at 8 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "Based on this evaluation, management concluded that Exxon Mobil Corporation’s internal control over financial reporting was effective as of December 31, 2025.",
+                "char_start": 1529,
+                "char_end": 1687,
+                "context": {
+                  "before": "Management’s Report on Internal Control over Financial Reporting",
+                  "paragraph": "Management, including the Corporation’s Chief Executive Officer, Chief Financial Officer, and Principal Accounting Officer, is responsible for establishing and maintaining adequate internal control over the Corporation’s financial reporting. Management conducted an evaluation of the effectiveness of internal control over financial reporting based on criteria established in Internal Control - Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission. Based on this evaluation, management concluded that Exxon Mobil Corporation’s internal control over financial reporting was effective as of December 31, 2025.",
+                  "after": "PricewaterhouseCoopers LLP, an independent registered public accounting firm, audited the effectiveness of the Corporation’s internal control over financial reporting as of December 31, 2025, as stated in their report included in the Financial Section of this report.",
+                  "quote_start_in_paragraph": 503,
+                  "quote_end_in_paragraph": 661
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "PricewaterhouseCoopers LLP, an independent registered public accounting firm, audited the effectiveness of the Corporation’s internal control over financial reporting as of December 31, 2025",
+                "char_start": 1688,
+                "char_end": 1878,
+                "context": {
+                  "before": "Management, including the Corporation’s Chief Executive Officer, Chief Financial Officer, and Principal Accounting Officer, is responsible for establishing and maintaining adequate internal control over the Corporation’s financial reporting. Management conducted an evaluation of the effectiveness of internal control over financial reporting based on criteria established in Internal Control - Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission. Based on this evaluation, management concluded that Exxon Mobil Corporation’s internal control over financial reporting was effective as of December 31, 2025.",
+                  "paragraph": "PricewaterhouseCoopers LLP, an independent registered public accounting firm, audited the effectiveness of the Corporation’s internal control over financial reporting as of December 31, 2025, as stated in their report included in the Financial Section of this report.",
+                  "after": "Changes in Internal Control over Financial Reporting",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 190
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:26+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2024,

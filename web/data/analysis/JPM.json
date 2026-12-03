@@ -271,7 +271,810 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-03T10:49:15+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 8,
+            "summary": "JPM discloses an experienced CISO reporting to the CIO, CTOC oversight, IRM independent challenge, simulation exercises, phishing tests, third-party supplier monitoring, and no material impact from prior cybersecurity events. It scores 8 rather than 9-10 because exact board reporting cadence and alignment with a named external framework are not stated.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "Risks from cybersecurity threats, including any previous cybersecurity events, have not materially affected the Firm or its business strategy, results of operations or financial condition.",
+                "char_start": 2605,
+                "char_end": 2793,
+                "context": {
+                  "before": "Clients and customers are also sources of cybersecurity risk to the Firm and its information assets, particularly when their activities and systems are beyond the Firm’s own security and control systems. The Firm engages in periodic discussions with its clients, customers and other external parties concerning cybersecurity risks including opportunities to improve cybersecurity.",
+                  "paragraph": "Risks from cybersecurity threats, including any previous cybersecurity events, have not materially affected the Firm or its business strategy, results of operations or financial condition. Notwithstanding the comprehensive approach that the Firm takes to address cybersecurity risk, the Firm may not be",
+                  "after": "successful in preventing or mitigating a future cybersecurity incident that could have a material adverse effect on the Firm or its business strategy, results of operations or financial condition.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 188
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "The Global Chief Information Security Officer (“CISO”) reports to the Global Chief Information Officer, and is a member of key cybersecurity governance forums.",
+                "char_start": 3133,
+                "char_end": 3292,
+                "context": {
+                  "before": "Organization and management",
+                  "paragraph": "The Global Chief Information Security Officer (“CISO”) reports to the Global Chief Information Officer, and is a member of key cybersecurity governance forums. The CISO leads the Global Cybersecurity and Technology Controls organization, which is responsible for identifying technology and cybersecurity risks and for implementing and maintaining controls to manage cybersecurity threats. The CISO and the members of senior management within Global Technology and the Cybersecurity and Technology Controls organizations all have relevant expertise and experience in cybersecurity and information technology risk management, including relevant experience at the Firm, at other financial services companies or in other highly-regulated industries.",
+                  "after": "The CISO is responsible for the Firm’s Information Security Program, which is designed to prevent, detect and respond to cyber attacks in order to help safeguard the confidentiality, integrity and availability of the Firm's infrastructure, resources and information. The program includes managing the Firm’s global cybersecurity operations centers, providing training, conducting cybersecurity event simulation exercises, implementing the Firm’s policies and standards relating to technology risk and cybersecurity management, and enhancing, as needed, the Firm’s cybersecurity capabilities.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 159
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "The training is mandatory for all employees globally on a periodic basis, and it is supplemented by Firmwide testing initiatives, including periodic phishing tests.",
+                "char_start": 5389,
+                "char_end": 5553,
+                "context": {
+                  "before": "Technology Governance, Risk & Controls, which is responsible for operationalizing technology risk and control frameworks, analyzing regulatory developments that may impact the Firm, and developing control catalogs and assessments of controls, as well as overseeing governance and reporting of technology and cybersecurity risk.",
+                  "paragraph": "Security Awareness, which provides awareness and training that reinforces information risk and security management practices and compliance with the Firm's policies, standards and practices. The training is mandatory for all employees globally on a periodic basis, and it is supplemented by Firmwide testing initiatives, including periodic phishing tests. The Firm",
+                  "after": "148 | JPMorgan Chase & Co./2025 Form 10-K",
+                  "quote_start_in_paragraph": 191,
+                  "quote_end_in_paragraph": 355
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:15+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 6,
+            "summary": "The filing names specific governance and risk structures across ESG domains, including the Public Responsibility Committee, Climate, Nature and Social Risk Management, and Leadership Edge. It stays in the 5-6 band rather than 7-8 because no measurable ESG targets, dates, or quantitative progress metrics are disclosed.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "The Public Responsibility Committee oversees and reviews the Firm's positions and practices on public responsibility matters such as community investment, fair lending, sustainability, consumer practices and other public policy issues",
+                "char_start": 128522,
+                "char_end": 128756,
+                "context": {
+                  "before": "The Compensation & Management Development Committee (“CMDC”) assists the Board in its oversight of the Firm’s compensation principles and practices. The CMDC reviews and approves the Firm’s compensation and qualified benefits programs. The Committee reviews the performance of Operating Committee members against their goals, and approves their compensation awards. In addition, the CEO’s compensation award is subject to ratification by the independent directors of the Board. The CMDC also reviews the development of and succession for key executives. As part of the Board’s role of reinforcing, demonstrating and communicating the “tone at the top,” the CMDC oversees the Firm’s culture, including reviewing updates from management regarding significant conduct issues and any related actions with respect to employees, including compensation actions.",
+                  "paragraph": "The Public Responsibility Committee oversees and reviews the Firm's positions and practices on public responsibility matters such as community investment, fair lending, sustainability, consumer practices and other public policy issues that reflect the Firm's values and character and could impact the Firm's reputation among its stakeholders. The Committee also provides guidance on these matters to management and the Board, as appropriate.",
+                  "after": "The Corporate Governance & Nominating Committee exercises general oversight with respect to the governance of the Board of Directors. It reviews the qualifications of and recommends to the Board proposed nominees for election to the Board. The Committee evaluates and recommends to the Board corporate governance practices applicable to the Firm. It also reviews the framework for assessing the Board’s performance and self-evaluation.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 234
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The Firm’s Climate, Nature and Social Risk Management function is responsible for establishing and maintaining the Firmwide framework and strategy for managing climate risk.",
+                "char_start": 336997,
+                "char_end": 337170,
+                "context": {
+                  "before": "Organization and management",
+                  "paragraph": "The Firm’s Climate, Nature and Social Risk Management function is responsible for establishing and maintaining the Firmwide framework and strategy for managing climate risk.",
+                  "after": "Other responsibilities of that function include:",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 173
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Leadership Edge, the Firm’s global leadership and management development center of excellence, is focused on creating one Firmwide leadership culture.",
+                "char_start": 37805,
+                "char_end": 37955,
+                "context": {
+                  "before": "Developing employees",
+                  "paragraph": "JPMorganChase supports the professional development and career growth of its employees. The Firm offers voluntary training programs and educational resources to all employees covering a broad variety of topics such as leadership and management, artificial intelligence, data literacy and operational and professional skills. Leadership Edge, the Firm’s global leadership and management development center of excellence, is focused on creating one Firmwide leadership culture. In addition, the Firm requires that its employees, including new hires, complete a training curriculum that covers, among other topics, information concerning Firm policies and standards.",
+                  "after": "Rewarding and supporting employees",
+                  "quote_start_in_paragraph": 325,
+                  "quote_end_in_paragraph": 475
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:15+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 6,
+            "summary": "JPM faces real physical and transition climate exposures directly and through clients' creditworthiness and asset values, partly mitigated by a dedicated Climate, Nature and Social Risk Management function and stress testing. It scores 6 rather than 7-8 because direct operational and client credit impacts are material considerations rather than purely reputational.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "The effects of climate change could adversely affect JPMorganChase’s business and operations, both directly and as a result of impacts on its clients and customers.",
+                "char_start": 100629,
+                "char_end": 100793,
+                "context": {
+                  "before": "Any of these factors could materially and adversely affect JPMorganChase’s business and operations, results of operations, competitive position or reputation.",
+                  "paragraph": "The effects of climate change could adversely affect JPMorganChase’s business and operations, both directly and as a result of impacts on its clients and customers.",
+                  "after": "Both physical risks and transition risks associated with climate change could negatively impact JPMorganChase and its clients and customers. Physical risks include the increased frequency or severity of acute weather events and shifting climate patterns, which may lead to lower asset values, increased insurance costs, and business and supply chain disruptions. Transition risks, including evolving regulatory requirements, carbon taxes and the adoption of new technologies to support lower-carbon operations, may increase compliance and operational costs, contribute to commodity price volatility and impact the profitability of clients and customers that are adapting to a low-carbon economy. Any of these impacts could have a negative effect on the financial condition of JPMorganChase, the financial condition or creditworthiness of JPMorganChase’s clients and customers, JPMorganChase’s exposure to affected companies and markets, or the effectiveness of JPMorganChase’s existing business strategy.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 164
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Both physical risks and transition risks associated with climate change could negatively impact JPMorganChase and its clients and customers.",
+                "char_start": 100794,
+                "char_end": 100934,
+                "context": {
+                  "before": "The effects of climate change could adversely affect JPMorganChase’s business and operations, both directly and as a result of impacts on its clients and customers.",
+                  "paragraph": "Both physical risks and transition risks associated with climate change could negatively impact JPMorganChase and its clients and customers. Physical risks include the increased frequency or severity of acute weather events and shifting climate patterns, which may lead to lower asset values, increased insurance costs, and business and supply chain disruptions. Transition risks, including evolving regulatory requirements, carbon taxes and the adoption of new technologies to support lower-carbon operations, may increase compliance and operational costs, contribute to commodity price volatility and impact the profitability of clients and customers that are adapting to a low-carbon economy. Any of these impacts could have a negative effect on the financial condition of JPMorganChase, the financial condition or creditworthiness of JPMorganChase’s clients and customers, JPMorganChase’s exposure to affected companies and markets, or the effectiveness of JPMorganChase’s existing business strategy.",
+                  "after": "Conduct",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 140
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The Firm’s framework and strategy for identifying, monitoring and managing climate risk is integrated into the Firm’s risk governance framework.",
+                "char_start": 337914,
+                "char_end": 338058,
+                "context": {
+                  "before": "Governance and oversight",
+                  "paragraph": "The Firm’s framework and strategy for identifying, monitoring and managing climate risk is integrated into the Firm’s risk governance framework. This framework allows for the escalation of significant climate risk-related issues to LOB Risk Committees. The Board Risk Committee also receives information on significant climate risks and climate-related initiatives, as appropriate.",
+                  "after": "JPMorgan Chase & Co./2025 Form 10-K | 145",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 144
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:15+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 6,
+            "summary": "Management's MD&A tone is measured and largely factual, pairing confidence in operating liquidity and deposit and card growth with increased credit loss provisions and heavier adverse-scenario weighting. It is 6 rather than 7-8 because outlook commentary emphasizes macro, geopolitical, and regulatory uncertainties without strongly positive forward guidance.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "The Firm believes that cash flows from operations, available cash and other liquidity sources, and its capacity to generate cash through secured and unsecured sources, are sufficient to meet its operating liquidity needs.",
+                "char_start": 39730,
+                "char_end": 39951,
+                "context": {
+                  "before": "Operating activities",
+                  "paragraph": "JPMorganChase’s operating assets and liabilities primarily support the Firm’s lending and capital markets activities. These assets and liabilities can vary significantly in the normal course of business due to the amount and timing of cash flows, which are affected by client-driven and risk management activities and market conditions. The Firm believes that cash flows from operations, available cash and other liquidity sources, and its capacity to generate cash through secured and unsecured sources, are sufficient to meet its operating liquidity needs.",
+                  "after": "•In 2025, cash used resulted from higher trading assets, higher securities borrowed, net originations and purchases of loans held-for-sale, higher other assets and higher accrued interest and accounts receivable, partially offset by net income excluding non-cash adjustments, and higher trading liabilities.",
+                  "quote_start_in_paragraph": 337,
+                  "quote_end_in_paragraph": 558
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "During 2025, the Firm further increased the weight placed on the adverse scenarios.",
+                "char_start": 280182,
+                "char_end": 280265,
+                "context": {
+                  "before": "•$1.1 billion in wholesale, driven by net increases in the loan and lending-related commitment portfolios, an update to loss assumptions on certain leveraged loans, and net changes in credit quality of client-specific exposures, partially offset by the impact of changes in the Firm's weighted-average macroeconomic outlook and a reduction due to the impact of charge-offs.",
+                  "paragraph": "The Firm's qualitative adjustments and its weighted-average macroeconomic outlook continued to include additional weight placed on the adverse scenarios to reflect ongoing uncertainties and downside risks related to the geopolitical and macroeconomic environment. During 2025, the Firm further increased the weight placed on the adverse scenarios.",
+                  "after": "The Firm's allowance for credit losses is estimated using a weighted average of five internally developed macroeconomic scenarios. The adverse scenarios incorporate more punitive macroeconomic factors than the central case assumptions provided in the following table, resulting in:",
+                  "quote_start_in_paragraph": 264,
+                  "quote_end_in_paragraph": 347
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "JPMorganChase’s outlook for full-year 2026 should be viewed against the backdrop of the global and U.S. economies, financial markets activity, the geopolitical environment, the competitive environment, client and customer activity levels",
+                "char_start": 15415,
+                "char_end": 15652,
+                "context": {
+                  "before": "The statements set forth below are forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. Such forward-looking statements are based on the beliefs and expectations of JPMorganChase’s management, speak only as of the date on which they were made, and are subject to significant risks and uncertainties. Refer to Forward-Looking Statements on page 160 and Part I, Item 1A: Risk Factors on pages 9–31 of this Form 10-K for a further discussion of certain of those risks and uncertainties and the other factors that could cause JPMorganChase’s actual results to differ materially because of those risks and uncertainties. There is no assurance that actual results in 2026 will be in line with the outlook information set forth below, and the Firm does not undertake to update any forward-looking statements.",
+                  "paragraph": "JPMorganChase’s outlook for full-year 2026 should be viewed against the backdrop of the global and U.S. economies, financial markets activity, the geopolitical environment, the competitive environment, client and customer activity levels, and regulatory and legislative developments in the U.S. and other countries where the Firm does business. Each of these factors will affect the performance of the Firm. The Firm will continue to make appropriate adjustments to its businesses and operations in response to ongoing developments in the business, economic, regulatory and legal environments in which it operates.",
+                  "after": "The Firm provided the following outlook information on January 13, 2026 in connection with announcing its results for the year and quarter ended December 31, 2025:",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 237
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:15+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 7,
+            "summary": "The filing clearly defines JPM's fortress balance sheet philosophy, formal strategic planning process, and targeted investments such as international consumer initiatives and the Security and Resiliency Initiative. It scores 7 rather than 9-10 because specific measurable multi-year targets or milestones are not provided in the excerpted text.",
+            "confidence": "medium",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "The Firm’s “fortress balance sheet” philosophy focuses on risk-adjusted returns, strong capital and robust liquidity.",
+                "char_start": 135658,
+                "char_end": 135775,
+                "context": {
+                  "before": "Capital risk is the risk that the Firm has an insufficient level or composition of capital to support the Firm’s business activities and associated risks during normal economic environments and under stressed conditions.",
+                  "paragraph": "A strong capital position is essential to the Firm’s business strategy and competitive position. Maintaining a strong balance sheet to manage through economic volatility is a strategic imperative of the Firm’s Board of Directors, CEO and Operating Committee. The Firm’s “fortress balance sheet” philosophy focuses on risk-adjusted returns, strong capital and robust liquidity. The Firm’s capital risk management strategy focuses on maintaining long-term stability to enable the Firm to build and invest in market-leading businesses, including in highly stressed environments. Senior management considers the implications on the Firm’s capital prior to making significant decisions that could impact future business activities. In addition to considering the Firm’s earnings outlook, senior management evaluates all sources and uses of capital with a view to ensuring the Firm’s capital strength.",
+                  "after": "Capital risk management",
+                  "quote_start_in_paragraph": 259,
+                  "quote_end_in_paragraph": 376
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The Firm’s capital risk management strategy focuses on maintaining long-term stability to enable the Firm to build and invest in market-leading businesses, including in highly stressed environments.",
+                "char_start": 135776,
+                "char_end": 135974,
+                "context": {
+                  "before": "Capital risk is the risk that the Firm has an insufficient level or composition of capital to support the Firm’s business activities and associated risks during normal economic environments and under stressed conditions.",
+                  "paragraph": "A strong capital position is essential to the Firm’s business strategy and competitive position. Maintaining a strong balance sheet to manage through economic volatility is a strategic imperative of the Firm’s Board of Directors, CEO and Operating Committee. The Firm’s “fortress balance sheet” philosophy focuses on risk-adjusted returns, strong capital and robust liquidity. The Firm’s capital risk management strategy focuses on maintaining long-term stability to enable the Firm to build and invest in market-leading businesses, including in highly stressed environments. Senior management considers the implications on the Firm’s capital prior to making significant decisions that could impact future business activities. In addition to considering the Firm’s earnings outlook, senior management evaluates all sources and uses of capital with a view to ensuring the Firm’s capital strength.",
+                  "after": "Capital risk management",
+                  "quote_start_in_paragraph": 377,
+                  "quote_end_in_paragraph": 575
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The Firm’s strategic planning process, which includes the development of the Firm’s strategic plan and other strategic initiatives, is one component of managing the Firm’s strategic risk.",
+                "char_start": 133730,
+                "char_end": 133917,
+                "context": {
+                  "before": "In addition, IRM conducts a qualitative assessment of the LOB and Corporate strategic initiatives to assess their impact on the risk profile of the Firm.",
+                  "paragraph": "The Firm’s strategic planning process, which includes the development of the Firm’s strategic plan and other strategic initiatives, is one component of managing the Firm’s strategic risk. The strategic plan outlines the Firm’s strategic framework and initiatives, and includes components such as budget, risk appetite, capital, earnings and asset-liability management objectives. Guided by the Firm’s Business Principles, the Operating Committee and senior management teams in each LOB and Corporate review and update the strategic plan periodically, including evaluating the strategic framework and performance of strategic initiatives, assessing the operating environment, refining existing strategies and developing new strategies.",
+                  "after": "The Firm’s strategic plan, together with IRM’s assessment, are provided to the Board as part of its review and approval of the Firm’s strategic plan, and the plan is also reflected in the Firm's budget.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 187
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:15+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 7,
+            "summary": "JPM highlights leading positions across investment banking, consumer banking, commercial banking, payments, and asset management backed by $4.4 trillion in assets and its flagship JPMorgan and Chase brands. It scores 7 rather than 9-10 due to intense competition from fintechs, non-banks, and emerging AI disintermediation.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "The Firm is a leader in investment banking, financial services for consumers and small businesses, commercial banking, financial transaction processing and asset management.",
+                "char_start": 383,
+                "char_end": 556,
+                "context": {
+                  "before": "Overview",
+                  "paragraph": "JPMorgan Chase & Co. (“JPMorganChase” or the “Firm”, NYSE: JPM), a financial holding company incorporated under Delaware law in 1968, is a leading financial services firm based in the United States of America (“U.S.”), with operations worldwide. JPMorganChase had $4.4 trillion in assets and $362.4 billion in stockholders’ equity as of December 31, 2025. The Firm is a leader in investment banking, financial services for consumers and small businesses, commercial banking, financial transaction processing and asset management. Under the J.P. Morgan and Chase brands, the Firm serves millions of customers, predominantly in the U.S., and many of the world’s most prominent corporate, institutional and government clients globally.",
+                  "after": "JPMorganChase’s principal bank subsidiary is JPMorgan Chase Bank, National Association (“JPMorgan Chase Bank, N.A.”), a national banking association with U.S. branches in 48 states and Washington, D.C. JPMorganChase’s principal non-bank subsidiary is J.P. Morgan Securities LLC (“J.P. Morgan Securities”), a U.S. broker-dealer. The bank and non-bank subsidiaries of JPMorganChase operate nationally as well as through overseas branches and subsidiaries, representative offices and subsidiary foreign banks. The Firm’s principal operating subsidiaries outside the U.S. are J.P. Morgan Securities plc and J.P. Morgan SE (“JPMSE”), which are subsidiaries of JPMorgan Chase Bank, N.A. and are based in the United Kingdom (“U.K.”) and Germany, respectively.",
+                  "quote_start_in_paragraph": 356,
+                  "quote_end_in_paragraph": 529
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "JPMorganChase had $4.4 trillion in assets and $362.4 billion in stockholders’ equity as of December 31, 2025.",
+                "char_start": 273,
+                "char_end": 382,
+                "context": {
+                  "before": "Overview",
+                  "paragraph": "JPMorgan Chase & Co. (“JPMorganChase” or the “Firm”, NYSE: JPM), a financial holding company incorporated under Delaware law in 1968, is a leading financial services firm based in the United States of America (“U.S.”), with operations worldwide. JPMorganChase had $4.4 trillion in assets and $362.4 billion in stockholders’ equity as of December 31, 2025. The Firm is a leader in investment banking, financial services for consumers and small businesses, commercial banking, financial transaction processing and asset management. Under the J.P. Morgan and Chase brands, the Firm serves millions of customers, predominantly in the U.S., and many of the world’s most prominent corporate, institutional and government clients globally.",
+                  "after": "JPMorganChase’s principal bank subsidiary is JPMorgan Chase Bank, National Association (“JPMorgan Chase Bank, N.A.”), a national banking association with U.S. branches in 48 states and Washington, D.C. JPMorganChase’s principal non-bank subsidiary is J.P. Morgan Securities LLC (“J.P. Morgan Securities”), a U.S. broker-dealer. The bank and non-bank subsidiaries of JPMorganChase operate nationally as well as through overseas branches and subsidiaries, representative offices and subsidiary foreign banks. The Firm’s principal operating subsidiaries outside the U.S. are J.P. Morgan Securities plc and J.P. Morgan SE (“JPMSE”), which are subsidiaries of JPMorgan Chase Bank, N.A. and are based in the United Kingdom (“U.K.”) and Germany, respectively.",
+                  "quote_start_in_paragraph": 246,
+                  "quote_end_in_paragraph": 355
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "JPMorganChase expects that competition in the financial services industry will remain intense, with new competitors in the financial services industry continuing to emerge.",
+                "char_start": 94185,
+                "char_end": 94357,
+                "context": {
+                  "before": "Competition in the financial services industry could lead to negative effects on JPMorganChase’s results of operations.",
+                  "paragraph": "JPMorganChase operates in a highly competitive environment in which it must constantly adapt to changes in financial regulation, technological advances and economic conditions. JPMorganChase expects that competition in the financial services industry will remain intense, with new competitors in the financial services industry continuing to emerge. For example, technological advances and the growth of e-commerce have made it possible for non-depository institutions to offer products and services that traditionally were banking products. These advances have also allowed financial institutions and other companies to provide electronic and internet-based financial solutions, including:",
+                  "after": "•lending and other extensions of credit to consumers",
+                  "quote_start_in_paragraph": 177,
+                  "quote_end_in_paragraph": 349
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:15+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 9,
+            "summary": "JPM serves millions of U.S. consumers and a broad global base of corporate, institutional, and government clients, indicating negligible single-customer revenue dependence. It scores 9 rather than 10 because Item 1A notes potential credit risk concentrations across clients, customers, and counterparties.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Under the J.P. Morgan and Chase brands, the Firm serves millions of customers, predominantly in the U.S., and many of the world’s most prominent corporate, institutional and government clients globally.",
+                "char_start": 557,
+                "char_end": 759,
+                "context": {
+                  "before": "Overview",
+                  "paragraph": "JPMorgan Chase & Co. (“JPMorganChase” or the “Firm”, NYSE: JPM), a financial holding company incorporated under Delaware law in 1968, is a leading financial services firm based in the United States of America (“U.S.”), with operations worldwide. JPMorganChase had $4.4 trillion in assets and $362.4 billion in stockholders’ equity as of December 31, 2025. The Firm is a leader in investment banking, financial services for consumers and small businesses, commercial banking, financial transaction processing and asset management. Under the J.P. Morgan and Chase brands, the Firm serves millions of customers, predominantly in the U.S., and many of the world’s most prominent corporate, institutional and government clients globally.",
+                  "after": "JPMorganChase’s principal bank subsidiary is JPMorgan Chase Bank, National Association (“JPMorgan Chase Bank, N.A.”), a national banking association with U.S. branches in 48 states and Washington, D.C. JPMorganChase’s principal non-bank subsidiary is J.P. Morgan Securities LLC (“J.P. Morgan Securities”), a U.S. broker-dealer. The bank and non-bank subsidiaries of JPMorganChase operate nationally as well as through overseas branches and subsidiaries, representative offices and subsidiary foreign banks. The Firm’s principal operating subsidiaries outside the U.S. are J.P. Morgan Securities plc and J.P. Morgan SE (“JPMSE”), which are subsidiaries of JPMorgan Chase Bank, N.A. and are based in the United Kingdom (“U.K.”) and Germany, respectively.",
+                  "quote_start_in_paragraph": 530,
+                  "quote_end_in_paragraph": 732
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "These businesses offer investment banking, lending, payments, market-making, financing, custody and securities products and services to a global base of corporate and institutional clients.",
+                "char_start": 72110,
+                "char_end": 72299,
+                "context": {
+                  "before": "COMMERCIAL & INVESTMENT BANK",
+                  "paragraph": "The Commercial & Investment Bank is comprised of the Banking & Payments and Markets & Securities Services businesses. These businesses offer investment banking, lending, payments, market-making, financing, custody and securities products and services to a global base of corporate and institutional clients. Banking & Payments offers products and services in all major capital markets, including advising on corporate strategy and structure, capital-raising in equity and debt markets, and loan origination and syndication. Banking & Payments also provides services that enable clients to manage payments globally across liquidity and account solutions, commerce solutions, clearing, trade, and working capital. Markets & Securities Services includes Markets, which is a global market-maker across products, including cash and derivative instruments, and also offers sophisticated risk management solutions, lending, prime brokerage, clearing and research. Markets & Securities Services also includes Securities Services, a leading global custodian that provides custody, fund services, liquidity and trading services, and data solutions products.",
+                  "after": "Selected income statement data",
+                  "quote_start_in_paragraph": 118,
+                  "quote_end_in_paragraph": 307
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "potential negative impacts from concentrations of\ncredit risk with respect to clients, customers, counterparties and other market participants.",
+                "char_start": 2540,
+                "char_end": 2683,
+                "context": {
+                  "before": "",
+                  "paragraph": "estments and market-making positions, as well as on its earnings and liquidity and capital levels.\n•Credit risks, including the effects from adverse changes in the financial condition of clients, customers, counterparties, central counterparties and other market participants; the potential for losses due to declines in the value of collateral; and potential negative impacts from concentrations of\ncredit risk with respect to clients, customers, counterparties and other market participants.\n•Liquidity risks, including the risk that JPMorganChase’s ability to operate could be impaired by constrained liquidity; the dependence of JPMorgan Chase & Co. on its subsidiaries for funding; and the potential adverse effects that any downgrades of JPMorganChase’s credit ratings could have on its liquidity and cost of funding.\n•Capital risks, inc",
+                  "after": "",
+                  "quote_start_in_paragraph": 350,
+                  "quote_end_in_paragraph": 493
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:15+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 6,
+            "summary": "As a financial institution, JPM's supply dependencies center on external technology systems, vendors, custodians, and financial market infrastructures rather than concentrated physical inputs, mitigated by its Third-Party Oversight and Inter-affiliates Oversight frameworks. It scores 6 rather than 7-8 because third-party outages or cyber failures remain a meaningful operational risk.",
+            "confidence": "medium",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "JPMorganChase could be exposed to operational risk if it is unable to access and use external operational systems, including during failures or cyber attacks related to those systems or other third-party systems.",
+                "char_start": 62607,
+                "char_end": 62819,
+                "context": {
+                  "before": "JPMorganChase’s interconnectedness with clients, customers and other external parties could be a source of significant operational risk.",
+                  "paragraph": "JPMorganChase could be exposed to operational risk if it is unable to access and use external operational systems, including during failures or cyber attacks related to those systems or other third-party systems. Similarly, retailers, payment systems and processors, data aggregators, and other external parties with which JPMorganChase’s customers do business could increase JPMorganChase’s operational risk. This is particularly the case where activities of customers or other parties are beyond JPMorganChase’s security and control systems, including through the use of the internet, cloud computing services, and mobile devices or services.",
+                  "after": "JPMorganChase’s interconnectivity with clients, customers and other external parties continues to expand, which increases the risk of failure or cyber attacks with respect to the systems of those parties. Any systems failure, security breach, or human error or misconduct that affects clients, customers or external parties could require JPMorganChase to take steps to protect the integrity of its own operational systems or to safeguard confidential information, including restricting the access of its customers to their accounts. These actions could increase JPMorganChase’s operational costs and potentially diminish customer satisfaction and confidence in JPMorganChase.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 212
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "JPMorganChase’s businesses and operations similarly rely on the workforces of third parties, including employees of vendors, custodians and financial markets infrastructures, and of businesses that it may seek to acquire.",
+                "char_start": 74652,
+                "char_end": 74873,
+                "context": {
+                  "before": "Part I",
+                  "paragraph": "and to maintain an effective risk management framework is highly dependent on its ability to staff its operations appropriately and on the competence, trustworthiness, health and safety of its employees. JPMorganChase’s businesses and operations similarly rely on the workforces of third parties, including employees of vendors, custodians and financial markets infrastructures, and of businesses that it may seek to acquire.",
+                  "after": "JPMorganChase’s businesses could be materially and adversely affected by:",
+                  "quote_start_in_paragraph": 204,
+                  "quote_end_in_paragraph": 425
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The Firm‘s Third-Party Oversight (“TPO”) and Inter-affiliates Oversight (“IAO”) frameworks assist the LOBs and Corporate in selecting, documenting, onboarding, monitoring and managing their supplier relationships including services provided by affiliates.",
+                "char_start": 348463,
+                "char_end": 348718,
+                "context": {
+                  "before": "Third-party outsourcing risk",
+                  "paragraph": "The Firm‘s Third-Party Oversight (“TPO”) and Inter-affiliates Oversight (“IAO”) frameworks assist the LOBs and Corporate in selecting, documenting, onboarding, monitoring and managing their supplier relationships including services provided by affiliates. The objectives of the TPO framework are to hold suppliers and other third parties to an appropriate standard of operational performance and to mitigate key risks, including data loss and business disruptions. The Corporate Third-Party Oversight group is responsible for Firmwide training, monitoring, reporting and standards with respect to third-party outsourcing risks.",
+                  "after": "JPMorgan Chase & Co./2025 Form 10-K | 147",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 255
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:15+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "JPM operates under extensive global banking supervision, heightened regulatory oversight, an active March 2024 OCC consent order, and numerous civil and governmental proceedings. It scores 5 rather than 7-8 due to active enforcement obligations and past penalties, while remaining above 3-4 as core business models are not threatened.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "The Firm is subject to extensive and comprehensive regulation under U.S. federal and state laws, as well as the applicable laws of the jurisdictions outside the U.S. in which the Firm does business.",
+                "char_start": 4790,
+                "char_end": 4988,
+                "context": {
+                  "before": "Supervision and regulation",
+                  "paragraph": "The Firm is subject to extensive and comprehensive regulation under U.S. federal and state laws, as well as the applicable laws of the jurisdictions outside the U.S. in which the Firm does business. From time to time, trade organizations representing the financial services industry and others have filed or may file lawsuits challenging various laws, rules and regulations. Such regulatory challenges may affect the scope, requirements or effective dates of the regulations applicable to the Firm.",
+                  "after": "Financial holding company:",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 198
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The Firm remains subject to a consent order entered into in March 2024 with the OCC which relates to the Firm’s processes to inventory trading venues",
+                "char_start": 15457,
+                "char_end": 15606,
+                "context": {
+                  "before": "…tions by BHCs and their banks are subject to requirements, limitations and prohibitions established by law and by the Federal Reserve and the OCC. For example, FHCs and BHCs are required to obtain the approval of the Federal Reserve before they acquire more than 5% of the voting shares of an unaffiliated bank. In addition, acquisitions by financial companies are generally prohibited if, as a result of the acquisition, the total liabilities of the financial company would exceed 10% of the total liabilities of all financial companies, as determined under Federal Reserve regulations. Furthermore, for certain acquisitions, the Firm must provide written notice to the Federal Reserve prior to acquiring direct or indirect ownership or control of any voting shares of any company with over $10 billion in assets that is engaged in activities that are “financial in nature.” Moreover, while FHCs may engage in a broader range of activities (including acquisitions) than BHCs, the Federal Reserve has the authority to limit an FHC’s ability to conduct otherwise permissible acquisitions if the FHC or any of its depository institution subsidiaries ceases to meet applicable eligibility requirements.",
+                  "paragraph": "Ongoing obligations. The Firm remains subject to a consent order entered into in March 2024 with the OCC which relates to the Firm’s processes to inventory trading venues and confirm the completeness of certain data fed to trade surveillance platforms.",
+                  "after": "Subsidiary banks:",
+                  "quote_start_in_paragraph": 21,
+                  "quote_end_in_paragraph": 170
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Governmental authorities conduct both routine and targeted examinations of JPMorganChase and its subsidiaries, and JPMorganChase’s businesses and operations are subject to heightened regulatory oversight.",
+                "char_start": 13233,
+                "char_end": 13437,
+                "context": {
+                  "before": "Resolving an investigation by a governmental authority could subject JPMorganChase to significant penalties and other repercussions.",
+                  "paragraph": "Governmental authorities conduct both routine and targeted examinations of JPMorganChase and its subsidiaries, and JPMorganChase’s businesses and operations are subject to heightened regulatory oversight. This scrutiny, or the results of such an examination, could lead to legal proceedings, including investigations or enforcement actions by governmental authorities. Furthermore, a single event involving a potential violation of applicable law could give rise to numerous and overlapping proceedings, including by multiple governmental authorities in the U.S. as well as non-U.S. authorities. In addition, if another financial institution violates applicable law relating to a particular business activity or practice, this will often give rise to legal proceedings related to the same or similar activity or practice by JPMorganChase.",
+                  "after": "JPMorganChase has in the past incurred significant penalties and experienced collateral consequences and other repercussions in connection with resolving investigations and enforcement actions by governmental authorities, and it could face similar investigations, actions and resolutions in the future. JPMorganChase typically incurs higher operational and compliance costs when addressing the requirements of such resolutions, including devoting substantial resources to remediation.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 204
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:15+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 6,
+            "summary": "JPM cites innovation as a competitive pillar and invests in technology and employee training covering artificial intelligence and data literacy. It scores 6 rather than 7-8 because the Item 1 and Item 7 excerpts do not detail dedicated R&D budgets, patents, or named product pipelines.",
+            "confidence": "medium",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "The Firm’s businesses generally compete on the basis of the quality and variety of the Firm’s products and services, transaction execution, innovation, reputation and price.",
+                "char_start": 3988,
+                "char_end": 4161,
+                "context": {
+                  "before": "Competition",
+                  "paragraph": "JPMorganChase and its subsidiaries and affiliates operate in highly competitive environments. Competitors include other banks, brokerage firms, investment banking companies, merchant banks, hedge funds, commodity trading companies, private equity firms, insurance companies, mutual fund companies, investment managers, credit card companies, mortgage banking companies, trust companies, securities processing companies, automobile financing companies, leasing companies, e-commerce and other internet-based companies, digital asset and other financial technology companies, and other companies engaged in providing similar and new products and services. The Firm’s businesses generally compete on the basis of the quality and variety of the Firm’s products and services, transaction execution, innovation, reputation and price. Competition also varies based on the types of clients, customers, industries and geographies served. With respect to some of its geographies and products, JPMorganChase competes globally; with respect to others, the Firm competes on a national or regional basis. New competitors in the financial services industry continue to emerge, including firms that offer products and services solely through the internet and non-financial companies that offer products and services that disintermediate traditional banking products and services offered by financial services firms such as JPMorganChase.",
+                  "after": "Part I",
+                  "quote_start_in_paragraph": 654,
+                  "quote_end_in_paragraph": 827
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The Firm offers voluntary training programs and educational resources to all employees covering a broad variety of topics such as leadership and management, artificial intelligence, data literacy and operational and professional skills.",
+                "char_start": 37568,
+                "char_end": 37804,
+                "context": {
+                  "before": "Developing employees",
+                  "paragraph": "JPMorganChase supports the professional development and career growth of its employees. The Firm offers voluntary training programs and educational resources to all employees covering a broad variety of topics such as leadership and management, artificial intelligence, data literacy and operational and professional skills. Leadership Edge, the Firm’s global leadership and management development center of excellence, is focused on creating one Firmwide leadership culture. In addition, the Firm requires that its employees, including new hires, complete a training curriculum that covers, among other topics, information concerning Firm policies and standards.",
+                  "after": "Rewarding and supporting employees",
+                  "quote_start_in_paragraph": 88,
+                  "quote_end_in_paragraph": 324
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:15+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 9,
+            "summary": "Management describes a fortress balance sheet backed by $362.4 billion in equity, stable deposit funding, liquidity sufficient to withstand ratings downgrades, and active common stock repurchases and dividends. It scores 9 rather than 7-8 because liquidity strength supports both stress resilience and ongoing capital returns.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "JPMorganChase had $4.4 trillion in assets and $362.4 billion in stockholders’ equity as of December 31, 2025.",
+                "char_start": 1694,
+                "char_end": 1803,
+                "context": {
+                  "before": "INTRODUCTION",
+                  "paragraph": "JPMorgan Chase & Co. (NYSE: JPM), a financial holding company incorporated under Delaware law in 1968, is a leading financial services firm based in the United States of America (“U.S.”), with operations worldwide. JPMorganChase had $4.4 trillion in assets and $362.4 billion in stockholders’ equity as of December 31, 2025. The Firm is a leader in investment banking, financial services for consumers and small businesses, commercial banking, financial transaction processing and asset management. Under the J.P. Morgan and Chase brands, the Firm serves millions of customers, predominantly in the U.S., and many of the world’s most prominent corporate, institutional and government clients globally.",
+                  "after": "JPMorganChase’s principal bank subsidiary is JPMorgan Chase Bank, National Association (“JPMorgan Chase Bank, N.A.”), a national banking association with U.S. branches in 48 states and Washington, D.C. JPMorganChase’s principal non-bank subsidiary is J.P. Morgan Securities LLC (“J.P. Morgan Securities”), a U.S. broker-dealer. The bank and non-bank subsidiaries of JPMorganChase operate nationally as well as through overseas branches and subsidiaries, representative offices and subsidiary foreign banks. The Firm’s principal operating subsidiaries outside the U.S. are J.P. Morgan Securities plc and J.P. Morgan SE (“JPMSE”), which are subsidiaries of JPMorgan Chase Bank, N.A. and are based in the United Kingdom (“U.K.”) and Germany, respectively.",
+                  "quote_start_in_paragraph": 215,
+                  "quote_end_in_paragraph": 324
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The Firm believes that cash flows from operations, available cash and other liquidity sources, and its capacity to generate cash through secured and unsecured sources, are sufficient to meet its operating liquidity needs.",
+                "char_start": 39730,
+                "char_end": 39951,
+                "context": {
+                  "before": "Operating activities",
+                  "paragraph": "JPMorganChase’s operating assets and liabilities primarily support the Firm’s lending and capital markets activities. These assets and liabilities can vary significantly in the normal course of business due to the amount and timing of cash flows, which are affected by client-driven and risk management activities and market conditions. The Firm believes that cash flows from operations, available cash and other liquidity sources, and its capacity to generate cash through secured and unsecured sources, are sufficient to meet its operating liquidity needs.",
+                  "after": "•In 2025, cash used resulted from higher trading assets, higher securities borrowed, net originations and purchases of loans held-for-sale, higher other assets and higher accrued interest and accounts receivable, partially offset by net income excluding non-cash adjustments, and higher trading liabilities.",
+                  "quote_start_in_paragraph": 337,
+                  "quote_end_in_paragraph": 558
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The Firm believes that it maintains sufficient liquidity to withstand a potential decrease in funding capacity due to ratings downgrades.",
+                "char_start": 210537,
+                "char_end": 210674,
+                "context": {
+                  "before": "The cost and availability of financing are influenced by credit ratings. Reductions in these ratings could have an adverse effect on the Firm’s access to liquidity sources, increase the cost of funds, trigger additional collateral or funding requirements and decrease the number of investors and counterparties willing to lend to the Firm. The nature and magnitude of the impact of ratings downgrades depends on numerous contractual and behavioral factors, which the Firm",
+                  "paragraph": "believes are incorporated in its liquidity risk and stress testing metrics. The Firm believes that it maintains sufficient liquidity to withstand a potential decrease in funding capacity due to ratings downgrades.",
+                  "after": "Additionally, the Firm’s funding requirements for VIEs and other third-party commitments may be adversely affected by a decline in credit ratings. Refer to Notes 5 and 14 for additional information.",
+                  "quote_start_in_paragraph": 76,
+                  "quote_end_in_paragraph": 213
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:15+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 6,
+            "summary": "JPM carries substantial funding and long-term debt obligations as a global bank, diversified across markets, tenors, and currencies, anchored by deposits, and free of rating-triggered acceleration covenants. It scores 6 rather than 7-8 because wholesale funding volume and credit-rating sensitivity on funding costs remain meaningful.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Long-term funding objectives include maintaining diversification, maximizing market access and optimizing funding costs through various funding markets, tenors and currencies.",
+                "char_start": 206824,
+                "char_end": 206999,
+                "context": {
+                  "before": "Long-term funding",
+                  "paragraph": "Long-term funding provides an additional source of stable funding and liquidity for the Firm. The Firm’s long-term funding plan is driven primarily by expected client activity, liquidity considerations and regulatory requirements. Long-term funding objectives include maintaining diversification, maximizing market access and optimizing funding costs through various funding markets, tenors and currencies.",
+                  "after": "Unsecured funding and issuance",
+                  "quote_start_in_paragraph": 231,
+                  "quote_end_in_paragraph": 406
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The Firm believes that deposits provide a stable source of funding and reduce the Firm’s reliance on the wholesale funding markets.",
+                "char_start": 196889,
+                "char_end": 197020,
+                "context": {
+                  "before": "Total Firm | $ | 2,559,320 | $ | 2,406,032 | $ | 2,506,565 | $ | 2,386,642",
+                  "paragraph": "The Firm believes that deposits provide a stable source of funding and reduce the Firm’s reliance on the wholesale funding markets. A significant portion of the Firm’s deposits are consumer deposits and wholesale operating deposits, which are both considered to be stable sources of liquidity. Wholesale operating deposits are generally considered to be stable sources of liquidity because they are generated from clients that maintain operating service relationships with the Firm.",
+                  "after": "The Firm believes that average deposit balances are generally more representative of deposit trends than period-end deposit balances. However, during periods of market disruption, average deposit trends may be impacted.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 131
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "JPMorganChase’s unsecured debt does not contain requirements that would call for an acceleration of payments, maturities or changes in the structure of the existing debt",
+                "char_start": 212206,
+                "char_end": 212375,
+                "context": {
+                  "before": "(b)On May 19, 2025, Moody’s revised JPMorgan Chase Bank, N.A.’s outlook to stable from developing, and this change was related to Moody’s one-notch downgrade of the long-term issuer rating of the U.S. Government announced on May 16, 2025. Moody’s also affirmed JPMorgan Chase Bank, N.A.’s long-term issuer rating.",
+                  "paragraph": "JPMorganChase’s unsecured debt does not contain requirements that would call for an acceleration of payments, maturities or changes in the structure of the existing debt, provide any limitations on future borrowings or require additional collateral, based on unfavorable changes in the Firm’s credit ratings, financial ratios, earnings, or stock price.",
+                  "after": "Critical factors in maintaining high credit ratings include a stable and diverse earnings stream, strong capital and liquidity ratios, strong credit quality and risk management controls, and diverse funding sources. Rating agencies continue to evaluate economic and geopolitical trends, regulatory developments, future profitability, risk management practices, and litigation matters, as well as their broader ratings methodologies. Changes in any of these factors could lead to changes in the Firm’s credit ratings.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 169
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:15+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 6,
+            "summary": "With operations across 66 countries and 58% of employees in the U.S., JPM has broad international exposure to geopolitical tensions in Russia, the Middle East, and China, though remaining Russia exposure is deemed immaterial. It scores 6 rather than 7-8 given its extensive global footprint and cross-border sanctions risks.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "As of December 31, 2025, JPMorganChase had 318,512 employees globally. JPMorganChase’s employees are located in 66 countries, with 58% of the Firm’s employees located in the U.S.",
+                "char_start": 33436,
+                "char_end": 33614,
+                "context": {
+                  "before": "Global workforce",
+                  "paragraph": "As of December 31, 2025, JPMorganChase had 318,512 employees globally. JPMorganChase’s employees are located in 66 countries, with 58% of the Firm’s employees located in the U.S. The following table presents the distribution of the Firm’s global workforce by region and by line of business (“LOB”) and Corporate as of December 31, 2025:",
+                  "after": "Employee Breakdown by Region | Employee Breakdown by LOB and Corporate",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 178
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "These risks could become highly correlated or combine in unexpected ways under certain circumstances, including geopolitically challenging situations in regions such as Russia, the Middle East and China.",
+                "char_start": 28549,
+                "char_end": 28752,
+                "context": {
+                  "before": "•the formation of or changes in political or economic alliances or treaties.",
+                  "paragraph": "These risks could become highly correlated or combine in unexpected ways under certain circumstances, including geopolitically challenging situations in regions such as Russia, the Middle East and China.",
+                  "after": "Any of the foregoing potential outcomes could cause JPMorganChase to:",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 203
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The Firm currently believes that its remaining exposure to Russia is not material.",
+                "char_start": 333066,
+                "char_end": 333148,
+                "context": {
+                  "before": "The increase in exposure to the United Kingdom when compared to December 31, 2024 was predominantly driven by higher holdings of government debt securities due to increased investment and market-making securities activities, as well as an increase in wholesale lending exposures.",
+                  "paragraph": "The Firm continues to monitor its exposure to Russia, which corresponds to cash placed with the central bank, but which excludes deposits placed on behalf of clients at the Deposit Insurance Agency of Russia. The Firm currently believes that its remaining exposure to Russia is not material. Refer to Note 30 on page 303 for information concerning Russian litigation.",
+                  "after": "Top 20 country exposures (excluding the U.S.)(a)",
+                  "quote_start_in_paragraph": 209,
+                  "quote_end_in_paragraph": 291
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:15+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 7,
+            "summary": "JPM discloses detailed global workforce data for 318,512 employees, structured development programs like Leadership Edge, and fair pay-for-performance compensation alongside ordinary recruiting and AI-driven skill transition risks. It scores 7 rather than 9-10 because engagement survey scores or turnover metrics are not reported.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "JPMorganChase believes that its long-term growth and success depend on its ability to identify, attract, develop, retain and engage talented employees and foster an inclusive work environment.",
+                "char_start": 33089,
+                "char_end": 33281,
+                "context": {
+                  "before": "Human capital",
+                  "paragraph": "JPMorganChase believes that its long-term growth and success depend on its ability to identify, attract, develop, retain and engage talented employees and foster an inclusive work environment. The information provided below relates to JPMorganChase’s full-time and part-time employees and does not include the Firm’s contractors.",
+                  "after": "Global workforce",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 192
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The Firm’s compensation approach is designed to pay the Firm’s employees fairly and competitively for the work they do.",
+                "char_start": 38770,
+                "char_end": 38889,
+                "context": {
+                  "before": "Rewarding and supporting employees",
+                  "paragraph": "The Firm provides market-competitive compensation and benefits programs. JPMorganChase’s compensation philosophy includes guiding principles that drive compensation-related decisions across the Firm, including pay-for-performance practices that are designed to attract and retain top talent, to be responsive to and aligned with shareholder interests, and to reinforce the Firm’s culture and Business Principles that guide how the Firm does business. The Firm follows a disciplined and balanced compensation framework, including the integration of risk, controls and conduct considerations. The Firm’s compensation approach is designed to pay the Firm’s employees fairly and competitively for the work they do.",
+                  "after": "JPMorganChase offers extensive benefits and wellness packages to support employees and their families, which vary depending on location and include healthcare coverage, retirement benefits, life and disability insurance, access to on-site health and wellness centers, counseling and resources related to mental health, time away policies, child care access and support, tuition assistance, and financial education.",
+                  "quote_start_in_paragraph": 591,
+                  "quote_end_in_paragraph": 710
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Advances in technology, such as automation, AI and data science, could lead to workforce displacement.",
+                "char_start": 111654,
+                "char_end": 111756,
+                "context": {
+                  "before": "JPMorganChase’s performance and competitive position could be materially and adversely affected if it is unable to attract or retain qualified employees or to effectively manage succession planning for key leadership roles, such as the Chief Executive Officer, members of the Operating Committee and other senior leaders. In addition, restrictive immigration or travel policies in the U.S. and other countries could inhibit JPMorganChase’s ability to attract and retain qualified employees, or necessitate adjustments to operating models that could reduce operational efficiency or increase costs.",
+                  "paragraph": "Advances in technology, such as automation, AI and data science, could lead to workforce displacement. This could require JPMorganChase to invest in additional employee training, manage impacts on morale and retention, and compete for employment candidates who possess more advanced technological skills, all of which could have a negative impact on JPMorganChase’s business and operations.",
+                  "after": "Parts I and II",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 102
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:15+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 6,
+            "summary": "Management evaluated controls using the COSO 2013 framework and concluded disclosure controls and procedures were effective as of December 31, 2025, with no material weaknesses disclosed. It scores 6 rather than 7-8 because the Item 9A and Item 10 excerpts omit the auditor attestation text and governance details.",
+            "confidence": "medium",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "The Firm used the COSO 2013 framework to assess the effectiveness of the Firm’s internal control over financial reporting as of December 31, 2025.",
+                "char_start": 327,
+                "char_end": 473,
+                "context": {
+                  "before": "Item 9A. Controls and Procedures.",
+                  "paragraph": "The internal control framework promulgated by the Committee of Sponsoring Organizations of the Treadway Commission (“COSO”), “Internal Control — Integrated Framework” (“COSO 2013”), provides guidance for designing, implementing and conducting internal control and assessing its effectiveness. The Firm used the COSO 2013 framework to assess the effectiveness of the Firm’s internal control over financial reporting as of December 31, 2025. Refer to “Management’s report on internal control over financial reporting” on page 161.",
+                  "after": "As of the end of the period covered by this report, an evaluation was carried out under the supervision and with the participation of the Firm’s management, including its Chairman and Chief Executive Officer and its Chief Financial Officer, of the effectiveness of its disclosure controls and procedures (as defined in Rule 13a-15(e) under the Securities Exchange Act of 1934). Based on that evaluation, the Chairman and Chief Executive Officer and the Chief Financial Officer concluded that these disclosure controls and procedures were effective. Refer to Exhibits 31.1 and 31.2 for the Certifications furnished by the Chairman and Chief Executive Officer and Chief Financial Officer, respectively.",
+                  "quote_start_in_paragraph": 293,
+                  "quote_end_in_paragraph": 439
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "Based on that evaluation, the Chairman and Chief Executive Officer and the Chief Financial Officer concluded that these disclosure controls and procedures were effective.",
+                "char_start": 941,
+                "char_end": 1111,
+                "context": {
+                  "before": "The internal control framework promulgated by the Committee of Sponsoring Organizations of the Treadway Commission (“COSO”), “Internal Control — Integrated Framework” (“COSO 2013”), provides guidance for designing, implementing and conducting internal control and assessing its effectiveness. The Firm used the COSO 2013 framework to assess the effectiveness of the Firm’s internal control over financial reporting as of December 31, 2025. Refer to “Management’s report on internal control over financial reporting” on page 161.",
+                  "paragraph": "As of the end of the period covered by this report, an evaluation was carried out under the supervision and with the participation of the Firm’s management, including its Chairman and Chief Executive Officer and its Chief Financial Officer, of the effectiveness of its disclosure controls and procedures (as defined in Rule 13a-15(e) under the Securities Exchange Act of 1934). Based on that evaluation, the Chairman and Chief Executive Officer and the Chief Financial Officer concluded that these disclosure controls and procedures were effective. Refer to Exhibits 31.1 and 31.2 for the Certifications furnished by the Chairman and Chief Executive Officer and Chief Financial Officer, respectively.",
+                  "after": "The Firm is committed to maintaining high standards of internal control over financial reporting. Nevertheless, because of its inherent limitations, internal control over financial reporting may not prevent or detect all misstatements. Deficiencies or lapses in internal controls may occur from time to time, and there can be no assurance that any such deficiencies will not result in significant deficiencies or material weaknesses in internal control in the future and collateral consequences therefrom. Refer to “Management’s report on internal control over financial reporting” on page 161 for further information. There was no change in the Firm’s internal control over financial reporting (as defined in Rule 13a-15(f) under",
+                  "quote_start_in_paragraph": 378,
+                  "quote_end_in_paragraph": 548
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "JPMorganChase’s disclosure and financial reporting controls may not always be effective, and a material weakness or significant deficiency in internal control over financial reporting could occur.",
+                "char_start": 90264,
+                "char_end": 90460,
+                "context": {
+                  "before": "A significant inadequacy in disclosure or financial reporting controls could negatively affect JPMorganChase’s business, operations and reputation.",
+                  "paragraph": "JPMorganChase is subject to complex global financial reporting obligations that require continuous enhancements to disclosures in its financial statements and regulatory reports. JPMorganChase’s disclosure and financial reporting controls may not always be effective, and a material weakness or significant deficiency in internal control over financial reporting could occur. Any such significant lapse, weakness or deficiency could result in inaccurate financial reporting which, in turn, could:",
+                  "after": "•materially and adversely affect JPMorganChase’s business and results of operations or financial condition",
+                  "quote_start_in_paragraph": 179,
+                  "quote_end_in_paragraph": 375
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T10:49:15+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2024,
