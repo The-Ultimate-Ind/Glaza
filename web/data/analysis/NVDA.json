@@ -1,0 +1,924 @@
+{
+  "schema_version": "2.0",
+  "company": {
+    "ticker": "NVDA",
+    "cik": "0001045810",
+    "name": "NVIDIA CORP",
+    "sector": "Manufacturing"
+  },
+  "filings": [
+    {
+      "fiscal_year": 2026,
+      "accession_number": "0001045810-26-000021",
+      "filing_date": "2026-02-25",
+      "period_end": "2026-01-25",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "amendments": [],
+      "financials": {
+        "fiscal_year": 2026,
+        "period_start": "2025-01-27",
+        "period_end": "2026-01-25",
+        "line_items": {
+          "revenue": {
+            "value": 215938000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Revenues",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          },
+          "cost_of_revenue": {
+            "value": 62475000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CostOfRevenue",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          },
+          "gross_profit": {
+            "value": 153463000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "GrossProfit",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          },
+          "operating_income": {
+            "value": 130387000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "OperatingIncomeLoss",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          },
+          "net_income": {
+            "value": 120067000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetIncomeLoss",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          },
+          "eps_basic": {
+            "value": 4.93,
+            "unit": "USD/shares",
+            "status": "reported",
+            "tag": "EarningsPerShareBasic",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          },
+          "eps_diluted": {
+            "value": 4.9,
+            "unit": "USD/shares",
+            "status": "reported",
+            "tag": "EarningsPerShareDiluted",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          },
+          "weighted_diluted_shares": {
+            "value": 24514000000.0,
+            "unit": "shares",
+            "status": "reported",
+            "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          },
+          "total_assets": {
+            "value": 206803000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Assets",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          },
+          "current_assets": {
+            "value": 125605000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "AssetsCurrent",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          },
+          "total_liabilities": {
+            "value": 49510000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Liabilities",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          },
+          "current_liabilities": {
+            "value": 32163000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "LiabilitiesCurrent",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          },
+          "equity": {
+            "value": 157293000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquity",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          },
+          "equity_incl_nci": {
+            "value": 157293000000.0,
+            "unit": "USD",
+            "status": "derived",
+            "tag": null,
+            "source_accession": null,
+            "note": "No noncontrolling interests reported; equals shareholders' equity."
+          },
+          "cash": {
+            "value": 10605000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          },
+          "long_term_debt": {
+            "value": 8468000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "LongTermDebt",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          },
+          "short_term_debt": {
+            "value": null,
+            "unit": "USD",
+            "status": "missing",
+            "tag": null,
+            "source_accession": null,
+            "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+          },
+          "total_debt": {
+            "value": 8468000000.0,
+            "unit": "USD",
+            "status": "derived",
+            "tag": null,
+            "source_accession": null,
+            "note": "Long-term debt incl. current portion; no short-term borrowings reported. Excludes leases."
+          },
+          "operating_cash_flow": {
+            "value": 102718000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          },
+          "capex": {
+            "value": 6042000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "PaymentsToAcquireProductiveAssets",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          },
+          "shares_outstanding": {
+            "value": 24304000000.0,
+            "unit": "shares",
+            "status": "reported",
+            "tag": "CommonStockSharesOutstanding",
+            "source_accession": "0001045810-26-000021",
+            "note": null
+          }
+        },
+        "ratios": {
+          "gross_margin": {
+            "value": 0.7106808435754708,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "operating_margin": {
+            "value": 0.6038168363141272,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_margin": {
+            "value": 0.5560253406070261,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "roe": {
+            "value": 1.014850815653791,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average shareholders' equity."
+          },
+          "roa": {
+            "value": 0.7541802238665344,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average total assets."
+          },
+          "debt_to_equity": {
+            "value": 0.05383583503398117,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "current_ratio": {
+            "value": 3.905263812455306,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "free_cash_flow": {
+            "value": 96676000000.0,
+            "unit": "USD",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Operating cash flow minus capital expenditure."
+          },
+          "revenue_yoy": {
+            "value": 0.6547353579009478,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_income_yoy": {
+            "value": 0.6474615806805708,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          }
+        }
+      },
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-03T09:46:18+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 9,
+            "summary": "NVIDIA aligns its program with ISO 27001, pairs an experienced CSO (18+ years) with Audit Committee/Board reporting, audits high-risk vendors against ISO/C-TPAT standards, and confirms no material impact from past events. This specific framework and vendor governance exceed 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "Our information security management programs generally follow certain processes outlined in frameworks such as the ISO 27001 international standard for information security management and we evaluate and evolve our security measures as appropriate.",
+                "char_start": 402,
+                "char_end": 650,
+                "context": {
+                  "before": "Risk management and strategy",
+                  "paragraph": "We have in place certain infrastructure, systems, policies, and procedures that are designed to proactively prevent or reduce the impact of, and reactively address circumstances that arise when, events such as a cybersecurity incident occur. These include processes for assessing, identifying, and managing material risks from cybersecurity threats. Our information security management programs generally follow certain processes outlined in frameworks such as the ISO 27001 international standard for information security management and we evaluate and evolve our security measures as appropriate. We consult with external parties, such as cybersecurity firms and risk management and governance experts, on risk management and strategy.",
+                  "after": "Identifying, assessing, and managing cybersecurity risk is integrated into our overall risk management systems and processes, and we have in place cybersecurity and data privacy training and policies designed to (a) respond to new requirements in global privacy and cybersecurity laws and (b) prevent, detect, respond to, mitigate and recover from identified and significant cybersecurity threats.",
+                  "quote_start_in_paragraph": 350,
+                  "quote_end_in_paragraph": 598
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "We have designated a Chief Security Officer, reporting to our Senior Vice President of Software Engineering, to oversee the identification, assessment, and management of material cybersecurity risks.",
+                "char_start": 3618,
+                "char_end": 3817,
+                "context": {
+                  "before": "Our security efforts are managed by a team of executive cybersecurity, IT, engineering, operations, and legal professionals. We have established a cross-functional leadership team, consisting of executive-level leaders, that meets regularly to review cybersecurity matters and evaluate emerging threats. With oversight and guidance provided by the cross-functional leadership team, our information security teams refine our practices to address emerging security risks and changes in regulations. Our executive-level leadership team also participates in cybersecurity incident response efforts by engaging with the incident response team and helping direct the company’s response to and assessment of certain cybersecurity incidents.",
+                  "paragraph": "We have designated a Chief Security Officer, reporting to our Senior Vice President of Software Engineering, to oversee the identification, assessment, and management of material cybersecurity risks. Our Chief Security Officer’s cybersecurity expertise includes over 18 years of combined government and private sector assignments.",
+                  "after": "",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 199
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "although no such events have had a material adverse effect on our business, there can be no assurance that an insider threat or error will not result in an incident that is material to us",
+                "char_start": 36909,
+                "char_end": 37096,
+                "context": {
+                  "before": "Individuals, groups of hackers and sophisticated organizations, including nation-states and nation-state-supported actors, and other threat actors have engaged and are expected to continue to engage in cyber-attacks. Additionally, some actors are using AI technology to launch more automated, targeted and coordinated attacks. Due to geopolitical conflicts",
+                  "paragraph": "and during times of war or other major conflicts, we and the third parties we rely upon may be subject to a heightened risk of cyber-attacks that could materially disrupt our ability to provide services and products. We may also face cybersecurity threats due to error or intentional misconduct by employees, contractors or other third-party service providers. Certain aspects of effective cybersecurity are dependent upon our employees, contractors and/or other third-party service providers safeguarding our sensitive information and adhering to our security policies and access control mechanisms. We have in the past experienced, and may in the future experience, security incidents arising from a failure to properly handle sensitive information or adhere to our security policies and access control mechanisms, including, for example, employees posting company data on third-party websites without permission, and, although no such events have had a material adverse effect on our business, there can be no assurance that an insider threat or error will not result in an incident that is material to us or lead to negative publicity. Furthermore, we rely on products and services provided by third-party suppliers to operate certain critical business systems, including without limitation, cloud-based infrastructure, encryption and authentication technology, employee email and other functions, which exposes us to supply-chain attacks or other business disruptions. We cannot guarantee that third parties and infrastructure in our supply chain or our partners’ supply chains have not been compromised or that they do not contain exploitable vulnerabilities, defects or bugs that could result in a breach of or disruption to our information technology systems, including our products and services, or the third-party information technology systems that support our services. We have incorporated third-party data into some of our AI models and used open-source datasets to train our models and may continue to do so. These datasets may be flawed, insufficient, or contain certain biased information, and may otherwise decrease resilience to security incidents that may compromise the integrity of our AI outputs, leading to potential reputational damage, regulatory scrutiny, or adverse impacts on the performance and reliability of our products, which could, in turn, affect our partners' operations, customer trust, and our revenue. We may have limited insight into the data privacy or security practices of third-party suppliers, including for our AI algorithms. Our ability to monitor these third parties’ information security practices is limited, and they may not have adequate information security measures in place. In addition, if one of our third-party suppliers suffers a security incident (which has happened in the past and may happen in the future), our response may be limited or more difficult because we may not have direct access to their systems, logs and other information related to the security incident. Additionally, we are incorporated into the supply chain of a large number of entities worldwide and, as a result, if our products or services are compromised, a significant number of our customers and their data could be affected, which could result in potential liability and harm our business.",
+                  "after": "To defend against security incidents, we must continuously engineer more secure products and enhance security and reliability features, which is expected to result in increased expenses. We must also continue to develop our security measures, including training programs and security awareness initiatives, designed to ensure our suppliers have appropriate security measures in place, and continue to meet the evolving security requirements of our customers, applicable industry standards, and government regulations. While we invest in training programs and security awareness initiatives and take steps to detect and remediate certain vulnerabilities that we have identified, we may not always be able to prevent threats or detect and mitigate all vulnerabilities in our security controls, systems or software, including third-party software we have installed, as such threats and techniques change frequently and may not be detected until after a security incident has occurred. Further, we may experience delays in developing and deploying remedial measures designed to address identified vulnerabilities. These vulnerabilities could result in reputational and financial harm, and if exploited, …",
+                  "quote_start_in_paragraph": 921,
+                  "quote_end_in_paragraph": 1108
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:18+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 4,
+            "summary": "NVIDIA highlights Green500 supercomputer energy efficiency in Item 1, rising above zero-mention 0-2, while sustainability practices and goals appear mainly under stakeholder-scrutiny risk factors without concrete 10-K targets. Lack of named multi-pillar commitments keeps it below 5-6.",
+            "confidence": "medium",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list.",
+                "char_start": 7115,
+                "char_end": 7273,
+                "context": {
+                  "before": "Enterprises and startups across a broad range of industries use our accelerated computing platforms to build new generative and agentic AI-enabled products and services, and/or to dramatically accelerate and reduce the costs of their workloads and workflows. The enterprise software industry uses them for new AI assistants, chatbots, and agents; the transportation industry for autonomous driving; the healthcare industry for accelerated and computer-aided drug discovery; and the financial services industry for customer support and fraud detection.",
+                  "paragraph": "Researchers and developers use our computing solutions to accelerate a wide range of important applications, from simulating molecular dynamics to climate forecasting. With support for 6,000 applications, NVIDIA computing enables some of the most promising areas of discovery, from climate prediction to materials science and from wind tunnel simulation to genomics. Including GPUs and networking, NVIDIA powers over 78% of the supercomputers on the global TOP500 list, including 9 of the top 10 systems on the Green500 list.",
+                  "after": "Gamers choose NVIDIA GPUs to enjoy immersive, increasingly cinematic virtual worlds. In addition to serving the growing number of gamers, the market for PC GPUs is expanding because of the growing population of live streamers, broadcasters, artists, and creators. With the advent of generative and agentic AI, we expect a broader set of PC users to choose NVIDIA GPUs for running these applications locally on their PC, which is critical for privacy, latency, and cost-sensitive AI applications.",
+                  "quote_start_in_paragraph": 367,
+                  "quote_end_in_paragraph": 525
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Stakeholders may not be satisfied with our corporate sustainability practices and goals or the speed of their adoption.",
+                "char_start": 92729,
+                "char_end": 92848,
+                "context": {
+                  "before": "Scrutiny from shareholders, regulators and others regarding our corporate sustainability practices could result in additional costs or risks and adversely impact our reputation and willingness of customers and suppliers to do business with us.",
+                  "paragraph": "Certain shareholder advocacy groups, investment funds, shareholders and other market participants, customers and government regulators have focused on corporate sustainability practices and disclosures, including those associated with climate change and human rights. Stakeholders may not be satisfied with our corporate sustainability practices and goals or the speed of their adoption. Further, there are state-level initiatives in the U.S. that may differ from other",
+                  "after": "regulatory requirements or our various stakeholders’ expectations. Additionally, our corporate sustainability practices, oversight of our practices or disclosure controls may not meet evolving shareholder, regulator or other industry stakeholder expectations, or we may fail to meet corporate sustainability disclosure or reporting standards or legal requirements. We could also incur additional costs and require additional resources to monitor, report, and comply with various corporate sustainability practices and legal requirements, choose not to conduct business with potential customers and suppliers, or discontinue or not expand business with existing customers and suppliers due to our policies. These factors and increased disclosure may negatively harm our brand, reputation and business activities or expose us to liability.",
+                  "quote_start_in_paragraph": 268,
+                  "quote_end_in_paragraph": 387
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:18+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "NVIDIA discloses real physical wildfire/power-shutoff exposure at Santa Clara facilities plus carbon/energy compliance and scrutiny over high absolute GPU power draw. Relative GPU efficiency per computation helps mitigate risk, avoiding 3-4 while keeping it below 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Extreme heat and wind coupled with dry conditions in Northern California may lead to power safety shut offs due to wildfire risk, which can have adverse implications for our Santa Clara, California headquarter offices and data centers",
+                "char_start": 48110,
+                "char_end": 48344,
+                "context": {
+                  "before": "Climate change may have a long-term impact on our business.",
+                  "paragraph": "Climate change may have an increasingly adverse impact on our business and on our customers, partners and vendors. Water and energy availability and reliability in the regions where we conduct business is critical, and certain of our facilities may be vulnerable to the impacts of extreme weather events. Extreme heat and wind coupled with dry conditions in Northern California may lead to power safety shut offs due to wildfire risk, which can have adverse implications for our Santa Clara, California headquarter offices and data centers, including impairing the ability of our employees to work effectively. Climate change, its impact on our supply chain and critical infrastructure worldwide and its potential to increase political instability in regions where we, our customers, partners and our vendors do business, may disrupt our business and cause us to experience higher attrition, losses and costs to maintain or resume operations. Although we maintain insurance coverage for a variety of property, casualty, and other risks, the types and amounts of insurance we obtain vary depending on availability and cost. Some of our policies have large deductibles and broad exclusions, and our insurance providers may be unable or unwilling to pay a claim. Losses not covered by insurance may be large, which could harm our results of operations and financial condition.",
+                  "after": "Our business and those of our suppliers and customers is subject to sustainability-related laws, regulations and lawsuits. New or proposed regulations relating to carbon taxes, fuel or energy taxes, pollution limits, sustainability-related disclosure and governance and supply chain governance could result in greater direct costs, including costs associated with changes to manufacturing processes or the procurement of raw materials used in manufacturing processes, increased capital expenditures to improve facilities and equipment, higher compliance and energy costs to reduce emissions, other compliance costs, and greater indirect costs resulting from our customers and/or suppliers incurring additional compliance costs that are passed on to us. These costs and restrictions could harm our business and results of operations by increasing our expenses or requiring us to alter our operations and product design activities.",
+                  "quote_start_in_paragraph": 305,
+                  "quote_end_in_paragraph": 539
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Our business could be negatively impacted by concerns around the high absolute energy requirements of our GPUs, despite their much more energy efficient design and operation relative to alternative computing platforms.",
+                "char_start": 50698,
+                "char_end": 50916,
+                "context": {
+                  "before": "Stakeholder groups may find us insufficiently responsive to the implications of climate change, and therefore we may face legal action or reputational harm. We may not achieve our stated sustainability-related goals, which could harm our reputation, or we may incur additional, unexpected costs to achieve such goals. We may also experience contractual disputes due to supply chain delays arising from climate change-related disruptions, which could result in increased litigation and costs.",
+                  "paragraph": "We also face risks related to business trends that may be influenced by climate change concerns. Our business could be negatively impacted by concerns around the high absolute energy requirements of our GPUs, despite their much more energy efficient design and operation relative to alternative computing platforms.",
+                  "after": "We may not be able to realize the potential benefits of business investments or acquisitions, and we may not be able to successfully integrate acquired companies, which could hurt our ability to grow our business, develop new products or sell our products.",
+                  "quote_start_in_paragraph": 97,
+                  "quote_end_in_paragraph": 315
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:18+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 8,
+            "summary": "Management describes surging Data Center, Networking, and Gaming growth fueled by Blackwell and GB300 adoption and an annual Rubin cadence. Candid acknowledgment of the $4.5 billion H20 charge, China foreclosure, and Gaming supply headwinds keeps tone below 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Revenue growth in fiscal year 2026 was driven by data center compute and networking platforms for accelerated computing and AI solutions.",
+                "char_start": 1520,
+                "char_end": 1657,
+                "context": {
+                  "before": "Recent Developments, Future Objectives and Challenges",
+                  "paragraph": "Revenue growth in fiscal year 2026 was driven by data center compute and networking platforms for accelerated computing and AI solutions. Our Blackwell architectures represented the majority of our Data Center revenue.",
+                  "after": "The availability of data centers, energy, and capital to support the buildout of NVIDIA AI infrastructure by our customers and partners is crucial, and any shortage of these or other necessary resources could impact our future revenue and financial performance. Expanding energy capacity to meet demand is a complex, multi-year process that involves significant regulatory, technical, and construction challenges. In addition, access to capital can be particularly constrained for less-capitalized companies, which may face difficulties securing financing for large-scale infrastructure projects. These limitations could delay customer and partner deployments or reduce the scale of accelerated computing and AI adoption.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 137
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "As a result of these requirements, we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations, as the demand for H20 diminished.",
+                "char_start": 3415,
+                "char_end": 3625,
+                "context": {
+                  "before": "We continue to execute Data Center compute product introductions, bringing new advanced architectures on a one-year product cadence, including our Rubin platform. We began shipping production units of our new Blackwell Ultra platforms including GB300 in the second quarter of fiscal year 2026. The complexity of our product transitions and sophisticated system configurations has and may in the future cause delays in production and create challenges in managing supply and demand. This could further result in revenue volatility, quality issues, increased inventory provisions, decreases in product yields and higher material costs, and/or increased warranty costs. Customers may postpone purchasing new architectures or may adopt new technologies more gradually than anticipated, affecting our revenue timing and supply chain expenses.",
+                  "paragraph": "In April 2025, the USG informed us that a license is required for exports of our H20 product into the China market. As a result of these requirements, we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations, as the demand for H20 diminished. In August 2025, the USG granted licenses that would allow us to ship certain H20 products to certain China-based customers. We generated approximately $60 million in H20 revenue under those licenses.",
+                  "after": "In February 2026, the USG granted a license that would allow us to ship small amounts of H200 products to specific China-based customers. To date, we have not generated any revenue under the H200 licensing program, and do not yet know whether any imports will be allowed into China. The license requires that the H200s go through an inspection process in the United States prior to any shipment to the customer. As a result, any H200 shipped under the new licensing program will be subject to a 25% tariff upon importation into the United States.",
+                  "quote_start_in_paragraph": 116,
+                  "quote_end_in_paragraph": 326
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:18+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 9,
+            "summary": "NVIDIA lays out an explicit full-stack AI infrastructure strategy with an annual Data Center cadence, Rubin 2H FY27 production milestone (up to 10x lower cost per token), and U.S./Latin America supply diversification. Clear targets and execution actions earn 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "NVIDIA has a platform strategy, bringing together hardware, systems, software, algorithms, libraries, AI models and training data sets, and services to create unique value for the markets we serve.",
+                "char_start": 2435,
+                "char_end": 2632,
+                "context": {
+                  "before": "The GPU was initially used to simulate human imagination, enabling the virtual worlds of video games and films. Today, it also simulates human intelligence, enabling a deeper understanding of language, science, and the physical world. Its parallel processing capabilities, supported by tens of thousands of computing cores, are essential for deep learning algorithms. This form of AI, in which software writes itself by learning from large amounts of data, can serve as the brain of computers, robots, and self-driving cars that can perceive, understand and reason about the world. GPU-powered AI solutions are being developed by thousands of enterprises to deliver services and products that would have been immensely difficult or even impossible with traditional coding. Examples include generative AI, which can create new content such as text, code, images, audio, video, molecule structures, and recommendation systems; and agentic AI where systems of AI models work in concert to automatically complete a task.",
+                  "paragraph": "NVIDIA has a platform strategy, bringing together hardware, systems, software, algorithms, libraries, AI models and training data sets, and services to create unique value for the markets we serve. While the computing requirements of these end markets are diverse, we address them with a unified underlying programmable architecture allowing us to support several multi-billion-dollar end markets with the same underlying technology by using a variety of software stacks developed either internally or by third-party developers and partners. The large and growing number of developers and installed base across our platforms strengthens our ecosystem and increases the value of our platform for our customers.",
+                  "after": "Innovation is at our core. We have invested over $76.7 billion in research and development since our inception, yielding inventions that are essential to modern computing. Our invention of the GPU in 1999 sparked the growth of the PC gaming market and redefined computer graphics. With our introduction of CUDA in 2006, we opened the parallel processing capabilities of our GPU to a broad range of compute-intensive applications, paving the way for the emergence of modern AI. In 2012, the AlexNet neural network, trained on NVIDIA GPUs, won the ImageNet computer image recognition competition, marking the “Big Bang” moment of AI. We introduced our first Tensor Core GPU in 2017, built from the ground-up for the new era of AI, and our first autonomous driving system-on-chips, or SoC, in 2018. Our acquisition of Mellanox in 2020 expanded our offerings to include networking, enabled our platforms to be data center scale, and led to the introduction of a new processor class – the data processing unit, or DPU. Over the past 5 years, we have built full software stacks that run on top of our GPUs and CUDA to bring AI to the world’s largest industries, including NVIDIA DRIVE stack for autonomous…",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 197
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "In fiscal year 2026, we unveiled the NVIDIA Rubin platform, which is expected to commence production shipments in the second half of fiscal year 2027.",
+                "char_start": 12869,
+                "char_end": 13019,
+                "context": {
+                  "before": "In addition to software delivered to customers as an integral part of our data center computing and networking platform, we offer paid licenses to NVIDIA AI Enterprise, a comprehensive suite of enterprise-grade AI software and NVIDIA vGPU software for graphics-rich virtual desktops and workstations.",
+                  "paragraph": "In fiscal year 2025, we launched the NVIDIA Blackwell architecture, a full set of data center scale infrastructure that includes GPUs, CPUs, DPUs, interconnects, switch chips and systems, and networking adapters. Blackwell excels at processing cutting edge generative AI and accelerated computing workloads with market leading performance and efficiency. Offered in a number of configurations, for customers across industries and a diverse set of AI and accelerated computing use cases. In fiscal year 2026, we unveiled the NVIDIA Rubin platform, which is expected to commence production shipments in the second half of fiscal year 2027. Built for agentic AI and reasoning, it excels at processing multi-step problem-solving and massive long-context workflows, delivering up to a 10x reduction in cost per token compared to Blackwell.",
+                  "after": "For physical AI, we provide an end-to-end platform spanning data center infrastructure, open models, systems, embedded compute modules, and software stacks to train, simulate, and deploy advanced automation and robotics solutions.",
+                  "quote_start_in_paragraph": 487,
+                  "quote_end_in_paragraph": 637
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:18+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 8,
+            "summary": "Full-stack CUDA software, 6,000 supported applications, and extreme data-center co-design establish a leading moat above 5-6. Growing custom silicon efforts by major customers and competitor ecosystem gains from China restrictions prevent a 9-10 score.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "The large and growing number of developers and installed base across our platforms strengthens our ecosystem and increases the value of our platform for our customers.",
+                "char_start": 2977,
+                "char_end": 3144,
+                "context": {
+                  "before": "The GPU was initially used to simulate human imagination, enabling the virtual worlds of video games and films. Today, it also simulates human intelligence, enabling a deeper understanding of language, science, and the physical world. Its parallel processing capabilities, supported by tens of thousands of computing cores, are essential for deep learning algorithms. This form of AI, in which software writes itself by learning from large amounts of data, can serve as the brain of computers, robots, and self-driving cars that can perceive, understand and reason about the world. GPU-powered AI solutions are being developed by thousands of enterprises to deliver services and products that would have been immensely difficult or even impossible with traditional coding. Examples include generative AI, which can create new content such as text, code, images, audio, video, molecule structures, and recommendation systems; and agentic AI where systems of AI models work in concert to automatically complete a task.",
+                  "paragraph": "NVIDIA has a platform strategy, bringing together hardware, systems, software, algorithms, libraries, AI models and training data sets, and services to create unique value for the markets we serve. While the computing requirements of these end markets are diverse, we address them with a unified underlying programmable architecture allowing us to support several multi-billion-dollar end markets with the same underlying technology by using a variety of software stacks developed either internally or by third-party developers and partners. The large and growing number of developers and installed base across our platforms strengthens our ecosystem and increases the value of our platform for our customers.",
+                  "after": "Innovation is at our core. We have invested over $76.7 billion in research and development since our inception, yielding inventions that are essential to modern computing. Our invention of the GPU in 1999 sparked the growth of the PC gaming market and redefined computer graphics. With our introduction of CUDA in 2006, we opened the parallel processing capabilities of our GPU to a broad range of compute-intensive applications, paving the way for the emergence of modern AI. In 2012, the AlexNet neural network, trained on NVIDIA GPUs, won the ImageNet computer image recognition competition, marking the “Big Bang” moment of AI. We introduced our first Tensor Core GPU in 2017, built from the ground-up for the new era of AI, and our first autonomous driving system-on-chips, or SoC, in 2018. Our acquisition of Mellanox in 2020 expanded our offerings to include networking, enabled our platforms to be data center scale, and led to the introduction of a new processor class – the data processing unit, or DPU. Over the past 5 years, we have built full software stacks that run on top of our GPUs and CUDA to bring AI to the world’s largest industries, including NVIDIA DRIVE stack for autonomous…",
+                  "quote_start_in_paragraph": 542,
+                  "quote_end_in_paragraph": 709
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Some of our customers have in-house expertise and internal development capabilities similar to some of ours and can use or develop their own solutions to replace those we are providing.",
+                "char_start": 9635,
+                "char_end": 9820,
+                "context": {
+                  "before": "Our target markets remain competitive, and competition may intensify with expanding and changing product and service offerings, industry standards, customer and market needs, new entrants and consolidations. Our competitors’ products, services and technologies, including those mentioned above in this Annual Report on Form 10-K, may be cheaper or provide better functionality or features than ours, which has resulted and may in the future result in lower-than-expected selling prices or demand for our products. Some of our competitors operate their own fabrication facilities, and have longer operating histories, larger customer bases, more comprehensive IP portfolios and patent protections, more design wins, and greater financial, sales, marketing and distribution resources than we do. These competitors may be able to acquire market share and/or prevent us from doing so, more effectively identify and capitalize upon opportunities in new markets and end-user trends, more quickly transition their products, and impinge on our ability to procure sufficient",
+                  "paragraph": "foundry capacity and scarce input materials during a supply-constrained environment, which could harm our business. Some of our customers have in-house expertise and internal development capabilities similar to some of ours and can use or develop their own solutions to replace those we are providing. For example, others may offer cloud-based services that compete with our AI cloud service offerings, and we may not be able to establish market share sufficient to achieve the scale necessary to meet our business objectives. If we are unable to successfully compete in this environment, demand for our products, services and technologies could decrease, which may negatively impact our business.",
+                  "after": "Risks Related to Demand, Supply, and Manufacturing",
+                  "quote_start_in_paragraph": 116,
+                  "quote_end_in_paragraph": 301
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:18+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 3,
+            "summary": "Two direct customers accounted for 22% and 14% of FY2026 revenue (36% combined) alongside a limited set of >10% indirect customers on purchase-order terms. High 20-40% concentration fits 3-4 rather than 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue, all of which were primarily attributable to the Compute & Networking segment.",
+                "char_start": 56832,
+                "char_end": 57064,
+                "context": {
+                  "before": "We receive a significant amount of our revenue from a limited number of partners and distributors and we have a concentration of sales to customers who purchase directly or indirectly from us, and our revenue could be adversely affected if we lose or are prevented from selling to any of these customers.",
+                  "paragraph": "We have experienced periods where we receive a significant amount of our revenue from a limited number of customers, and this trend may continue. For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue, all of which were primarily attributable to the Compute & Networking segment. With several of these partners, we are selling multiple products and systems in our portfolio through their channels. Our operating results depend on sales to our partner network, as well as the ability of these partners to sell products that incorporate our technologies. We have a small number of partners that are involved in system integration with our key customers. As our system design becomes increasingly complex, system integrators may be unable to meet specifications of our key customers. Changes in our partners' or customers' business models or their ownership can reduce the number of partners available to us and harm our ability to sell our advanced data center systems to customers. In the future, these partners may decide to purchase fewer products, not to incorporate our products into their ecosystem, or to alter their purchasing patterns in some other way. Because most of our sales are made on a purchase order basis, our customers can generally cancel, change, or delay product purchase commitments with little notice to us and without penalty. Our partners or customers may develop their own solutions; our customers may purchase products from our competitors; and our partners may discontinue sales or lose market share in the markets for which they purchase our products, all of which may alter partners’ or customers’ purchasing patterns. Many of our indirect customers often do not purchase directly from us but through multiple OEMs, ODMs, system integrators, distributors, and other channel partners. We generate a significant amount of our revenue from a limited number of indirect customers, and we estimate some individually representing 10% or more of our revenue. If end demand increases or our finished goods supply availability is concentrated near a quarter end, the system integrators, distributors, and channel partners may have limited ability to increase their credit, which could impact the timing and amount of our revenue. The loss of any of our large customers, a significant reduction in purchases by them, our inability to sell to a customer due to U.S. or other countries’ trade restrictions, or any difficulties in collecting accounts receivable would likely harm our financial condition and results of operations.",
+                  "after": "Commercial arrangements expose us to counterparty risks.",
+                  "quote_start_in_paragraph": 146,
+                  "quote_end_in_paragraph": 378
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We generate a significant amount of our revenue from a limited number of indirect customers, some individually representing 10% or more of our revenue.",
+                "char_start": 21075,
+                "char_end": 21226,
+                "context": {
+                  "before": "For fiscal year 2024, sales to one direct customer represented 13% of total revenue, and were primarily attributable to the Compute & Networking segment.",
+                  "paragraph": "Indirect Customers – Indirect customer revenue is an estimation based upon multiple factors including customer purchase order information, product specifications, internal sales data, and other sources. Indirect customers primarily purchase our products through system integrators and distributors. We generate a significant amount of our revenue from a limited number of indirect customers, some individually representing 10% or more of our revenue. Certain companies purchase cloud and related services through various direct and indirect customers. We estimate that one AI research and deployment company contributed to a meaningful amount of our revenue purchasing cloud services from our customers in fiscal year 2026.",
+                  "after": "Revenue by geographic region is designated based on the location of the headquarters of direct customers. The end customer and shipping location may be different from our customers' headquarters location. Revenue from sales to customers headquartered outside of the United States accounted for 31% and 41% of total revenue for fiscal years 2026 and 2025, respectively.",
+                  "quote_start_in_paragraph": 299,
+                  "quote_end_in_paragraph": 450
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:18+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 3,
+            "summary": "NVIDIA relies on Asian fabless foundries (TSMC, Samsung), CoWoS packaging, and three memory suppliers, with supply constraints already expected to weigh on FY27 Gaming. While U.S./Latin America expansion is underway, current concentration keeps it below 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We utilize foundries, such as Taiwan Semiconductor Manufacturing Company Limited, or TSMC, and Samsung Electronics Co., Ltd., or Samsung, to produce our semiconductor wafers.",
+                "char_start": 27127,
+                "char_end": 27301,
+                "context": {
+                  "before": "We utilize a fabless and contracting manufacturing strategy, whereby we employ and partner with key suppliers for all phases of the manufacturing process, including wafer fabrication, assembly, testing, and packaging. We use the expertise of industry-leading suppliers that are certified by the International Organization for Standardization in such areas as fabrication, assembly, quality control and assurance, reliability, and testing. Additionally, we can avoid many of the significant costs and risks associated with owning and operating manufacturing operations. While we may directly procure certain raw materials used in the production of our products, such as memory, substrates, and a variety of components, our suppliers are responsible for procurement of most raw materials used in the production of our products. As a result, we can focus our resources on product design, quality assurance, marketing, and customer support. In periods of growth, we may place non-cancellable inventory orders for certain product components in advance of our historical lead times, pay premiums, or provide deposits to secure future supply and capacity and may need to continue to do so.",
+                  "paragraph": "We have expanded our supplier relationships to build redundancy and resilience in our operations to provide long-term manufacturing capacity aligned with growing customer demand. While currently our supply chain is mainly concentrated in Asia, we are expanding into the U.S. and Latin America. We utilize foundries, such as Taiwan Semiconductor Manufacturing Company Limited, or TSMC, and Samsung Electronics Co., Ltd., or Samsung, to produce our semiconductor wafers. We purchase memory from SK Hynix Inc., Micron Technology, Inc., and Samsung. We utilize CoWoS technology for semiconductor packaging. We engage with independent subcontractors and contract manufacturers such as Hon Hai Precision Industry Co., Ltd., Wistron Corporation, and Fabrinet to perform assembly, testing and packaging of our final products.",
+                  "after": "Competition",
+                  "quote_start_in_paragraph": 294,
+                  "quote_end_in_paragraph": 468
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "While currently our supply chain is mainly concentrated in Asia, we are expanding into the U.S. and Latin America.",
+                "char_start": 27012,
+                "char_end": 27126,
+                "context": {
+                  "before": "We utilize a fabless and contracting manufacturing strategy, whereby we employ and partner with key suppliers for all phases of the manufacturing process, including wafer fabrication, assembly, testing, and packaging. We use the expertise of industry-leading suppliers that are certified by the International Organization for Standardization in such areas as fabrication, assembly, quality control and assurance, reliability, and testing. Additionally, we can avoid many of the significant costs and risks associated with owning and operating manufacturing operations. While we may directly procure certain raw materials used in the production of our products, such as memory, substrates, and a variety of components, our suppliers are responsible for procurement of most raw materials used in the production of our products. As a result, we can focus our resources on product design, quality assurance, marketing, and customer support. In periods of growth, we may place non-cancellable inventory orders for certain product components in advance of our historical lead times, pay premiums, or provide deposits to secure future supply and capacity and may need to continue to do so.",
+                  "paragraph": "We have expanded our supplier relationships to build redundancy and resilience in our operations to provide long-term manufacturing capacity aligned with growing customer demand. While currently our supply chain is mainly concentrated in Asia, we are expanding into the U.S. and Latin America. We utilize foundries, such as Taiwan Semiconductor Manufacturing Company Limited, or TSMC, and Samsung Electronics Co., Ltd., or Samsung, to produce our semiconductor wafers. We purchase memory from SK Hynix Inc., Micron Technology, Inc., and Samsung. We utilize CoWoS technology for semiconductor packaging. We engage with independent subcontractors and contract manufacturers such as Hon Hai Precision Industry Co., Ltd., Wistron Corporation, and Fabrinet to perform assembly, testing and packaging of our final products.",
+                  "after": "Competition",
+                  "quote_start_in_paragraph": 179,
+                  "quote_end_in_paragraph": 293
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:18+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 3,
+            "summary": "Active competition inquiries across the EU, U.S., UK, China, and South Korea, a September 2025 Chinese preliminary antitrust finding on Mellanox commitments, and securities litigation constitute major proceedings. These active investigations keep it below 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "We have also received, and continue to receive, broad requests for information from competition regulators in the European Union, the United States, the United Kingdom, China, and South Korea",
+                "char_start": 67897,
+                "char_end": 68088,
+                "context": {
+                  "before": "… restrictions; foreign ownership and investment; data privacy requirements; competition and antitrust; advertising; employment; product regulations; cybersecurity; environmental, health, and safety requirements; the responsible use of AI; sustainability; cryptocurrency; and consumer laws. Compliance with such requirements can be onerous and expensive, could impact our competitive position, and may negatively impact our business operations and ability to manufacture and ship our products. There can be no assurance that our employees, contractors, suppliers, customers or agents will not violate applicable laws or the policies, controls, and procedures that we have designed to help ensure compliance with such laws, and violations could result in fines, criminal sanctions against us, our officers, or our employees, prohibitions on the conduct of our business, and damage to our reputation. Changes to the laws, rules and regulations to which we are subject, or changes to their interpretation and enforcement, could lead to materially greater compliance and other costs, and/or further restrictions on our ability to manufacture and supply our products and operate our business. For example,",
+                  "paragraph": "we may face increased compliance costs as a result of changes or increases in antitrust legislation, regulation, administrative rule making, increased focus from regulators on cybersecurity vulnerabilities and risks. Our position in markets relating to AI has led to increased interest in our business from regulators worldwide, including the European Union, the United States, the United Kingdom, South Korea, Japan, and China. For example, the French Competition Authority collected information from us regarding our business and competition in the graphics card and CSP market as part of an ongoing inquiry into competition in those markets. We have also received, and continue to receive, broad requests for information from competition regulators in the European Union, the United States, the United Kingdom, China, and South Korea regarding our sales of GPUs and other NVIDIA products, our efforts to allocate supply, foundation models and our investments, partnerships and other agreements with companies developing foundation models, the markets in which we compete and our competition, our strategies, roadmaps, and efforts to develop, market, and sell hardware, software, and system solutions, and our agreements with customers, suppliers, and partners. We expect to receive additional requests for information in the future. Such requests have been and are likely to be expensive and burdensome and could negatively impact our business and our relationships with customers, suppliers, and partners.",
+                  "after": "Governments and regulators are also considering, and in certain cases, have imposed restrictions on the hardware, software, and systems used to develop frontier foundation models and generative AI. For example, the EU AI Act became effective on August 1, 2024 and will be fully applicable after a two-year transitional period. The EU AI Act may impact our ability to train, deploy, or release AI models in the EU. Several states are considering enacting or have already enacted regulations concerning AI technologies, with new state laws that took effect on January 1, 2026, which may impact our ability to train, deploy, or release AI models, and increase our compliance costs. Restrictions under these and any other regulations, if implemented, could increase the costs and burdens to us and our customers, delay or halt deployment of new systems using our products, and reduce the number of new entrants and customers, negatively impacting our business and financial results. Revisions to laws or regulations or their interpretation and enforcement could also result in increased taxation, trade sanctions, the imposition of or increase to import duties or tariffs, restrictions and controls on i…",
+                  "quote_start_in_paragraph": 645,
+                  "quote_end_in_paragraph": 836
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "On September 15, 2025, China’s antitrust regulators published their preliminary finding that our compliance with applicable U.S. export controls, which required us to offer degraded products to the Chinese market",
+                "char_start": 76369,
+                "char_end": 76581,
+                "context": {
+                  "before": "Export controls have and could in the future disrupt our supply chain and distribution channels, negatively impacting our ability to serve demand, including in markets outside China and for our non-data center products. The possibility of additional export controls has negatively impacted and may in the future negatively impact demand for our products, benefiting competitors that offer alternatives less likely to be restricted by further controls. Repeated changes in the export control rules are likely to impose compliance burdens on our business and our customers, negatively and materially impacting our business.",
+                  "paragraph": "Increasing use of economic sanctions and export controls has impacted and may in the future impact demand for our products or services, negatively impacting our business and financial results. Reduced demand due to export controls has and could in the future lead to excess inventory or cause us to incur related supply charges. Additional unilateral or multilateral controls are also likely to include deemed export control limitations that negatively impact the ability of our research and development teams to execute our roadmap or other objectives in a timely manner. Additional export restrictions may not only impact our ability to serve overseas markets, but also provoke responses from foreign governments, including China, that negatively impact our supply chain or our ability to provide our products and services to customers in all markets worldwide, which could also substantially reduce our revenue. Regulators in China have inquired about our sales and efforts to supply the China market and our fulfillment of the commitments we entered at the close of our Mellanox acquisition. On September 15, 2025, China’s antitrust regulators published their preliminary finding that our compliance with applicable U.S. export controls, which required us to offer degraded products to the Chinese market, discriminated unfairly against customers in the China market and therefore violated the terms of China’s approval of our Mellanox acquisition. If regulators conclude that we have failed to fulfill the terms of our Mellanox acquisition or we have violated any applicable law in China, we could be subject to financial penalties, restrictions on our ability to conduct our business, restrictions or other orders regarding our networking business, products, and services, or otherwise impact our operations in China, any of which could have a material and adverse impact on our business, operating results and financial condition.",
+                  "after": "Over the past three years, we have been subject to a series of shifting and expanding export control restrictions, impacting our ability to serve customers outside the United States.",
+                  "quote_start_in_paragraph": 1096,
+                  "quote_end_in_paragraph": 1308
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:18+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 10,
+            "summary": "Innovation is explicitly core to NVIDIA, backed by $76.7 billion in cumulative R&D, a 43% FY2026 R&D jump ($18.5B), 31,000 R&D engineers, Blackwell Ultra shipping, and Rubin unveiled. Massive rising spending with concrete architecture cadence earns 10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Innovation is at our core. We have invested over $76.7 billion in research and development since our inception, yielding inventions that are essential to modern computing.",
+                "char_start": 3145,
+                "char_end": 3316,
+                "context": {
+                  "before": "NVIDIA has a platform strategy, bringing together hardware, systems, software, algorithms, libraries, AI models and training data sets, and services to create unique value for the markets we serve. While the computing requirements of these end markets are diverse, we address them with a unified underlying programmable architecture allowing us to support several multi-billion-dollar end markets with the same underlying technology by using a variety of software stacks developed either internally or by third-party developers and partners. The large and growing number of developers and installed base across our platforms strengthens our ecosystem and increases the value of our platform for our customers.",
+                  "paragraph": "Innovation is at our core. We have invested over $76.7 billion in research and development since our inception, yielding inventions that are essential to modern computing. Our invention of the GPU in 1999 sparked the growth of the PC gaming market and redefined computer graphics. With our introduction of CUDA in 2006, we opened the parallel processing capabilities of our GPU to a broad range of compute-intensive applications, paving the way for the emergence of modern AI. In 2012, the AlexNet neural network, trained on NVIDIA GPUs, won the ImageNet computer image recognition competition, marking the “Big Bang” moment of AI. We introduced our first Tensor Core GPU in 2017, built from the ground-up for the new era of AI, and our first autonomous driving system-on-chips, or SoC, in 2018. Our acquisition of Mellanox in 2020 expanded our offerings to include networking, enabled our platforms to be data center scale, and led to the introduction of a new processor class – the data processing unit, or DPU. Over the past 5 years, we have built full software stacks that run on top of our GPUs and CUDA to bring AI to the world’s largest industries, including NVIDIA DRIVE stack for autonomous driving, Clara for healthcare, Omniverse for physical AI applications, and NVIDIA AI Enterprise software – essentially an operating system for enterprise AI applications. In 2023, we introduced our first data center CPU, Grace, built for giant-scale AI and high-performance computing, or HPC. In 2024, we launched the NVIDIA Blackwell architecture – connecting 36 Grace CPUs and 72 Blackwell GPUs in a data center scale, liquid-cooled design – for real-time trillion-parameter inference and training. In fiscal year 2026, we launched and scaled the NVIDIA Blackwell Ultra platform, optimized for agentic, reasoning, and physical AI. Building on the architectural breakthroughs of Blackwell and leveraging Dynamo inference software, it delivers a significant increase in token throughput and reduction in cost per token compared to the Hopper generation. More recently, in support of market development, we have accelerated the release cadence of our open AI model platforms including NVIDIA Nemotron for agentic AI and Cosmos for physical AI. With a strong engineering culture, we drive fast, yet harmonized, product and technology innovations in all dimensions of computing including silicon, systems, networking, software and algorithms. More than half of our engineers work on software.",
+                  "after": "All major cloud service providers, or CSPs, AI model makers, and enterprises use our data center-scale infrastructure and computing platforms to accelerate the services and offerings they deliver to billions of end users and customers, including AI solutions and assistants, AI foundation models, advertising, search, recommendation systems, social",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 171
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The increases in research and development expenses for fiscal year 2026 were driven by a 29% increase in compensation and benefits expense",
+                "char_start": 23810,
+                "char_end": 23948,
+                "context": {
+                  "before": "Total operating expenses | $ | 23,076 | $ | 16,405 | $ | 6,671 | 41 | %",
+                  "paragraph": "The increases in research and development expenses for fiscal year 2026 were driven by a 29% increase in compensation and benefits expense, including stock-based compensation, reflecting employee growth and compensation increases and a 79% increase in compute and infrastructure.",
+                  "after": "The increases in sales, general and administrative expenses for fiscal year 2026 were primarily driven by compensation and benefits expense, including stock-based compensation, reflecting employee growth and compensation increases.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 138
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:18+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 10,
+            "summary": "NVIDIA ended FY2026 with $62.6 billion in cash and marketable securities, $102.7 billion operating cash flow, $40.4 billion in share repurchases ($58.5B authorization remaining), and an undrawn $25.0 billion commercial paper program. Exceptional liquidity and capital returns earn 10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "As of January 25, 2026, we had $62.6 billion in cash, cash equivalents, and marketable securities.",
+                "char_start": 28320,
+                "char_end": 28418,
+                "context": {
+                  "before": "Liquidity",
+                  "paragraph": "Our primary sources of liquidity include cash, cash equivalents, marketable securities, and cash generated by our operations. As of January 25, 2026, we had $62.6 billion in cash, cash equivalents, and marketable securities. We believe that we have sufficient liquidity to meet our operating requirements for at least the next twelve months and for the foreseeable future, including our future obligations. We continuously evaluate our liquidity and capital resources, including our access to external capital, to ensure we can finance future capital requirements.",
+                  "after": "Our marketable securities consist of publicly-held equity securities, debt securities issued by the U.S. government and its agencies, highly-rated corporations and financial institutions, and foreign government entities, as well as certificates of deposit issued by highly-rated financial institutions. These marketable securities are primarily denominated in U.S. dollars. Refer to Note 7 of the Notes to the Consolidated Financial Statements in Part IV, Item 15 of this Annual Report on Form 10-K for additional information.",
+                  "quote_start_in_paragraph": 126,
+                  "quote_end_in_paragraph": 224
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "In fiscal year 2026, we repurchased 282 million shares of our common stock for $40.4 billion.",
+                "char_start": 30179,
+                "char_end": 30272,
+                "context": {
+                  "before": "Capital Return to Shareholders",
+                  "paragraph": "On August 26, 2025, our Board of Directors approved an additional $60.0 billion in share repurchase authorization, without expiration. In fiscal year 2026, we repurchased 282 million shares of our common stock for $40.4 billion. As of January 25, 2026, we were authorized, subject to certain specifications, to repurchase up to $58.5 billion of our common stock.",
+                  "after": "From January 26, 2026 through February 20, 2026, we repurchased 8 million shares for $1.5 billion pursuant to a pre-established trading plan. We may execute repurchases from time to time, subject to market conditions, operating requirements, and other investment opportunities, in the open market, in privately negotiated transactions, pursuant to a Rule 10b5-1 trading plan or in structured share repurchase agreements in compliance with Rule 10b-18 of the Exchange Act. Our share repurchase program may be suspended at any time at our discretion.",
+                  "quote_start_in_paragraph": 135,
+                  "quote_end_in_paragraph": 228
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:18+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 9,
+            "summary": "Total fixed-rate senior Notes stand at $8.5 billion with no commercial paper drawn against $62.6 billion in cash and securities. Debt is clearly immaterial relative to cash and earnings, placing it in 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7a",
+                "quote": "As of the end of fiscal year 2026, we had $8.5 billion of senior Notes outstanding. We carry the Notes at face value less unamortized discount on our Consolidated Balance Sheets.",
+                "char_start": 593,
+                "char_end": 771,
+                "context": {
+                  "before": "According to our sensitivity analysis on our investment portfolio, a decrease in the yield curve of 0.5% as of the end of fiscal year 2026 and 2025 would decrease the fair value for these investments by approximately $0.2 billion.",
+                  "paragraph": "As of the end of fiscal year 2026, we had $8.5 billion of senior Notes outstanding. We carry the Notes at face value less unamortized discount on our Consolidated Balance Sheets. As the Notes bear interest at a fixed rate, we have no financial statement risk associated with changes in interest rates. Refer to Note 11 of the Notes to the Consolidated Financial Statements in Part IV, Item 15 of this Annual Report on Form 10-K for additional information.",
+                  "after": "Publicly-held equity securities are subject to market price volatility. A hypothetical 10% decrease in our publicly-held equity securities would decrease the fair value of the publicly-held equity securities balance by $1.8 billion and an insignificant amount as of January 25, 2026 and January 26, 2025, respectively.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 178
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "As of January 25, 2026, no commercial paper was outstanding. We will continue to evaluate issuing commercial paper as a component of our overall liquidity strategy.",
+                "char_start": 32146,
+                "char_end": 32310,
+                "context": {
+                  "before": "Total long-term portion | $ | 7,469",
+                  "paragraph": "In January 2026, we increased the amount of our commercial paper program, pursuant to which we may issue unsecured commercial paper notes from time to time or all at once up to $25.0 billion. As of January 25, 2026, no commercial paper was outstanding. We will continue to evaluate issuing commercial paper as a component of our overall liquidity strategy.",
+                  "after": "Refer to Note 11 of the Notes to the Consolidated Financial Statements in Part IV, Item 15 of this Annual Report on Form 10-K for further discussion.",
+                  "quote_start_in_paragraph": 192,
+                  "quote_end_in_paragraph": 356
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:18+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 2,
+            "summary": "Export controls effectively foreclosed NVIDIA from China's data-center compute market, driving a $4.5 billion H20 charge and a 25% tariff on licensed H200 shipments, alongside Asia wafer concentration and 6,000 employees in Israel. Direct market foreclosure drops it into 0-2.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "As of the end of fiscal year 2026, we were effectively foreclosed from competing in China's data center computing/compute market",
+                "char_start": 36409,
+                "char_end": 36537,
+                "context": {
+                  "before": "In the event that we are able to sell licensed products into the China market, we may not be able to pass along all or any of the tariff to our customers, and may be subject to litigation, increased costs, and a harmed competitive position.",
+                  "paragraph": "The export controls applicable to China are complex and address a variety of parameters, including the total processing performance of a chip, the “performance density” of a chip, the interconnect bandwidth of a chip, and the memory bandwidth of a chip. Under the current rules and geopolitical landscape, we are unable to create and deliver a competitive product for China’s data center market that receives approval from both the USG and the Chinese government. As of the end of fiscal year 2026, we were effectively foreclosed from competing in China's data center computing/compute market, and our effective foreclosure from the China market helped our competitors build larger developer and customer ecosystems to challenge us worldwide. Unless we are able to return with a product that meets the approval of both the USG and the Chinese government, our lost opportunity and the benefit to our competitors will have a material and adverse impact on our business, operating results, and financial condition.",
+                  "after": "In addition to controls targeting D:1, D:4 and D:5 countries, the USG has also imposed worldwide export controls impacting our products, and may impose additional controls in the future.",
+                  "quote_start_in_paragraph": 464,
+                  "quote_end_in_paragraph": 592
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We are monitoring the impact of the geopolitical conflict in and around Israel on our operations, including the health and safety of our approximately 6,000 employees in the region",
+                "char_start": 46102,
+                "char_end": 46282,
+                "context": {
+                  "before": "…ct business with the State of Israel, where we have engineering, sales support operations and manufacturing, and companies with Israeli operations, including by economic boycotts. Our operations could be harmed and our costs could increase if manufacturing, logistics, or other operations are disrupted for any reason, including natural disasters, high heat events, water shortages, power shortages, information technology system failures or cyber-attacks, military actions or economic, and business, labor, environmental, public health, or political issues. The ultimate impact on us, our third-party foundries and other suppliers of being located and consolidated in certain geographical areas is unknown. In the event a disaster, war, or catastrophic event affects us, the third-party systems on which we rely, or our customers, our business could be harmed as a result of declines in revenue, increases in expenses, and substantial expenditures and time spent to fully resume operations. Our business continuity and disaster recovery planning may not be sufficient for all eventualities. All of these risks and conditions could materially adversely affect our future sales and operating results.",
+                  "paragraph": "We are monitoring the impact of the geopolitical conflict in and around Israel on our operations, including the health and safety of our approximately 6,000 employees in the region who primarily support the research and development, operations, and sales and marketing of our networking products. We have experienced periods where some of our employees in the region have been on active military duty for an extended period, which caused limited disruption to our product development or operations. We have not experienced significant impact or expense to our business; however, if the conflict is further extended or expanded, it could impact future product development, operations, and revenue or create other uncertainty for our business.",
+                  "after": "Additionally, interruptions or delays in services from CSPs, data center co-location partners, and other third parties on which we rely, including due to the events described above or other events such as the insolvency of these parties, could impair our ability to provide our products and services and harm our business. As we increase our reliance on these third-party systems and services, our exposure to damage from service interruptions, defects, disruptions, outages, shortages and other performance and quality problems may increase. Data centers depend on access to clean water and predictable energy. Power or water shortages, land or permitting constraints, or regulations that limit energy, water, or land availability, could impair the ability of our customers to expand their data center capacity and consume our products and services, which may in turn negatively impact our business.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 180
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:18+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 8,
+            "summary": "NVIDIA reports 42,000 employees with >80% technical roles, >50% advanced degrees, >40% referrals, and a very low 3.7% turnover rate alongside training programs. Key-executive reliance and immigration/hiring competition keep it out of 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Within our workforce, more than 80 percent have technical roles and more than half of the workforce hold an advanced degree.",
+                "char_start": 42133,
+                "char_end": 42257,
+                "context": {
+                  "before": "To execute our business strategy successfully, we focus on recruiting, developing, and retaining top global talent.",
+                  "paragraph": "Within our workforce, more than 80 percent have technical roles and more than half of the workforce hold an advanced degree. Our employees also help to surface top talent, with over 40 percent of our new hires in fiscal year 2026 coming from employee referrals. In fiscal year 2026, our turnover rate was 3.7 percent.",
+                  "after": "We invest in employee development through on-the-job trainings and tuition reimbursement programs.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 124
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "In fiscal year 2026, our turnover rate was 3.7 percent.",
+                "char_start": 42395,
+                "char_end": 42450,
+                "context": {
+                  "before": "To execute our business strategy successfully, we focus on recruiting, developing, and retaining top global talent.",
+                  "paragraph": "Within our workforce, more than 80 percent have technical roles and more than half of the workforce hold an advanced degree. Our employees also help to surface top talent, with over 40 percent of our new hires in fiscal year 2026 coming from employee referrals. In fiscal year 2026, our turnover rate was 3.7 percent.",
+                  "after": "We invest in employee development through on-the-job trainings and tuition reimbursement programs.",
+                  "quote_start_in_paragraph": 262,
+                  "quote_end_in_paragraph": 317
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Additionally, we are highly dependent on the services of our longstanding executive team.",
+                "char_start": 61265,
+                "char_end": 61354,
+                "context": {
+                  "before": "If we are unable to attract, retain and motivate our executives and key employees, our business may be harmed.",
+                  "paragraph": "To remain competitive and successfully execute our business strategy, we must attract, retain, and motivate our executives and key employees, as well as recruit and develop exceptional talent. However, labor is subject to external factors that are beyond our control, including our industry’s increasingly highly competitive market for skilled workers and leaders, and workforce participation rates. Changes in immigration and work permit regulations, or in their administration or interpretation, could impair our ability to attract, employ and retain qualified employees. Competition for talent drives up costs in the form of cash and stock-based compensation. In times of stock price volatility, as we have experienced in the past and may experience in the future, the retentive value of our stock-based compensation may decrease. Additionally, we are highly dependent on the services of our longstanding executive team. Failure to ensure effective succession planning, transfer of knowledge, and smooth transitions involving executives and key employees could hinder our strategic planning, execution, and long-term success.",
+                  "after": "Our business is dependent upon the proper functioning of our business processes and information systems and modification or interruption of such systems may disrupt our business and internal controls.",
+                  "quote_start_in_paragraph": 834,
+                  "quote_end_in_paragraph": 923
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:18+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 8,
+            "summary": "Management concluded disclosure controls and COSO-aligned internal controls were effective with clean PwC audit attestation, no Q4 material changes, and published Codes of Conduct. Ongoing phased ERP upgrade disruption risk keeps it out of 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "Based on our evaluation under the criteria set forth in Internal Control — Integrated Framework, our management concluded that our internal control over financial reporting was effective as of January 25, 2026.",
+                "char_start": 1482,
+                "char_end": 1692,
+                "context": {
+                  "before": "Our management is responsible for establishing and maintaining adequate internal control over financial reporting, as such term is defined in Exchange Act Rule 13a-15(f). Under the supervision and with the participation of our",
+                  "paragraph": "management, including our Chief Executive Officer and Chief Financial Officer, we conducted an evaluation of the effectiveness of our internal control over financial reporting as of January 25, 2026 based on the criteria set forth in Internal Control - Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission. Based on our evaluation under the criteria set forth in Internal Control — Integrated Framework, our management concluded that our internal control over financial reporting was effective as of January 25, 2026.",
+                  "after": "The effectiveness of our internal control over financial reporting as of January 25, 2026 has been audited by PricewaterhouseCoopers LLP, an independent registered public accounting firm, as stated in its report which is included herein.",
+                  "quote_start_in_paragraph": 361,
+                  "quote_end_in_paragraph": 571
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "The effectiveness of our internal control over financial reporting as of January 25, 2026 has been audited by PricewaterhouseCoopers LLP, an independent registered public accounting firm, as stated in its report which is included herein.",
+                "char_start": 1693,
+                "char_end": 1930,
+                "context": {
+                  "before": "management, including our Chief Executive Officer and Chief Financial Officer, we conducted an evaluation of the effectiveness of our internal control over financial reporting as of January 25, 2026 based on the criteria set forth in Internal Control - Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission. Based on our evaluation under the criteria set forth in Internal Control — Integrated Framework, our management concluded that our internal control over financial reporting was effective as of January 25, 2026.",
+                  "paragraph": "The effectiveness of our internal control over financial reporting as of January 25, 2026 has been audited by PricewaterhouseCoopers LLP, an independent registered public accounting firm, as stated in its report which is included herein.",
+                  "after": "Changes in Internal Control Over Financial Reporting",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 237
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:18+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
+    }
+  ]
+}

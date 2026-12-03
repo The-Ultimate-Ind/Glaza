@@ -1,0 +1,216 @@
+// Home page: headline stats, searchable/sortable table, and local-mode Add Ticker + Cache badge.
+
+import {
+  bindTips, displayName, esc, fmtDate, fmtMoney, fmtPct, loadIndex, renderShell, showError,
+  statementLabel, tipAttr,
+} from "./app.js";
+import { loadMeasures, loadSummary } from "./analysis.js";
+
+renderShell("home");
+
+const COLUMNS = [
+  { id: "name", label: "Company", get: (c) => displayName(c.name), type: "text" },
+  { id: "period_end", label: "Fiscal year", get: (c) => c.period_end, type: "text" },
+  { id: "revenue", label: "Revenue", get: (c) => c.revenue, type: "num", fmt: fmtMoney },
+  { id: "revenue_yoy", label: "Growth", get: (c) => c.revenue_yoy, type: "num",
+    fmt: (v) => fmtPct(v, { signed: true }) },
+  { id: "net_margin", label: "Net margin", get: (c) => c.net_margin, type: "num", fmt: fmtPct },
+  { id: "roe", label: "ROE", get: (c) => c.roe, type: "num", fmt: fmtPct },
+  { id: "free_cash_flow", label: "Free cash flow", get: (c) => c.free_cash_flow, type: "num",
+    fmt: fmtMoney },
+];
+
+const state = { sort: "revenue", dir: -1, query: "", type: "all" };
+let index, summary = {}, measures = [];
+
+function statTiles(idx) {
+  const n = idx.companies.length;
+  const sum = (k) => idx.companies.reduce((a, c) => a + (c.checks[k] || 0), 0);
+  const passed = sum("pass"), failed = sum("fail"), untestable = sum("not_testable");
+  const flagged = idx.companies.filter((c) => c.statement_type !== "standard").length;
+  const tiles = [
+    ["Companies", n, `${flagged} flagged as bank or insurer`],
+    ["10-K filings", n * idx.fiscal_years_per_company,
+      `${idx.fiscal_years_per_company} fiscal years per company`],
+    ["Data checks passed", `${passed} of ${passed + failed}`,
+      `${untestable} not testable · ${failed} failed`],
+    ["SEC data as of", fmtDate(idx.data_as_of), "Cached from SEC EDGAR"],
+  ];
+  document.getElementById("stats").innerHTML = tiles.map(([label, value, sub]) =>
+    `<div class="card stat"><span class="stat-label">${esc(label)}</span>
+      <span class="stat-value">${esc(value)}</span><span class="stat-sub">${esc(sub)}</span>
+    </div>`).join("");
+}
+
+function scorePills(c) {
+  const got = summary[c.ticker]?.measures || {};
+  const on = measures.filter((m) => m.enabled);
+  const scored = on.filter((m) => got[m.id]?.[0] === "scored");
+  if (!scored.length) return `<span class="badge">Pending</span>`;
+  const avg = (scored.reduce((s, m) => s + got[m.id][1], 0) / scored.length).toFixed(1);
+  const rows = scored.map((m) => ({ key: m.name, value: `${got[m.id][1]} / 10` }));
+  return `<span class="badge emerald" ${tipAttr({ title: `AI average ${avg}/10 (10 = most favorable)`, rows })}>
+    ${avg}/10 · ${scored.length}/${on.length}</span>`;
+}
+
+function cell(c, col) {
+  const v = col.get(c);
+  if (col.type !== "num") return esc(v);
+  if (v == null) return c.not_meaningful.includes(col.id) ? "n/m" : "—";
+  return esc(col.fmt(v));
+}
+
+function renderTable() {
+  const q = state.query.toLowerCase();
+  let rows = index.companies.filter((c) =>
+    (!q || [c.ticker, c.name, displayName(c.name), c.sector, c.sic_description]
+      .some((s) => (s || "").toLowerCase().includes(q))) &&
+    (state.type === "all" || (state.type === "standard"
+      ? c.statement_type === "standard" : c.statement_type !== "standard")));
+
+  const col = COLUMNS.find((x) => x.id === state.sort);
+  rows = rows.slice().sort((a, b) => {
+    const va = col.get(a), vb = col.get(b);
+    if (va == null && vb == null) return 0;
+    if (va == null) return 1;
+    if (vb == null) return -1;
+    return (col.type === "num" ? va - vb : String(va).localeCompare(String(vb))) * state.dir;
+  });
+
+  const head = COLUMNS.map((c) => {
+    const sorted = c.id === state.sort;
+    const aria = sorted ? `aria-sort="${state.dir > 0 ? "ascending" : "descending"}"` : "";
+    const arrow = sorted ? (state.dir > 0 ? "▲" : "▼") : "▼";
+    return `<th class="${c.type === "num" ? "r" : ""}" ${aria}>
+      <button class="sort-btn" data-sort="${c.id}">${esc(c.label)}
+        <span class="arrow" aria-hidden="true">${arrow}</span></button></th>`;
+  }).join("") + `<th>AI score</th>`;
+
+  const body = rows.map((c) => {
+    const flag = statementLabel(c.statement_type);
+    return `<tr class="link" data-href="company.html?t=${encodeURIComponent(c.ticker)}">
+      <td><div class="co-cell"><span class="ticker">${esc(c.ticker)}</span>
+        <span><a class="name" href="company.html?t=${encodeURIComponent(c.ticker)}">${esc(displayName(c.name))}</a>
+        ${flag ? `<span class="badge flag">${flag}</span>` : ""}
+        <br><span class="small muted">${esc(c.sector || "")}</span></span></div></td>
+      <td>FY${c.latest_fiscal_year}<br><span class="small muted">${esc(fmtDate(c.period_end))}</span></td>
+      ${COLUMNS.slice(2).map((col) => `<td class="r">${cell(c, col)}</td>`).join("")}
+      <td>${scorePills(c)}</td></tr>`;
+  }).join("");
+
+  const wrap = document.getElementById("table");
+  wrap.innerHTML = rows.length
+    ? `<table class="data"><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>`
+    : `<div class="skeleton">No company matches “${esc(state.query)}”.</div>`;
+
+  wrap.querySelectorAll("[data-sort]").forEach((b) => b.addEventListener("click", () => {
+    const id = b.dataset.sort;
+    if (state.sort === id) state.dir *= -1;
+    else { state.sort = id; state.dir = COLUMNS.find((c) => c.id === id).type === "num" ? -1 : 1; }
+    renderTable();
+  }));
+  wrap.querySelectorAll("tr[data-href]").forEach((tr) => tr.addEventListener("click", (e) => {
+    if (!e.target.closest("a, button, [data-tip-json]")) location.href = tr.dataset.href;
+  }));
+  bindTips(wrap);
+}
+
+async function setupLocalFeatures() {
+  let status;
+  try {
+    const res = await fetch("/api/status", { cache: "no-cache" });
+    if (!res.ok) return;
+    status = await res.json();
+  } catch {
+    return; // Static host (e.g. GitHub Pages): stay silent
+  }
+
+  const actions = document.getElementById("local-actions");
+  const badge = document.getElementById("cache-badge");
+  const modal = document.getElementById("ticker-modal");
+  const openBtn = document.getElementById("open-add-ticker");
+  const closeBtn = document.getElementById("close-add-ticker");
+  const cancelBtn = document.getElementById("cancel-add-ticker");
+  const form = document.getElementById("add-ticker-form");
+  const input = document.getElementById("ticker-input");
+  const statusEl = document.getElementById("add-ticker-status");
+  const submitBtn = document.getElementById("submit-add-ticker");
+
+  if (status.cache) {
+    badge.textContent = `${status.cache.filings_cached} filings cached (${status.cache.disk_mb} MB)`;
+  }
+  actions.hidden = false;
+
+  const closeModal = () => { modal.hidden = true; };
+  openBtn.addEventListener("click", () => {
+    statusEl.textContent = "";
+    input.value = "";
+    modal.hidden = false;
+    input.focus();
+  });
+  closeBtn.addEventListener("click", closeModal);
+  cancelBtn.addEventListener("click", closeModal);
+  modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const ticker = input.value.trim().toUpperCase();
+    if (!ticker) return;
+    submitBtn.disabled = true;
+    statusEl.textContent = `Queuing ${ticker}…`;
+    try {
+      const res = await fetch("/api/tickers/add", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ticker }),
+      });
+      const task = await res.json();
+      if (!res.ok) throw new Error(task.error || `HTTP ${res.status}`);
+
+      for (let i = 0; i < 90; i++) {
+        await new Promise((r) => setTimeout(r, 2000));
+        const tRes = await fetch(`/api/tasks/${encodeURIComponent(task.task_id)}`);
+        const t = await tRes.json();
+        if (t.status === "done") {
+          statusEl.textContent = `Added ${ticker}: ${t.result.filings_downloaded} downloaded, ${t.result.filings_reused_from_cache} reused from cache.`;
+          [index, summary, measures] = await Promise.all([loadIndex(), loadSummary(), loadMeasures()]);
+          statTiles(index);
+          renderTable();
+          submitBtn.disabled = false;
+          setTimeout(closeModal, 900);
+          return;
+        }
+        if (t.status === "error") throw new Error(t.error);
+        statusEl.textContent = `Fetching & caching ${ticker}… (${(i + 1) * 2}s)`;
+      }
+      throw new Error("Timed out waiting for background task.");
+    } catch (err) {
+      statusEl.innerHTML = `<span class="form-error">${esc(err.message)}</span>`;
+      submitBtn.disabled = false;
+    }
+  });
+}
+
+async function main() {
+  try {
+    [index, summary, measures] = await Promise.all([loadIndex(), loadSummary(), loadMeasures()]);
+  } catch (err) {
+    showError(document.getElementById("table"), err);
+    return;
+  }
+  statTiles(index);
+  renderTable();
+  document.getElementById("search").addEventListener("input", (e) => {
+    state.query = e.target.value.trim();
+    renderTable();
+  });
+  document.querySelectorAll("#type-filter button").forEach((b) => b.addEventListener("click", () => {
+    state.type = b.dataset.type;
+    document.querySelectorAll("#type-filter button").forEach((x) =>
+      x.setAttribute("aria-pressed", String(x === b)));
+    renderTable();
+  }));
+  setupLocalFeatures();
+}
+
+main();

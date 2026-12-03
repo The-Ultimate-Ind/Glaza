@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glaza · Compare</title>
+  <meta name="description" content="Compare financial ratios and AI measures of up to four companies side by side.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='24' height='24' rx='6' fill='url(%23g)'/%3E%3Cpath d='M4 12s3-5 8-5 8 5 8 5-3 5-8 5-8-5-8-5z' fill='none' stroke='white' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='12' r='2.3' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <main class="container">
+    <div class="page-head">
+      <span class="eyebrow">Compare</span>
+      <h1>Side by side</h1>
+      <p class="lead">Pick two to four companies. Each panel compares one measure for each
+        company's latest fiscal year, and the table below holds every number and AI score.</p>
+    </div>
+    <div class="card card-pad">
+      <div class="section-head" style="margin-bottom:10px">
+        <h3>Companies</h3><p id="pick-note">Select up to 4.</p>
+      </div>
+      <div class="chips" id="picker" role="group" aria-label="Companies to compare"></div>
+    </div>
+    <section class="section">
+      <div class="legend" id="legend" style="margin-bottom:14px"></div>
+      <div class="grid grid-3" id="panels"></div>
+    </section>
+    <section class="section">
+      <div class="section-head"><h2>All numbers &amp; AI measures</h2>
+        <p>Latest fiscal year per company; fiscal years can end in different months.</p></div>
+      <div class="card"><div class="table-wrap" id="table"></div></div>
+    </section>
+  </main>
+  <script type="module" src="assets/compare.js"></script>
+</body>
+</html>

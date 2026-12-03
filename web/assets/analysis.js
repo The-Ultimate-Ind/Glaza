@@ -1,0 +1,236 @@
+// V2 AI measures UI: composite score banner, measure cards, and slide-over Quote Context Drawer.
+
+import { esc, fmtDate, getJSON } from "./app.js";
+
+export const loadAnalysis = (ticker) =>
+  getJSON(`analysis/${encodeURIComponent(ticker)}.json`).catch(() => null);
+export const loadMeasures = () =>
+  getJSON("analysis/measures.json").then((d) => d.measures).catch(() => []);
+export const loadSummary = () => getJSON("analysis/summary.json").catch(() => ({}));
+
+export const band = (score) => (score <= 2 ? 1 : score <= 4 ? 2 : score <= 6 ? 3 : score <= 8 ? 4 : 5);
+
+const STATUS = {
+  not_disclosed: "Not disclosed",
+  needs_review: "Needs review",
+  pending: "Not scored yet",
+};
+export const sectionName = (id) => `Item ${id.replace("item_", "").toUpperCase()}`;
+
+export function scoreChip(status, score) {
+  return status === "scored"
+    ? `<span class="score10" data-band="${band(score)}"><b>${score}</b><small>/10</small></span>`
+    : `<span class="badge">${STATUS[status] || STATUS.pending}</span>`;
+}
+
+function history(filings, id) {
+  return `<div class="hist" aria-label="Score by fiscal year">${[...filings].reverse().map((f) => {
+    const m = f.ai_analysis?.measures.find((x) => x.measure_id === id);
+    const s = m?.status === "scored" ? m.score : null;
+    return `<span class="hist-cell" ${s == null ? "" : `data-band="${band(s)}"`}>
+      <b>${s == null ? "–" : s}</b><small>${String(f.fiscal_year).slice(2)}</small></span>`;
+  }).join("")}</div>`;
+}
+
+function compositeBanner(measures, filing) {
+  const byId = Object.fromEntries((filing.ai_analysis?.measures || []).map((m) => [m.measure_id, m]));
+  const enabled = measures.filter((d) => d.enabled || byId[d.id]);
+  const scored = enabled
+    .map((d) => ({ def: d, res: byId[d.id] }))
+    .filter((x) => x.res?.status === "scored");
+  if (!scored.length) return "";
+
+  const avg = scored.reduce((s, x) => s + x.res.score, 0) / scored.length;
+  const strong = scored.filter((x) => x.res.score >= 7).length;
+  const mid = scored.filter((x) => x.res.score >= 5 && x.res.score <= 6).length;
+  const risk = scored.filter((x) => x.res.score <= 4).length;
+  const pct = (n) => ((n / scored.length) * 100).toFixed(1);
+
+  const sparks = scored.map((x) => {
+    const h = Math.max(6, Math.round((x.res.score / 10) * 32));
+    const color = x.res.score >= 7 ? "var(--accent-2)" : x.res.score >= 5 ? "var(--accent)" : "var(--warning)";
+    return `<div class="spark-item" title="${esc(x.def.name)}: ${x.res.score}/10">
+      <div class="spark-bar" style="height:${h}px;background:${color}"></div>
+      <span>${x.res.score}</span>
+    </div>`;
+  }).join("");
+
+  return `<div class="card ai-banner">
+    <div class="composite-box">
+      <div class="composite-ring"><div><b>${avg.toFixed(1)}</b><small>/ 10</small></div></div>
+      <div>
+        <div class="small muted">Composite AI Score</div>
+        <h3 style="margin-top:2px">${scored.length} of ${enabled.length} measures scored</h3>
+        <div class="small muted" style="margin-top:2px">FY${filing.fiscal_year} · ${esc(filing.ai_analysis?.model || "verified")}</div>
+      </div>
+    </div>
+    <div class="breakdown-wrap">
+      <div class="breakdown-top">
+        <span><b>Strong (7–10):</b> ${strong}</span>
+        <span><b>Moderate (5–6):</b> ${mid}</span>
+        <span><b>Watch / Risk (0–4):</b> ${risk}</span>
+      </div>
+      <div class="band-bar" aria-label="Score distribution">
+        ${strong ? `<div class="band-seg-strong" style="width:${pct(strong)}%"></div>` : ""}
+        ${mid ? `<div class="band-seg-mid" style="width:${pct(mid)}%"></div>` : ""}
+        ${risk ? `<div class="band-seg-risk" style="width:${pct(risk)}%"></div>` : ""}
+      </div>
+      <div class="spark-row">${sparks}</div>
+    </div>
+  </div>`;
+}
+
+function evidence(m, measureDef, filing) {
+  if (!m?.evidence?.length) return "";
+  return `<details class="evidence" open><summary>Verified quotes (${m.evidence.length})</summary>
+    ${m.evidence.map((e, idx) => `<button type="button" class="quote-btn"
+        data-measure-id="${esc(m.measure_id)}" data-measure-name="${esc(measureDef.name)}"
+        data-fy="${filing.fiscal_year}" data-ev-idx="${idx}">
+        <p>“${esc(e.quote)}”</p>
+        <footer><span>${sectionName(e.section_id)} · chars ${e.char_start}–${e.char_end}</span>
+          <span class="quote-open">View in 10-K →</span></footer>
+      </button>`).join("")}</details>`;
+}
+
+function cards(doc, measures, filing) {
+  const byId = Object.fromEntries((filing.ai_analysis?.measures || []).map((m) => [m.measure_id, m]));
+  return measures.filter((d) => d.enabled || byId[d.id]).map((d) => {
+    const m = byId[d.id];
+    return `<article class="card dim-card">
+      <div class="dim-top"><h3>${esc(d.name)}</h3>${scoreChip(m?.status || "pending", m?.score)}</div>
+      ${history(doc.filings, d.id)}
+      <p>${esc(m ? m.summary : d.definition)}</p>
+      ${m?.status === "scored" ? `<p class="small">Confidence: <b>${m.confidence}</b></p>` : ""}
+      ${evidence(m, d, filing)}</article>`;
+  }).join("");
+}
+
+function provenance(filing) {
+  const a = filing.ai_analysis;
+  if (!a) return "No AI analysis for this year yet.";
+  const ai = a.measures.filter((m) => m.runner !== "rule");
+  if (!ai.length) return "No AI analysis for this year yet. Measures marked Not disclosed were decided by rule.";
+  const mode = ai[0].context_mode === "passages" ? "selected passages" : "full sections";
+  return `AI-generated by ${a.model} · prompt ${a.prompt_version} · read ${mode} of the 10-K · ` +
+    `${fmtDate(a.generated_at.slice(0, 10))}. Every quote verified verbatim against the filing.`;
+}
+
+function renderHighlightedParagraph(para, start, end) {
+  if (start == null || end == null || start < 0 || end > para.length || start >= end) {
+    return esc(para);
+  }
+  return `${esc(para.slice(0, start))}<mark class="quote-hl">${esc(para.slice(start, end))}</mark>${esc(para.slice(end))}`;
+}
+
+function openQuoteDrawer(ticker, filing, measureName, measureResult, ev) {
+  const backdrop = document.getElementById("quote-drawer-backdrop");
+  const title = document.getElementById("drawer-title");
+  const eyebrow = document.getElementById("drawer-eyebrow");
+  const body = document.getElementById("drawer-body");
+  if (!backdrop || !body) return;
+
+  eyebrow.textContent = `${ticker} · FY${filing.fiscal_year} · ${sectionName(ev.section_id)}`;
+  title.textContent = measureName;
+
+  const ctx = ev.context;
+  const ctxHtml = ctx
+    ? `<div class="quote-context-block">
+        ${ctx.before ? `<p class="ctx-neighbor">${esc(ctx.before)}</p>` : ""}
+        <p class="ctx-main">${renderHighlightedParagraph(ctx.paragraph, ctx.quote_start_in_paragraph, ctx.quote_end_in_paragraph)}</p>
+        ${ctx.after ? `<p class="ctx-neighbor">${esc(ctx.after)}</p>` : ""}
+      </div>`
+    : `<div class="quote-context-block"><p class="ctx-main"><mark class="quote-hl">${esc(ev.quote)}</mark></p>
+        <p class="small muted">Paragraph context was not embedded in this export. Run <code>glaza score build</code> locally to enrich context.</p></div>`;
+
+  body.innerHTML = `
+    <div class="co-actions" style="justify-content:space-between">
+      ${scoreChip(measureResult.status, measureResult.score)}
+      <span class="small muted num">chars ${ev.char_start}–${ev.char_end}</span>
+    </div>
+    <p class="small muted">${esc(measureResult.summary)}</p>
+    ${ctxHtml}
+    <div class="co-actions">
+      <a class="btn primary sm" href="${esc(filing.source_url)}" target="_blank" rel="noopener">Open 10-K on SEC.gov</a>
+      <button class="btn sm" id="expand-full-section" type="button">Expand full ${esc(sectionName(ev.section_id))}</button>
+    </div>
+    <div id="full-section-container"></div>`;
+
+  backdrop.hidden = false;
+
+  const expandBtn = document.getElementById("expand-full-section");
+  expandBtn?.addEventListener("click", async () => {
+    expandBtn.disabled = true;
+    const box = document.getElementById("full-section-container");
+    box.innerHTML = `<div class="small muted">Loading full ${esc(sectionName(ev.section_id))} from local server…</div>`;
+    try {
+      const res = await fetch(`/api/section/${encodeURIComponent(ticker)}/${filing.fiscal_year}/${encodeURIComponent(ev.section_id)}`);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const sec = await res.json();
+      const hitIdx = sec.paragraphs.findIndex((p) => p.includes(ev.quote));
+      box.innerHTML = `<div class="full-section-box">${sec.paragraphs.map((p, idx) => {
+        if (idx === hitIdx) {
+          const at = p.indexOf(ev.quote);
+          return `<p id="drawer-sec-hit">${renderHighlightedParagraph(p, at, at + ev.quote.length)}</p>`;
+        }
+        return `<p class="muted">${esc(p)}</p>`;
+      }).join("")}</div>`;
+      document.getElementById("drawer-sec-hit")?.scrollIntoView({ block: "center" });
+    } catch {
+      box.innerHTML = `<div class="notice small"><span>Full section expansion requires running locally via <code>glaza serve</code> with cached 10-K sections.</span></div>`;
+      expandBtn.disabled = false;
+    }
+  });
+}
+
+let drawerBound = false;
+function bindDrawerEvents() {
+  if (drawerBound) return;
+  drawerBound = true;
+  const backdrop = document.getElementById("quote-drawer-backdrop");
+  const closeBtn = document.getElementById("drawer-close");
+  const close = () => { if (backdrop) backdrop.hidden = true; };
+  closeBtn?.addEventListener("click", close);
+  backdrop?.addEventListener("click", (e) => { if (e.target === backdrop) close(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
+}
+
+export function renderAnalysis(el, doc, measures) {
+  bindDrawerEvents();
+  if (!doc || !doc.filings.length || !measures.length) {
+    el.innerHTML = `<div class="card card-pad muted">No AI analysis has been exported yet.</div>`;
+    return;
+  }
+  const hasAI = (f) => f.ai_analysis?.measures.some((m) => m.status === "scored");
+  let current = doc.filings.find(hasAI) || doc.filings[0];
+  const measureById = Object.fromEntries(measures.map((m) => [m.id, m]));
+
+  const draw = () => {
+    const byId = Object.fromEntries((current.ai_analysis?.measures || []).map((m) => [m.measure_id, m]));
+    el.innerHTML = `<div class="toolbar"><div class="seg" role="group" aria-label="Fiscal year">
+        ${[...doc.filings].reverse().map((f) => `<button type="button" data-fy="${f.fiscal_year}"
+          aria-pressed="${f === current}">FY${f.fiscal_year}</button>`).join("")}</div>
+      <span class="ai-label">Quote-verified AI</span></div>
+      ${compositeBanner(measures, current)}
+      <p class="small muted" style="margin-bottom:12px">${esc(provenance(current))}
+        Scores run from 0 to 10: <b>10 = most favorable / lowest risk</b>.</p>
+      ${current.amendments.length ? `<div class="notice warn" style="margin-bottom:12px">This
+        10-K was later amended (${current.amendments.map((a) => `<a href="${esc(a.url)}"
+        target="_blank" rel="noopener">10-K/A filed ${esc(fmtDate(a.filing_date))}</a>`).join(", ")}).
+        The scores use the original filing.</div>` : ""}
+      <div class="grid grid-3">${cards(doc, measures, current)}</div>`;
+
+    el.querySelectorAll("[data-fy]").forEach((b) => b.addEventListener("click", () => {
+      current = doc.filings.find((f) => f.fiscal_year === Number(b.dataset.fy));
+      draw();
+    }));
+
+    el.querySelectorAll(".quote-btn").forEach((btn) => btn.addEventListener("click", () => {
+      const mid = btn.dataset.measureId;
+      const idx = Number(btn.dataset.evIdx);
+      const res = byId[mid];
+      if (!res || !res.evidence?.[idx]) return;
+      openQuoteDrawer(doc.company.ticker, current, measureById[mid]?.name || mid, res, res.evidence[idx]);
+    }));
+  };
+  draw();
+}

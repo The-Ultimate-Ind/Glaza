@@ -1,0 +1,597 @@
+{
+  "$defs": {
+    "Check": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "enum": [
+            "balance_sheet",
+            "gross_profit",
+            "eps"
+          ],
+          "title": "Name",
+          "type": "string"
+        },
+        "fiscal_year": {
+          "title": "Fiscal Year",
+          "type": "integer"
+        },
+        "status": {
+          "enum": [
+            "pass",
+            "fail",
+            "not_testable"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "detail": {
+          "title": "Detail",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "fiscal_year",
+        "status",
+        "detail"
+      ],
+      "title": "Check",
+      "type": "object"
+    },
+    "Filing": {
+      "additionalProperties": false,
+      "properties": {
+        "accession_number": {
+          "title": "Accession Number",
+          "type": "string"
+        },
+        "form": {
+          "title": "Form",
+          "type": "string"
+        },
+        "filing_date": {
+          "format": "date",
+          "title": "Filing Date",
+          "type": "string"
+        },
+        "report_date": {
+          "format": "date",
+          "title": "Report Date",
+          "type": "string"
+        },
+        "fiscal_year": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Fiscal Year"
+        },
+        "primary_document": {
+          "title": "Primary Document",
+          "type": "string"
+        },
+        "document_url": {
+          "description": "The 10-K itself on sec.gov",
+          "title": "Document Url",
+          "type": "string"
+        },
+        "index_url": {
+          "title": "Index Url",
+          "type": "string"
+        },
+        "is_inline_xbrl": {
+          "title": "Is Inline Xbrl",
+          "type": "boolean"
+        },
+        "has_amendment": {
+          "title": "Has Amendment",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "accession_number",
+        "form",
+        "filing_date",
+        "report_date",
+        "fiscal_year",
+        "primary_document",
+        "document_url",
+        "index_url",
+        "is_inline_xbrl",
+        "has_amendment"
+      ],
+      "title": "Filing",
+      "type": "object"
+    },
+    "FiscalYear": {
+      "additionalProperties": false,
+      "properties": {
+        "fiscal_year": {
+          "description": "The company's own fiscal year label",
+          "title": "Fiscal Year",
+          "type": "integer"
+        },
+        "period_start": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Period Start"
+        },
+        "period_end": {
+          "format": "date",
+          "title": "Period End",
+          "type": "string"
+        },
+        "line_items": {
+          "$ref": "#/$defs/LineItems"
+        },
+        "ratios": {
+          "$ref": "#/$defs/Ratios"
+        }
+      },
+      "required": [
+        "fiscal_year",
+        "period_start",
+        "period_end",
+        "line_items",
+        "ratios"
+      ],
+      "title": "FiscalYear",
+      "type": "object"
+    },
+    "Identity": {
+      "additionalProperties": false,
+      "properties": {
+        "ticker": {
+          "title": "Ticker",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "cik": {
+          "title": "Cik",
+          "type": "integer"
+        },
+        "filings_cik": {
+          "description": "CIK the 10-Ks are filed under (differs after a reorganisation)",
+          "title": "Filings Cik",
+          "type": "integer"
+        },
+        "filings_entity_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Filings Entity Name"
+        },
+        "other_tickers": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Other Tickers",
+          "type": "array"
+        },
+        "exchanges": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Exchanges",
+          "type": "array"
+        },
+        "sic": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Sic"
+        },
+        "sic_description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Sic Description"
+        },
+        "sector": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "SEC reviewing office, e.g. 'Technology'",
+          "title": "Sector"
+        },
+        "state_of_incorporation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "State Of Incorporation"
+        },
+        "fiscal_year_end": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "MM-DD",
+          "title": "Fiscal Year End"
+        },
+        "filer_category": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Filer Category"
+        },
+        "entity_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Entity Type"
+        },
+        "statement_type": {
+          "enum": [
+            "standard",
+            "bank",
+            "insurer"
+          ],
+          "title": "Statement Type",
+          "type": "string"
+        },
+        "former_names": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Former Names",
+          "type": "array"
+        },
+        "notes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "ticker",
+        "name",
+        "cik",
+        "filings_cik",
+        "filings_entity_name",
+        "other_tickers",
+        "exchanges",
+        "sic",
+        "sic_description",
+        "sector",
+        "state_of_incorporation",
+        "fiscal_year_end",
+        "filer_category",
+        "entity_type",
+        "statement_type",
+        "former_names",
+        "notes"
+      ],
+      "title": "Identity",
+      "type": "object"
+    },
+    "LineItems": {
+      "additionalProperties": false,
+      "properties": {
+        "revenue": {
+          "$ref": "#/$defs/Metric"
+        },
+        "cost_of_revenue": {
+          "$ref": "#/$defs/Metric"
+        },
+        "gross_profit": {
+          "$ref": "#/$defs/Metric"
+        },
+        "operating_income": {
+          "$ref": "#/$defs/Metric"
+        },
+        "net_income": {
+          "$ref": "#/$defs/Metric"
+        },
+        "eps_basic": {
+          "$ref": "#/$defs/Metric"
+        },
+        "eps_diluted": {
+          "$ref": "#/$defs/Metric"
+        },
+        "weighted_diluted_shares": {
+          "$ref": "#/$defs/Metric"
+        },
+        "total_assets": {
+          "$ref": "#/$defs/Metric"
+        },
+        "current_assets": {
+          "$ref": "#/$defs/Metric"
+        },
+        "total_liabilities": {
+          "$ref": "#/$defs/Metric"
+        },
+        "current_liabilities": {
+          "$ref": "#/$defs/Metric"
+        },
+        "equity": {
+          "$ref": "#/$defs/Metric"
+        },
+        "equity_incl_nci": {
+          "$ref": "#/$defs/Metric"
+        },
+        "cash": {
+          "$ref": "#/$defs/Metric"
+        },
+        "long_term_debt": {
+          "$ref": "#/$defs/Metric"
+        },
+        "short_term_debt": {
+          "$ref": "#/$defs/Metric"
+        },
+        "total_debt": {
+          "$ref": "#/$defs/Metric"
+        },
+        "operating_cash_flow": {
+          "$ref": "#/$defs/Metric"
+        },
+        "capex": {
+          "$ref": "#/$defs/Metric"
+        },
+        "shares_outstanding": {
+          "$ref": "#/$defs/Metric"
+        }
+      },
+      "required": [
+        "revenue",
+        "cost_of_revenue",
+        "gross_profit",
+        "operating_income",
+        "net_income",
+        "eps_basic",
+        "eps_diluted",
+        "weighted_diluted_shares",
+        "total_assets",
+        "current_assets",
+        "total_liabilities",
+        "current_liabilities",
+        "equity",
+        "equity_incl_nci",
+        "cash",
+        "long_term_debt",
+        "short_term_debt",
+        "total_debt",
+        "operating_cash_flow",
+        "capex",
+        "shares_outstanding"
+      ],
+      "title": "LineItems",
+      "type": "object"
+    },
+    "Metric": {
+      "additionalProperties": false,
+      "description": "One number and its provenance.",
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "unit": {
+          "enum": [
+            "USD",
+            "USD/shares",
+            "shares",
+            "ratio"
+          ],
+          "title": "Unit",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "reported",
+            "derived",
+            "computed",
+            "missing",
+            "not_meaningful"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "tag": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "XBRL tag the value came from (reported values)",
+          "title": "Tag"
+        },
+        "source_accession": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Filing that reported the value",
+          "title": "Source Accession"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "value",
+        "unit",
+        "status"
+      ],
+      "title": "Metric",
+      "type": "object"
+    },
+    "Ratios": {
+      "additionalProperties": false,
+      "properties": {
+        "gross_margin": {
+          "$ref": "#/$defs/Metric"
+        },
+        "operating_margin": {
+          "$ref": "#/$defs/Metric"
+        },
+        "net_margin": {
+          "$ref": "#/$defs/Metric"
+        },
+        "roe": {
+          "$ref": "#/$defs/Metric"
+        },
+        "roa": {
+          "$ref": "#/$defs/Metric"
+        },
+        "debt_to_equity": {
+          "$ref": "#/$defs/Metric"
+        },
+        "current_ratio": {
+          "$ref": "#/$defs/Metric"
+        },
+        "free_cash_flow": {
+          "$ref": "#/$defs/Metric"
+        },
+        "revenue_yoy": {
+          "$ref": "#/$defs/Metric"
+        },
+        "net_income_yoy": {
+          "$ref": "#/$defs/Metric"
+        }
+      },
+      "required": [
+        "gross_margin",
+        "operating_margin",
+        "net_margin",
+        "roe",
+        "roa",
+        "debt_to_equity",
+        "current_ratio",
+        "free_cash_flow",
+        "revenue_yoy",
+        "net_income_yoy"
+      ],
+      "title": "Ratios",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "0.2.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "generated_at": {
+      "format": "date-time",
+      "title": "Generated At",
+      "type": "string"
+    },
+    "identity": {
+      "$ref": "#/$defs/Identity"
+    },
+    "filings": {
+      "description": "Newest first",
+      "items": {
+        "$ref": "#/$defs/Filing"
+      },
+      "title": "Filings",
+      "type": "array"
+    },
+    "financials": {
+      "description": "Oldest first, ready for charts",
+      "items": {
+        "$ref": "#/$defs/FiscalYear"
+      },
+      "title": "Financials",
+      "type": "array"
+    },
+    "checks": {
+      "items": {
+        "$ref": "#/$defs/Check"
+      },
+      "title": "Checks",
+      "type": "array"
+    }
+  },
+  "required": [
+    "generated_at",
+    "identity",
+    "filings",
+    "financials",
+    "checks"
+  ],
+  "title": "CompanyCard",
+  "type": "object"
+}

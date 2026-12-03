@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "analysis.schema.json",
+  "title": "Glaza SEC 10-K analysis, one file per company (schema 2.0)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "company", "filings"],
+  "properties": {
+    "schema_version": { "const": "2.0" },
+    "company": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ticker", "cik", "name", "sector"],
+      "properties": {
+        "ticker": { "type": "string", "minLength": 1 },
+        "cik": { "type": "string", "pattern": "^[0-9]{10}$" },
+        "name": { "type": "string", "minLength": 1 },
+        "sector": { "type": ["string", "null"] }
+      }
+    },
+    "filings": { "type": "array", "items": { "$ref": "#/$defs/filing" } }
+  },
+  "$defs": {
+    "accession": { "type": "string", "pattern": "^[0-9]{10}-[0-9]{2}-[0-9]{6}$" },
+    "filing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fiscal_year", "accession_number", "filing_date", "period_end", "source_url", "amendments", "financials", "ai_analysis"],
+      "properties": {
+        "fiscal_year": { "type": "integer", "minimum": 1990, "maximum": 2100 },
+        "accession_number": { "$ref": "#/$defs/accession" },
+        "filing_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "period_end": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "source_url": { "type": "string", "pattern": "^https://www\\.sec\\.gov/" },
+        "amendments": {
+          "description": "10-K/A filings for the same period. The original is kept; these are flags.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["accession_number", "filing_date", "url"],
+            "properties": {
+              "accession_number": { "$ref": "#/$defs/accession" },
+              "filing_date": { "type": "string" },
+              "url": { "type": "string" }
+            }
+          }
+        },
+        "financials": { "description": "Output of V1 for this fiscal year, unchanged", "type": ["object", "null"] },
+        "ai_analysis": {
+          "oneOf": [
+            { "type": "null" },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["model", "prompt_version", "generated_at", "measures"],
+              "properties": {
+                "model": { "description": "Model behind most measures; null when all were decided by rule", "type": ["string", "null"] },
+                "prompt_version": { "type": "string" },
+                "generated_at": { "type": "string", "minLength": 20 },
+                "measures": { "type": "array", "items": { "$ref": "#/$defs/measure" } }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "measure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["measure_id", "status", "score", "summary", "confidence", "evidence", "model", "prompt_version", "generated_at", "runner", "context_mode", "attempts"],
+      "properties": {
+        "measure_id": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,39}$" },
+        "status": { "enum": ["scored", "not_disclosed", "needs_review"] },
+        "score": { "type": ["integer", "null"], "minimum": 0, "maximum": 10 },
+        "summary": { "type": "string", "minLength": 1 },
+        "confidence": { "enum": ["low", "medium", "high"] },
+        "evidence": { "type": "array", "maxItems": 3, "items": { "$ref": "#/$defs/evidence" } },
+        "model": { "type": "string" },
+        "prompt_version": { "type": "string" },
+        "generated_at": { "type": "string" },
+        "runner": { "enum": ["rule", "antigravity_scheduled", "antigravity_session", "gemini_api", "openai_compatible"] },
+        "context_mode": { "enum": ["passages", "full"] },
+        "attempts": { "type": "integer", "minimum": 0, "maximum": 2 }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "status": { "const": "scored" } } },
+          "then": { "properties": { "score": { "type": "integer" }, "evidence": { "minItems": 1 } } },
+          "else": { "properties": { "score": { "type": "null" }, "evidence": { "maxItems": 0 } } }
+        }
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["section_id", "quote", "char_start", "char_end"],
+      "properties": {
+        "section_id": { "type": "string", "pattern": "^item_[0-9]{1,2}[abc]?$" },
+        "quote": { "type": "string", "minLength": 1 },
+        "char_start": { "type": "integer", "minimum": 0 },
+        "char_end": { "type": "integer", "minimum": 1 },
+        "context": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["before", "paragraph", "after", "quote_start_in_paragraph", "quote_end_in_paragraph"],
+          "properties": {
+            "before": { "type": "string" },
+            "paragraph": { "type": "string" },
+            "after": { "type": "string" },
+            "quote_start_in_paragraph": { "type": "integer", "minimum": 0 },
+            "quote_end_in_paragraph": { "type": "integer", "minimum": 1 }
+          }
+        }
+      }
+    }
+  }
+}

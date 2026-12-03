@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glaza · Measures</title>
+  <meta name="description" content="The AI measures, and a lab to draft, test, and activate new ones.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='24' height='24' rx='6' fill='url(%23g)'/%3E%3Cpath d='M4 12s3-5 8-5 8 5 8 5-3 5-8 5-8-5-8-5z' fill='none' stroke='white' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='12' r='2.3' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <main class="container">
+    <div class="page-head">
+      <span class="eyebrow">AI measures</span>
+      <h1>What Glaza scores</h1>
+      <p class="lead">Each measure is scored from 0 to 10 from the 10-K text only.
+        10 is always most favorable for the company or lowest risk.</p>
+    </div>
+    <div id="api-note"></div>
+    <div class="grid grid-4" id="status"></div>
+
+    <section class="section">
+      <div class="section-head"><h2>Measures</h2>
+        <p>A measure can be disabled, never deleted, so its history stays.</p></div>
+      <div class="card"><div class="table-wrap" id="list"><div class="skeleton">Loading…</div></div></div>
+    </section>
+
+    <section class="section" id="update-section" hidden>
+      <div class="section-head"><h2>New filings</h2>
+        <p>Polls SEC EDGAR in the background for newer 10-Ks and 10-K/A amendments.</p></div>
+      <div class="card card-pad">
+        <button class="btn" id="check-updates" type="button">Check EDGAR for new filings</button>
+        <div id="update-result" class="small" style="margin-top:12px" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" id="new-section" hidden>
+      <div class="section-head"><h2>Measure Lab</h2>
+        <p>Draft, edit the prompt, test on one filing, then activate.</p></div>
+      <form class="card card-pad form" id="form" autocomplete="off">
+        <div class="grid grid-2">
+          <label>Name <input name="name" required maxlength="80" placeholder="e.g. AI adoption risk"></label>
+          <label>Short ID <input name="id" pattern="[a-z][a-z0-9_]{1,39}" placeholder="filled in from the name"></label>
+        </div>
+        <label>Definition: what is this measure about?
+          <textarea name="definition" required rows="3" minlength="20" maxlength="900"></textarea></label>
+        <fieldset><legend>Sections to analyze</legend><div class="chips" id="sections"></div></fieldset>
+        <div class="grid grid-2">
+          <label>10 means <input name="direction_10" required placeholder="most favorable or lowest risk: …"></label>
+          <label>0 means <input name="direction_0" required placeholder="least favorable or highest risk: …"></label>
+        </div>
+        <fieldset><legend>Rubric: what does each band look like?</legend>
+          <label>0 to 2 <input name="r0" required></label>
+          <label>3 to 4 <input name="r1" required></label>
+          <label>5 to 6 <input name="r2" required></label>
+          <label>7 to 8 <input name="r3" required></label>
+          <label>9 to 10 <input name="r4" required></label>
+        </fieldset>
+        <label>Keywords that help find evidence (optional, comma separated)
+          <input name="keywords"></label>
+        <div><button class="btn primary" type="submit">Generate the prompt</button></div>
+        <div id="form-error" class="form-error" role="alert"></div>
+      </form>
+
+      <div class="card card-pad form" id="draft" hidden style="margin-top:16px">
+        <label><span>Prompt for this measure. Keep <code>{{section_text}}</code> and
+          <code>{{output_schema}}</code>.</span>
+          <textarea id="prompt" rows="16" spellcheck="false"></textarea></label>
+        <details><summary>JSON schema entry</summary><pre id="schema"></pre></details>
+        <div class="toolbar" style="margin:0">
+          <label class="inline">Test on <select id="test-ticker"></select></label>
+          <label class="inline">FY <select id="test-year"></select></label>
+          <button class="btn primary" type="button" id="run-test">Run the test</button>
+          <button class="btn" type="button" id="cancel-poll" hidden>Stop waiting</button>
+        </div>
+        <div id="draft-error" class="form-error" role="alert"></div>
+        <div id="test-result" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="assets/measures.js"></script>
+</body>
+</html>

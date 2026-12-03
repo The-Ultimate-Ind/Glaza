@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# Data: raw SEC downloads and processed outputs are rebuilt/cached locally
+/data/
+/output/
+/logs/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local secrets (never commit API keys or personal contact details)
+.env
+config.local.yaml

@@ -1,0 +1,1450 @@
+{
+  "schema_version": "0.2.0",
+  "generated_at": "2026-12-03T09:44:30Z",
+  "identity": {
+    "ticker": "JPM",
+    "name": "JPMORGAN CHASE & CO",
+    "cik": 19617,
+    "filings_cik": 19617,
+    "filings_entity_name": "JPMORGAN CHASE & CO",
+    "other_tickers": [
+      "JPM-PC",
+      "AMJB",
+      "JPM-PD",
+      "JPM-PJ",
+      "JPM-PK",
+      "JPM-PL",
+      "JPM-PM",
+      "VYLD"
+    ],
+    "exchanges": [
+      "NYSE"
+    ],
+    "sic": 6021,
+    "sic_description": "National Commercial Banks",
+    "sector": "Finance",
+    "state_of_incorporation": "DE",
+    "fiscal_year_end": "12-31",
+    "filer_category": "Large accelerated filer",
+    "entity_type": "operating",
+    "statement_type": "bank",
+    "former_names": [
+      "JPMORGAN CHASE & CO",
+      "J P MORGAN CHASE & CO",
+      "CHASE MANHATTAN CORP /DE/",
+      "CHEMICAL BANKING CORP"
+    ],
+    "notes": []
+  },
+  "filings": [
+    {
+      "accession_number": "0001628280-26-008131",
+      "form": "10-K",
+      "filing_date": "2026-02-13",
+      "report_date": "2025-12-31",
+      "fiscal_year": 2025,
+      "primary_document": "jpm-20251231.htm",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/",
+      "is_inline_xbrl": true,
+      "has_amendment": false
+    },
+    {
+      "accession_number": "0000019617-25-000270",
+      "form": "10-K",
+      "filing_date": "2025-02-14",
+      "report_date": "2024-12-31",
+      "fiscal_year": 2024,
+      "primary_document": "jpm-20241231.htm",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961725000270/jpm-20241231.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961725000270/",
+      "is_inline_xbrl": true,
+      "has_amendment": false
+    },
+    {
+      "accession_number": "0000019617-24-000225",
+      "form": "10-K",
+      "filing_date": "2024-02-16",
+      "report_date": "2023-12-31",
+      "fiscal_year": 2023,
+      "primary_document": "jpm-20231231.htm",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961724000225/jpm-20231231.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961724000225/",
+      "is_inline_xbrl": true,
+      "has_amendment": false
+    },
+    {
+      "accession_number": "0000019617-23-000231",
+      "form": "10-K",
+      "filing_date": "2023-02-21",
+      "report_date": "2022-12-31",
+      "fiscal_year": 2022,
+      "primary_document": "jpm-20221231.htm",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961723000231/jpm-20221231.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961723000231/",
+      "is_inline_xbrl": true,
+      "has_amendment": false
+    },
+    {
+      "accession_number": "0000019617-22-000272",
+      "form": "10-K",
+      "filing_date": "2022-02-22",
+      "report_date": "2021-12-31",
+      "fiscal_year": 2021,
+      "primary_document": "jpm-20211231.htm",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961722000272/jpm-20211231.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961722000272/",
+      "is_inline_xbrl": true,
+      "has_amendment": false
+    }
+  ],
+  "financials": [
+    {
+      "fiscal_year": 2021,
+      "period_start": "2021-01-01",
+      "period_end": "2021-12-31",
+      "line_items": {
+        "revenue": {
+          "value": 121649000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Revenues",
+          "source_accession": "0000019617-24-000225",
+          "note": null
+        },
+        "cost_of_revenue": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks report interest expense and provisions, not cost of revenue."
+        },
+        "gross_profit": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks have no gross profit line."
+        },
+        "operating_income": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks do not report operating income."
+        },
+        "net_income": {
+          "value": 48334000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetIncomeLoss",
+          "source_accession": "0000019617-24-000225",
+          "note": null
+        },
+        "eps_basic": {
+          "value": 15.39,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareBasic",
+          "source_accession": "0000019617-24-000225",
+          "note": null
+        },
+        "eps_diluted": {
+          "value": 15.36,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareDiluted",
+          "source_accession": "0000019617-24-000225",
+          "note": null
+        },
+        "weighted_diluted_shares": {
+          "value": 3026600000.0,
+          "unit": "shares",
+          "status": "reported",
+          "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+          "source_accession": "0000019617-24-000225",
+          "note": null
+        },
+        "total_assets": {
+          "value": 3743567000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Assets",
+          "source_accession": "0000019617-24-000225",
+          "note": null
+        },
+        "current_assets": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank balance sheets are not split into current and noncurrent."
+        },
+        "total_liabilities": {
+          "value": 3449440000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Liabilities",
+          "source_accession": "0000019617-23-000231",
+          "note": null
+        },
+        "current_liabilities": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank balance sheets are not split into current and noncurrent."
+        },
+        "equity": {
+          "value": 294127000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "StockholdersEquity",
+          "source_accession": "0000019617-24-000225",
+          "note": null
+        },
+        "equity_incl_nci": {
+          "value": 294127000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "source_accession": null,
+          "note": "No noncontrolling interests reported; equals shareholders' equity."
+        },
+        "cash": {
+          "value": 740834000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+          "source_accession": "0000019617-25-000270",
+          "note": null
+        },
+        "long_term_debt": {
+          "value": 301005000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities",
+          "source_accession": "0000019617-23-000231",
+          "note": null
+        },
+        "short_term_debt": {
+          "value": 53594000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "ShortTermBorrowings",
+          "source_accession": "0000019617-23-000231",
+          "note": null
+        },
+        "total_debt": {
+          "value": 354599000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "source_accession": null,
+          "note": "Long-term debt incl. current portion + ShortTermBorrowings."
+        },
+        "operating_cash_flow": {
+          "value": 78084000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "source_accession": "0000019617-24-000225",
+          "note": null
+        },
+        "capex": {
+          "value": null,
+          "unit": "USD",
+          "status": "missing",
+          "tag": null,
+          "source_accession": null,
+          "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+        },
+        "shares_outstanding": {
+          "value": 2944100000.0,
+          "unit": "shares",
+          "status": "reported",
+          "tag": "CommonStockSharesOutstanding",
+          "source_accession": "0000019617-24-000225",
+          "note": null
+        }
+      },
+      "ratios": {
+        "gross_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks have no gross profit line."
+        },
+        "operating_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks do not report operating income."
+        },
+        "net_margin": {
+          "value": 0.3973234469662718,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": null
+        },
+        "roe": {
+          "value": 0.16856356182680857,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": "Net income / average shareholders' equity."
+        },
+        "roa": {
+          "value": 0.01356111198088078,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": "Net income / average total assets."
+        },
+        "debt_to_equity": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Deposits and trading liabilities make debt-to-equity incomparable for banks."
+        },
+        "current_ratio": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank balance sheets are not split into current and noncurrent."
+        },
+        "free_cash_flow": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank operating cash flow mixes lending and trading flows."
+        },
+        "revenue_yoy": {
+          "value": 0.014155780276946528,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": null
+        },
+        "net_income_yoy": {
+          "value": 0.6591946723421784,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": null
+        }
+      }
+    },
+    {
+      "fiscal_year": 2022,
+      "period_start": "2022-01-01",
+      "period_end": "2022-12-31",
+      "line_items": {
+        "revenue": {
+          "value": 128695000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Revenues",
+          "source_accession": "0000019617-25-000270",
+          "note": null
+        },
+        "cost_of_revenue": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks report interest expense and provisions, not cost of revenue."
+        },
+        "gross_profit": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks have no gross profit line."
+        },
+        "operating_income": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks do not report operating income."
+        },
+        "net_income": {
+          "value": 37676000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetIncomeLoss",
+          "source_accession": "0000019617-25-000270",
+          "note": null
+        },
+        "eps_basic": {
+          "value": 12.1,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareBasic",
+          "source_accession": "0000019617-25-000270",
+          "note": null
+        },
+        "eps_diluted": {
+          "value": 12.09,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareDiluted",
+          "source_accession": "0000019617-25-000270",
+          "note": null
+        },
+        "weighted_diluted_shares": {
+          "value": 2970000000.0,
+          "unit": "shares",
+          "status": "reported",
+          "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+          "source_accession": "0000019617-25-000270",
+          "note": null
+        },
+        "total_assets": {
+          "value": 3665743000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Assets",
+          "source_accession": "0000019617-25-000270",
+          "note": null
+        },
+        "current_assets": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank balance sheets are not split into current and noncurrent."
+        },
+        "total_liabilities": {
+          "value": 3373411000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Liabilities",
+          "source_accession": "0000019617-24-000225",
+          "note": null
+        },
+        "current_liabilities": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank balance sheets are not split into current and noncurrent."
+        },
+        "equity": {
+          "value": 292332000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "StockholdersEquity",
+          "source_accession": "0000019617-25-000270",
+          "note": null
+        },
+        "equity_incl_nci": {
+          "value": 292332000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "source_accession": null,
+          "note": "No noncontrolling interests reported; equals shareholders' equity."
+        },
+        "cash": {
+          "value": 567234000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "long_term_debt": {
+          "value": 295865000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities",
+          "source_accession": "0000019617-24-000225",
+          "note": null
+        },
+        "short_term_debt": {
+          "value": 44027000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "ShortTermBorrowings",
+          "source_accession": "0000019617-24-000225",
+          "note": null
+        },
+        "total_debt": {
+          "value": 339892000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "source_accession": null,
+          "note": "Long-term debt incl. current portion + ShortTermBorrowings."
+        },
+        "operating_cash_flow": {
+          "value": 107119000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "source_accession": "0000019617-25-000270",
+          "note": null
+        },
+        "capex": {
+          "value": null,
+          "unit": "USD",
+          "status": "missing",
+          "tag": null,
+          "source_accession": null,
+          "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+        },
+        "shares_outstanding": {
+          "value": 2934200000.0,
+          "unit": "shares",
+          "status": "reported",
+          "tag": "CommonStockSharesOutstanding",
+          "source_accession": "0000019617-25-000270",
+          "note": null
+        }
+      },
+      "ratios": {
+        "gross_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks have no gross profit line."
+        },
+        "operating_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks do not report operating income."
+        },
+        "net_margin": {
+          "value": 0.29275418625432226,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": null
+        },
+        "roe": {
+          "value": 0.1284863903529488,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": "Net income / average shareholders' equity."
+        },
+        "roa": {
+          "value": 0.010169907859166372,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": "Net income / average total assets."
+        },
+        "debt_to_equity": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Deposits and trading liabilities make debt-to-equity incomparable for banks."
+        },
+        "current_ratio": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank balance sheets are not split into current and noncurrent."
+        },
+        "free_cash_flow": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank operating cash flow mixes lending and trading flows."
+        },
+        "revenue_yoy": {
+          "value": 0.05792073917582563,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": null
+        },
+        "net_income_yoy": {
+          "value": -0.22050730334753998,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": null
+        }
+      }
+    },
+    {
+      "fiscal_year": 2023,
+      "period_start": "2023-01-01",
+      "period_end": "2023-12-31",
+      "line_items": {
+        "revenue": {
+          "value": 158104000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Revenues",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "cost_of_revenue": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks report interest expense and provisions, not cost of revenue."
+        },
+        "gross_profit": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks have no gross profit line."
+        },
+        "operating_income": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks do not report operating income."
+        },
+        "net_income": {
+          "value": 49552000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetIncomeLoss",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "eps_basic": {
+          "value": 16.25,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareBasic",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "eps_diluted": {
+          "value": 16.23,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareDiluted",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "weighted_diluted_shares": {
+          "value": 2943100000.0,
+          "unit": "shares",
+          "status": "reported",
+          "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "total_assets": {
+          "value": 3875393000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Assets",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "current_assets": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank balance sheets are not split into current and noncurrent."
+        },
+        "total_liabilities": {
+          "value": 3547515000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Liabilities",
+          "source_accession": "0000019617-25-000270",
+          "note": null
+        },
+        "current_liabilities": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank balance sheets are not split into current and noncurrent."
+        },
+        "equity": {
+          "value": 327878000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "StockholdersEquity",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "equity_incl_nci": {
+          "value": 327878000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "source_accession": null,
+          "note": "No noncontrolling interests reported; equals shareholders' equity."
+        },
+        "cash": {
+          "value": 624151000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "long_term_debt": {
+          "value": 391825000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities",
+          "source_accession": "0000019617-25-000270",
+          "note": null
+        },
+        "short_term_debt": {
+          "value": 44712000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "ShortTermBorrowings",
+          "source_accession": "0000019617-25-000270",
+          "note": null
+        },
+        "total_debt": {
+          "value": 436537000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "source_accession": null,
+          "note": "Long-term debt incl. current portion + ShortTermBorrowings."
+        },
+        "operating_cash_flow": {
+          "value": 12974000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "capex": {
+          "value": null,
+          "unit": "USD",
+          "status": "missing",
+          "tag": null,
+          "source_accession": null,
+          "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+        },
+        "shares_outstanding": {
+          "value": 2876600000.0,
+          "unit": "shares",
+          "status": "reported",
+          "tag": "CommonStockSharesOutstanding",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        }
+      },
+      "ratios": {
+        "gross_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks have no gross profit line."
+        },
+        "operating_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks do not report operating income."
+        },
+        "net_margin": {
+          "value": 0.3134139553711481,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": null
+        },
+        "roe": {
+          "value": 0.15979103851921123,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": "Net income / average shareholders' equity."
+        },
+        "roa": {
+          "value": 0.013141786595547409,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": "Net income / average total assets."
+        },
+        "debt_to_equity": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Deposits and trading liabilities make debt-to-equity incomparable for banks."
+        },
+        "current_ratio": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank balance sheets are not split into current and noncurrent."
+        },
+        "free_cash_flow": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank operating cash flow mixes lending and trading flows."
+        },
+        "revenue_yoy": {
+          "value": 0.22851703640390064,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": null
+        },
+        "net_income_yoy": {
+          "value": 0.315213929291857,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": null
+        }
+      }
+    },
+    {
+      "fiscal_year": 2024,
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "line_items": {
+        "revenue": {
+          "value": 177556000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Revenues",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "cost_of_revenue": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks report interest expense and provisions, not cost of revenue."
+        },
+        "gross_profit": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks have no gross profit line."
+        },
+        "operating_income": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks do not report operating income."
+        },
+        "net_income": {
+          "value": 58471000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetIncomeLoss",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "eps_basic": {
+          "value": 19.79,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareBasic",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "eps_diluted": {
+          "value": 19.75,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareDiluted",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "weighted_diluted_shares": {
+          "value": 2879000000.0,
+          "unit": "shares",
+          "status": "reported",
+          "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "total_assets": {
+          "value": 4002814000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Assets",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "current_assets": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank balance sheets are not split into current and noncurrent."
+        },
+        "total_liabilities": {
+          "value": 3658056000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Liabilities",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "current_liabilities": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank balance sheets are not split into current and noncurrent."
+        },
+        "equity": {
+          "value": 344758000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "StockholdersEquity",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "equity_incl_nci": {
+          "value": 344758000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "source_accession": null,
+          "note": "No noncontrolling interests reported; equals shareholders' equity."
+        },
+        "cash": {
+          "value": 469317000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "long_term_debt": {
+          "value": 401418000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "short_term_debt": {
+          "value": 52893000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "ShortTermBorrowings",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "total_debt": {
+          "value": 454311000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "source_accession": null,
+          "note": "Long-term debt incl. current portion + ShortTermBorrowings."
+        },
+        "operating_cash_flow": {
+          "value": -42012000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "capex": {
+          "value": null,
+          "unit": "USD",
+          "status": "missing",
+          "tag": null,
+          "source_accession": null,
+          "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+        },
+        "shares_outstanding": {
+          "value": 2797600000.0,
+          "unit": "shares",
+          "status": "reported",
+          "tag": "CommonStockSharesOutstanding",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        }
+      },
+      "ratios": {
+        "gross_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks have no gross profit line."
+        },
+        "operating_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks do not report operating income."
+        },
+        "net_margin": {
+          "value": 0.32931018946135304,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": null
+        },
+        "roe": {
+          "value": 0.1738562907724237,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": "Net income / average shareholders' equity."
+        },
+        "roa": {
+          "value": 0.014843732844288048,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": "Net income / average total assets."
+        },
+        "debt_to_equity": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Deposits and trading liabilities make debt-to-equity incomparable for banks."
+        },
+        "current_ratio": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank balance sheets are not split into current and noncurrent."
+        },
+        "free_cash_flow": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank operating cash flow mixes lending and trading flows."
+        },
+        "revenue_yoy": {
+          "value": 0.12303294034306522,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": null
+        },
+        "net_income_yoy": {
+          "value": 0.17999273490474654,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": null
+        }
+      }
+    },
+    {
+      "fiscal_year": 2025,
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "line_items": {
+        "revenue": {
+          "value": 182447000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Revenues",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "cost_of_revenue": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks report interest expense and provisions, not cost of revenue."
+        },
+        "gross_profit": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks have no gross profit line."
+        },
+        "operating_income": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks do not report operating income."
+        },
+        "net_income": {
+          "value": 57048000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetIncomeLoss",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "eps_basic": {
+          "value": 20.05,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareBasic",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "eps_diluted": {
+          "value": 20.02,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareDiluted",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "weighted_diluted_shares": {
+          "value": 2781500000.0,
+          "unit": "shares",
+          "status": "reported",
+          "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "total_assets": {
+          "value": 4424900000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Assets",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "current_assets": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank balance sheets are not split into current and noncurrent."
+        },
+        "total_liabilities": {
+          "value": 4062462000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Liabilities",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "current_liabilities": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank balance sheets are not split into current and noncurrent."
+        },
+        "equity": {
+          "value": 362438000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "StockholdersEquity",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "equity_incl_nci": {
+          "value": 362438000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "source_accession": null,
+          "note": "No noncontrolling interests reported; equals shareholders' equity."
+        },
+        "cash": {
+          "value": 343338000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "long_term_debt": {
+          "value": 435206000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "short_term_debt": {
+          "value": 64776000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "ShortTermBorrowings",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "total_debt": {
+          "value": 499982000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "source_accession": null,
+          "note": "Long-term debt incl. current portion + ShortTermBorrowings."
+        },
+        "operating_cash_flow": {
+          "value": -147782000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        },
+        "capex": {
+          "value": null,
+          "unit": "USD",
+          "status": "missing",
+          "tag": null,
+          "source_accession": null,
+          "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+        },
+        "shares_outstanding": {
+          "value": 2696200000.0,
+          "unit": "shares",
+          "status": "reported",
+          "tag": "CommonStockSharesOutstanding",
+          "source_accession": "0001628280-26-008131",
+          "note": null
+        }
+      },
+      "ratios": {
+        "gross_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks have no gross profit line."
+        },
+        "operating_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Banks do not report operating income."
+        },
+        "net_margin": {
+          "value": 0.31268258727192005,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": null
+        },
+        "roe": {
+          "value": 0.16133575416150545,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": "Net income / average shareholders' equity."
+        },
+        "roa": {
+          "value": 0.01353819078340817,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": "Net income / average total assets."
+        },
+        "debt_to_equity": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Deposits and trading liabilities make debt-to-equity incomparable for banks."
+        },
+        "current_ratio": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank balance sheets are not split into current and noncurrent."
+        },
+        "free_cash_flow": {
+          "value": null,
+          "unit": "USD",
+          "status": "not_meaningful",
+          "tag": null,
+          "source_accession": null,
+          "note": "Bank operating cash flow mixes lending and trading flows."
+        },
+        "revenue_yoy": {
+          "value": 0.027546238933068956,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": null
+        },
+        "net_income_yoy": {
+          "value": -0.02433685074652392,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "source_accession": null,
+          "note": null
+        }
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "balance_sheet",
+      "fiscal_year": 2021,
+      "status": "pass",
+      "detail": "Assets vs liabilities + equity (incl. noncontrolling interests): gap 0.00% (tolerance 1%)."
+    },
+    {
+      "name": "eps",
+      "fiscal_year": 2021,
+      "status": "pass",
+      "detail": "Diluted EPS 15.36 vs net income / diluted shares 15.97: gap 4.0% (tolerance 5%)."
+    },
+    {
+      "name": "balance_sheet",
+      "fiscal_year": 2022,
+      "status": "pass",
+      "detail": "Assets vs liabilities + equity (incl. noncontrolling interests): gap 0.00% (tolerance 1%)."
+    },
+    {
+      "name": "eps",
+      "fiscal_year": 2022,
+      "status": "pass",
+      "detail": "Diluted EPS 12.09 vs net income / diluted shares 12.69: gap 4.9% (tolerance 5%)."
+    },
+    {
+      "name": "balance_sheet",
+      "fiscal_year": 2023,
+      "status": "pass",
+      "detail": "Assets vs liabilities + equity (incl. noncontrolling interests): gap 0.00% (tolerance 1%)."
+    },
+    {
+      "name": "eps",
+      "fiscal_year": 2023,
+      "status": "pass",
+      "detail": "Diluted EPS 16.23 vs net income / diluted shares 16.84: gap 3.7% (tolerance 5%)."
+    },
+    {
+      "name": "balance_sheet",
+      "fiscal_year": 2024,
+      "status": "pass",
+      "detail": "Assets vs liabilities + equity (incl. noncontrolling interests): gap 0.00% (tolerance 1%)."
+    },
+    {
+      "name": "eps",
+      "fiscal_year": 2024,
+      "status": "pass",
+      "detail": "Diluted EPS 19.75 vs net income / diluted shares 20.31: gap 2.8% (tolerance 5%)."
+    },
+    {
+      "name": "balance_sheet",
+      "fiscal_year": 2025,
+      "status": "pass",
+      "detail": "Assets vs liabilities + equity (incl. noncontrolling interests): gap 0.00% (tolerance 1%)."
+    },
+    {
+      "name": "eps",
+      "fiscal_year": 2025,
+      "status": "pass",
+      "detail": "Diluted EPS 20.02 vs net income / diluted shares 20.51: gap 2.4% (tolerance 5%)."
+    }
+  ]
+}

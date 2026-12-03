@@ -1,0 +1,70 @@
+# Glaza configuration. Every CLI command and script reads this file.
+# Change tickers, years, or the AI runner here (or via `glaza add` / `glaza remove`).
+
+sec:
+  # SEC asks every automated client to identify itself with a name and a contact
+  # email in the User-Agent header. Put an email here, in git-ignored config.local.yaml,
+  # or export SEC_CONTACT_EMAIL (the environment variable wins).
+  app_name: "Glaza SEC 10-K Analyst"
+  contact_email: null
+  max_requests_per_second: 5   # SEC's hard limit is 10; stay comfortably below it.
+  max_parallel_downloads: 4
+  timeout_seconds: 300
+  retries: 3
+
+universe:
+  # Default 25 large US 10-K filers (add or remove any US 10-K filer via `glaza add`).
+  # SKHY and ASML file 20-F annual reports rather than 10-Ks, so they are excluded.
+  tickers: [AAPL, MSFT, NVDA, GOOGL, AMZN, AVGO, META, TSLA, BRK-B, LLY,
+            WMT, JPM, AMD, MU, V, XOM, JNJ, MA, ABBV, COST,
+            KO, CVX, PG, PLTR, CSCO]
+  n_fiscal_years: 5
+
+  # When a ticker maps to a new holding company whose 10-K history is filed
+  # under the predecessor's CIK, read 10-Ks and XBRL facts from that CIK.
+  cik_overrides:
+    XOM:
+      filings_cik: 34088
+      note: >-
+        Ticker XOM maps to ExxonMobil Holdings Corp (CIK 2115436), the successor issuer
+        since 2026-07-01, which has not filed a 10-K yet. The 10-Ks shown are those of
+        Exxon Mobil Corp (CIK 34088).
+
+  # Banks and insurers use different financial statements (no gross profit / current assets).
+  # Companies with these SIC codes are flagged and inapplicable ratios are marked "not meaningful".
+  statement_types:
+    bank: [6021, 6022, 6029, 6035, 6036, 6211]
+    insurer: [6311, 6321, 6331, 6351, 6361, 6399, 6411]
+
+paths:
+  raw: data/raw/sec
+  processed: data/processed
+  web_data: web/data
+  schema: schema
+
+llm:
+  # antigravity_scheduled: Antigravity Skill + /schedule drains data/scoring/jobs ($0 API cost).
+  # gemini_api:            Google Gemini REST API (uses GEMINI_API_KEY, default gemini-2.5-flash).
+  # openai_compatible:     Any OpenAI-compatible endpoint (OpenAI, Ollama localhost, OpenRouter).
+  runner: antigravity_scheduled
+  openai_base_url: "https://api.openai.com/v1"
+
+# --- V2: AI scoring ----------------------------------------------------------------
+ai:
+  prompt_version: v2.0
+  # passages: AI reads the most relevant paragraphs per measure (fast & low token use)
+  # full:     AI reads whole sections (useful with large-context Gemini models)
+  context_mode: passages
+  chars_per_measure: 9000
+  # Optional model pin (e.g. "gemini-2.5-flash"). null = record each run's exact model ID
+  # without rejecting other models during local exploration.
+  scoring_model: null
+  # API route model & settings (used when llm.runner is gemini_api or openai_compatible)
+  api_model: gemini-2.5-flash
+  api_effort: medium
+  api_max_tokens: 16000
+  # Hard stop in US dollars, checked before every paid API call. 0 = paid API calls blocked.
+  max_api_usd: 0
+  # USD per million tokens for cost reports (Gemini 2.5 Flash reference rates)
+  price_input: 0.15
+  price_output: 0.60

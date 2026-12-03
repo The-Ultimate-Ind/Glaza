@@ -1,0 +1,911 @@
+{
+  "schema_version": "2.0",
+  "company": {
+    "ticker": "AAPL",
+    "cik": "0000320193",
+    "name": "Apple Inc.",
+    "sector": "Technology"
+  },
+  "filings": [
+    {
+      "fiscal_year": 2026,
+      "accession_number": "0000320193-26-000026",
+      "filing_date": "2026-11-03",
+      "period_end": "2026-09-26",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+      "amendments": [],
+      "financials": {
+        "fiscal_year": 2026,
+        "period_start": "2025-09-28",
+        "period_end": "2026-09-26",
+        "line_items": {
+          "revenue": {
+            "value": 478834000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "cost_of_revenue": {
+            "value": 245232000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CostOfGoodsAndServicesSold",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "gross_profit": {
+            "value": 233602000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "GrossProfit",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "operating_income": {
+            "value": 158063000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "OperatingIncomeLoss",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "net_income": {
+            "value": 132175000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetIncomeLoss",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "eps_basic": {
+            "value": 9.01,
+            "unit": "USD/shares",
+            "status": "reported",
+            "tag": "EarningsPerShareBasic",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "eps_diluted": {
+            "value": 8.98,
+            "unit": "USD/shares",
+            "status": "reported",
+            "tag": "EarningsPerShareDiluted",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "weighted_diluted_shares": {
+            "value": 14720306000.0,
+            "unit": "shares",
+            "status": "reported",
+            "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "total_assets": {
+            "value": 404548000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Assets",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "current_assets": {
+            "value": 173857000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "AssetsCurrent",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "total_liabilities": {
+            "value": 292455000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "Liabilities",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "current_liabilities": {
+            "value": 169915000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "LiabilitiesCurrent",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "equity": {
+            "value": 112093000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "StockholdersEquity",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "equity_incl_nci": {
+            "value": 112093000000.0,
+            "unit": "USD",
+            "status": "derived",
+            "tag": null,
+            "source_accession": null,
+            "note": "No noncontrolling interests reported; equals shareholders' equity."
+          },
+          "cash": {
+            "value": 36305000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "long_term_debt": {
+            "value": 78114000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "LongTermDebt",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "short_term_debt": {
+            "value": 1997000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "CommercialPaper",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "total_debt": {
+            "value": 80111000000.0,
+            "unit": "USD",
+            "status": "derived",
+            "tag": null,
+            "source_accession": null,
+            "note": "Long-term debt incl. current portion + CommercialPaper."
+          },
+          "operating_cash_flow": {
+            "value": 145097000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "capex": {
+            "value": 9041000000.0,
+            "unit": "USD",
+            "status": "reported",
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          },
+          "shares_outstanding": {
+            "value": 14532259000.0,
+            "unit": "shares",
+            "status": "reported",
+            "tag": "CommonStockSharesOutstanding",
+            "source_accession": "0000320193-26-000026",
+            "note": null
+          }
+        },
+        "ratios": {
+          "gross_margin": {
+            "value": 0.48785591666423017,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "operating_margin": {
+            "value": 0.3300997840587761,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_margin": {
+            "value": 0.27603511864236874,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "roe": {
+            "value": 1.4225673479491567,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average shareholders' equity."
+          },
+          "roa": {
+            "value": 0.34610343956249695,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Net income / average total assets."
+          },
+          "debt_to_equity": {
+            "value": 0.7146833432952995,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "current_ratio": {
+            "value": 1.0231998352117235,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "free_cash_flow": {
+            "value": 136056000000.0,
+            "unit": "USD",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": "Operating cash flow minus capital expenditure."
+          },
+          "revenue_yoy": {
+            "value": 0.1505979656911629,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          },
+          "net_income_yoy": {
+            "value": 0.18002856887777874,
+            "unit": "ratio",
+            "status": "computed",
+            "tag": null,
+            "source_accession": null,
+            "note": null
+          }
+        }
+      },
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-03T09:46:17+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 7,
+            "summary": "Apple discloses clear Audit Committee oversight, a 25-year veteran Head of Corporate Information Security, regular testing, and a dedicated Supplier Trust program. Regular cyberattacks and the absence of a named external security framework keep it out of 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "The Company’s Head of Corporate Information Security has extensive knowledge and skills gained from over 25 years of experience in the cybersecurity industry",
+                "char_start": 693,
+                "char_end": 850,
+                "context": {
+                  "before": "Item 1C. Cybersecurity",
+                  "paragraph": "The Company’s management, led by its Head of Corporate Information Security, has overall responsibility for identifying, assessing and managing any material risks from cybersecurity threats. The Company’s Head of Corporate Information Security leads a dedicated Information Security team of highly skilled individuals with experience across industries that, among other things, develops and distributes information security policies, standards and procedures; engages in employee cybersecurity training; implements security controls; assesses security risk and compliance posture; monitors and responds to security events; and executes security testing and assessments. The Company’s Head of Corporate Information Security has extensive knowledge and skills gained from over 25 years of experience in the cybersecurity industry, including serving in leadership positions at other large technology companies and leading the Company’s Information Security team since 2016.",
+                  "after": "The Company’s Information Security team coordinates with teams across the Company to prevent, respond to and manage security incidents, and engages third parties, as appropriate, to assess, test or otherwise assist with aspects of its security processes and incident response. A dedicated Supplier Trust team manages information security risks the Company is exposed to through its supplier relationships. The Company has processes to log, track, address, and escalate for further assessment and report, as appropriate, cybersecurity incidents across the Company and its suppliers to senior management and the Audit and Finance Committee (“Audit Committee”) of the Board. The Company’s enterprise risk management program is designed to identify, assess, and monitor the Company’s business risks, including financial, operational, compliance and reputational risks, and reflects management’s assessment of cybersecurity risks.",
+                  "quote_start_in_paragraph": 670,
+                  "quote_end_in_paragraph": 827
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "A dedicated Supplier Trust team manages information security risks the Company is exposed to through its supplier relationships.",
+                "char_start": 1271,
+                "char_end": 1399,
+                "context": {
+                  "before": "The Company’s management, led by its Head of Corporate Information Security, has overall responsibility for identifying, assessing and managing any material risks from cybersecurity threats. The Company’s Head of Corporate Information Security leads a dedicated Information Security team of highly skilled individuals with experience across industries that, among other things, develops and distributes information security policies, standards and procedures; engages in employee cybersecurity training; implements security controls; assesses security risk and compliance posture; monitors and responds to security events; and executes security testing and assessments. The Company’s Head of Corporate Information Security has extensive knowledge and skills gained from over 25 years of experience in the cybersecurity industry, including serving in leadership positions at other large technology companies and leading the Company’s Information Security team since 2016.",
+                  "paragraph": "The Company’s Information Security team coordinates with teams across the Company to prevent, respond to and manage security incidents, and engages third parties, as appropriate, to assess, test or otherwise assist with aspects of its security processes and incident response. A dedicated Supplier Trust team manages information security risks the Company is exposed to through its supplier relationships. The Company has processes to log, track, address, and escalate for further assessment and report, as appropriate, cybersecurity incidents across the Company and its suppliers to senior management and the Audit and Finance Committee (“Audit Committee”) of the Board. The Company’s enterprise risk management program is designed to identify, assess, and monitor the Company’s business risks, including financial, operational, compliance and reputational risks, and reflects management’s assessment of cybersecurity risks.",
+                  "after": "The Audit Committee assists the Board in the oversight and monitoring of cybersecurity matters. The Audit Committee regularly reviews and discusses the Company’s cybersecurity risks with management, including the Company’s Head of Corporate Information Security, its General Counsel and the Heads of Compliance and Business Conduct, Business Assurance, and Internal Audit, and receives updates, as necessary, regarding cybersecurity incidents. The Chair of the Audit Committee regularly reports the substance of such reviews and discussions to the Board, as necessary, and recommends to the Board such actions as the Audit Committee deems appropriate.",
+                  "quote_start_in_paragraph": 277,
+                  "quote_end_in_paragraph": 405
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "The Audit Committee assists the Board in the oversight and monitoring of cybersecurity matters.",
+                "char_start": 1920,
+                "char_end": 2015,
+                "context": {
+                  "before": "The Company’s Information Security team coordinates with teams across the Company to prevent, respond to and manage security incidents, and engages third parties, as appropriate, to assess, test or otherwise assist with aspects of its security processes and incident response. A dedicated Supplier Trust team manages information security risks the Company is exposed to through its supplier relationships. The Company has processes to log, track, address, and escalate for further assessment and report, as appropriate, cybersecurity incidents across the Company and its suppliers to senior management and the Audit and Finance Committee (“Audit Committee”) of the Board. The Company’s enterprise risk management program is designed to identify, assess, and monitor the Company’s business risks, including financial, operational, compliance and reputational risks, and reflects management’s assessment of cybersecurity risks.",
+                  "paragraph": "The Audit Committee assists the Board in the oversight and monitoring of cybersecurity matters. The Audit Committee regularly reviews and discusses the Company’s cybersecurity risks with management, including the Company’s Head of Corporate Information Security, its General Counsel and the Heads of Compliance and Business Conduct, Business Assurance, and Internal Audit, and receives updates, as necessary, regarding cybersecurity incidents. The Chair of the Audit Committee regularly reports the substance of such reviews and discussions to the Board, as necessary, and recommends to the Board such actions as the Audit Committee deems appropriate.",
+                  "after": "For a discussion of the Company’s cybersecurity-related risks, see Item 1A of this Form 10-K under the heading “Risk Factors.”",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 95
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 5,
+            "summary": "The 10-K cites equal-opportunity, workplace safety, supplier code of conduct, and environmental initiatives, fitting named policies without quantified goals. It does not publish dated multi-pillar ESG targets or measured progress in the filing, keeping it below 7-8.",
+            "confidence": "medium",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "The Company also pursues environmental and other goals and initiatives that involve risks and uncertainties, require investments, and depend in part on third-party performance or data that is outside the Company’s control",
+                "char_start": 63425,
+                "char_end": 63646,
+                "context": {
+                  "before": "Varied stakeholder expectations about social and other issues expose the Company to potential liabilities, increased costs, reputational harm, and other adverse effects on the Company’s business.",
+                  "paragraph": "Various stakeholders, including governments, regulators, investors, employees, customers and others, have differing expectations about a wide range of social and other issues related to the Company’s business. The Company makes statements about its values, including the environmental and societal impact of its business, products and services, through various reports, information provided on the Company’s website, and in press statements and other communications. The Company also pursues environmental and other goals and initiatives that involve risks and uncertainties, require investments, and depend in part on third-party performance or data that is outside the Company’s control, and the Company may not be able to fully achieve all of its goals and initiatives. Efforts by the Company to advance its business and values, or achieve its goals and further its initiatives, or to align with stakeholders’ expectations, or comply with evolving, varied and at times conflicting federal, state and international laws, executive orders, court orders, regulations and standards, or any failure or perceived failure to do so, can result in adverse reactions by regulators, consumers and other stakeholders, including the commencement of legal and regulatory proceedings against the Company, and can materially adversely affect the Company’s business, reputation, results of operations, financial condition and stock price.",
+                  "after": "The technology industry, including, in some instances, the Company, is subject to intense media, political and regulatory scrutiny, which exposes the Company to increasing regulation, government investigations, legal actions and penalties.",
+                  "quote_start_in_paragraph": 467,
+                  "quote_end_in_paragraph": 688
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The Company is an equal opportunity employer that seeks to promote equal opportunities for all employees and to provide a workplace free of harassment or discrimination.",
+                "char_start": 17802,
+                "char_end": 17971,
+                "context": {
+                  "before": "Human Capital",
+                  "paragraph": "The Company believes that its people play an important role in its success, and strives to attract, develop and retain the best talent. The Company operates in a highly competitive market for skilled and experienced employees, and recognizes that recruiting and retaining top talent is critical to sustaining its culture of innovation and achieving its strategic initiatives. The Company works to create a culture of collaboration, one where people with a broad range of backgrounds and perspectives can come together to innovate and do the best work of their lives. The Company is an equal opportunity employer that seeks to promote equal opportunities for all employees and to provide a workplace free of harassment or discrimination. As of September 26, 2026, the Company had approximately 167,000 full-time equivalent employees.",
+                  "after": "The Company believes that compensation should be competitive and equitable, and offers discretionary cash and equity awards to enable employees to share in the Company’s success. The Company recognizes its people are most likely to thrive when they have the resources to meet their needs and the time and support to succeed in their professional and personal lives. In support of this, the Company offers a wide variety of benefits for employees around the world, including health, wellness and time away.",
+                  "quote_start_in_paragraph": 567,
+                  "quote_end_in_paragraph": 736
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "Apple faces ordinary physical and regulatory exposure from extreme weather affecting facilities and suppliers alongside global e-waste and climate rules. The exposure is real across its global footprint rather than minor, placing it above 3-4 and below 7-8.",
+            "confidence": "medium",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Global climate change is resulting in certain types of natural disasters and extreme weather occurring more frequently or with more intense effects.",
+                "char_start": 7401,
+                "char_end": 7549,
+                "context": {
+                  "before": "Apple Inc. | 2026 Form 10-K | 6",
+                  "paragraph": "Many of the Company’s operations, retail stores, data centers and other facilities, as well as critical business operations of the Company’s suppliers and contract manufacturers, are in locations prone to earthquakes and other natural disasters. Global climate change is resulting in certain types of natural disasters and extreme weather occurring more frequently or with more intense effects. In addition, the Company’s and its suppliers’ operations, retail stores, data centers and other facilities are subject to the risk of interruption by fire, power shortages, nuclear power plant accidents and other industrial accidents, terrorist attacks and other hostile acts, ransomware and other cybersecurity attacks, labor disputes, public health issues and other events beyond the Company’s control. Such events can make it difficult or impossible for the Company to manufacture and deliver products, create delays and inefficiencies in the Company’s supply and manufacturing chain, result in slowdowns and outages to the Company’s service offerings, increase costs, and negatively impact consumer spending and demand in affected areas.",
+                  "after": "The Company’s operations are also subject to the risks of industrial accidents at its suppliers and contract manufacturers. While the Company’s suppliers and contract manufacturers are required to maintain safe working environments and operations, an industrial accident could occur and could result in serious injuries or loss of life, disruption to the Company’s business, and harm to the Company’s reputation. Major public health issues, including pandemics, have adversely affected, and could in the future materially adversely affect, the Company due to their impact on the global economy and demand for consumer products; the imposition of protective public safety measures, such as stringent employee travel restrictions and limitations on freight services and the movement of products between regions; and disruptions in the Company’s operations, supply chain and sales and distribution channels, resulting in interruptions to the supply of current products and offering of existing services, and delays in production ramps of new products and development of new services.",
+                  "quote_start_in_paragraph": 246,
+                  "quote_end_in_paragraph": 394
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 7,
+            "summary": "Management reports broad FY2026 net sales growth across every geographic segment, higher Services gross margins, and rising capital returns. Explicit warnings on intensifying memory/storage supply constraints and tariff uncertainty keep the tone balanced below 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Services gross margin increased during 2026 compared to 2025 primarily due to higher Services net sales and a different mix of services, partially offset by higher costs.",
+                "char_start": 8387,
+                "char_end": 8557,
+                "context": {
+                  "before": "Services Gross Margin",
+                  "paragraph": "Services gross margin increased during 2026 compared to 2025 primarily due to higher Services net sales and a different mix of services, partially offset by higher costs.",
+                  "after": "Services gross margin percentage increased during 2026 compared to 2025 primarily due to a different mix of services, partially offset by higher costs.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 170
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The Company is experiencing supply constraints and rising costs driven by industry-wide supply-demand imbalances for key components, including advanced semiconductors, memory and storage.",
+                "char_start": 1659,
+                "char_end": 1846,
+                "context": {
+                  "before": "Macroeconomic conditions, including inflation, interest rates, component pricing, supply constraints and currency fluctuations, have directly and indirectly impacted, and could in the future materially impact, the Company’s business, revenue, costs, gross margin, results of operations and financial condition.",
+                  "paragraph": "The Company is experiencing supply constraints and rising costs driven by industry-wide supply-demand imbalances for key components, including advanced semiconductors, memory and storage. The Company expects these trends to intensify for memory and storage components. Actions, such as price increases, that have been and may in the future be taken by the Company may not effectively mitigate these negative impacts, and may also reduce demand for the Company’s products.",
+                  "after": "Apple Inc. | 2026 Form 10-K | 24",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 187
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 7,
+            "summary": "Apple clearly states its end-to-end hardware, OS, and services strategy alongside heavy AI infrastructure R&D investment and annual product cadence. The absence of explicit long-term financial targets in the filing prevents a 9-10 rating.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "The Company designs and develops nearly the entire solution for its products, including the hardware, operating system, numerous software applications and related services.",
+                "char_start": 5824,
+                "char_end": 5996,
+                "context": {
+                  "before": "Apple Inc. | 2026 Form 10-K | 2",
+                  "paragraph": "The Company’s ability to compete successfully depends heavily on ensuring the continuing and timely introduction of innovative new products, services and technologies. The Company designs and develops nearly the entire solution for its products, including the hardware, operating system, numerous software applications and related services. Principal competitive factors important to the Company include price, product and service features, including security features, relative price and performance, product and service quality and reliability, design and technology innovation, a strong third-party software and accessories ecosystem, marketing and distribution capability, service and support, corporate reputation, and the ability to effectively protect and enforce the Company’s intellectual property rights.",
+                  "after": "The Company is focused on expanding its market opportunities related to smartphones, personal computers, tablets, wearables and accessories, and services. The Company’s products, services and technologies face substantial competition from companies that have significant technical, marketing, distribution and other resources, as well as established hardware, software, and service offerings with large customer bases. In addition, the Company faces significant competition as competitors imitate the Company’s product features and applications to offer more competitive solutions. The Company also expects competition to intensify as competitors imitate the Company’s approach to providing components seamlessly within their offerings or work collaboratively to offer integrated solutions. Some of the Company’s competitors have broad product lines, low-priced products, large installed bases of active devices, and large customer bases. Competition has been particularly intense as competitors have aggressively cut prices and lowered product margins. Certain competitors have the resources, experience or cost structures to provide products and services at little or no profit or even at a loss. …",
+                  "quote_start_in_paragraph": 168,
+                  "quote_end_in_paragraph": 340
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "R&D expense increased during 2026 compared to 2025 primarily due to higher infrastructure-related costs, including investments in artificial intelligence, and headcount-related expenses.",
+                "char_start": 9567,
+                "char_end": 9753,
+                "context": {
+                  "before": "Research and Development",
+                  "paragraph": "R&D expense increased during 2026 compared to 2025 primarily due to higher infrastructure-related costs, including investments in artificial intelligence, and headcount-related expenses.",
+                  "after": "Selling, General and Administrative",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 186
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 6,
+            "summary": "Apple highlights an integrated ecosystem, brand reputation, and broad IP portfolio, comfortably above eroding-position 3-4. However, minority global share across hardware categories and intense price and AI competition keep it below 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "The Company’s products, services and technologies face substantial competition from companies that have significant technical, marketing, distribution and other resources, as well as established hardware, software, and service offerings with large customer bases.",
+                "char_start": 6626,
+                "char_end": 6889,
+                "context": {
+                  "before": "The Company’s ability to compete successfully depends heavily on ensuring the continuing and timely introduction of innovative new products, services and technologies. The Company designs and develops nearly the entire solution for its products, including the hardware, operating system, numerous software applications and related services. Principal competitive factors important to the Company include price, product and service features, including security features, relative price and performance, product and service quality and reliability, design and technology innovation, a strong third-party software and accessories ecosystem, marketing and distribution capability, service and support, corporate reputation, and the ability to effectively protect and enforce the Company’s intellectual property rights.",
+                  "paragraph": "The Company is focused on expanding its market opportunities related to smartphones, personal computers, tablets, wearables and accessories, and services. The Company’s products, services and technologies face substantial competition from companies that have significant technical, marketing, distribution and other resources, as well as established hardware, software, and service offerings with large customer bases. In addition, the Company faces significant competition as competitors imitate the Company’s product features and applications to offer more competitive solutions. The Company also expects competition to intensify as competitors imitate the Company’s approach to providing components seamlessly within their offerings or work collaboratively to offer integrated solutions. Some of the Company’s competitors have broad product lines, low-priced products, large installed bases of active devices, and large customer bases. Competition has been particularly intense as competitors have aggressively cut prices and lowered product margins. Certain competitors have the resources, experience or cost structures to provide products and services at little or no profit or even at a loss. The Company has a minority market share in the global smartphone, personal computer, tablet and wearables markets, and some of the markets in which the Company competes have from time to time experienced little to no growth or contracted overall. The Company also competes with a number of companies in the development and deployment of artificial intelligence and has made significant investments in building artificial intelligence features and related infrastructure across its products and services.",
+                  "after": "Supply of Components and Computing Resources",
+                  "quote_start_in_paragraph": 155,
+                  "quote_end_in_paragraph": 418
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The Company has a minority market share in the global smartphone, personal computer, tablet and wearables markets",
+                "char_start": 7670,
+                "char_end": 7783,
+                "context": {
+                  "before": "The Company’s ability to compete successfully depends heavily on ensuring the continuing and timely introduction of innovative new products, services and technologies. The Company designs and develops nearly the entire solution for its products, including the hardware, operating system, numerous software applications and related services. Principal competitive factors important to the Company include price, product and service features, including security features, relative price and performance, product and service quality and reliability, design and technology innovation, a strong third-party software and accessories ecosystem, marketing and distribution capability, service and support, corporate reputation, and the ability to effectively protect and enforce the Company’s intellectual property rights.",
+                  "paragraph": "The Company is focused on expanding its market opportunities related to smartphones, personal computers, tablets, wearables and accessories, and services. The Company’s products, services and technologies face substantial competition from companies that have significant technical, marketing, distribution and other resources, as well as established hardware, software, and service offerings with large customer bases. In addition, the Company faces significant competition as competitors imitate the Company’s product features and applications to offer more competitive solutions. The Company also expects competition to intensify as competitors imitate the Company’s approach to providing components seamlessly within their offerings or work collaboratively to offer integrated solutions. Some of the Company’s competitors have broad product lines, low-priced products, large installed bases of active devices, and large customer bases. Competition has been particularly intense as competitors have aggressively cut prices and lowered product margins. Certain competitors have the resources, experience or cost structures to provide products and services at little or no profit or even at a loss. The Company has a minority market share in the global smartphone, personal computer, tablet and wearables markets, and some of the markets in which the Company competes have from time to time experienced little to no growth or contracted overall. The Company also competes with a number of companies in the development and deployment of artificial intelligence and has made significant investments in building artificial intelligence features and related infrastructure across its products and services.",
+                  "after": "Supply of Components and Computing Resources",
+                  "quote_start_in_paragraph": 1199,
+                  "quote_end_in_paragraph": 1312
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 6,
+            "summary": "Apple sells across broad global end markets with no single 10% customer highlighted, avoiding severe 3-4 concentration. Heavy reliance on indirect carrier/reseller channels (about 60% of net sales) and trade-receivable concentration keeps it out of 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "During 2026, the Company’s net sales through its indirect distribution channels accounted for approximately 60% of total net sales.",
+                "char_start": 4718,
+                "char_end": 4849,
+                "context": {
+                  "before": "Markets and Distribution",
+                  "paragraph": "The Company’s customers are primarily in the consumer, small and mid-sized business, education, enterprise and government markets. The Company sells its products and resells third-party products in most of its major markets directly to customers through its retail and online stores and its direct sales force. The Company sells its services in the same markets through its various service platforms. The Company also employs a variety of indirect distribution channels, such as third-party cellular network carriers and other resellers, for the sale of its products and certain of its services. During 2026, the Company’s net sales through its indirect distribution channels accounted for approximately 60% of total net sales.",
+                  "after": "Competition",
+                  "quote_start_in_paragraph": 596,
+                  "quote_end_in_paragraph": 727
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "a significant portion of the Company’s trade receivables can be concentrated within cellular network carriers or other resellers.",
+                "char_start": 82315,
+                "char_end": 82444,
+                "context": {
+                  "before": "The Company is exposed to credit risk on its trade accounts receivable, vendor non-trade receivables and prepayments related to long-term supply agreements, and this risk is heightened during periods when economic conditions worsen.",
+                  "paragraph": "The Company distributes its products and certain of its services through third-party cellular network carriers and other resellers. The Company also sells its products and services directly to small and mid-sized businesses and education, enterprise and government customers. A substantial majority of the Company’s outstanding trade receivables are not covered by collateral, third-party bank support or financing arrangements, or credit insurance, and a significant portion of the Company’s trade receivables can be concentrated within cellular network carriers or other resellers. The Company’s exposure to credit and collectibility risk on its trade receivables is higher in certain international markets. The Company also has unsecured vendor non-trade receivables resulting from purchases of components by outsourcing partners and other vendors that manufacture subassemblies or assemble final products for the Company. In addition, the Company has made prepayments associated with long-term supply agreements to secure supply of inventory components. As of September 26, 2026, the Company’s vendor non-trade receivables were concentrated among a few individual vendors located primarily in Asia. If the Company is unable to monitor and limit exposure to credit risk on its trade and vendor non-trade receivables, as well as long-term prepayments, the Company’s business, results of operations, financial condition and stock price could be materially adversely affected.",
+                  "after": "The Company is subject to changes in tax rates, the adoption of new U.S. or international tax legislation and exposure to additional tax liabilities.",
+                  "quote_start_in_paragraph": 454,
+                  "quote_end_in_paragraph": 583
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 3,
+            "summary": "Final assembly is heavily concentrated in Asia and key custom components rely on single-source partners, with memory and storage constraints intensifying. While multiple countries are represented, reliance on sole sources prevents a 5-6 score.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "The Company relies on single-source partners in the U.S., Asia and Europe to supply and manufacture many components, and on partners primarily located in Asia for final assembly of substantially all of the Company’s hardware products.",
+                "char_start": 17636,
+                "char_end": 17870,
+                "context": {
+                  "before": "The Company depends on component and product manufacturing and logistical services provided by outsourcing partners, many of which are located outside of the U.S.",
+                  "paragraph": "A significant majority of the Company’s manufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam, in addition to sourcing from partners and facilities in the U.S. The Company relies on single-source partners in the U.S., Asia and Europe to supply and manufacture many components, and on partners primarily located in Asia for final assembly of substantially all of the Company’s hardware products. The Company has also outsourced much of its transportation and logistics management. While these arrangements can lower operating costs, they also reduce the Company’s direct control over production and distribution. Such diminished control has from time to time had, and may in the future have, an adverse effect on the cost, quality or quantity of products manufactured or services provided, or the Company’s flexibility to respond to changing conditions. Although arrangements with these partners may contain provisions for product defect expense reimbursement, the Company generally remains responsible to the consumer for warranty and out-of-warranty service in the event of product defects and experiences unanticipated product defect liabilities from time to time. Additionally, while the Company relies on its partners to adhere to its supplier code of conduct, violations occur from time to time. Changes or additions to the Company’s supply chain require considerable time and resources and involve significant risks and uncertainties, including exposure to additional regulatory and operational risks. Any of the foregoing can materially adversely affect the Company’s business, reputation, results of operations, financial condition and stock price.",
+                  "after": "Apple Inc. | 2026 Form 10-K | 8",
+                  "quote_start_in_paragraph": 260,
+                  "quote_end_in_paragraph": 494
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Additionally, the Company’s new products often utilize custom components available from only one source.",
+                "char_start": 20317,
+                "char_end": 20421,
+                "context": {
+                  "before": "The Company currently obtains certain components from single or limited sources, which exposes it to significant supply and pricing risks. In addition, many components, including those that are available from multiple sources, are at times subject to industry-wide shortages and significant commodity pricing fluctuations. For example, the Company is experiencing supply constraints and rising costs driven by industry-wide supply-demand imbalances for key components, including advanced semiconductors, memory and storage. These constraints adversely affect the Company’s ability to obtain sufficient quantities of components and products on commercially reasonable terms, or at all. The Company expects these trends to intensify for memory and storage components. Actions, such as price increases, that have been and may in the future be taken by the Company may not effectively mitigate these negative impacts, and may also reduce demand for the Company’s products.",
+                  "paragraph": "Additionally, the Company’s new products often utilize custom components available from only one source. When a component or product uses new technologies, initial capacity constraints may exist until the suppliers’ yields have matured or their manufacturing capacities have increased. The Company may not be able to extend or renew agreements for the supply of components on similar terms, or at all, and may not be successful in obtaining sufficient quantities from its suppliers in a timely manner, or in identifying and obtaining sufficient quantities from an alternative source. In addition, component suppliers may fail, be subject to consolidation within a particular industry, or decide to concentrate on the production of common components instead of components customized to meet the Company’s requirements, further limiting the Company’s ability to obtain sufficient quantities of components on commercially reasonable terms, or at all.",
+                  "after": "The Company’s business, including its artificial intelligence and machine learning offerings, also depends on access to sufficient compute capacity and storage resources. Demand for cloud compute and storage services and other artificial intelligence infrastructure has increased substantially across the technology industry, resulting in constrained supply, extended lead times, and increasing costs. In addition to its own data center infrastructure, the Company relies on third-party cloud service providers to meet these compute and storage needs. There are limited third-party providers that can reliably meet such demand, and the Company may be unable to secure sufficient capacity on commercially reasonable terms, or at all, to meet customer demand. Investment in data center capacity involves significant expenditures and long-term commitments, including for components and equipment, which increase the Company’s capital expenditures, liabilities and obligations. The ability of the Company and its third-party providers to timely build, expand and operate data centers is subject to operational challenges and other external factors, including restrictions on international trade, supply …",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 104
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 3,
+            "summary": "Apple faces a U.S. DOJ civil antitrust monopolization suit, EU DMA compliance challenges, App Store investigations, and exposure to remedies in the Google antitrust appeal. Active major proceedings place it below 5-6 without threatening an immediate breakup.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_3",
+                "quote": "On March 21, 2024, the DOJ and a number of state and district attorneys general filed a civil antitrust lawsuit in the U.S. District Court for the District of New Jersey against the Company alleging monopolization",
+                "char_start": 1806,
+                "char_end": 2019,
+                "context": {
+                  "before": "Department of Justice Lawsuit",
+                  "paragraph": "On March 21, 2024, the DOJ and a number of state and district attorneys general filed a civil antitrust lawsuit in the U.S. District Court for the District of New Jersey against the Company alleging monopolization or attempted monopolization in the markets for “performance smartphones” and “smartphones” in violation of U.S. antitrust laws. The DOJ is seeking equitable relief to redress the alleged anticompetitive behavior. In addition, various civil litigation matters have been filed in state and federal courts in the U.S. alleging similar violations of U.S. antitrust laws and seeking monetary damages and other nonmonetary relief. The Company believes it has substantial defenses and intends to vigorously defend itself.",
+                  "after": "Epic Games",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 213
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "In addition, the Company is the subject of investigations in Europe and other jurisdictions relating to App Store terms and conditions.",
+                "char_start": 69032,
+                "char_end": 69167,
+                "context": {
+                  "before": "The Company has also continued to make changes to its DMA compliance plan in response to feedback and engagement with the European Commission (“Commission”). Although the Company’s DMA compliance plan is intended to address the DMA’s obligations, it has been challenged by the Commission and may be challenged further by private litigants. The DMA provides for significant fines and penalties for noncompliance. While the changes introduced by the Company in the EU are intended to reduce new privacy and security risks that the DMA poses to EU users, many risks will remain. Changes to the Company’s business in response to the DMA or other laws and regulations in the EU or in other jurisdictions, including the U.S., could materially adversely affect the Company’s business, reputation, results of operations, financial condition and stock price.",
+                  "paragraph": "The Company is also currently subject to antitrust investigations and litigation in various jurisdictions around the world, which can result in legal proceedings and claims that could, individually or in the aggregate, have a material adverse effect on the Company’s business, reputation, results of operations, financial condition and stock price. For example, the Company is subject to civil antitrust lawsuits in the U.S. alleging monopolization or attempted monopolization in the markets for “performance smartphones” and “smartphones” generally in violation of U.S. antitrust laws. In addition, the Company is the subject of investigations in Europe and other jurisdictions relating to App Store terms and conditions. If such investigations or litigation are resolved against the Company, the Company can be exposed to significant fines and other penalties and may be required to make further changes to its business practices.",
+                  "after": "Apple Inc. | 2026 Form 10-K | 16",
+                  "quote_start_in_paragraph": 587,
+                  "quote_end_in_paragraph": 722
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 9,
+            "summary": "R&D spending rose sharply on AI infrastructure and headcount, backed by thousands of patent applications and a full FY2026 hardware/OS launch cadence. Concrete product introductions and rising R&D place it clearly above 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "R&D expense increased during 2026 compared to 2025 primarily due to higher infrastructure-related costs, including investments in artificial intelligence, and headcount-related expenses.",
+                "char_start": 9567,
+                "char_end": 9753,
+                "context": {
+                  "before": "Research and Development",
+                  "paragraph": "R&D expense increased during 2026 compared to 2025 primarily due to higher infrastructure-related costs, including investments in artificial intelligence, and headcount-related expenses.",
+                  "after": "Selling, General and Administrative",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 186
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The Company regularly files patent, design, copyright and trademark applications to protect innovations arising from its hardware, software and services research, development, design and marketing, and is currently pursuing thousands of applications around the world.",
+                "char_start": 14554,
+                "char_end": 14821,
+                "context": {
+                  "before": "The Company currently holds a broad collection of intellectual property rights relating to certain aspects of its hardware, software and services. This includes patents, designs, copyrights, trademarks, trade secrets and other forms of intellectual property rights in the U.S. and various foreign countries. Although the Company believes the ownership of such intellectual property rights is an important factor in differentiating its business and that its success does depend in part on such ownership, the Company relies primarily on the innovative skills, technical competence and marketing abilities of its personnel.",
+                  "paragraph": "The Company regularly files patent, design, copyright and trademark applications to protect innovations arising from its hardware, software and services research, development, design and marketing, and is currently pursuing thousands of applications around the world. Over time, the Company has accumulated a large portfolio of issued and registered intellectual property rights around the world. No single intellectual property right is solely responsible for protecting the Company’s products and services. The Company believes the duration of its intellectual property rights is adequate relative to the expected lives of its products and services.",
+                  "after": "In addition to Company-owned intellectual property, many of the Company’s hardware, software and services include technology or intellectual property that must be licensed from third parties. It may be necessary in the future to seek or renew licenses relating to various aspects of the Company’s hardware, software and services. While the Company has generally been able to obtain such licenses on commercially reasonable terms in the past, there is no guarantee that such licenses could be obtained in the future on commercially reasonable terms or at all. In addition, the Company’s products and services have been, and may in the future be, alleged to infringe the intellectual property rights of others due to extensive existing intellectual property coverage, the rapid pace of new intellectual property rights generation, and technological changes in the industries in which the Company currently competes or may compete in the future. This risk may be exacerbated by the use of new and emerging technologies, including machine learning and artificial intelligence, which can involve, among other things, the acquisition and use of copyrighted materials for training as well as the potential …",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 267
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 9,
+            "summary": "Apple holds $136.9 billion in cash and marketable securities, generates strong operating cash flow, and returned $101.5 billion via buybacks and dividends in FY2026 while authorizing up to $100 billion more. Exceptional liquidity and optional capital returns clearly place it in 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "The Company believes its balances of cash, cash equivalents and marketable securities, which totaled $136.9 billion as of September 26, 2026, along with cash generated by ongoing operations and continued access to debt markets, will be sufficient",
+                "char_start": 10878,
+                "char_end": 11124,
+                "context": {
+                  "before": "Liquidity and Capital Resources",
+                  "paragraph": "The Company believes its balances of cash, cash equivalents and marketable securities, which totaled $136.9 billion as of September 26, 2026, along with cash generated by ongoing operations and continued access to debt markets, will be sufficient to satisfy its cash requirements and capital return program over the next 12 months and beyond.",
+                  "after": "The Company’s material cash requirements include the following contractual obligations:",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 246
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "During 2026, the Company repurchased $85.8 billion of its common stock and paid dividends and dividend equivalents of $15.7 billion.",
+                "char_start": 13566,
+                "char_end": 13698,
+                "context": {
+                  "before": "In addition to its contractual cash requirements, the Company has authorized share repurchase programs. The programs do not obligate the Company to acquire a minimum amount of shares. As of September 26, 2026, the Company’s quarterly cash dividend was $0.27 per share. The Company intends to increase its dividend on an annual basis, subject to declaration by the Board.",
+                  "paragraph": "In April 2026, the Company announced a new share repurchase program of up to $100 billion and raised its quarterly dividend from $0.26 to $0.27 per share beginning in May 2026. During 2026, the Company repurchased $85.8 billion of its common stock and paid dividends and dividend equivalents of $15.7 billion.",
+                  "after": "Apple Inc. | 2026 Form 10-K | 28",
+                  "quote_start_in_paragraph": 177,
+                  "quote_end_in_paragraph": 309
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 7,
+            "summary": "Apple carries $78.7 billion in fixed-rate Notes with spread maturities ($10.0 billion due in 12 months) and $2.0 billion in commercial paper, easily covered by $136.9 billion in liquidity. The sizable absolute debt balance keeps it out of 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "As of September 26, 2026, the Company had outstanding fixed-rate notes with varying maturities for an aggregate principal amount of $78.7 billion (collectively the “Notes”), with $10.0 billion payable within 12 months.",
+                "char_start": 11314,
+                "char_end": 11532,
+                "context": {
+                  "before": "Debt",
+                  "paragraph": "As of September 26, 2026, the Company had outstanding fixed-rate notes with varying maturities for an aggregate principal amount of $78.7 billion (collectively the “Notes”), with $10.0 billion payable within 12 months. Future interest payments associated with the Notes total $34.4 billion, with $2.4 billion payable within 12 months.",
+                  "after": "The Company also issues unsecured short-term promissory notes pursuant to a commercial paper program. As of September 26, 2026, the Company had $2.0 billion of commercial paper outstanding, which was payable within 12 months.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 218
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "As of September 26, 2026, the Company had $2.0 billion of commercial paper outstanding, which was payable within 12 months.",
+                "char_start": 11751,
+                "char_end": 11874,
+                "context": {
+                  "before": "As of September 26, 2026, the Company had outstanding fixed-rate notes with varying maturities for an aggregate principal amount of $78.7 billion (collectively the “Notes”), with $10.0 billion payable within 12 months. Future interest payments associated with the Notes total $34.4 billion, with $2.4 billion payable within 12 months.",
+                  "paragraph": "The Company also issues unsecured short-term promissory notes pursuant to a commercial paper program. As of September 26, 2026, the Company had $2.0 billion of commercial paper outstanding, which was payable within 12 months.",
+                  "after": "Leases",
+                  "quote_start_in_paragraph": 102,
+                  "quote_end_in_paragraph": 225
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 3,
+            "summary": "International sales exceed U.S. revenue and manufacturing is concentrated across China mainland, India, Taiwan, Vietnam, South Korea, and Japan, exposing Apple directly to new U.S. Section 301/232 and reciprocal tariffs. Specific tariff and supply-chain exposure puts it below 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "The Company has international operations with sales outside the U.S. representing a majority of the Company’s total net sales.",
+                "char_start": 1208,
+                "char_end": 1334,
+                "context": {
+                  "before": "The Company’s operations and performance depend significantly on global and regional economic conditions.",
+                  "paragraph": "The Company has international operations with sales outside the U.S. representing a majority of the Company’s total net sales. In addition, the Company’s global supply chain is large and complex and a majority of the Company’s supplier facilities, including manufacturing and assembly sites, are located outside the U.S.",
+                  "after": "Adverse macroeconomic conditions, including slow growth or recession, high unemployment, inflation, tighter credit, higher interest rates, and currency fluctuations, can adversely impact consumer confidence and spending and materially adversely affect demand for the Company’s products and services. In addition, consumer confidence and spending can be materially adversely affected by changes in fiscal and monetary policy, financial market volatility, declines in income or asset values, and other economic factors.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 126
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "A significant majority of the Company’s manufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam",
+                "char_start": 3756,
+                "char_end": 3949,
+                "context": {
+                  "before": "Political events, trade and other international disputes, geopolitical tensions, conflict, terrorism, natural disasters, public health issues, industrial accidents and other business interruptions can have a material adverse effect on the Company and its customers, employees, developers, suppliers, contract manufacturers, logistics providers, distributors, cellular network carriers and other channel partners.",
+                  "paragraph": "The Company has a large, global business with sales outside the U.S. representing a majority of the Company’s total net sales, and the Company believes that it generally benefits from growth in international trade. A significant majority of the Company’s manufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam, in addition to sourcing from partners and facilities located in the U.S. Global supply chains can be highly concentrated, and an escalation of geopolitical tensions, conflict or instability, particularly in regions where the Company relies on single or limited sources for critical components, such as advanced semiconductors, memory and storage, or that are significant to global commodity markets such as oil, gas, rare earths, and other raw materials, could result in significant disruptions. Restrictions on international trade, such as tariffs and other controls on imports or exports of goods, technologies, including artificial intelligence and super intelligence technologies, or data, can materially adversely affect the Company’s business and supply chain, particularly if such measures apply to countries and regions where the Company generates significant revenue or has significant supply chain operations. These measures can increase the cost or limit the availability of the Company’s products and the components, rare earths and other raw materials that go into them; require the Company to change suppliers or restructure business relationships and operations; require the Company to refrain from or cease offering, distributing or incorporating affected products, services, third-party applications or technologies, including artificial intelligence technologies; and cause the Company to increase the prices of its products and services. Changing the Company’s business and supply chain in response to new or changed restrictions on international trade can be expensive, time-consuming and disruptive. Trade and international disputes can also adversely impact the overall macroeconomic environment, resulting in reduced consumer spending and negative consumer sentiment for the Company’s products and services. Such restrictions can be announced with little or no advance notice, creating uncertainty, and the Company may not be able to effectively mitigate any or all adverse impacts from such measures.",
+                  "after": "Beginning in the second quarter of 2025, new tariffs were announced on imports to the U.S., including additional tariffs on imports from China mainland, India, Japan, South Korea, Taiwan, Vietnam and the European Union (“EU”), among others. In response, several countries have imposed, or threatened to impose, reciprocal tariffs on imports from the U.S. and other retaliatory measures. Various modifications to U.S. tariffs have been announced and further changes could be made in the future, which may include additional sector-based tariffs or other measures. The ultimate impact remains uncertain and will depend on several factors, including whether additional or incremental U.S. tariffs or other measures are announced or imposed, to what extent other countries implement tariffs or other retaliatory measures in response, and the overall magnitude and duration of these measures. If tariffs are subsequently rescinded or revoked, the Company may not be able to successfully claim and collect tariff refunds. If disputes and conflicts further escalate, actions by governments in response could be significantly more severe and restrictive.",
+                  "quote_start_in_paragraph": 215,
+                  "quote_end_in_paragraph": 408
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 7,
+            "summary": "Apple details 167,000 employees, Apple University leadership programs, online learning, employee surveys, and equity awards, rising above standard 5-6. Intense Silicon Valley talent competition and unquantified turnover keep it below 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "As of September 26, 2026, the Company had approximately 167,000 full-time equivalent employees.",
+                "char_start": 17972,
+                "char_end": 18067,
+                "context": {
+                  "before": "Human Capital",
+                  "paragraph": "The Company believes that its people play an important role in its success, and strives to attract, develop and retain the best talent. The Company operates in a highly competitive market for skilled and experienced employees, and recognizes that recruiting and retaining top talent is critical to sustaining its culture of innovation and achieving its strategic initiatives. The Company works to create a culture of collaboration, one where people with a broad range of backgrounds and perspectives can come together to innovate and do the best work of their lives. The Company is an equal opportunity employer that seeks to promote equal opportunities for all employees and to provide a workplace free of harassment or discrimination. As of September 26, 2026, the Company had approximately 167,000 full-time equivalent employees.",
+                  "after": "The Company believes that compensation should be competitive and equitable, and offers discretionary cash and equity awards to enable employees to share in the Company’s success. The Company recognizes its people are most likely to thrive when they have the resources to meet their needs and the time and support to succeed in their professional and personal lives. In support of this, the Company offers a wide variety of benefits for employees around the world, including health, wellness and time away.",
+                  "quote_start_in_paragraph": 737,
+                  "quote_end_in_paragraph": 832
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The Company offers programs through Apple University on leadership, management and influence, as well as Apple culture and values.",
+                "char_start": 18666,
+                "char_end": 18796,
+                "context": {
+                  "before": "The Company believes that compensation should be competitive and equitable, and offers discretionary cash and equity awards to enable employees to share in the Company’s success. The Company recognizes its people are most likely to thrive when they have the resources to meet their needs and the time and support to succeed in their professional and personal lives. In support of this, the Company offers a wide variety of benefits for employees around the world, including health, wellness and time away.",
+                  "paragraph": "The Company invests in resources to help its people develop and achieve their career goals. The Company offers programs through Apple University on leadership, management and influence, as well as Apple culture and values. Team members can also take advantage of online classes for business, technical and personal development.",
+                  "after": "The Company believes that open and honest communication among team members, managers and leaders helps create an open, collaborative work environment where everyone can contribute, grow and succeed. Team members are encouraged to come to their managers with questions, feedback or concerns, and the Company conducts surveys that gauge employee sentiment in areas like career development, manager performance and inclusion.",
+                  "quote_start_in_paragraph": 92,
+                  "quote_end_in_paragraph": 222
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Experienced personnel in the technology industry are in high demand and competition for their talents is intense, especially in Silicon Valley, where most of the Company’s key personnel are located.",
+                "char_start": 36263,
+                "char_end": 36461,
+                "context": {
+                  "before": "The Company’s success depends largely on the talents and efforts of its team members, the continued service and availability of highly skilled employees, including key personnel, and the Company’s ability to nurture its distinctive and inclusive culture.",
+                  "paragraph": "Much of the Company’s future success depends on the talents and efforts of its team members and the continued availability and service of key personnel, including its Chief Executive Officer, executive team and other highly skilled employees. Experienced personnel in the technology industry are in high demand and competition for their talents is intense, especially in Silicon Valley, where most of the Company’s key personnel are located. Periods of intense competition for talent in particular fields have led and are expected to continue to lead to increased costs as the Company seeks to offer competitive compensation to recruit and retain highly skilled employees. In addition to competition for talent, workforce dynamics are constantly evolving, and the Company must navigate changes effectively in order to achieve its strategic initiatives. Laws and regulations, including immigration, labor and employment laws and export controls, among others, can materially adversely affect the Company’s ability to recruit and retain a highly skilled, global workforce. If the Company does not effectively manage changing workforce dynamics and regulatory requirements, it could materially adversely affect the Company’s culture, operational flexibility, strategy and costs.",
+                  "after": "The Company believes that its distinctive and inclusive culture is a significant driver of its success. If the Company is unable to nurture its culture, it could materially adversely affect the Company’s ability to recruit and retain the highly skilled employees who are critical to its success.",
+                  "quote_start_in_paragraph": 243,
+                  "quote_end_in_paragraph": 441
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 8,
+            "summary": "Management concluded disclosure controls and COSO-aligned internal controls were effective with no Q4 changes and clean Ernst & Young LLP attestation. Item 1A risks around ERP system upgrades prevent a 9-10 score.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "Based on the Company’s assessment, management has concluded that its internal control over financial reporting was effective as of September 26, 2026 to provide reasonable assurance regarding the reliability of financial reporting",
+                "char_start": 3498,
+                "char_end": 3728,
+                "context": {
+                  "before": "Management’s Annual Report on Internal Control over Financial Reporting",
+                  "paragraph": "The Company’s management is responsible for establishing and maintaining adequate internal control over financial reporting (as defined in Rule 13a-15(f) under the Exchange Act). Management conducted an assessment of the effectiveness of the Company’s internal control over financial reporting based on the criteria set forth in Internal Control – Integrated Framework issued by the Committee of Sponsoring Organizations of the Treadway Commission (2013 framework). Based on the Company’s assessment, management has concluded that its internal control over financial reporting was effective as of September 26, 2026 to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements in accordance with GAAP. The Company’s independent registered public accounting firm, Ernst & Young LLP, has issued an audit report on the Company’s internal control over financial reporting, which appears in Part II, Item 8 of this Form 10-K.",
+                  "after": "Changes in Internal Control over Financial Reporting",
+                  "quote_start_in_paragraph": 466,
+                  "quote_end_in_paragraph": 696
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "The Company’s independent registered public accounting firm, Ernst & Young LLP, has issued an audit report on the Company’s internal control over financial reporting, which appears in Part II, Item 8 of this Form 10-K.",
+                "char_start": 3798,
+                "char_end": 4016,
+                "context": {
+                  "before": "Management’s Annual Report on Internal Control over Financial Reporting",
+                  "paragraph": "The Company’s management is responsible for establishing and maintaining adequate internal control over financial reporting (as defined in Rule 13a-15(f) under the Exchange Act). Management conducted an assessment of the effectiveness of the Company’s internal control over financial reporting based on the criteria set forth in Internal Control – Integrated Framework issued by the Committee of Sponsoring Organizations of the Treadway Commission (2013 framework). Based on the Company’s assessment, management has concluded that its internal control over financial reporting was effective as of September 26, 2026 to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements in accordance with GAAP. The Company’s independent registered public accounting firm, Ernst & Young LLP, has issued an audit report on the Company’s internal control over financial reporting, which appears in Part II, Item 8 of this Form 10-K.",
+                  "after": "Changes in Internal Control over Financial Reporting",
+                  "quote_start_in_paragraph": 766,
+                  "quote_end_in_paragraph": 984
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-03T09:46:17+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+"""Glaza local web server + non-blocking JSON API on http://127.0.0.1:8000."""
+
+from __future__ import annotations
+
+import argparse
+import functools
+import json
+import threading
+import uuid
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from typing import Any
+
+from .cache import add_ticker, cache_status, remove_ticker
+from .config import ROOT, load_config
+from .fetch import SecClient
+from .filings import filing_dir
+from .jobs import Paths, list_jobs, now
+from .llm_runner import spent
+from .measure_lab import LabError, activate, as_json, draft, start_test, test_status
+from .measures import SECTION_IDS, load_measures, set_enabled
+from .output import coverage, write_web_measures
+from .sections import load_sections
+from .updates import check_for_new_filings
+
+WEB = ROOT / "web"
+MAX_BODY = 100_000
+WRITE_LOCK = threading.Lock()
+TASKS_LOCK = threading.Lock()
+TASKS: dict[str, dict[str, Any]] = {}
+
+
+def spawn_background_task(name: str, fn) -> dict[str, Any]:
+    """Launch ``fn()`` in a daemon thread and return a task handle immediately."""
+    task_id = f"{name}-{uuid.uuid4().hex[:8]}"
+    entry: dict[str, Any] = {
+        "task_id": task_id,
+        "name": name,
+        "status": "running",
+        "started_at": now(),
+        "finished_at": None,
+        "result": None,
+        "error": None,
+    }
+    with TASKS_LOCK:
+        TASKS[task_id] = entry
+
+    def runner() -> None:
+        try:
+            with WRITE_LOCK:
+                res = fn()
+            with TASKS_LOCK:
+                TASKS[task_id].update(
+                    {"status": "done", "finished_at": now(), "result": res}
+                )
+        except Exception as exc:
+            with TASKS_LOCK:
+                TASKS[task_id].update(
+                    {
+                        "status": "error",
+                        "finished_at": now(),
+                        "error": f"{type(exc).__name__}: {exc}",
+                    }
+                )
+
+    threading.Thread(target=runner, daemon=True).start()
+    return dict(entry)
+
+
+def get_task(task_id: str) -> dict[str, Any] | None:
+    with TASKS_LOCK:
+        t = TASKS.get(task_id)
+        return dict(t) if t else None
+
+
+class Handler(SimpleHTTPRequestHandler):
+    def end_headers(self) -> None:
+        self.send_header("Cache-Control", "no-cache")
+        super().end_headers()
+
+    def log_message(self, fmt: str, *args) -> None:
+        if "/api/" in (self.path or ""):
+            super().log_message(fmt, *args)
+
+    def reply(self, data: Any, status: int = 200) -> None:
+        body = as_json(data)
+        self.send_response(status)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+    def local(self) -> bool:
+        port = self.server.server_address[1]
+        allowed = {f"127.0.0.1:{port}", f"localhost:{port}"}
+        origin = self.headers.get("Origin")
+        return self.headers.get("Host") in allowed and (
+            origin is None or origin in {f"http://{h}" for h in allowed}
+        )
+
+    def do_GET(self) -> None:
+        if not self.path.startswith("/api/"):
+            super().do_GET()
+            return
+        if not self.local():
+            self.reply({"error": "forbidden"}, 403)
+            return
+        cfg, paths = load_config(), Paths()
+        try:
+            if self.path == "/api/status":
+                self.reply(
+                    {
+                        "runner": cfg.llm.runner,
+                        "scoring_model": cfg.ai.scoring_model or cfg.ai.api_model,
+                        "jobs_waiting": len(list_jobs(paths)),
+                        "coverage": coverage(cfg.universe.tickers),
+                        "api_spent_usd": spent(paths),
+                        "api_budget_usd": cfg.ai.max_api_usd,
+                        "tickers": cfg.universe.tickers,
+                        "sections": SECTION_IDS,
+                        "cache": cache_status(cfg, paths),
+                    }
+                )
+            elif self.path == "/api/cache":
+                self.reply(cache_status(cfg, paths))
+            elif self.path == "/api/measures":
+                self.reply(
+                    {
+                        "measures": [
+                            m.model_dump(mode="json")
+                            for m in load_measures(include_disabled=True)
+                        ]
+                    }
+                )
+            elif self.path.startswith("/api/measures/test/"):
+                self.reply(test_status(self.path.rsplit("/", 1)[1], paths))
+            elif self.path.startswith("/api/tasks/"):
+                tid = self.path.rsplit("/", 1)[1]
+                task = get_task(tid)
+                if task is None:
+                    self.reply({"error": f"Unknown task {tid}"}, 404)
+                else:
+                    self.reply(task)
+            elif self.path.startswith("/api/section/"):
+                parts = self.path.split("/")
+                if len(parts) != 6:
+                    self.reply({"error": "invalid section path"}, 400)
+                    return
+                _, _, _, ticker, year_s, section_id = parts
+                sec_file = filing_dir(ticker.upper(), int(year_s), paths.filings) / "sections.json"
+                if not sec_file.exists():
+                    self.reply({"error": "parsed filing sections not on disk"}, 404)
+                    return
+                parsed = load_sections(sec_file)
+                sec = parsed.sections.get(section_id)
+                if sec is None:
+                    self.reply({"error": f"section {section_id} not found"}, 404)
+                    return
+                paragraphs = [
+                    sec.text[p["start"] : p["end"]] for p in sec.paragraphs
+                ] or sec.text.split("\n")
+                self.reply(
+                    {
+                        "ticker": ticker.upper(),
+                        "fiscal_year": int(year_s),
+                        "section_id": section_id,
+                        "title": sec.title,
+                        "text": sec.text,
+                        "paragraphs": paragraphs,
+                    }
+                )
+            else:
+                self.reply({"error": "not found"}, 404)
+        except (LabError, ValueError) as exc:
+            self.reply({"error": str(exc)}, 400)
+
+    def do_POST(self) -> None:
+        if (
+            not self.local()
+            or self.headers.get("Origin") is None
+            or not (self.headers.get("Content-Type") or "").startswith("application/json")
+        ):
+            self.reply({"error": "forbidden"}, 403)
+            return
+        size = int(self.headers.get("Content-Length") or 0)
+        if size > MAX_BODY:
+            self.reply({"error": "request too large"}, 413)
+            return
+        try:
+            body = json.loads(self.rfile.read(size) or b"{}")
+            if not isinstance(body, dict):
+                raise ValueError
+        except ValueError:
+            self.reply({"error": "body must be a JSON object"}, 400)
+            return
+        cfg, paths = load_config(), Paths()
+        try:
+            if self.path == "/api/updates":
+                client = SecClient(
+                    cfg.paths.raw,
+                    cfg.sec.user_agent(),
+                    cfg.sec.max_requests_per_second,
+                    cfg.sec.timeout_seconds,
+                    cfg.sec.retries,
+                )
+                task = spawn_background_task(
+                    "updates", lambda: check_for_new_filings(cfg, client).__dict__
+                )
+                self.reply(task, 202)
+                return
+            if self.path == "/api/tickers/add":
+                ticker = str(body.get("ticker") or "").strip().upper()
+                if not ticker:
+                    raise LabError("Ticker is required.")
+                client = SecClient(
+                    cfg.paths.raw,
+                    cfg.sec.user_agent(),
+                    cfg.sec.max_requests_per_second,
+                    cfg.sec.timeout_seconds,
+                    cfg.sec.retries,
+                )
+                task = spawn_background_task(
+                    f"add_{ticker}",
+                    lambda: add_ticker(ticker, cfg, client, paths),
+                )
+                self.reply(task, 202)
+                return
+            with WRITE_LOCK:
+                self.reply(self.route(body, cfg, paths))
+        except (LabError, ValueError) as exc:
+            self.reply({"error": str(exc)}, 400)
+        except KeyError as exc:
+            self.reply({"error": f"missing or unknown: {exc}"}, 400)
+        except SystemExit as exc:
+            self.reply({"error": str(exc)}, 400)
+        except Exception as exc:
+            self.log_error("%s", exc)
+            self.reply({"error": f"{type(exc).__name__}: {exc}"}, 500)
+
+    def route(self, body: dict, cfg, paths: Paths):
+        if self.path == "/api/measures/draft":
+            return draft(body["form"], cfg)
+        if self.path == "/api/measures/test":
+            return start_test(
+                body["form"], body["prompt"], body["ticker"], int(body["year"]), cfg, paths
+            )
+        if self.path == "/api/measures/activate":
+            return activate(body["id"], cfg, paths)
+        if self.path == "/api/measures/enabled":
+            set_enabled(body["id"], bool(body["enabled"]))
+            write_web_measures()
+            return {"id": body["id"], "enabled": bool(body["enabled"])}
+        if self.path == "/api/tickers/remove":
+            ticker = str(body.get("ticker") or "").strip().upper()
+            purge = bool(body.get("purge_cache", False))
+            return remove_ticker(ticker, cfg, paths, purge_cache=purge)
+        raise LabError("unknown action")
+
+
+def serve_site(port: int = 8000, read_only: bool = False, web_dir: Path = WEB) -> None:
+    cls = SimpleHTTPRequestHandler if read_only else Handler
+    handler = functools.partial(cls, directory=str(web_dir))
+    with ThreadingHTTPServer(("127.0.0.1", port), handler) as server:
+        mode = "read-only" if read_only else "with local API"
+        print(f"Glaza serving {mode} at http://127.0.0.1:{port}  (Ctrl+C to stop)")
+        server.serve_forever()
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description="Glaza website with local API")
+    ap.add_argument("--port", type=int, default=8000)
+    ap.add_argument("--read-only", action="store_true")
+    a = ap.parse_args()
+    serve_site(port=a.port, read_only=a.read_only)

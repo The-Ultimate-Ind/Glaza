@@ -1,0 +1,781 @@
+{
+  "schema_version": "0.2.0",
+  "generated_at": "2026-12-03T09:44:30Z",
+  "data_as_of": "2026-12-03",
+  "fiscal_years_per_company": 5,
+  "companies": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Technology",
+      "sic_description": "Electronic Computers",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2026,
+      "period_end": "2026-09-26",
+      "revenue": 478834000000.0,
+      "net_income": 132175000000.0,
+      "net_margin": 0.27603511864236874,
+      "revenue_yoy": 0.1505979656911629,
+      "free_cash_flow": 136056000000.0,
+      "roe": 1.4225673479491567,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 15,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/AAPL.json"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "MICROSOFT CORP",
+      "sector": "Technology",
+      "sic_description": "Services-Prepackaged Software",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2026,
+      "period_end": "2026-06-30",
+      "revenue": 331839000000.0,
+      "net_income": 133749000000.0,
+      "net_margin": 0.4030538905915218,
+      "revenue_yoy": 0.17788686799846665,
+      "free_cash_flow": 66987000000.0,
+      "roe": 0.3403862745048138,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 15,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/MSFT.json"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA CORP",
+      "sector": "Manufacturing",
+      "sic_description": "Semiconductors & Related Devices",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2026,
+      "period_end": "2026-01-25",
+      "revenue": 215938000000.0,
+      "net_income": 120067000000.0,
+      "net_margin": 0.5560253406070261,
+      "revenue_yoy": 0.6547353579009478,
+      "free_cash_flow": 96676000000.0,
+      "roe": 1.014850815653791,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 15,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/NVDA.json"
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "sector": "Technology",
+      "sic_description": "Services-Computer Programming, Data Processing, Etc.",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "revenue": 402836000000.0,
+      "net_income": 132170000000.0,
+      "net_margin": 0.3280987796522654,
+      "revenue_yoy": 0.1509008108154437,
+      "free_cash_flow": 73266000000.0,
+      "roe": 0.3570478247421149,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 9,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/GOOGL.json"
+    },
+    {
+      "ticker": "AMZN",
+      "name": "AMAZON COM INC",
+      "sector": "Trade & Services",
+      "sic_description": "Retail-Catalog & Mail-Order Houses",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "revenue": 716924000000.0,
+      "net_income": 77670000000.0,
+      "net_margin": 0.10833784334183261,
+      "revenue_yoy": 0.12377754683294695,
+      "free_cash_flow": 7695000000.0,
+      "roe": 0.22285824958574535,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 5,
+        "fail": 0,
+        "not_testable": 5
+      },
+      "card": "companies/AMZN.json"
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "sector": "Manufacturing",
+      "sic_description": "Semiconductors & Related Devices",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2025,
+      "period_end": "2025-11-02",
+      "revenue": 63887000000.0,
+      "net_income": 23126000000.0,
+      "net_margin": 0.3619828760154648,
+      "revenue_yoy": 0.23874432853763516,
+      "free_cash_flow": 26914000000.0,
+      "roe": 0.3104786198563469,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 15,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/AVGO.json"
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "sector": "Technology",
+      "sic_description": "Services-Computer Programming, Data Processing, Etc.",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "revenue": 200966000000.0,
+      "net_income": 60458000000.0,
+      "net_margin": 0.3008369574952977,
+      "revenue_yoy": 0.22167038498246217,
+      "free_cash_flow": 46109000000.0,
+      "roe": 0.30238071421426427,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 10,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/META.json"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "sector": "Manufacturing",
+      "sic_description": "Motor Vehicles & Passenger Car Bodies",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "revenue": 94827000000.0,
+      "net_income": 3794000000.0,
+      "net_margin": 0.04000970187815706,
+      "revenue_yoy": -0.02930699150373628,
+      "free_cash_flow": 6220000000.0,
+      "roe": 0.04893905191873589,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 15,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/TSLA.json"
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "BERKSHIRE HATHAWAY INC",
+      "sector": "Finance",
+      "sic_description": "Fire, Marine & Casualty Insurance",
+      "statement_type": "insurer",
+      "latest_fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "revenue": 371444000000.0,
+      "net_income": 66968000000.0,
+      "net_margin": 0.18029097252883342,
+      "revenue_yoy": 0.000029615031513108292,
+      "free_cash_flow": 25042000000.0,
+      "roe": 0.09799332302692372,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 4,
+        "fail": 0,
+        "not_testable": 1
+      },
+      "card": "companies/BRK-B.json"
+    },
+    {
+      "ticker": "LLY",
+      "name": "ELI LILLY & Co",
+      "sector": "Life Sciences",
+      "sic_description": "Pharmaceutical Preparations",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "revenue": 65179000000.0,
+      "net_income": 20640000000.0,
+      "net_margin": 0.31666641096058545,
+      "revenue_yoy": 0.44703949559309986,
+      "free_cash_flow": 8972000000.0,
+      "roe": 1.01159114857745,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 5,
+        "fail": 0,
+        "not_testable": 5
+      },
+      "card": "companies/LLY.json"
+    },
+    {
+      "ticker": "WMT",
+      "name": "Walmart Inc.",
+      "sector": "Trade & Services",
+      "sic_description": "Retail-Variety Stores",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2026,
+      "period_end": "2026-01-31",
+      "revenue": 713163000000.0,
+      "net_income": 21893000000.0,
+      "net_margin": 0.03069845182658102,
+      "revenue_yoy": 0.047252142117667706,
+      "free_cash_flow": 14923000000.0,
+      "roe": 0.22969102449771808,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 5,
+        "fail": 0,
+        "not_testable": 5
+      },
+      "card": "companies/WMT.json"
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMORGAN CHASE & CO",
+      "sector": "Finance",
+      "sic_description": "National Commercial Banks",
+      "statement_type": "bank",
+      "latest_fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "revenue": 182447000000.0,
+      "net_income": 57048000000.0,
+      "net_margin": 0.31268258727192005,
+      "revenue_yoy": 0.027546238933068956,
+      "free_cash_flow": null,
+      "roe": 0.16133575416150545,
+      "not_meaningful": [
+        "free_cash_flow"
+      ],
+      "checks": {
+        "pass": 10,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/JPM.json"
+    },
+    {
+      "ticker": "AMD",
+      "name": "ADVANCED MICRO DEVICES INC",
+      "sector": "Manufacturing",
+      "sic_description": "Semiconductors & Related Devices",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2025,
+      "period_end": "2025-12-27",
+      "revenue": 34639000000.0,
+      "net_income": 4335000000.0,
+      "net_margin": 0.12514795461762754,
+      "revenue_yoy": 0.3433779329067288,
+      "free_cash_flow": 6735000000.0,
+      "roe": 0.07191022419069895,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 10,
+        "fail": 0,
+        "not_testable": 5
+      },
+      "card": "companies/AMD.json"
+    },
+    {
+      "ticker": "MU",
+      "name": "MICRON TECHNOLOGY INC",
+      "sector": "Manufacturing",
+      "sic_description": "Semiconductors & Related Devices",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2026,
+      "period_end": "2026-09-03",
+      "revenue": 133188000000.0,
+      "net_income": 84969000000.0,
+      "net_margin": 0.6379628795386971,
+      "revenue_yoy": 2.563272513243084,
+      "free_cash_flow": 58963000000.0,
+      "roe": 0.8825976535111637,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 15,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/MU.json"
+    },
+    {
+      "ticker": "V",
+      "name": "VISA INC.",
+      "sector": "Trade & Services",
+      "sic_description": "Services-Business Services, NEC",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2026,
+      "period_end": "2026-09-30",
+      "revenue": 45903000000.0,
+      "net_income": 23504000000.0,
+      "net_margin": 0.5120362503540073,
+      "revenue_yoy": 0.147575,
+      "free_cash_flow": 22057000000.0,
+      "roe": 0.6350716022696569,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 5,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/V.json"
+    },
+    {
+      "ticker": "XOM",
+      "name": "ExxonMobil Holdings Corp",
+      "sector": "Energy & Transportation",
+      "sic_description": "Petroleum Refining",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "revenue": 332238000000.0,
+      "net_income": 28844000000.0,
+      "net_margin": 0.08681728158729586,
+      "revenue_yoy": -0.049621694294663676,
+      "free_cash_flow": 23612000000.0,
+      "roe": 0.11028291444509655,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 5,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/XOM.json"
+    },
+    {
+      "ticker": "JNJ",
+      "name": "JOHNSON & JOHNSON",
+      "sector": "Life Sciences",
+      "sic_description": "Pharmaceutical Preparations",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2025,
+      "period_end": "2025-12-28",
+      "revenue": 94193000000.0,
+      "net_income": 26804000000.0,
+      "net_margin": 0.2845646704107524,
+      "revenue_yoy": 0.06048119251078021,
+      "free_cash_flow": 19698000000.0,
+      "roe": 0.35030124024726533,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 15,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/JNJ.json"
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard Inc",
+      "sector": "Trade & Services",
+      "sic_description": "Services-Business Services, NEC",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "revenue": 32791000000.0,
+      "net_income": 14968000000.0,
+      "net_margin": 0.45646671342746487,
+      "revenue_yoy": 0.16416373770724602,
+      "free_cash_flow": 17159000000.0,
+      "roe": 2.1049078891857684,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 10,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/MA.json"
+    },
+    {
+      "ticker": "ABBV",
+      "name": "AbbVie Inc.",
+      "sector": "Life Sciences",
+      "sic_description": "Pharmaceutical Preparations",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "revenue": 61160000000.0,
+      "net_income": 4226000000.0,
+      "net_margin": 0.06909744931327665,
+      "revenue_yoy": 0.08566762523520421,
+      "free_cash_flow": 17816000000.0,
+      "roe": null,
+      "not_meaningful": [
+        "roe"
+      ],
+      "checks": {
+        "pass": 5,
+        "fail": 0,
+        "not_testable": 5
+      },
+      "card": "companies/ABBV.json"
+    },
+    {
+      "ticker": "COST",
+      "name": "COSTCO WHOLESALE CORP /NEW",
+      "sector": "Trade & Services",
+      "sic_description": "Retail-Variety Stores",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2026,
+      "period_end": "2026-08-30",
+      "revenue": 303154000000.0,
+      "net_income": 9226000000.0,
+      "net_margin": 0.03043337709546963,
+      "revenue_yoy": 0.10143695387577889,
+      "free_cash_flow": 9382000000.0,
+      "roe": 0.284021118413964,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 10,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/COST.json"
+    },
+    {
+      "ticker": "KO",
+      "name": "COCA COLA CO",
+      "sector": "Manufacturing",
+      "sic_description": "Beverages",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "revenue": 47941000000.0,
+      "net_income": 13107000000.0,
+      "net_margin": 0.2733985523873094,
+      "revenue_yoy": 0.018699135164998548,
+      "free_cash_flow": 5296000000.0,
+      "roe": 0.45969311705392374,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 10,
+        "fail": 0,
+        "not_testable": 5
+      },
+      "card": "companies/KO.json"
+    },
+    {
+      "ticker": "CVX",
+      "name": "CHEVRON CORP",
+      "sector": "Energy & Transportation",
+      "sic_description": "Petroleum Refining",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "revenue": 189031000000.0,
+      "net_income": 12299000000.0,
+      "net_margin": 0.0650634022990938,
+      "revenue_yoy": -0.06785770641839917,
+      "free_cash_flow": 16592000000.0,
+      "roe": 0.07261016388797052,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 10,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/CVX.json"
+    },
+    {
+      "ticker": "PG",
+      "name": "PROCTER & GAMBLE Co",
+      "sector": "Industrial Applications and Services",
+      "sic_description": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2026,
+      "period_end": "2026-06-30",
+      "revenue": 87032000000.0,
+      "net_income": 16046000000.0,
+      "net_margin": 0.18436896773600514,
+      "revenue_yoy": 0.03260405296378899,
+      "free_cash_flow": 15147000000.0,
+      "roe": 0.30106477789764996,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 10,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/PG.json"
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "sector": "Technology",
+      "sic_description": "Services-Prepackaged Software",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "revenue": 4475446000.0,
+      "net_income": 1625033000.0,
+      "net_margin": 0.3630996776634105,
+      "revenue_yoy": 0.5618339093221549,
+      "free_cash_flow": 2100591000.0,
+      "roe": 0.26230214446614647,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 15,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/PLTR.json"
+    },
+    {
+      "ticker": "CSCO",
+      "name": "CISCO SYSTEMS, INC.",
+      "sector": "Technology",
+      "sic_description": "Computer Communications Equipment",
+      "statement_type": "standard",
+      "latest_fiscal_year": 2026,
+      "period_end": "2026-07-25",
+      "revenue": 63325000000.0,
+      "net_income": 13267000000.0,
+      "net_margin": 0.20950651401500198,
+      "revenue_yoy": 0.1177498499664631,
+      "free_cash_flow": 12767000000.0,
+      "roe": 0.2731858990198501,
+      "not_meaningful": [],
+      "checks": {
+        "pass": 15,
+        "fail": 0,
+        "not_testable": 0
+      },
+      "card": "companies/CSCO.json"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "revenue",
+      "label": "Revenue",
+      "unit": "USD",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: Revenues, RevenueFromContractWithCustomerExcludingAssessedTax, RevenueFromContractWithCustomerIncludingAssessedTax, RevenuesNetOfInterestExpense, SalesRevenueNet, SalesRevenueGoodsNet"
+    },
+    {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "unit": "USD",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: CostOfRevenue, CostOfGoodsAndServicesSold, CostOfGoodsSold, CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization"
+    },
+    {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "unit": "USD",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: GrossProfit"
+    },
+    {
+      "id": "operating_income",
+      "label": "Operating income",
+      "unit": "USD",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: OperatingIncomeLoss"
+    },
+    {
+      "id": "net_income",
+      "label": "Net income (attributable to parent)",
+      "unit": "USD",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: NetIncomeLoss, NetIncomeLossAvailableToCommonStockholdersBasic, ProfitLoss"
+    },
+    {
+      "id": "eps_basic",
+      "label": "EPS, basic",
+      "unit": "USD/shares",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: EarningsPerShareBasic, EarningsPerShareBasicAndDiluted"
+    },
+    {
+      "id": "eps_diluted",
+      "label": "EPS, diluted",
+      "unit": "USD/shares",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: EarningsPerShareDiluted, EarningsPerShareBasicAndDiluted"
+    },
+    {
+      "id": "weighted_diluted_shares",
+      "label": "Weighted average diluted shares",
+      "unit": "shares",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: WeightedAverageNumberOfDilutedSharesOutstanding, WeightedAverageNumberOfShareOutstandingBasicAndDiluted"
+    },
+    {
+      "id": "total_assets",
+      "label": "Total assets",
+      "unit": "USD",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: Assets"
+    },
+    {
+      "id": "current_assets",
+      "label": "Current assets",
+      "unit": "USD",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: AssetsCurrent"
+    },
+    {
+      "id": "total_liabilities",
+      "label": "Total liabilities",
+      "unit": "USD",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: Liabilities"
+    },
+    {
+      "id": "current_liabilities",
+      "label": "Current liabilities",
+      "unit": "USD",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: LiabilitiesCurrent"
+    },
+    {
+      "id": "equity",
+      "label": "Shareholders' equity (parent)",
+      "unit": "USD",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: StockholdersEquity, StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"
+    },
+    {
+      "id": "equity_incl_nci",
+      "label": "Total equity incl. noncontrolling interests",
+      "unit": "USD",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"
+    },
+    {
+      "id": "cash",
+      "label": "Cash and cash equivalents",
+      "unit": "USD",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: CashAndCashEquivalentsAtCarryingValue, CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents, Cash"
+    },
+    {
+      "id": "long_term_debt",
+      "label": "Long-term debt incl. current portion",
+      "unit": "USD",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: LongTermDebt, LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities"
+    },
+    {
+      "id": "short_term_debt",
+      "label": "Short-term borrowings",
+      "unit": "USD",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: ShortTermBorrowings, CommercialPaper, OtherShortTermBorrowings"
+    },
+    {
+      "id": "total_debt",
+      "label": "Total debt",
+      "unit": "USD",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: DebtLongtermAndShorttermCombinedAmount"
+    },
+    {
+      "id": "operating_cash_flow",
+      "label": "Operating cash flow",
+      "unit": "USD",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: NetCashProvidedByUsedInOperatingActivities, NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"
+    },
+    {
+      "id": "capex",
+      "label": "Capital expenditure",
+      "unit": "USD",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: PaymentsToAcquirePropertyPlantAndEquipment, PaymentsToAcquireProductiveAssets, PaymentsToAcquireOilAndGasPropertyAndEquipment, PaymentsToAcquireOtherPropertyPlantAndEquipment"
+    },
+    {
+      "id": "shares_outstanding",
+      "label": "Shares outstanding",
+      "unit": "shares",
+      "kind": "line_item",
+      "definition": "XBRL tags, in fallback order: CommonStockSharesOutstanding, dei:EntityCommonStockSharesOutstanding"
+    },
+    {
+      "id": "gross_margin",
+      "label": "Gross margin",
+      "unit": "ratio",
+      "kind": "ratio",
+      "definition": "Gross profit / revenue."
+    },
+    {
+      "id": "operating_margin",
+      "label": "Operating margin",
+      "unit": "ratio",
+      "kind": "ratio",
+      "definition": "Operating income / revenue."
+    },
+    {
+      "id": "net_margin",
+      "label": "Net margin",
+      "unit": "ratio",
+      "kind": "ratio",
+      "definition": "Net income / revenue."
+    },
+    {
+      "id": "roe",
+      "label": "Return on equity",
+      "unit": "ratio",
+      "kind": "ratio",
+      "definition": "Net income / average shareholders' equity (opening and closing). Not meaningful when equity is zero or negative."
+    },
+    {
+      "id": "roa",
+      "label": "Return on assets",
+      "unit": "ratio",
+      "kind": "ratio",
+      "definition": "Net income / average total assets."
+    },
+    {
+      "id": "debt_to_equity",
+      "label": "Debt to equity",
+      "unit": "ratio",
+      "kind": "ratio",
+      "definition": "Total debt / shareholders' equity."
+    },
+    {
+      "id": "current_ratio",
+      "label": "Current ratio",
+      "unit": "ratio",
+      "kind": "ratio",
+      "definition": "Current assets / current liabilities."
+    },
+    {
+      "id": "free_cash_flow",
+      "label": "Free cash flow",
+      "unit": "USD",
+      "kind": "ratio",
+      "definition": "Operating cash flow minus capital expenditure."
+    },
+    {
+      "id": "revenue_yoy",
+      "label": "Revenue growth",
+      "unit": "ratio",
+      "kind": "ratio",
+      "definition": "Revenue / prior-year revenue - 1."
+    },
+    {
+      "id": "net_income_yoy",
+      "label": "Net income growth",
+      "unit": "ratio",
+      "kind": "ratio",
+      "definition": "Net income / prior-year net income - 1. Not meaningful after a loss year."
+    }
+  ]
+}

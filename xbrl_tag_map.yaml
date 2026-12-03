@@ -1,0 +1,216 @@
+# XBRL tag map: one financial concept -> the us-gaap tags that can report it.
+#
+# How it is used (src/glaza/financials.py):
+#   * For every fiscal year, tags are tried top to bottom. The first tag with a value
+#     for that year wins, and the tag name is stored next to the value, so anyone can
+#     see where each number came from.
+#   * period: duration = a flow over the fiscal year (revenue, cash flow). Only facts
+#     covering 350-380 days count, which drops quarterly numbers that 10-Ks also contain.
+#     period: instant = a balance at fiscal year end (assets, equity).
+#   * Tags written as "dei:Name" are cover-page facts dated after year end. They are
+#     matched to the fiscal year through the 10-K that reported them, not by date.
+#   * No tag found -> the value stays missing (NaN) and is logged. Never zero.
+#
+# Derived values (computed in code, marked status "derived" on the website):
+#   gross_profit      = revenue - cost_of_revenue      (when GrossProfit is not reported)
+#   total_liabilities = liabilities_and_equity - equity_incl_nci (when Liabilities is not reported)
+#   long_term_debt    = long_term_debt_noncurrent + long_term_debt_current (when LongTermDebt is not reported)
+#   equity_incl_nci   = equity                         (when no noncontrolling interest is reported)
+#   total_debt        = long_term_debt + short_term_debt (when no total-debt tag is reported;
+#                       short-term lines that are not reported are left out and noted)
+
+concepts:
+  revenue:
+    label: Revenue
+    period: duration
+    unit: USD
+    tags:
+      - Revenues
+      - RevenueFromContractWithCustomerExcludingAssessedTax
+      - RevenueFromContractWithCustomerIncludingAssessedTax
+      - RevenuesNetOfInterestExpense          # banks: total net revenue
+      - SalesRevenueNet                        # pre-2018 filings
+      - SalesRevenueGoodsNet
+
+  cost_of_revenue:
+    label: Cost of revenue
+    period: duration
+    unit: USD
+    tags:
+      - CostOfRevenue
+      - CostOfGoodsAndServicesSold
+      - CostOfGoodsSold
+      - CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization
+
+  gross_profit:
+    label: Gross profit
+    period: duration
+    unit: USD
+    tags:
+      - GrossProfit
+
+  operating_income:
+    label: Operating income
+    period: duration
+    unit: USD
+    tags:
+      - OperatingIncomeLoss
+
+  net_income:
+    label: Net income (attributable to parent)
+    period: duration
+    unit: USD
+    tags:
+      - NetIncomeLoss
+      - NetIncomeLossAvailableToCommonStockholdersBasic
+      - ProfitLoss                             # includes noncontrolling interests
+
+  eps_basic:
+    label: EPS, basic
+    period: duration
+    unit: USD/shares
+    tags:
+      - EarningsPerShareBasic
+      - EarningsPerShareBasicAndDiluted
+
+  eps_diluted:
+    label: EPS, diluted
+    period: duration
+    unit: USD/shares
+    tags:
+      - EarningsPerShareDiluted
+      - EarningsPerShareBasicAndDiluted
+
+  weighted_diluted_shares:
+    label: Weighted average diluted shares
+    period: duration
+    unit: shares
+    tags:
+      - WeightedAverageNumberOfDilutedSharesOutstanding
+      - WeightedAverageNumberOfShareOutstandingBasicAndDiluted
+
+  total_assets:
+    label: Total assets
+    period: instant
+    unit: USD
+    tags:
+      - Assets
+
+  current_assets:
+    label: Current assets
+    period: instant
+    unit: USD
+    tags:
+      - AssetsCurrent
+
+  total_liabilities:
+    label: Total liabilities
+    period: instant
+    unit: USD
+    tags:
+      - Liabilities
+
+  current_liabilities:
+    label: Current liabilities
+    period: instant
+    unit: USD
+    tags:
+      - LiabilitiesCurrent
+
+  liabilities_and_equity:
+    label: Total liabilities and equity
+    period: instant
+    unit: USD
+    tags:
+      - LiabilitiesAndStockholdersEquity
+
+  equity:
+    label: Shareholders' equity (parent)
+    period: instant
+    unit: USD
+    tags:
+      - StockholdersEquity
+      # AVGO, JNJ, PG and V tag total equity only in the incl.-NCI version
+      - StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+
+  equity_incl_nci:
+    label: Total equity incl. noncontrolling interests
+    period: instant
+    unit: USD
+    tags:
+      - StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+
+  cash:
+    label: Cash and cash equivalents
+    period: instant
+    unit: USD
+    tags:
+      - CashAndCashEquivalentsAtCarryingValue
+      - CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+      - Cash
+
+  long_term_debt:
+    label: Long-term debt incl. current portion
+    period: instant
+    unit: USD
+    tags:
+      - LongTermDebt
+      - LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities
+
+  long_term_debt_noncurrent:
+    label: Long-term debt, noncurrent
+    period: instant
+    unit: USD
+    tags:
+      - LongTermDebtNoncurrent
+      - LongTermDebtAndCapitalLeaseObligations
+
+  long_term_debt_current:
+    label: Long-term debt, current portion
+    period: instant
+    unit: USD
+    tags:
+      - LongTermDebtCurrent
+      - LongTermDebtAndCapitalLeaseObligationsCurrent
+
+  short_term_debt:
+    label: Short-term borrowings
+    period: instant
+    unit: USD
+    tags:
+      - ShortTermBorrowings
+      - CommercialPaper
+      - OtherShortTermBorrowings
+
+  total_debt:
+    label: Total debt
+    period: instant
+    unit: USD
+    tags:
+      - DebtLongtermAndShorttermCombinedAmount   # V, LLY, AVGO report the total directly
+
+  operating_cash_flow:
+    label: Operating cash flow
+    period: duration
+    unit: USD
+    tags:
+      - NetCashProvidedByUsedInOperatingActivities
+      - NetCashProvidedByUsedInOperatingActivitiesContinuingOperations
+
+  capex:
+    label: Capital expenditure
+    period: duration
+    unit: USD
+    tags:
+      - PaymentsToAcquirePropertyPlantAndEquipment
+      - PaymentsToAcquireProductiveAssets
+      - PaymentsToAcquireOilAndGasPropertyAndEquipment
+      - PaymentsToAcquireOtherPropertyPlantAndEquipment   # LLY
+
+  shares_outstanding:
+    label: Shares outstanding
+    period: instant
+    unit: shares
+    tags:
+      - CommonStockSharesOutstanding
+      - dei:EntityCommonStockSharesOutstanding   # cover page, dated after year end

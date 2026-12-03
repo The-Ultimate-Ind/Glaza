@@ -1,0 +1,261 @@
+{
+  "$defs": {
+    "IndexEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "ticker": {
+          "title": "Ticker",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "sector": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Sector"
+        },
+        "sic_description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Sic Description"
+        },
+        "statement_type": {
+          "enum": [
+            "standard",
+            "bank",
+            "insurer"
+          ],
+          "title": "Statement Type",
+          "type": "string"
+        },
+        "latest_fiscal_year": {
+          "title": "Latest Fiscal Year",
+          "type": "integer"
+        },
+        "period_end": {
+          "format": "date",
+          "title": "Period End",
+          "type": "string"
+        },
+        "revenue": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Revenue"
+        },
+        "net_income": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Net Income"
+        },
+        "net_margin": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Net Margin"
+        },
+        "revenue_yoy": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Revenue Yoy"
+        },
+        "free_cash_flow": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Free Cash Flow"
+        },
+        "roe": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Roe"
+        },
+        "not_meaningful": {
+          "description": "Metric ids above that are null because they are not meaningful for this company (shown as n/m), as opposed to not reported",
+          "items": {
+            "type": "string"
+          },
+          "title": "Not Meaningful",
+          "type": "array"
+        },
+        "checks": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "description": "Data-check results across all fiscal years in the card",
+          "propertyNames": {
+            "enum": [
+              "pass",
+              "fail",
+              "not_testable"
+            ]
+          },
+          "title": "Checks",
+          "type": "object"
+        },
+        "card": {
+          "description": "Path of the company card, relative to index.json",
+          "title": "Card",
+          "type": "string"
+        }
+      },
+      "required": [
+        "ticker",
+        "name",
+        "sector",
+        "sic_description",
+        "statement_type",
+        "latest_fiscal_year",
+        "period_end",
+        "revenue",
+        "net_income",
+        "net_margin",
+        "revenue_yoy",
+        "free_cash_flow",
+        "roe",
+        "not_meaningful",
+        "checks",
+        "card"
+      ],
+      "title": "IndexEntry",
+      "type": "object"
+    },
+    "MetricInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "unit": {
+          "enum": [
+            "USD",
+            "USD/shares",
+            "shares",
+            "ratio"
+          ],
+          "title": "Unit",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "line_item",
+            "ratio"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "definition": {
+          "title": "Definition",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "label",
+        "unit",
+        "kind",
+        "definition"
+      ],
+      "title": "MetricInfo",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "0.2.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "generated_at": {
+      "format": "date-time",
+      "title": "Generated At",
+      "type": "string"
+    },
+    "data_as_of": {
+      "description": "Date the SEC data was downloaded",
+      "format": "date",
+      "title": "Data As Of",
+      "type": "string"
+    },
+    "fiscal_years_per_company": {
+      "title": "Fiscal Years Per Company",
+      "type": "integer"
+    },
+    "companies": {
+      "items": {
+        "$ref": "#/$defs/IndexEntry"
+      },
+      "title": "Companies",
+      "type": "array"
+    },
+    "metrics": {
+      "items": {
+        "$ref": "#/$defs/MetricInfo"
+      },
+      "title": "Metrics",
+      "type": "array"
+    }
+  },
+  "required": [
+    "generated_at",
+    "data_as_of",
+    "fiscal_years_per_company",
+    "companies",
+    "metrics"
+  ],
+  "title": "SiteIndex",
+  "type": "object"
+}

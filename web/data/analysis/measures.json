@@ -1,0 +1,522 @@
+{
+  "measures": [
+    {
+      "id": "cyber_risk",
+      "name": "Cybersecurity risk exposure",
+      "enabled": true,
+      "definition": "How exposed the company looks to cybersecurity risk, given what it discloses about governance (board oversight, CISO), risk-management process, third-party risk, frameworks used, and past incidents.",
+      "sections_to_read": [
+        "item_1c",
+        "item_1a"
+      ],
+      "requires_sections": [
+        "item_1c"
+      ],
+      "selection": "keywords",
+      "keywords": [
+        "cybersecurity",
+        "cyber",
+        "information security",
+        "data breach",
+        "CISO",
+        "NIST",
+        "ransomware",
+        "unauthorized access",
+        "third-party service provider",
+        "incident"
+      ],
+      "rubric": {
+        "0-2": "A material incident with lasting effect is disclosed, or there is no described oversight or process.",
+        "3-4": "Generic process only, no named responsible role, or incidents described vaguely with possible material effect.",
+        "5-6": "Board committee and responsible role named, standard process, no material incident; few specifics.",
+        "7-8": "Clear oversight and reporting line, experienced CISO, testing or framework named, third-party risk covered, no material incident.",
+        "9-10": "All of 7-8 with specific, verifiable detail (reporting frequency, exercises, framework alignment, vendor program) and an explicit no-material-impact statement."
+      },
+      "created": null,
+      "prompt_file": null
+    },
+    {
+      "id": "esg_commitment",
+      "name": "ESG / sustainability commitment",
+      "enabled": true,
+      "definition": "How specific and substantive the 10-K's own disclosure of environmental, social and governance commitments is. Rates disclosure in this filing, not actual performance.",
+      "sections_to_read": [
+        "item_1",
+        "item_1a",
+        "item_7"
+      ],
+      "requires_sections": [],
+      "selection": "keywords",
+      "keywords": [
+        "sustainability",
+        "environmental",
+        "ESG",
+        "emissions",
+        "renewable",
+        "carbon",
+        "net zero",
+        "inclusion",
+        "community",
+        "human rights",
+        "responsible",
+        "recycl"
+      ],
+      "rubric": {
+        "0-2": "Sustainability is absent or only named as a risk or cost.",
+        "3-4": "General statements of intent, no goals or programs.",
+        "5-6": "Named programs or policies in at least one of E, S or G, without measurable goals.",
+        "7-8": "Programs in two or more of E, S and G, with at least one measurable goal or result.",
+        "9-10": "Measurable goals with dates and reported progress in most of E, S and G."
+      },
+      "created": null,
+      "prompt_file": null
+    },
+    {
+      "id": "climate_risk",
+      "name": "Climate-related risk",
+      "enabled": true,
+      "definition": "Exposure of the business to climate-related physical risk (weather, water, sea level) and transition risk (carbon rules, demand shifts), as disclosed.",
+      "sections_to_read": [
+        "item_1a",
+        "item_1",
+        "item_7"
+      ],
+      "requires_sections": [],
+      "selection": "keywords",
+      "keywords": [
+        "climate",
+        "greenhouse",
+        "emissions",
+        "carbon",
+        "weather",
+        "hurricane",
+        "drought",
+        "water scarcity",
+        "transition",
+        "low-carbon",
+        "natural disaster"
+      ],
+      "rubric": {
+        "0-2": "Climate or carbon policy threatens the core business model or reserves.",
+        "3-4": "Several material, specific physical or transition exposures with limited mitigation.",
+        "5-6": "Real but ordinary exposure, partly mitigated.",
+        "7-8": "Limited exposure, mostly indirect or reputational.",
+        "9-10": "Exposure described as minor, or the company is clearly favored by the transition."
+      },
+      "created": null,
+      "prompt_file": null
+    },
+    {
+      "id": "mdna_tone",
+      "name": "Management tone / optimism in MD&A",
+      "enabled": true,
+      "definition": "How positive management's own discussion of results and outlook is, judged on the wording and the drivers it gives, not on your view of the numbers.",
+      "sections_to_read": [
+        "item_7"
+      ],
+      "requires_sections": [],
+      "selection": "lead",
+      "keywords": [
+        "increase",
+        "decrease",
+        "growth",
+        "decline",
+        "strong",
+        "record",
+        "challenging",
+        "headwind",
+        "expect",
+        "outlook",
+        "uncertainty",
+        "improved",
+        "adverse"
+      ],
+      "rubric": {
+        "0-2": "Dominated by deterioration, losses, doubt or crisis wording.",
+        "3-4": "More negative than positive drivers; cautious outlook.",
+        "5-6": "Balanced or purely factual.",
+        "7-8": "Mostly positive drivers, with challenges acknowledged.",
+        "9-10": "Strongly positive throughout, with confident forward statements."
+      },
+      "created": null,
+      "prompt_file": null
+    },
+    {
+      "id": "strategic_clarity",
+      "name": "Strategic clarity",
+      "enabled": true,
+      "definition": "How clearly the filing states what the company is trying to do, where it will invest and how it will know it is working.",
+      "sections_to_read": [
+        "item_1",
+        "item_7"
+      ],
+      "requires_sections": [],
+      "selection": "lead",
+      "keywords": [
+        "strategy",
+        "strategic",
+        "priorities",
+        "objective",
+        "focus",
+        "invest",
+        "long-term",
+        "initiative",
+        "mission",
+        "vision"
+      ],
+      "rubric": {
+        "0-2": "No identifiable strategy beyond describing products.",
+        "3-4": "Generic aims that would fit any company.",
+        "5-6": "A recognisable strategy, with few priorities or actions.",
+        "7-8": "Named priorities linked to specific investments or actions.",
+        "9-10": "Named priorities, actions and measurable targets or milestones."
+      },
+      "created": null,
+      "prompt_file": null
+    },
+    {
+      "id": "competitive_position",
+      "name": "Competitive position / moat",
+      "enabled": true,
+      "definition": "Strength and durability of the competitive position as disclosed: scale, brand, switching costs, network effects, patents, against the competition described.",
+      "sections_to_read": [
+        "item_1",
+        "item_1a"
+      ],
+      "requires_sections": [],
+      "selection": "keywords",
+      "keywords": [
+        "compet",
+        "market share",
+        "leading",
+        "brand",
+        "patent",
+        "differentiat",
+        "switching",
+        "barrier",
+        "scale",
+        "intellectual property",
+        "pricing pressure"
+      ],
+      "rubric": {
+        "0-2": "Weak or eroding position, intense competition, no stated advantage.",
+        "3-4": "Strong competitors and pricing pressure, few durable advantages.",
+        "5-6": "Solid position with some advantages, and clear threats.",
+        "7-8": "Leading position with named durable advantages; threats manageable.",
+        "9-10": "Dominant position with several durable, specific advantages."
+      },
+      "created": null,
+      "prompt_file": null
+    },
+    {
+      "id": "customer_concentration",
+      "name": "Customer concentration risk",
+      "enabled": true,
+      "definition": "Dependence on a small number of customers or channels, as disclosed.",
+      "sections_to_read": [
+        "item_1",
+        "item_1a",
+        "item_7"
+      ],
+      "requires_sections": [],
+      "selection": "keywords",
+      "keywords": [
+        "customer",
+        "customers accounted",
+        "10%",
+        "concentration",
+        "largest customer",
+        "significant portion",
+        "distributor",
+        "reseller",
+        "limited number"
+      ],
+      "rubric": {
+        "0-2": "One or very few customers are critical (over about 40% of revenue).",
+        "3-4": "A few customers make up a large share (about 20-40%).",
+        "5-6": "Some concentration (one customer near or above 10%) or heavy reliance on one channel.",
+        "7-8": "Limited concentration; no customer above 10%, or it is minor.",
+        "9-10": "Explicitly diversified, mass-market or very broad customer base."
+      },
+      "created": null,
+      "prompt_file": null
+    },
+    {
+      "id": "supply_chain_risk",
+      "name": "Supply-chain dependency risk",
+      "enabled": true,
+      "definition": "Dependence on single or limited suppliers, specific regions, logistics or scarce inputs, as disclosed.",
+      "sections_to_read": [
+        "item_1a",
+        "item_1",
+        "item_7"
+      ],
+      "requires_sections": [],
+      "selection": "keywords",
+      "keywords": [
+        "supplier",
+        "supply chain",
+        "single source",
+        "sole source",
+        "shortage",
+        "raw material",
+        "manufactur",
+        "logistics",
+        "component",
+        "foundry",
+        "contract manufacturer"
+      ],
+      "rubric": {
+        "0-2": "Critical dependence on a sole supplier or region with little alternative.",
+        "3-4": "Several limited-source inputs or concentrated manufacturing.",
+        "5-6": "Ordinary dependence, some diversification.",
+        "7-8": "Diversified supply with minor dependencies.",
+        "9-10": "Supply chain described as immaterial or fully diversified."
+      },
+      "created": null,
+      "prompt_file": null
+    },
+    {
+      "id": "legal_regulatory_risk",
+      "name": "Regulatory and legal risk",
+      "enabled": true,
+      "definition": "Exposure to litigation, investigations and regulation, as disclosed.",
+      "sections_to_read": [
+        "item_1a",
+        "item_3",
+        "item_1",
+        "item_7"
+      ],
+      "requires_sections": [],
+      "selection": "keywords",
+      "keywords": [
+        "litigation",
+        "regulat",
+        "antitrust",
+        "investigation",
+        "lawsuit",
+        "legal proceeding",
+        "fine",
+        "penalt",
+        "compliance",
+        "class action",
+        "DOJ",
+        "FTC",
+        "European Commission"
+      ],
+      "rubric": {
+        "0-2": "Cases or rules that could force a change of business model or break-up.",
+        "3-4": "Several major active proceedings or strict pending regulation.",
+        "5-6": "Heavy but normal regulation, some notable proceedings.",
+        "7-8": "Routine matters, no material proceedings highlighted.",
+        "9-10": "Little regulation and no material proceedings."
+      },
+      "created": null,
+      "prompt_file": null
+    },
+    {
+      "id": "innovation",
+      "name": "Innovation / R&D emphasis",
+      "enabled": true,
+      "definition": "How central and concrete innovation and R&D are in the filing: spending, pipeline, new products, patents.",
+      "sections_to_read": [
+        "item_1",
+        "item_7"
+      ],
+      "requires_sections": [],
+      "selection": "keywords",
+      "keywords": [
+        "research and development",
+        "R&D",
+        "innovation",
+        "new product",
+        "pipeline",
+        "patent",
+        "artificial intelligence",
+        "technology",
+        "develop"
+      ],
+      "rubric": {
+        "0-2": "Innovation hardly mentioned.",
+        "3-4": "Mentioned generically, with no programs or amounts.",
+        "5-6": "Real programs or spending described, not central.",
+        "7-8": "Central to the business, with named programs and spending.",
+        "9-10": "The core of the business, with large or rising spending and specific results or pipeline."
+      },
+      "created": null,
+      "prompt_file": null
+    },
+    {
+      "id": "financial_health",
+      "name": "Financial health and liquidity narrative",
+      "enabled": true,
+      "definition": "Strength of liquidity and financial condition as management describes it: cash generation, sources and uses, capital returns, adequacy of funds.",
+      "sections_to_read": [
+        "item_7"
+      ],
+      "requires_sections": [],
+      "selection": "keywords",
+      "keywords": [
+        "liquidity",
+        "cash flow",
+        "cash and cash equivalents",
+        "capital resources",
+        "sufficient",
+        "repurchase",
+        "dividend",
+        "credit facility",
+        "working capital",
+        "fund"
+      ],
+      "rubric": {
+        "0-2": "Doubt about meeting obligations or going concern.",
+        "3-4": "Tight liquidity or reliance on new financing.",
+        "5-6": "Adequate liquidity with notable constraints.",
+        "7-8": "Strong cash generation and sources that comfortably cover needs.",
+        "9-10": "Very strong liquidity and cash generation, large optional capital returns."
+      },
+      "created": null,
+      "prompt_file": null
+    },
+    {
+      "id": "debt_refinancing_risk",
+      "name": "Debt and refinancing risk",
+      "enabled": true,
+      "definition": "Risk from the level, cost, maturity and covenants of debt and from access to credit markets, as disclosed.",
+      "sections_to_read": [
+        "item_7",
+        "item_7a",
+        "item_1a"
+      ],
+      "requires_sections": [],
+      "selection": "keywords",
+      "keywords": [
+        "debt",
+        "notes",
+        "maturit",
+        "refinanc",
+        "covenant",
+        "credit rating",
+        "interest rate",
+        "borrow",
+        "commercial paper",
+        "indebtedness",
+        "term loan"
+      ],
+      "rubric": {
+        "0-2": "Debt load, covenants or maturities threaten the company.",
+        "3-4": "Heavy debt, near maturities or rating pressure highlighted as a risk.",
+        "5-6": "Significant but manageable debt with ordinary rate exposure.",
+        "7-8": "Moderate debt, strong ratings, spread maturities.",
+        "9-10": "Little or no debt, or debt clearly immaterial."
+      },
+      "created": null,
+      "prompt_file": null
+    },
+    {
+      "id": "geopolitical_exposure",
+      "name": "Geographic / geopolitical exposure",
+      "enabled": true,
+      "definition": "Exposure to specific countries, trade restrictions, tariffs, sanctions, conflict and currency, as disclosed.",
+      "sections_to_read": [
+        "item_1a",
+        "item_1",
+        "item_7"
+      ],
+      "requires_sections": [],
+      "selection": "keywords",
+      "keywords": [
+        "China",
+        "Taiwan",
+        "tariff",
+        "export control",
+        "sanction",
+        "geopolitical",
+        "Russia",
+        "Ukraine",
+        "international",
+        "foreign currency",
+        "trade",
+        "Middle East"
+      ],
+      "rubric": {
+        "0-2": "Critical revenue or production depends on a region with active restrictions or conflict.",
+        "3-4": "Large, specific exposure to contested regions or trade rules.",
+        "5-6": "Broad international exposure with ordinary risks.",
+        "7-8": "Limited foreign exposure or well diversified.",
+        "9-10": "Essentially domestic, with minor exposure."
+      },
+      "created": null,
+      "prompt_file": null
+    },
+    {
+      "id": "human_capital",
+      "name": "Human capital and talent risk",
+      "enabled": true,
+      "definition": "Risk from attracting, keeping and managing people: key-person reliance, talent competition, labor relations, safety, as disclosed.",
+      "sections_to_read": [
+        "item_1",
+        "item_1a"
+      ],
+      "requires_sections": [],
+      "selection": "keywords",
+      "keywords": [
+        "employees",
+        "talent",
+        "retention",
+        "key personnel",
+        "union",
+        "labor",
+        "workforce",
+        "human capital",
+        "turnover",
+        "recruit",
+        "collective bargaining",
+        "safety"
+      ],
+      "rubric": {
+        "0-2": "Serious labor conflict, loss of key people or inability to hire.",
+        "3-4": "Strong key-person reliance or talent shortage described as material.",
+        "5-6": "Ordinary talent risk with standard programs.",
+        "7-8": "Detailed programs and evidence of engagement or low risk.",
+        "9-10": "Detailed programs with measured results and no notable labor risk."
+      },
+      "created": null,
+      "prompt_file": null
+    },
+    {
+      "id": "governance_controls",
+      "name": "Governance and internal-control quality",
+      "enabled": true,
+      "definition": "Quality of governance and internal control over financial reporting as disclosed: effectiveness conclusion, material weaknesses, changes in controls, related risks.",
+      "sections_to_read": [
+        "item_9a",
+        "item_10",
+        "item_1a"
+      ],
+      "requires_sections": [],
+      "selection": "keywords",
+      "keywords": [
+        "internal control",
+        "disclosure controls",
+        "effective",
+        "material weakness",
+        "audit",
+        "board of directors",
+        "code of conduct",
+        "dual class",
+        "voting control",
+        "governance"
+      ],
+      "rubric": {
+        "0-2": "Material weakness or ineffective controls.",
+        "3-4": "Past weakness recently fixed, or serious governance concerns disclosed.",
+        "5-6": "Controls effective, with little else disclosed, or concentrated voting control.",
+        "7-8": "Controls effective, auditor attestation, clear governance disclosure.",
+        "9-10": "All of 7-8 with detailed governance and no related risk factors."
+      },
+      "created": null,
+      "prompt_file": null
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glaza · Methodology</title>
+  <meta name="description" content="How Glaza builds deterministic numbers, quote-verified AI scores, and caching.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='24' height='24' rx='6' fill='url(%23g)'/%3E%3Cpath d='M4 12s3-5 8-5 8 5 8 5-3 5-8 5-8-5-8-5z' fill='none' stroke='white' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='12' r='2.3' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <main class="container">
+    <div class="page-head">
+      <span class="eyebrow">Methodology &amp; limitations</span>
+      <h1>Rules for the numbers, AI only for the text</h1>
+      <p class="lead">Structured XBRL financial facts go through fixed, tested rules.
+        Only unstructured 10-K narrative goes to an AI model, and every AI score
+        must cite character-verified quotes from the filing.</p>
+    </div>
+
+    <section class="section">
+      <div class="section-head"><h2>Pipeline</h2>
+        <p>Antigravity-native CLI &amp; skills; the dashboard reads validated JSON.</p></div>
+      <div class="pipeline">
+        <div class="lane">
+          <span class="lane-name">V1 · deterministic numbers</span>
+          <div class="step"><b>SEC EDGAR</b><span>submissions + XBRL companyfacts APIs</span></div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="step"><b>glaza fetch</b><span>permanent disk cache, ≤ 5 req/s</span></div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="step"><b>glaza extract</b><span>tag map, dedup, ratios, DuckDB</span></div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="step"><b>glaza export</b><span>validated company JSON cards</span></div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="step strong"><b>Glaza UI</b><span>static + local API dashboard</span></div>
+        </div>
+        <div class="lane v2">
+          <span class="lane-name">V2 · quote-verified text</span>
+          <div class="step"><b>10-K HTML</b><span>Items 1, 1A, 1C, 2, 3, 7, 7A, 9A, 10</span></div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="step"><b>glaza score plan</b><span>passages + rubric + JSON schema</span></div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="step ai"><b>Antigravity / Gemini</b><span>scheduled skill, Gemini API, or Ollama</span></div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="step"><b>verify.py</b><span>exact substring + char span check</span></div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="step"><b>glaza score build</b><span>context-enriched output/*.json</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2>What is computed and what is AI</h2></div>
+      <div class="card"><div class="table-wrap"><table class="data">
+        <thead><tr><th>Part of the profile</th><th>Source</th><th>Method</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Identity, SIC code, fiscal year end</td><td>SEC submissions API</td><td>Rules</td><td><span class="badge accent">Live</span></td></tr>
+          <tr><td>Financial line items</td><td>SEC XBRL companyfacts</td><td>Rules (tag map)</td><td><span class="badge accent">Live</span></td></tr>
+          <tr><td>Ratios and growth</td><td>Line items above</td><td>Formulas</td><td><span class="badge accent">Live</span></td></tr>
+          <tr><td>Data checks</td><td>Line items above</td><td>Rules</td><td><span class="badge accent">Live</span></td></tr>
+          <tr><td>Qualitative scores and evidence</td><td>10-K text</td><td>Antigravity / Gemini with verified quotes</td><td><span class="badge accent">Live</span></td></tr>
+        </tbody></table></div></div>
+    </section>
+
+    <section class="section grid grid-2">
+      <div>
+        <div class="section-head"><h2>Rules for the numbers</h2></div>
+        <div class="card card-pad">
+          <ol class="rule-list">
+            <li><span class="n">1</span><span><b>Annual values only.</b> Facts from 10-K filings that cover 350–380 days (flows) or a fiscal year end (balances). Quarterly figures inside 10-Ks are dropped.</span></li>
+            <li><span class="n">2</span><span><b>Fiscal year from the period.</b> XBRL's <code>fy</code> field labels the filing, so a FY2025 10-K tags its FY2023 comparatives as 2025. Each period takes the label of the 10-K that reports it as its own year.</span></li>
+            <li><span class="n">3</span><span><b>Restatements win.</b> When several filings report the same period, the most recently filed value is used.</span></li>
+            <li><span class="n">4</span><span><b>Tag fallbacks, recorded.</b> One concept can use several XBRL tags; the first available in a fixed order is used, and the tag is shown on hover.</span></li>
+            <li><span class="n">5</span><span><b>Derived, and labelled.</b> A few totals are derived when not tagged (for example gross profit = revenue − cost of revenue) and marked <b>d</b>.</span></li>
+            <li><span class="n">6</span><span><b>Banks and insurers flagged.</b> By SIC code; ratios that do not apply are shown as n/m instead of being forced.</span></li>
+            <li><span class="n">7</span><span><b>Missing stays missing.</b> Nothing is filled with zero; every gap keeps its reason.</span></li>
+          </ol>
+        </div>
+      </div>
+      <div>
+        <div class="section-head"><h2>Data quality</h2><p id="dq-note">Computed from all company cards.</p></div>
+        <div class="grid grid-2" id="dq-stats"></div>
+        <div class="card" style="margin-top:16px"><div class="table-wrap" id="coverage"></div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2>Limitations</h2></div>
+      <div class="card card-pad prose">
+        <p><strong>XBRL is what the company tagged.</strong> Values follow each company's own tagging. A number can differ from a data vendor's figure when the company uses an unusual tag or when vendors adjust it.</p>
+        <p><strong>Fiscal years do not line up.</strong> Apple's year ends in September, Microsoft's in June and Walmart's in January, so "latest fiscal year" compares different calendar periods.</p>
+        <p><strong>A missing value has two possible causes.</strong> Some lines do not exist: Chevron, Exxon, Johnson &amp; Johnson and Lilly present no operating income line, and Visa and Mastercard no cost of revenue. Others are in the filing but not under an XBRL tag we read: Berkshire&rsquo;s borrowings, Visa&rsquo;s diluted EPS and Exxon&rsquo;s average share count. Both show as &mdash;.</p>
+        <p><strong>Debt excludes leases.</strong> Total debt is long-term debt including its current portion plus short-term borrowings, or the company's own total when it tags one.</p>
+        <p><strong>AI scores measure disclosure, not performance.</strong> An ESG score rates how specific and complete the 10-K's ESG disclosure is, not how sustainable the company is. Scores come with their quotes and a confidence level.</p>
+        <p><strong>AI scores are judgements.</strong> Code proves that every quote exists verbatim in the filing. It cannot prove that the quote supports the score, or that another model would give the same number. In <code>passages</code> mode the AI reads keyword-selected excerpts, so &ldquo;not disclosed&rdquo; can also mean a passage was not selected.</p>
+        <p><strong>Item 1C exists only for fiscal years ending on or after December 15, 2023.</strong> Cybersecurity is &ldquo;not disclosed&rdquo; before that by rule, even where risk factors mention it.</p>
+        <p><strong>Not investment advice.</strong> Built for transparent financial research and engineering demonstration.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2>Sources</h2></div>
+      <div class="card card-pad prose">
+        <p><a href="https://www.sec.gov/search-filings/edgar-application-programming-interfaces" target="_blank" rel="noopener">SEC EDGAR APIs</a>: <code>data.sec.gov/submissions</code> for identity and filings, <code>data.sec.gov/api/xbrl/companyfacts</code> for financial facts, and <code>sec.gov/files/company_tickers.json</code> for ticker-to-CIK mapping.</p>
+        <p>Every company page links directly to the original 10-K documents on SEC.gov.</p>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="assets/methodology.js"></script>
+</body>
+</html>
