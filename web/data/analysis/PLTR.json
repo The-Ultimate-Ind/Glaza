@@ -1262,7 +1262,823 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-10T06:47:28+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 8,
+            "summary": "Palantir discloses an experienced CISO (>15 years, CS/MBA/certs), direct Board oversight, regular risk-modeling exercises, FedRAMP-related external audits, vendor onboarding/renewal reviews, and an explicit no-material-impact statement. Lack of fixed Board briefing frequency and heightened nation-state targeting from conflict-zone support keep it at 8 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "External assessments are conducted by independent assessors, consultants, or auditors, as relevant, and occur regularly in order to maintain our certifications and accreditations with certain compliance regimes (for example, FedRAMP).",
+                "char_start": 1834,
+                "char_end": 2068,
+                "context": {
+                  "before": "legal and compliance, where necessary in assessing and reviewing risks and identifying actions to be taken. As part of our overall approach to risk management, we monitor and evaluate the sufficiency of our policies, processes and controls, including with respect to cybersecurity risks and process.",
+                  "paragraph": "Regular assessments and reviews, both internal and independent, are conducted on Palantir information assets and networks, including systems, devices, applications, and related computing resources, to evaluate potential risks and vulnerabilities, identify actions to be taken, and evaluate the effectiveness of our cybersecurity program and controls. Risk management exercises occur regularly, and in response to changes in Company operations, risk landscape, and threat actor activities using threat modeling, risk forecasting, and other techniques to identify where investments in security should be made. Internal assessments occur based on results from risk management exercises, changes in infrastructure, cybersecurity risks, threat actor activity, and in response to other internal or external events. External assessments are conducted by independent assessors, consultants, or auditors, as relevant, and occur regularly in order to maintain our certifications and accreditations with certain compliance regimes (for example, FedRAMP).",
+                  "after": "We also provide employees with policies and training in areas such as ethics, corruption, information security, social engineering, data protection, and compliance, and with regular updates on the cybersecurity program and potential threats.",
+                  "quote_start_in_paragraph": 809,
+                  "quote_end_in_paragraph": 1043
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "Our Chief Information Security Officer in turn provides periodic briefings to our Board of Directors regarding our company’s cybersecurity risks and activities",
+                "char_start": 4927,
+                "char_end": 5086,
+                "context": {
+                  "before": "Risk is inherent with every business, and we face a number of risks, including strategic, financial, business and operational, legal and compliance, and reputational. We have designed and implemented processes to manage risk in our operations. Management is responsible for the day-to-day management of risks we face, while our Board of Directors, as a whole and assisted by its committees, has responsibility for the oversight of risk management. Our Board of Directors administers its cybersecurity risk oversight function directly and may choose to administer this function through its committees as well.",
+                  "paragraph": "Our Chief Information Security Officer oversees our cybersecurity program, policies and processes, including those described in “Risk Management and Strategy” above, and works with the information security team and other stakeholders on the prevention, detection, mitigation, response and remediation of cybersecurity incidents, as applicable. As our information security team monitors the security and effectiveness of our policies and processes, they also work to keep the Chief Information Security Officer and other members of leadership informed of critical incidents, process updates, or other material details, in accordance with our internal reporting structure. Our Chief Information Security Officer in turn provides periodic briefings to our Board of Directors regarding our company’s cybersecurity risks and activities, which would include recent material cybersecurity incidents and related responses, if any, changes to the risk landscape, and updates or changes to the cybersecurity program. Our current Chief Information Security Officer has over 15 years of systems engineering and technical cybersecurity experience, and holds an undergraduate degree in computer science and a graduate degree in business administration. He has also completed graduate-level courses in computer science, and holds certifications in information security. The information security team includes employees with broad ranging experience in cybersecurity threat assessments and detection, incident response, and mitigation and management of various types of threats, including from insiders and nation-state actors.",
+                  "after": "",
+                  "quote_start_in_paragraph": 671,
+                  "quote_end_in_paragraph": 830
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "To date, our business strategy, results of operations, and financial condition have not been materially affected by cybersecurity incidents.",
+                "char_start": 3243,
+                "char_end": 3383,
+                "context": {
+                  "before": "Additionally, Palantir utilizes third-party software, services, and providers in our cybersecurity program in furtherance of our security processes such as endpoint security, threat intelligence, cloud security, and authentication services. The third-party vendors we engage with are generally required to implement industry standard technical, administrative, cybersecurity, and physical measures designed to protect the security and confidentiality of Palantir information (including customer information). Additionally, such providers undergo review, dependent on the software and services they are expected to provide, as part of our vendor onboarding process and may be subject to additional review upon certain critical events, or in connection with contract renewals. Third-party providers must notify Palantir promptly of relevant security incidents.",
+                  "paragraph": "We face a number of cybersecurity risks in connection with our business. To date, our business strategy, results of operations, and financial condition have not been materially affected by cybersecurity incidents. For additional information, please refer to Item 1A. “Risk Factors” in this Annual Report on Form 10-K, including the risk factors under the section entitled “Risks Related to Intellectual Property, Information Technology, Data Privacy, and Security”.",
+                  "after": "Governance",
+                  "quote_start_in_paragraph": 73,
+                  "quote_end_in_paragraph": 213
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:28+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 5,
+            "summary": "Palantir describes named social/ethical AI and governance programs—including its Privacy and Civil Liberties Engineering team, external Council of Advisors, employee feedback, and Code of Conduct—but discloses no environmental sustainability initiatives or measurable ESG goals. Absence of quantitative targets prevents 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "The Privacy and Civil Liberties Engineering team is responsible for ensuring a culture of responsibility around the development and use of our technology",
+                "char_start": 23397,
+                "char_end": 23550,
+                "context": {
+                  "before": "We employ a team of engineers, lawyers, philosophers, and social scientists to ensure that our company remains a leader in the field when it comes to privacy practices and software development.",
+                  "paragraph": "The Privacy and Civil Liberties Engineering team is responsible for ensuring a culture of responsibility around the development and use of our technology by leading the development of privacy-enhancing technologies, publishing research, consulting with policymakers, helping our customers implement data governance best practices, and facilitating company-wide dialogue on ethical issues. The team is supported by the Palantir Council of Advisors on Privacy and Civil Liberties, a group of independent experts in privacy law, policy, and ethics who help us to understand and address the implications of our work.",
+                  "after": "Privacy-Enhancing Technologies",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 153
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The team is supported by the Palantir Council of Advisors on Privacy and Civil Liberties, a group of independent experts in privacy law, policy, and ethics",
+                "char_start": 23786,
+                "char_end": 23941,
+                "context": {
+                  "before": "We employ a team of engineers, lawyers, philosophers, and social scientists to ensure that our company remains a leader in the field when it comes to privacy practices and software development.",
+                  "paragraph": "The Privacy and Civil Liberties Engineering team is responsible for ensuring a culture of responsibility around the development and use of our technology by leading the development of privacy-enhancing technologies, publishing research, consulting with policymakers, helping our customers implement data governance best practices, and facilitating company-wide dialogue on ethical issues. The team is supported by the Palantir Council of Advisors on Privacy and Civil Liberties, a group of independent experts in privacy law, policy, and ethics who help us to understand and address the implications of our work.",
+                  "after": "Privacy-Enhancing Technologies",
+                  "quote_start_in_paragraph": 389,
+                  "quote_end_in_paragraph": 544
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Further corporate governance information, including our corporate governance guidelines, code of business conduct and ethics, and committee charters is also available on our investor relations website",
+                "char_start": 32778,
+                "char_end": 32978,
+                "context": {
+                  "before": "Our website is https://www.palantir.com, our investor relations website is https://investors.palantir.com, our LinkedIn account is @Palantir Technologies, and our X (formerly known as Twitter) account is @PalantirTech. We have used, and intend to continue to use, our website, investor relations website, and our LinkedIn and X (formerly known as Twitter) accounts as a means of disclosing material non-public information and for complying with our disclosure obligations under Regulation FD. The following filings are available for download free of charge through our investor relations website after we file them with the Securities and Exchange Commission (“SEC”): Annual Report on Form 10-K, Quarterly Reports on Form 10-Q, current reports on Form 8-K, and our Proxy Statement for our Annual Meeting of Stockholders (“Proxy Statement”), and any amendments to such filings. The SEC also maintains an Internet website that contains reports, proxy statements and other information about issuers, like us, that file electronically with the SEC. The address of that website is www.sec.gov.",
+                  "paragraph": "We webcast our earnings calls and certain events we participate in or host with members of the investment community on our investor relations website. Additionally, we provide notifications of news or announcements regarding our financial performance, including SEC filings, investor events, press and earnings releases, and blogs as part of our investor relations website. Further corporate governance information, including our corporate governance guidelines, code of business conduct and ethics, and committee charters is also available on our investor relations website under the heading “Governance.” The contents of the websites provided above are not intended to be incorporated by reference into this Annual Report on Form 10-K or in any other report or document we file with the SEC. Further, our references to the URLs for these websites are intended to be inactive textual references only.",
+                  "after": "",
+                  "quote_start_in_paragraph": 374,
+                  "quote_end_in_paragraph": 574
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:28+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 6,
+            "summary": "As an enterprise software provider, Palantir has no heavy physical-asset or carbon-reserve transition risk, though it faces extreme-weather/wildfire disruptions at its Colorado headquarters, remote-work/hosting risks, and expanding environmental reporting mandates. Specific local physical disruptions keep it in 5-6 rather than 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "the effects of climate change such as drought, wildfires, increased storm severity, and sea level rise",
+                "char_start": 286166,
+                "char_end": 286268,
+                "context": {
+                  "before": "Natural disasters, including climate change, and other catastrophic events beyond our control could harm our business.",
+                  "paragraph": "Natural disasters, including climate change, or other catastrophic events may cause damage or disruption to our operations, non-U.S. commerce and the global economy, and thus could have a negative effect on us. Our business operations have been, and could in the future be, subject to interruption by natural disasters, earthquakes, flooding, fire, power shortages, pandemics (such as COVID-19), terrorism, such as Hamas’ attack against Israel in 2023 and the ensuing conflict, political unrest, cyberattacks including as may be exacerbated by the ongoing Russia-Ukraine conflict, geopolitical tensions including those related to the invasion of Ukraine, the effects of climate change such as drought, wildfires, increased storm severity, and sea level rise, telecommunications failure, vandalism, and other events beyond our control. Although we maintain crisis management and disaster response plans, such events could make it difficult or impossible for us to deliver our services to our customers, could decrease demand for our services, could make existing customers unable or unwilling to fulfill their contractual requirements to us, including their payment obligations, and could cause us to incur substantial expense, including expenses or liabilities arising from potential litigation. Our insurance may not be sufficient to cover losses or additional expense that we may sustain. Customer data could be lost, significant recovery time could be required to resume operations and our financial condition and results of operations could be adversely affected in the event of a major natural disaster or catastrophic event.",
+                  "after": "In addition, the impacts of climate change on the global economy and our industry are rapidly evolving. We have been, and may continue to be, subject to increased regulations, reporting requirements, standards or expectations regarding the environmental impacts of our business. While we seek to mitigate our business risks associated with climate change, there are inherent climate-related risks wherever business is conducted. Any of our primary locations may be vulnerable to the adverse effects of climate change. For example, our Colorado headquarters has experienced climate-related events and may continue to at an increasing frequency in the future, including drought, water scarcity, heat waves, and wildfires resulting in air quality impacts and power shutoffs. Additionally, while some employees have returned to our offices, it could be particularly difficult to mitigate the impact of these events on our employees continuing to work remotely. Changing market dynamics, global policy developments and increasing frequency and impact of extreme weather events on critical infrastructure in the United States and elsewhere have the potential to disrupt our business, the business of our p…",
+                  "quote_start_in_paragraph": 655,
+                  "quote_end_in_paragraph": 757
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "our Colorado headquarters has experienced climate-related events and may continue to at an increasing frequency in the future, including drought, water scarcity, heat waves, and wildfires resulting in air quality impacts and power shutoffs.",
+                "char_start": 287673,
+                "char_end": 287913,
+                "context": {
+                  "before": "…ainst Israel in 2023 and the ensuing conflict, political unrest, cyberattacks including as may be exacerbated by the ongoing Russia-Ukraine conflict, geopolitical tensions including those related to the invasion of Ukraine, the effects of climate change such as drought, wildfires, increased storm severity, and sea level rise, telecommunications failure, vandalism, and other events beyond our control. Although we maintain crisis management and disaster response plans, such events could make it difficult or impossible for us to deliver our services to our customers, could decrease demand for our services, could make existing customers unable or unwilling to fulfill their contractual requirements to us, including their payment obligations, and could cause us to incur substantial expense, including expenses or liabilities arising from potential litigation. Our insurance may not be sufficient to cover losses or additional expense that we may sustain. Customer data could be lost, significant recovery time could be required to resume operations and our financial condition and results of operations could be adversely affected in the event of a major natural disaster or catastrophic event.",
+                  "paragraph": "In addition, the impacts of climate change on the global economy and our industry are rapidly evolving. We have been, and may continue to be, subject to increased regulations, reporting requirements, standards or expectations regarding the environmental impacts of our business. While we seek to mitigate our business risks associated with climate change, there are inherent climate-related risks wherever business is conducted. Any of our primary locations may be vulnerable to the adverse effects of climate change. For example, our Colorado headquarters has experienced climate-related events and may continue to at an increasing frequency in the future, including drought, water scarcity, heat waves, and wildfires resulting in air quality impacts and power shutoffs. Additionally, while some employees have returned to our offices, it could be particularly difficult to mitigate the impact of these events on our employees continuing to work remotely. Changing market dynamics, global policy developments and increasing frequency and impact of extreme weather events on critical infrastructure in the United States and elsewhere have the potential to disrupt our business, the business of our partners, suppliers, and customers, and may cause us to experience higher attrition, losses and additional costs to maintain or resume operations.",
+                  "after": "If we fail to maintain an effective system of internal controls, our ability to produce timely and accurate financial statements or comply with applicable regulations could be impaired.",
+                  "quote_start_in_paragraph": 531,
+                  "quote_end_in_paragraph": 771
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We have been, and may continue to be, subject to increased regulations, reporting requirements, standards or expectations regarding the environmental impacts of our business.",
+                "char_start": 287246,
+                "char_end": 287420,
+                "context": {
+                  "before": "…ainst Israel in 2023 and the ensuing conflict, political unrest, cyberattacks including as may be exacerbated by the ongoing Russia-Ukraine conflict, geopolitical tensions including those related to the invasion of Ukraine, the effects of climate change such as drought, wildfires, increased storm severity, and sea level rise, telecommunications failure, vandalism, and other events beyond our control. Although we maintain crisis management and disaster response plans, such events could make it difficult or impossible for us to deliver our services to our customers, could decrease demand for our services, could make existing customers unable or unwilling to fulfill their contractual requirements to us, including their payment obligations, and could cause us to incur substantial expense, including expenses or liabilities arising from potential litigation. Our insurance may not be sufficient to cover losses or additional expense that we may sustain. Customer data could be lost, significant recovery time could be required to resume operations and our financial condition and results of operations could be adversely affected in the event of a major natural disaster or catastrophic event.",
+                  "paragraph": "In addition, the impacts of climate change on the global economy and our industry are rapidly evolving. We have been, and may continue to be, subject to increased regulations, reporting requirements, standards or expectations regarding the environmental impacts of our business. While we seek to mitigate our business risks associated with climate change, there are inherent climate-related risks wherever business is conducted. Any of our primary locations may be vulnerable to the adverse effects of climate change. For example, our Colorado headquarters has experienced climate-related events and may continue to at an increasing frequency in the future, including drought, water scarcity, heat waves, and wildfires resulting in air quality impacts and power shutoffs. Additionally, while some employees have returned to our offices, it could be particularly difficult to mitigate the impact of these events on our employees continuing to work remotely. Changing market dynamics, global policy developments and increasing frequency and impact of extreme weather events on critical infrastructure in the United States and elsewhere have the potential to disrupt our business, the business of our partners, suppliers, and customers, and may cause us to experience higher attrition, losses and additional costs to maintain or resume operations.",
+                  "after": "If we fail to maintain an effective system of internal controls, our ability to produce timely and accurate financial statements or comply with applicable regulations could be impaired.",
+                  "quote_start_in_paragraph": 104,
+                  "quote_end_in_paragraph": 278
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:28+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 8,
+            "summary": "MD&A emphasizes strong momentum—29% total revenue growth, 38% U.S. revenue growth, and $1.2 billion operating cash flow—and expects U.S. customers to remain a significant growth driver. Candid caveats on fluctuating future cash flows, slight gross margin dip, and early-stage customer credit risks prevent 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Revenue increased by $640.5 million, or 29%, for the year ended December 31, 2024 compared to 2023.",
+                "char_start": 35055,
+                "char_end": 35154,
+                "context": {
+                  "before": "Total revenue | $ | 2,865,507 | $ | 2,225,012 | $ | 640,495 | 29 | %",
+                  "paragraph": "Revenue increased by $640.5 million, or 29%, for the year ended December 31, 2024 compared to 2023. Revenue from government customers increased by $347.4 million, or 28%, for the year ended December 31, 2024 compared to 2023. Of the increase, $280.7 million was from government customers existing as of December 31, 2023. Revenue from U.S. government customers was $1.2 billion for the year ended December 31, 2024 compared to $921.2 million for the same period in 2023. Revenue from commercial customers increased by $293.1 million, or 29%, for the year ended December 31, 2024 compared to 2023. Of the increase, $190.7 million was from commercial customers existing as of December 31, 2023, including a decrease of $35.0 million of revenue from Strategic Commercial Contracts. Revenue from U.S. commercial customers was $702.3 million for the year ended December 31, 2024 compared to $457.1 million for the same period in 2023, a 54% increase.",
+                  "after": "Generally, increases in revenue from our existing customers are related to the increased adoption of our products and services within their organizations. For additional information on Strategic Commercial Contracts, see Note 4. Investments and Fair Value Measurements in our consolidated financial statements included elsewhere in this Annual Report on Form 10-K.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 99
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We expect that U.S. customers will continue to be a source of significant revenue growth for us.",
+                "char_start": 9974,
+                "char_end": 10070,
+                "context": {
+                  "before": "Organizations in the commercial and government sectors face similar challenges when it comes to managing data, and we intend to expand our reach in both markets moving forward. Our decisions about which customer relationships require further investment may change over time, based on our assessment of the potential long-term value that our software can generate for them. We conduct pilots and bootcamps with customers, generally at our own expense and without a guarantee of future returns, in order to access a unique set of opportunities that others may pass over for lack of resources and shorter investment horizons. We manage customers at the account level, not by industry or sector, so that we can optimize on the specific growth opportunities for each customer. In the year ended December 31, 2024, 55% of our revenue came from government customers and 45% came from commercial customers.",
+                  "paragraph": "Our U.S. customers have been a meaningful source of revenue growth for our business. In the year ended December 31, 2024, we generated 66% of our revenue from customers in the United States and the remaining 34% from non-U.S. customers. Revenue from our U.S. customers during the trailing twelve months ended December 31, 2024 was $1.9 billion, which grew 38% from the prior twelve-month period. We expect that U.S. customers will continue to be a source of significant revenue growth for us.",
+                  "after": "We continue to believe that our government customers remain a meaningful source of revenue for our business, particularly during periods of economic uncertainty. However, large government customers in particular are generally subject to a number of uncertainties regarding budgets and spending levels, changes in timing and spending priorities, and regulatory and policy changes, which can make it difficult to predict when, or if, we will make sales to such customers or the size and scope of any contract awards. See also the discussion of “Risks Related to Relationships and Business with the Public Sector” within “Item 1A. Risk Factors” included in this Annual Report on Form 10-K.",
+                  "quote_start_in_paragraph": 396,
+                  "quote_end_in_paragraph": 492
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "While we have generated income from operations and positive cash flows from operations in the year ended December 31, 2024, the amounts may fluctuate for the foreseeable future.",
+                "char_start": 41975,
+                "char_end": 42152,
+                "context": {
+                  "before": "Liquidity and Capital Resources",
+                  "paragraph": "We generated positive cash flow from operations for the year ended December 31, 2024. We had cash, cash equivalents, and short-term U.S. Treasury securities totaling $5.2 billion available as of December 31, 2024. We believe that cash flows generated from operations, available funds, and access to financing sources, including our undrawn credit facility, will be sufficient to meet our anticipated operating cash needs for at least the next twelve months. However, any projections of future cash needs and cash flows are subject to substantial uncertainty. While we have generated income from operations and positive cash flows from operations in the year ended December 31, 2024, the amounts may fluctuate for the foreseeable future.",
+                  "after": "As of December 31, 2024, our accumulated deficit balance was $5.2 billion, and our principal sources of liquidity were cash, cash equivalents, and short-term U.S. Treasury securities totaling $5.2 billion.",
+                  "quote_start_in_paragraph": 559,
+                  "quote_end_in_paragraph": 736
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:28+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 8,
+            "summary": "Palantir articulates a clear four-platform strategy (Gotham, Foundry, Apollo, AIP) paired with concrete go-to-market actions such as AIP bootcamps, Developer Tier, and ecosystem partnerships. Lack of disclosed multi-year numerical revenue or margin milestones keeps it from 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We have built four principal software platforms, Palantir Gotham (“Gotham”), Palantir Foundry (“Foundry”), Palantir Apollo (“Apollo”), and Palantir Artificial Intelligence Platform (“AIP”).",
+                "char_start": 435,
+                "char_end": 624,
+                "context": {
+                  "before": "We were founded in 2003 and started building software for the intelligence community in the United States to assist in counterterrorism investigations and operations. We later began working with commercial enterprises, who often faced fundamentally similar challenges in working with data.",
+                  "paragraph": "We have built four principal software platforms, Palantir Gotham (“Gotham”), Palantir Foundry (“Foundry”), Palantir Apollo (“Apollo”), and Palantir Artificial Intelligence Platform (“AIP”). Gotham and Foundry enable institutions to transform massive amounts of information into an integrated data asset that reflects their operations, and AIP leverages the power of our existing machine learning technologies alongside generative AI models, including large language models (“LLMs”), directly within Gotham and/or Foundry to help operationalize AI on enterprise data. For over a decade, Gotham has surfaced insights for global defense agencies, the intelligence community, disaster relief organizations and beyond. And Foundry is becoming a central operating system not only for individual institutions but also for entire industries. Apollo, which we began offering as a commercial solution in 2021, is a cloud-agnostic, single control layer that coordinates ongoing delivery of new features,",
+                  "after": "security updates, and platform configurations, helping to ensure the continuous operation of critical systems. Apollo allows our customers to run their software in virtually any environment.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 189
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "During 2023, we introduced AIP bootcamps, which allow us to deliver real workflows on actual customer data in days.",
+                "char_start": 11328,
+                "char_end": 11443,
+                "context": {
+                  "before": "Expansion of Access to Platforms",
+                  "paragraph": "The speed with which our platforms can be deployed has significantly expanded the range of potential customers with which we plan on partnering over the long term. During 2023, we introduced AIP bootcamps, which allow us to deliver real workflows on actual customer data in days. We anticipate that our reach among an increasingly broad set of customers, in both the commercial and government sectors, will accelerate moving forward, aided by our sales and marketing approaches, including AIP bootcamps and other pilots. Additionally, in 2024, we introduced Developer Tier, offering limited access to Foundry and AIP in the United States and select countries. This expansion allows developers to explore, innovate, and develop without significant upfront enterprise costs.",
+                  "after": "Our proximity to a variety of businesses and the industries in which they are operating has enhanced, and is expected to continue enhancing, our own product and business development efforts, as we continue expanding access to our platforms to the broadest possible set of customers. We believe that, as these new partners grow, we will grow with them.",
+                  "quote_start_in_paragraph": 164,
+                  "quote_end_in_paragraph": 279
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We conduct pilots and bootcamps with customers, generally at our own expense and without a guarantee of future returns, in order to access a unique set of opportunities",
+                "char_start": 9052,
+                "char_end": 9220,
+                "context": {
+                  "before": "…4.7 and 3.6 years, respectively, on a dollar-weighted average contract duration basis. Dollar-weighted average contract duration represents the length of time we expect to generate revenue on average, based on the total potential lifetime length and value of contracts entered into with, or awarded by, our customers at the time of contract execution, presuming that our customers will exercise all of the contractual options available to them and no termination of contracts, although many of our contracts are subject to termination provisions, including for convenience, and there can be no guarantee that contracts are not terminated or that contract options will be exercised. We calculate this duration on a dollar-weighted basis to adjust for smaller deals. The timing of our customer billings and receipt of payments varies from contract to contract. Our average revenue for the top twenty customers during the trailing twelve months ended December 31, 2024 was $64.6 million, which grew 18% from an average of $54.6 million in revenue from the top twenty customers during the trailing twelve months ended December 31, 2023, demonstrating our expanding relationships with existing customers.",
+                  "paragraph": "Organizations in the commercial and government sectors face similar challenges when it comes to managing data, and we intend to expand our reach in both markets moving forward. Our decisions about which customer relationships require further investment may change over time, based on our assessment of the potential long-term value that our software can generate for them. We conduct pilots and bootcamps with customers, generally at our own expense and without a guarantee of future returns, in order to access a unique set of opportunities that others may pass over for lack of resources and shorter investment horizons. We manage customers at the account level, not by industry or sector, so that we can optimize on the specific growth opportunities for each customer. In the year ended December 31, 2024, 55% of our revenue came from government customers and 45% came from commercial customers.",
+                  "after": "Our U.S. customers have been a meaningful source of revenue growth for our business. In the year ended December 31, 2024, we generated 66% of our revenue from customers in the United States and the remaining 34% from non-U.S. customers. Revenue from our U.S. customers during the trailing twelve months ended December 31, 2024 was $1.9 billion, which grew 38% from the prior twelve-month period. We expect that U.S. customers will continue to be a source of significant revenue growth for us.",
+                  "quote_start_in_paragraph": 373,
+                  "quote_end_in_paragraph": 541
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:28+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 7,
+            "summary": "Palantir benefits from high complexity barriers, deep enterprise data integration across ~90 industries, and differentiated LLM operationalization via AIP, while noting it competes against customers' internal engineering and better-resourced tech incumbents. Lack of patent dependency and strong competitor resources prevent 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "The high installation costs, high failure risks, complexity of data environments, and the long sales cycles associated with these opportunities raise the barriers to entry for competition.",
+                "char_start": 9374,
+                "char_end": 9562,
+                "context": {
+                  "before": "Customer Acquisition",
+                  "paragraph": "Our customer acquisition strategy generally targets large-scale, hard-to-execute opportunities at large government and commercial institutions. The high installation costs, high failure risks, complexity of data environments, and the long sales cycles associated with these opportunities raise the barriers to entry for competition. The larger, more complex, and more technologically demanding the problem, the more likely we are to succeed. Additionally, our focus in the short term remains making our principal software platforms available to an increasingly broad swath of our potential market. We believe that every institution faces challenges that our platforms and products were designed to address.",
+                  "after": "Across both the public and private sectors, there is a history of failures when investing in new technologies. One U.S. military department spent more than $1 billion building an enterprise resource planning system from scratch. The system was never delivered, and the project was terminated.",
+                  "quote_start_in_paragraph": 144,
+                  "quote_end_in_paragraph": 332
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We are fundamentally competing with the internal software development efforts of our potential customers.",
+                "char_start": 26339,
+                "char_end": 26444,
+                "context": {
+                  "before": "Competition",
+                  "paragraph": "We are fundamentally competing with the internal software development efforts of our potential customers.",
+                  "after": "Organizations frequently attempt to build their own data platforms before turning to buy ours. In trying to build something on their own, they generally rely on a patchwork of custom solutions, outside consultants, IT services companies, packaged enterprise and open source software, and significant internal IT resources.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 105
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "some of our competitors have greater name recognition, longer operating histories, and larger customer bases; larger sales and marketing budgets and resources",
+                "char_start": 27523,
+                "char_end": 27681,
+                "context": {
+                  "before": "•brand awareness and reputation.",
+                  "paragraph": "While we believe we generally compete favorably with our competitors, as well as with software developed by customers internally, based on these competitive factors, some of our competitors have greater name recognition, longer operating histories, and larger customer bases; larger sales and marketing budgets and resources and the capacity to leverage their sales efforts and marketing expenditures across a broader portfolio of products; broader, deeper, or otherwise more established relationships with technology, channel, and distribution partners and customers; wider geographic presence or greater access to larger potential customer bases; greater focus in specific geographies; lower labor and research and development costs; larger and more mature intellectual property portfolios; and substantially greater financial, technical, and other resources to provide services, to make acquisitions, and to develop and introduce new products and capabilities.",
+                  "after": "Intellectual Property",
+                  "quote_start_in_paragraph": 166,
+                  "quote_end_in_paragraph": 324
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:28+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 5,
+            "summary": "Palantir's top three customers represent 17% of FY2024 revenue (averaging nine-year tenure) and government customers account for 55% of total revenue, with many contracts terminable for convenience. Moderate top-customer share plus government-channel reliance fits 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Our top three customers together accounted for 17% and 18% of our revenue for the years ended December 31, 2024 and 2023, respectively.",
+                "char_start": 14308,
+                "char_end": 14443,
+                "context": {
+                  "before": "We derive a significant portion of our revenue from existing customers that expand their relationships with us. Increasing the size and number of the deployments of our existing customers is a major part of our growth strategy. We may not be effective in executing this or any other aspect of our growth strategy.",
+                  "paragraph": "Our top three customers together accounted for 17% and 18% of our revenue for the years ended December 31, 2024 and 2023, respectively. Our top three customers by revenue for the year ended December 31, 2024, have been with us for an average of nine years as of December 31, 2024. Certain of our customers, including customers that represent a significant portion of our business, have in the past reduced, and others may choose in the future to reduce, their spend with us or terminated their agreements with us, which has reduced our anticipated future payments or revenue from these customers, and which has required us to refund some previously paid amounts to these customers. It is not possible for us to predict the future level of demand from our larger customers for our platforms and applications.",
+                  "after": "While we generally offer contract terms of one to five years in length, our customers sometimes enter into shorter-term contracts which may not provide for automatic renewal and may require the customer to opt-in to extend the term. Our customers have no obligation to renew, upgrade, or expand their agreements with us after the terms of their existing agreements",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 135
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "In the year ended December 31, 2024, 55% of our revenue came from government customers and 45% came from commercial customers.",
+                "char_start": 9451,
+                "char_end": 9577,
+                "context": {
+                  "before": "…4.7 and 3.6 years, respectively, on a dollar-weighted average contract duration basis. Dollar-weighted average contract duration represents the length of time we expect to generate revenue on average, based on the total potential lifetime length and value of contracts entered into with, or awarded by, our customers at the time of contract execution, presuming that our customers will exercise all of the contractual options available to them and no termination of contracts, although many of our contracts are subject to termination provisions, including for convenience, and there can be no guarantee that contracts are not terminated or that contract options will be exercised. We calculate this duration on a dollar-weighted basis to adjust for smaller deals. The timing of our customer billings and receipt of payments varies from contract to contract. Our average revenue for the top twenty customers during the trailing twelve months ended December 31, 2024 was $64.6 million, which grew 18% from an average of $54.6 million in revenue from the top twenty customers during the trailing twelve months ended December 31, 2023, demonstrating our expanding relationships with existing customers.",
+                  "paragraph": "Organizations in the commercial and government sectors face similar challenges when it comes to managing data, and we intend to expand our reach in both markets moving forward. Our decisions about which customer relationships require further investment may change over time, based on our assessment of the potential long-term value that our software can generate for them. We conduct pilots and bootcamps with customers, generally at our own expense and without a guarantee of future returns, in order to access a unique set of opportunities that others may pass over for lack of resources and shorter investment horizons. We manage customers at the account level, not by industry or sector, so that we can optimize on the specific growth opportunities for each customer. In the year ended December 31, 2024, 55% of our revenue came from government customers and 45% came from commercial customers.",
+                  "after": "Our U.S. customers have been a meaningful source of revenue growth for our business. In the year ended December 31, 2024, we generated 66% of our revenue from customers in the United States and the remaining 34% from non-U.S. customers. Revenue from our U.S. customers during the trailing twelve months ended December 31, 2024 was $1.9 billion, which grew 38% from the prior twelve-month period. We expect that U.S. customers will continue to be a source of significant revenue growth for us.",
+                  "quote_start_in_paragraph": 772,
+                  "quote_end_in_paragraph": 898
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "many of our customer contracts permit the customer to terminate their contracts with us with notice periods of varying lengths.",
+                "char_start": 15508,
+                "char_end": 15635,
+                "context": {
+                  "before": "While we generally offer contract terms of one to five years in length, our customers sometimes enter into shorter-term contracts which may not provide for automatic renewal and may require the customer to opt-in to extend the term. Our customers have no obligation to renew, upgrade, or expand their agreements with us after the terms of their existing agreements",
+                  "paragraph": "have expired. In addition, many of our customer contracts permit the customer to terminate their contracts with us with notice periods of varying lengths. If one or more of our customers terminate their contracts with us, whether for convenience, for default in the event of a breach by us, or for other reasons specified in our contracts, as applicable; if our customers elect not to renew their contracts with us; if our customers renew their contractual arrangements with us for shorter contract lengths or for a reduced scope; or if our customers otherwise seek to renegotiate terms of their existing agreements on terms less favorable to us, our business and results of operations could be adversely affected. This adverse impact would be even more pronounced for customers that represent a material portion of our revenue or business operations.",
+                  "after": "Our ability to renew or expand our customer relationships may decrease or vary as a result of a number of factors, including our customers’ satisfaction or dissatisfaction with our platforms and services, the frequency and severity of software and implementation errors, our platforms’ reliability, our pricing, the effects of general economic conditions, competitive offerings or alternatives, or reductions in our customers’ spending levels. If our customers do not renew or expand their agreements with us or if they renew their contracts for shorter lengths or on other terms less favorable to us, our revenue may grow more slowly than expected or decline, and our business could suffer. Our business, financial condition, and results of operations would also be adversely affected if we face difficulty collecting our accounts receivable from our customers or if we are required to refund customer deposits.",
+                  "quote_start_in_paragraph": 27,
+                  "quote_end_in_paragraph": 154
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:28+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 7,
+            "summary": "As a software business backed by the cloud-agnostic Apollo layer, Palantir avoids physical manufacturing dependencies, though Item 1A notes reliance on third-party cloud hosting facilities and limited-liability infrastructure providers. Hosting dependency keeps it from 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Apollo, which we began offering as a commercial solution in 2021, is a cloud-agnostic, single control layer that coordinates ongoing delivery of new features",
+                "char_start": 1269,
+                "char_end": 1426,
+                "context": {
+                  "before": "We were founded in 2003 and started building software for the intelligence community in the United States to assist in counterterrorism investigations and operations. We later began working with commercial enterprises, who often faced fundamentally similar challenges in working with data.",
+                  "paragraph": "We have built four principal software platforms, Palantir Gotham (“Gotham”), Palantir Foundry (“Foundry”), Palantir Apollo (“Apollo”), and Palantir Artificial Intelligence Platform (“AIP”). Gotham and Foundry enable institutions to transform massive amounts of information into an integrated data asset that reflects their operations, and AIP leverages the power of our existing machine learning technologies alongside generative AI models, including large language models (“LLMs”), directly within Gotham and/or Foundry to help operationalize AI on enterprise data. For over a decade, Gotham has surfaced insights for global defense agencies, the intelligence community, disaster relief organizations and beyond. And Foundry is becoming a central operating system not only for individual institutions but also for entire industries. Apollo, which we began offering as a commercial solution in 2021, is a cloud-agnostic, single control layer that coordinates ongoing delivery of new features,",
+                  "after": "security updates, and platform configurations, helping to ensure the continuous operation of critical systems. Apollo allows our customers to run their software in virtually any environment.",
+                  "quote_start_in_paragraph": 834,
+                  "quote_end_in_paragraph": 991
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "customers could be impaired until equivalent services or technology, if available, are identified, procured, and implemented, all of which may take significant time and resources",
+                "char_start": 127276,
+                "char_end": 127454,
+                "context": {
+                  "before": "…ancial Condition and Results of Operations—Components of Results of Operations”), customer relationship management activities, billing and order management, cybersecurity program, and financial accounting services. Additionally, we rely on computer hardware purchased in order to deliver our platforms and services. We do not have control over the operations of the facilities of the third parties that we use. If any of these third-party services experience errors, disruptions, security issues, or other performance deficiencies, if they are updated such that our platforms become incompatible, if these services, software, or hardware fail or become unavailable due to extended outages, interruptions, defects, or otherwise, or if they are no longer available on commercially reasonable terms or prices (or at all), these issues could result in errors or defects in our platforms, cause our platforms to fail, our revenue and margins could decline, or our reputation and brand could be damaged, we could be exposed to legal or contractual liability, our expenses could increase, our ability to manage our operations could be interrupted, and our processes for managing our sales and servicing our",
+                  "paragraph": "customers could be impaired until equivalent services or technology, if available, are identified, procured, and implemented, all of which may take significant time and resources, increase our costs, and could adversely affect our business. Many of these third-party providers attempt to impose limitations on their liability for such errors, disruptions, defects, performance deficiencies, or failures, and if enforceable, we may have additional liability to our customers which may not be compensated by our third-party providers which are responsible for the liability.",
+                  "after": "We have experienced, and may in the future experience, disruptions, failures, data loss, corruption, unavailability, outages, and other performance problems with our infrastructure or cloud-based offerings due to a variety of factors, which have included or may in the future include infrastructure changes, introductions of new functionality, human or software errors, employee misconduct, capacity constraints, denial of service attacks, phishing attacks, computer viruses, ransomware, and other malicious or destructive code, or other security-related incidents, and our disaster recovery planning may not be sufficient for all situations. If we experience disruptions, failures, data loss, outages, or other performance problems, our business, financial condition, and results of operations could be adversely affected.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 178
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "the occurrence of a catastrophic event or other unanticipated problems at our or our third-party vendors’ hosting facilities",
+                "char_start": 129340,
+                "char_end": 129464,
+                "context": {
+                  "before": "We have experienced, and may in the future experience, disruptions, failures, data loss, corruption, unavailability, outages, and other performance problems with our infrastructure or cloud-based offerings due to a variety of factors, which have included or may in the future include infrastructure changes, introductions of new functionality, human or software errors, employee misconduct, capacity constraints, denial of service attacks, phishing attacks, computer viruses, ransomware, and other malicious or destructive code, or other security-related incidents, and our disaster recovery planning may not be sufficient for all situations. If we experience disruptions, failures, data loss, outages, or other performance problems, our business, financial condition, and results of operations could be adversely affected.",
+                  "paragraph": "Our systems and the third-party systems upon which we and our customers rely are also vulnerable to damage or interruption from catastrophic occurrences such as earthquakes, floods, fires, power loss, telecommunication failures, cybersecurity threats, terrorist attacks, such as the conflict resulting from Hamas’ attack on Israel, natural disasters, public health crises (such as the COVID-19 pandemic), geopolitical tensions such as those that may be caused by the ongoing Russia-Ukraine conflict, or acts of misconduct. Moreover, we have business operations in the San Francisco Bay Area, which is a seismically active region. Despite any precautions we may take, the occurrence of a catastrophic event or other unanticipated problems at our or our third-party vendors’ hosting facilities, or within our systems or the systems of third parties upon which we rely, could result in interruptions, performance problems, or failure of our infrastructure, technology, or platforms, which may adversely impact our business. In addition, our ability to conduct normal business operations could be severely affected. In the event of significant physical damage to one of these facilities, it may take a significant period of time to achieve full resumption of our services, and our disaster recovery planning may not account for all eventualities. In addition, any negative publicity arising from these disruptions could harm our reputation and brand and adversely affect our business.",
+                  "after": "Furthermore, our platforms are in many cases important or essential to our customers’ operations, including in some cases, their cybersecurity or oversight and compliance programs, and subject to service level agreements (“SLAs”). Any interruption in our service, whether as a result of an internal or third-party issue, could damage our brand and reputation, cause our customers to terminate or not renew their contracts with us or decrease use of our platforms and services, require us to indemnify our customers against certain losses, result in our issuing credit or paying penalties or fines, subject us to other losses or liabilities, cause our platforms to be perceived as unreliable or unsecure, and prevent us from gaining new or additional business from current or future customers, any of which could harm our business, financial condition, and results of operations.",
+                  "quote_start_in_paragraph": 667,
+                  "quote_end_in_paragraph": 791
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:28+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "Palantir faces heavy government-contracting, security-clearance, export-control, privacy, and emerging AI rules (such as the EU AI Act and Colorado AI bill), plus past class-action and derivative litigation. Broad regulatory compliance burdens preclude 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "The European Union Parliament adopted the EU AIA, that, when effective, will impose onerous obligations related to the development, sale and use of AI-related systems.",
+                "char_start": 182423,
+                "char_end": 182590,
+                "context": {
+                  "before": "Failure to comply with governmental laws and regulations or contractual requirements could harm our business, and we have been, and expect to be, the subject of legal and regulatory inquiries, which may result in monetary payments or may otherwise negatively impact our reputation, business, and results of operations.",
+                  "paragraph": "Our business is subject to regulation by various federal, state, local, and foreign governments in which we operate. In certain jurisdictions, the regulatory requirements imposed by foreign governments may be more stringent than those in the United States. Noncompliance with applicable regulations or requirements could subject us to investigations, administrative proceedings, sanctions, enforcement actions, disgorgement of profits, fines, damages, litigation, civil and criminal penalties, termination of contracts, exclusion from sales channels or sales opportunities, injunctions, or other consequences. Such matters may include, but are not limited to, claims, disputes, allegations, or investigations related to alleged violations of laws or regulations relating to anti-corruption requirements, lobbying or conflict-of-interest requirements, export or other trade controls, data privacy or data protection requirements, or laws or regulations relating to employment, procurement, cybersecurity, securities, or antitrust/competition requirements. The effects of recently imposed and proposed actions are uncertain because of the dynamic nature of governmental action and responses. For example, governmental bodies have implemented laws and are considering further regulation of AI (including machine learning), which could negatively impact our ability to use and develop platforms and products incorporating these technologies. The European Union Parliament adopted the EU AIA, that, when effective, will impose onerous obligations related to the development, sale and use of AI-related systems. In addition, Colorado has passed a Consumer Protections for Artificial Intelligence bill introducing state-level oversight of “high-risk” AI systems, which mirrors language and several provisions appearing in the EU AIA. Further, certain administrations, including in the United States, have encouraged companies to sign on to voluntary commitments to manage the risks posed by AI alongside related legislative or regulatory efforts, some of which we have signed. When such legislation or commitments, or if similar legislation or commitments in other jurisdictions, are enacted or adopted, compliance with such obligations may be difficult, onerous, and costly, and could adversely affect our business, reputation, financial condition, results of operations, and growth prospects.",
+                  "after": "Many governments have enacted laws requiring companies to provide notice of data security breaches or incidents involving certain types of data, including personal data. For example, the SEC adopted cybersecurity risk management and disclosure rules, which require the disclosure of information pertaining to cybersecurity incidents and cybersecurity risk management, strategy, and governance. In addition, most of our customers, including U.S. government customers, contractually require us to notify them of certain data security breaches and incidents. However, determining whether a cybersecurity incident has occurred and is notifiable or reportable may not be straightforward, and we may not effectively identify all relevant cybersecurity incidents in a timely manner, or at all. If we are unable to comply with contractual or regulatory notification requirements, which may include timelines for appropriate notification or methods by which such notifications must be made, we may be subject to additional penalties, contractual liability, and reputational damage.",
+                  "quote_start_in_paragraph": 1438,
+                  "quote_end_in_paragraph": 1605
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "In addition, we and certain of our officers and directors were sued in purported class action lawsuits and derivative lawsuits.",
+                "char_start": 186618,
+                "char_end": 186745,
+                "context": {
+                  "before": "We have previously been, and are currently, or in the future may become, involved in a number of legal, regulatory, and administrative inquiries and proceedings, and unfavorable outcomes in litigation or other of these matters could negatively impact our business, financial conditions, and results of operations.",
+                  "paragraph": "We have previously been, and are currently, and from time to time going forward may become involved in and subject to regulatory or other governmental inquiries or investigations, or government or private-party litigation or proceedings for a variety of claims or disputes. These claims, lawsuits, and proceedings have involved, and could in the future involve, labor and employment, discrimination and harassment, commercial disputes, intellectual property rights (including patent, trademark, copyright, trade secret, and other proprietary rights), class actions, general contract, tort, defamation, data privacy rights, antitrust, common law fraud, government regulation, or compliance, alleged federal and state securities and “blue sky” law violations or other investor claims, and other matters. Derivative claims, lawsuits, and proceedings involving breach of fiduciary duty, failure of oversight, corporate waste claims, and other matters have been, and may in the future be, asserted against our officers and directors by our stockholders. In addition, we and certain of our officers and directors were sued in purported class action lawsuits and derivative lawsuits. Our business and results may be adversely affected by the outcome of any currently pending or any future legal, regulatory, and/or administrative claims or proceedings, including through monetary damages or injunctive relief.",
+                  "after": "The number and significance of our legal disputes and inquiries may increase as we continue to grow larger, as our business expands in employee headcount, scope, and geographic reach, and as our platforms and services become more complex. Additionally, if customers fail to pay us under the terms of our agreements, we may be adversely affected due to the cost of enforcing the terms of our contracts through litigation. Litigation or other proceedings can be expensive and time consuming and can divert our resources and leadership’s attention from our primary business operations. The results of our litigation also cannot be predicted with certainty. If we are unable to prevail in litigation, we could incur payments of substantial monetary damages or fines, or undesirable changes to our platforms or business practices, and accordingly, our business, financial condition, or results of operations could be materially and adversely affected. Furthermore, if we accrue a loss contingency for pending litigation and determine that it is probable, any disclosures, estimates, and reserves we reflect in our financial statements with regard to these matters may not reflect the ultimate disposition…",
+                  "quote_start_in_paragraph": 1049,
+                  "quote_end_in_paragraph": 1176
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "As a government contractor, we must comply with laws, regulations, and contractual provisions relating to the formation, administration, and performance of government contracts and inclusion on government contract vehicles",
+                "char_start": 219326,
+                "char_end": 219548,
+                "context": {
+                  "before": "Failure to comply with laws, regulations, or contractual provisions applicable to our business could cause us to lose government customers or our ability to contract with the U.S. and other governments.",
+                  "paragraph": "As a government contractor, we must comply with laws, regulations, and contractual provisions relating to the formation, administration, and performance of government contracts and inclusion on government contract vehicles, which affect how we and our partners do business with government agencies. As a result of actual or perceived noncompliance with government contracting laws, regulations, or contractual provisions, we may be subject to audits and internal investigations which may prove costly to our business financially, divert management time, or limit our ability to continue selling our platforms and services to our government customers. These laws and regulations may impose other added costs on our business, and failure to",
+                  "after": "comply with these or other applicable regulations and requirements, including non-compliance in the past, could lead to claims for damages from our channel partners, penalties, and termination of contracts and suspension or debarment from government contracting for a period of time with government agencies. Any such damages, penalties, disruption, or limitation in our ability to do business with a government could adversely impact, and could have a material adverse effect on, our business, results of operations, financial condition, public perception, and growth prospects.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 222
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:28+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 9,
+            "summary": "R&D is central to Palantir's business, with FY2024 R&D spending rising 26% to $507.9 million, expected continued growth, embedded frontline engineering, and concrete new launches including AIP, AIP bootcamps, and Developer Tier. A 1% gross-margin dip from higher cloud hosting costs leaves it at 9.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Research and development expenses increased by $103.3 million, or 26%, for the year ended December 31, 2024 compared to 2023.",
+                "char_start": 38142,
+                "char_end": 38267,
+                "context": {
+                  "before": "Research and Development",
+                  "paragraph": "Research and development expenses increased by $103.3 million, or 26%, for the year ended December 31, 2024 compared to 2023. The increase was primarily due to increases of $87.4 million in stock-based compensation expense and related expenses and $17.5 million in third-party cloud hosting services.",
+                  "after": "For additional information related to stock-based compensation expense, see the section titled “Stock-Based Compensation” below.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 125
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "we expect that research and development expenses will increase in absolute dollars for the foreseeable future as we continue to invest to support these activities.",
+                "char_start": 29632,
+                "char_end": 29795,
+                "context": {
+                  "before": "Our research and development efforts are aimed at continuing to develop and refine our offerings, including adding new platforms, features, and modules, increasing their functionality, and enhancing the usability of our platforms. Research and development costs primarily include salaries, stock-based compensation expense, and benefits for personnel involved in performing the activities to develop and refine our platforms and products, as well as third-party cloud hosting services and other IT-related costs, travel costs, and allocated overhead. Research and development costs are expensed as incurred.",
+                  "paragraph": "We plan to continue to invest in personnel to support our research and development efforts. As a result, we expect that research and development expenses will increase in absolute dollars for the foreseeable future as we continue to invest to support these activities.",
+                  "after": "General and Administrative",
+                  "quote_start_in_paragraph": 105,
+                  "quote_end_in_paragraph": 268
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Additionally, in 2024, we introduced Developer Tier, offering limited access to Foundry and AIP in the United States and select countries.",
+                "char_start": 11685,
+                "char_end": 11823,
+                "context": {
+                  "before": "Expansion of Access to Platforms",
+                  "paragraph": "The speed with which our platforms can be deployed has significantly expanded the range of potential customers with which we plan on partnering over the long term. During 2023, we introduced AIP bootcamps, which allow us to deliver real workflows on actual customer data in days. We anticipate that our reach among an increasingly broad set of customers, in both the commercial and government sectors, will accelerate moving forward, aided by our sales and marketing approaches, including AIP bootcamps and other pilots. Additionally, in 2024, we introduced Developer Tier, offering limited access to Foundry and AIP in the United States and select countries. This expansion allows developers to explore, innovate, and develop without significant upfront enterprise costs.",
+                  "after": "Our proximity to a variety of businesses and the industries in which they are operating has enhanced, and is expected to continue enhancing, our own product and business development efforts, as we continue expanding access to our platforms to the broadest possible set of customers. We believe that, as these new partners grow, we will grow with them.",
+                  "quote_start_in_paragraph": 521,
+                  "quote_end_in_paragraph": 659
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:28+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 9,
+            "summary": "Palantir ended 2024 with $5.2 billion in cash and short-term U.S. Treasuries, zero debt, $1.2 billion in operating cash flow, an undrawn $500 million revolver, and $935.8 million remaining for share buybacks. A $5.2 billion accumulated deficit and modest buyback execution keep it at 9.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "We had cash, cash equivalents, and short-term U.S. Treasury securities totaling $5.2 billion available as of December 31, 2024.",
+                "char_start": 41502,
+                "char_end": 41629,
+                "context": {
+                  "before": "Liquidity and Capital Resources",
+                  "paragraph": "We generated positive cash flow from operations for the year ended December 31, 2024. We had cash, cash equivalents, and short-term U.S. Treasury securities totaling $5.2 billion available as of December 31, 2024. We believe that cash flows generated from operations, available funds, and access to financing sources, including our undrawn credit facility, will be sufficient to meet our anticipated operating cash needs for at least the next twelve months. However, any projections of future cash needs and cash flows are subject to substantial uncertainty. While we have generated income from operations and positive cash flows from operations in the year ended December 31, 2024, the amounts may fluctuate for the foreseeable future.",
+                  "after": "As of December 31, 2024, our accumulated deficit balance was $5.2 billion, and our principal sources of liquidity were cash, cash equivalents, and short-term U.S. Treasury securities totaling $5.2 billion.",
+                  "quote_start_in_paragraph": 86,
+                  "quote_end_in_paragraph": 213
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Net cash provided by operating activities was $1.2 billion and $712.2 million for the year ended December 31, 2024 and 2023, respectively.",
+                "char_start": 44857,
+                "char_end": 44995,
+                "context": {
+                  "before": "Operating Activities",
+                  "paragraph": "Net cash provided by operating activities was $1.2 billion and $712.2 million for the year ended December 31, 2024 and 2023, respectively. The increase was primarily driven by the growth of our business and timing of payments to vendors.",
+                  "after": "Investing Activities",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 138
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "As of December 31, 2024, approximately $935.8 million of the originally authorized amount under our Share Repurchase Program remained available for future repurchases.",
+                "char_start": 42897,
+                "char_end": 43064,
+                "context": {
+                  "before": "As of December 31, 2024, we had no outstanding debt balances and additional available and undrawn revolving commitments of $500.0 million under our credit facility. For more information, see Note 6. Debt in our consolidated financial statements included elsewhere in this Annual Report on Form 10-K.",
+                  "paragraph": "During the year ended December 31, 2024, the Company repurchased and subsequently retired 2.1 million shares of its Class A common stock for an aggregate amount, including commissions, of $64.2 million under our Share Repurchase Program. As of December 31, 2024, approximately $935.8 million of the originally authorized amount under our Share Repurchase Program remained available for future repurchases.",
+                  "after": "Our future capital requirements will depend on many factors, including, but not limited to, the rate of our growth, our ability to attract and retain customers and their willingness and ability to pay for our products and services, and the timing and extent of spending to support our efforts to market and develop our products. Further, we may enter into future arrangements to acquire or invest in businesses, products, services, strategic partnerships, and technologies; additionally, we have, and may in the future, repurchase shares of our Class A common stock from time to time under our Share Repurchase Program. As such, we may seek additional equity or debt financing on an as needed or opportunistic basis. In the event that additional financing is required from outside sources, we may not be able to raise it on terms acceptable to us or at all. If additional funds are not available to us on acceptable terms, or at all, our business, financial condition, and results of operations could be adversely affected. For additional information on our Share Repurchase Program, see Note 9. Stockholders’ Equity in our consolidated financial statements included elsewhere in this Annual Report …",
+                  "quote_start_in_paragraph": 238,
+                  "quote_end_in_paragraph": 405
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:28+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 9,
+            "summary": "Palantir carries no outstanding debt as of December 31, 2024, holds $500.0 million in undrawn revolving commitments maturing in March 2027, and anticipates no material interest-rate risk. Asset-pledge security and covenants under the credit agreement keep it at 9 rather than 10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "As of December 31, 2024, we had no outstanding debt balances and additional available and undrawn revolving commitments of $500.0 million under our credit facility.",
+                "char_start": 42359,
+                "char_end": 42523,
+                "context": {
+                  "before": "As of December 31, 2024, our accumulated deficit balance was $5.2 billion, and our principal sources of liquidity were cash, cash equivalents, and short-term U.S. Treasury securities totaling $5.2 billion.",
+                  "paragraph": "As of December 31, 2024, we had no outstanding debt balances and additional available and undrawn revolving commitments of $500.0 million under our credit facility. For more information, see Note 6. Debt in our consolidated financial statements included elsewhere in this Annual Report on Form 10-K.",
+                  "after": "During the year ended December 31, 2024, the Company repurchased and subsequently retired 2.1 million shares of its Class A common stock for an aggregate amount, including commissions, of $64.2 million under our Share Repurchase Program. As of December 31, 2024, approximately $935.8 million of the originally authorized amount under our Share Repurchase Program remained available for future repurchases.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 164
+                }
+              },
+              {
+                "section_id": "item_7a",
+                "quote": "Due to the short-term nature of the financial instruments, we have not been exposed to, nor do we anticipate being exposed to, material risks due to changes in interest rates.",
+                "char_start": 1972,
+                "char_end": 2147,
+                "context": {
+                  "before": "Our cash, cash equivalents, restricted cash, and available-for-sale debt securities consist of cash, short-term U.S. Treasury securities, money market funds, and certificates of deposit. The primary objective of our investment activities and strategies are focused on the preservation of capital and supporting our liquidity requirements.",
+                  "paragraph": "Due to the short-term nature of the financial instruments, we have not been exposed to, nor do we anticipate being exposed to, material risks due to changes in interest rates.",
+                  "after": "Foreign Currency Exchange Risk",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 175
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Additionally, our credit facility is secured by substantially all of our assets.",
+                "char_start": 97490,
+                "char_end": 97570,
+                "context": {
+                  "before": "•use a portion of our cash resources.",
+                  "paragraph": "Any of these restrictions could limit our ability to plan for or react to market conditions and could otherwise restrict corporate activities. Any failure to comply with these covenants could result in a default under our credit facility or instruments governing any future indebtedness of ours. Additionally, our credit facility is secured by substantially all of our assets. Upon a default, unless waived, the lenders under our credit facility could elect to terminate their commitments and cease making further loans, and, when amounts are outstanding, foreclose on our assets pledged to such lenders to secure our obligations under our credit agreement and force us into bankruptcy or liquidation. In addition, a default under our credit facility could trigger a cross default under agreements governing any future indebtedness. If we experience a default under our credit facility or instruments governing our future indebtedness, our business, financial condition, and results of operations may be adversely impacted.",
+                  "after": "In addition, a portion of our cash is pledged as cash collateral for letters of credit and bank guarantees which support certain of our real estate leases, customer contracts, and other guarantees and financing obligations. While these obligations remain outstanding and are cash collateralized, we do not have access to and cannot use the pledged cash for our operations or to repay our other indebtedness. As of December 31, 2024, we were in compliance with all covenants and restrictions associated with our credit facility.",
+                  "quote_start_in_paragraph": 296,
+                  "quote_end_in_paragraph": 376
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:28+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 6,
+            "summary": "Palantir generates 66% of revenue in the U.S. and notes current Ukraine and Israel operations are immaterial, yet supporting defense clients in active conflict zones heightens nation-state cyber threats, activist scrutiny, and export-control exposure. Conflict-zone operational sensitivities prevent 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "In the year ended December 31, 2024, we generated 66% of our revenue from customers in the United States and the remaining 34% from non-U.S. customers.",
+                "char_start": 9663,
+                "char_end": 9814,
+                "context": {
+                  "before": "Organizations in the commercial and government sectors face similar challenges when it comes to managing data, and we intend to expand our reach in both markets moving forward. Our decisions about which customer relationships require further investment may change over time, based on our assessment of the potential long-term value that our software can generate for them. We conduct pilots and bootcamps with customers, generally at our own expense and without a guarantee of future returns, in order to access a unique set of opportunities that others may pass over for lack of resources and shorter investment horizons. We manage customers at the account level, not by industry or sector, so that we can optimize on the specific growth opportunities for each customer. In the year ended December 31, 2024, 55% of our revenue came from government customers and 45% came from commercial customers.",
+                  "paragraph": "Our U.S. customers have been a meaningful source of revenue growth for our business. In the year ended December 31, 2024, we generated 66% of our revenue from customers in the United States and the remaining 34% from non-U.S. customers. Revenue from our U.S. customers during the trailing twelve months ended December 31, 2024 was $1.9 billion, which grew 38% from the prior twelve-month period. We expect that U.S. customers will continue to be a source of significant revenue growth for us.",
+                  "after": "We continue to believe that our government customers remain a meaningful source of revenue for our business, particularly during periods of economic uncertainty. However, large government customers in particular are generally subject to a number of uncertainties regarding budgets and spending levels, changes in timing and spending priorities, and regulatory and policy changes, which can make it difficult to predict when, or if, we will make sales to such customers or the size and scope of any contract awards. See also the discussion of “Risks Related to Relationships and Business with the Public Sector” within “Item 1A. Risk Factors” included in this Annual Report on Form 10-K.",
+                  "quote_start_in_paragraph": 85,
+                  "quote_end_in_paragraph": 236
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "However, our current operations related to Ukraine and Israel are not material to our financial position or results of operations.",
+                "char_start": 16060,
+                "char_end": 16190,
+                "context": {
+                  "before": "Our business operations are subject to interruption by events that are beyond our control, including geopolitical tensions. We continue to closely monitor the impact of various geopolitical tensions and their global impacts on our business. While the ongoing Russia-Ukraine and Israel conflicts are still evolving and the outcomes remain highly uncertain, we do not expect that the resulting challenging macroeconomic conditions will have a material impact on our business or results of operations.",
+                  "paragraph": "We do not currently have office locations in Russia or Palestinian territories and none of our revenues came from sales to entities headquartered in those countries or territories. In 2023, we announced partnerships with Ukraine to support its defense and reconstruction efforts and investigations of potential war crimes, among other activities. In 2024, we agreed to a strategic partnership with the Israeli Defense Ministry to supply technology to Israel to assist in the ongoing war. However, our current operations related to Ukraine and Israel are not material to our financial position or results of operations. If the respective conflicts continue or worsen, leading to greater disruptions and uncertainty within the technology industry or global economy, our business and results of operations could be negatively impacted.",
+                  "after": "Foreign Currency Exchange Rates",
+                  "quote_start_in_paragraph": 488,
+                  "quote_end_in_paragraph": 618
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "As a result, we and our third-party vendors have been vulnerable to a heightened risk of, and have been exposed to, cybersecurity attacks, phishing attacks, viruses, malware, ransomware, hacking or similar breaches and incidents",
+                "char_start": 116824,
+                "char_end": 117052,
+                "context": {
+                  "before": "…ficulty of detecting and successfully defending against them. Furthermore, because the techniques used to obtain unauthorized access or sabotage systems change frequently and generally are not identified until after they are launched against a target, we and our third-party vendors may not have the capacity to immediately detect such efforts, may be unable to anticipate these techniques, or may be unable to implement adequate preventative measures. Although prior known cyberattacks directed at us have not had a material impact on our financial results, and we are continuing to bolster our threat detection and mitigation processes and procedures, our security measures may be circumvented and we cannot guarantee that past, future, or ongoing cyberattacks or other security breaches or incidents against us or a third party, if successful, will not have a material impact on our business or financial results, whether directly or indirectly. Further, the practical security prioritization decisions we make based on our assessment of potential risks may not be successful in identifying or mitigating cyberattacks or other security breaches or incidents that could result in material impacts.",
+                  "paragraph": "We have provided, and may continue to provide, our platforms, products, personnel, and services to support operations in conflict zones. Such zones are subject to, among other things, political uncertainty, geopolitical tensions, and military actions, such as those associated with the ongoing Russia-Ukraine and Israel conflicts. As a result, we and our third-party vendors have been vulnerable to a heightened risk of, and have been exposed to, cybersecurity attacks, phishing attacks, viruses, malware, ransomware, hacking or similar breaches and incidents, including increasingly sophisticated threats, from nation-state actors or affiliated actors, including attacks that could materially disrupt our systems and operations, supply chain, and ability to produce, sell, and distribute our products and services. While we have security measures in place to protect our information and our customers’ information and to prevent data loss and other security breaches and incidents, we have not always been able to do so and there can be no assurance that in the future we will be able to anticipate or prevent security breaches or incidents, or intentional or unintentional action or inaction by employees or third parties, which may result in unauthorized access of our information technology systems or the information technology systems of the third-party vendors upon which we rely. Despite our implementation of network security measures and internal information security policies, data stored on personnel computer systems is also vulnerable to similar security breaches and incidents, unauthorized tampering, bad actors, or human error.",
+                  "after": "If an actual or perceived breach of security measures, unauthorized access to our system or the systems of the third-party vendors that we rely upon, or any other cybersecurity attack, threat, or incident occurs, we may face direct or indirect liability, costs, or damages, including expenses related to responding and/or alleviating an actual or perceived breach or other incident, contract termination, our reputation in the industry and with current and potential customers may be compromised, our ability to attract new customers could be negatively affected, our management’s attention could be diverted, and our business, financial condition, and results of operations could be materially and adversely affected.",
+                  "quote_start_in_paragraph": 331,
+                  "quote_end_in_paragraph": 559
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:28+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 5,
+            "summary": "Palantir reports strong employee relations across 3,936 full-time staff with zero work stoppages and regular culture feedback, but discloses heavy reliance on CEO Alexander Karp, intense recruiting competition, and security-clearance hiring constraints. Explicit key-person dependence prevents 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "As of December 31, 2024, we had 3,936 full-time employees, 31% of whom are employed outside of the United States.",
+                "char_start": 30140,
+                "char_end": 30253,
+                "context": {
+                  "before": "Employees and Human Capital",
+                  "paragraph": "Our employees are critical to the success of our business. As of December 31, 2024, we had 3,936 full-time employees, 31% of whom are employed outside of the United States. We also engage part-time employees, independent contractors, and third-party personnel to supplement our workforce.",
+                  "after": "Other than in France, where we recognize a works council, we do not recognize a union or works council in respect of employees in other jurisdictions. We have not experienced any work stoppages due to employee disputes, and we believe that our employee relations are strong.",
+                  "quote_start_in_paragraph": 59,
+                  "quote_end_in_paragraph": 172
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We have not experienced any work stoppages due to employee disputes, and we believe that our employee relations are strong.",
+                "char_start": 30521,
+                "char_end": 30644,
+                "context": {
+                  "before": "Our employees are critical to the success of our business. As of December 31, 2024, we had 3,936 full-time employees, 31% of whom are employed outside of the United States. We also engage part-time employees, independent contractors, and third-party personnel to supplement our workforce.",
+                  "paragraph": "Other than in France, where we recognize a works council, we do not recognize a union or works council in respect of employees in other jurisdictions. We have not experienced any work stoppages due to employee disputes, and we believe that our employee relations are strong.",
+                  "after": "Our human capital resources objectives include recruiting, retaining, training, and motivating our personnel. We strive to foster an environment which encourages active dialogue and robust engagement on the issues most salient to employee satisfaction and believe our employees are empowered to play a significant role in shaping the direction and success of the company. For example, we solicit feedback to assess the sentiment toward our values and culture, and our employees’ well-being and overall health. This signal allows Palantir to get actionable feedback and drive awareness, discussion, and change across areas that our employees value.",
+                  "quote_start_in_paragraph": 151,
+                  "quote_end_in_paragraph": 274
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We are highly dependent on the continued contributions and customer relationships of our management, and particularly on the services of Alexander Karp, our Chief Executive Officer.",
+                "char_start": 42937,
+                "char_end": 43118,
+                "context": {
+                  "before": "If we are unable to hire, retain, train, and motivate qualified personnel and senior management, including Alexander Karp, one of our founders and our Chief Executive Officer, and deploy our personnel and resources to meet customer demand around the world, our business could suffer.",
+                  "paragraph": "Our ability to compete in the highly competitive technology industry depends upon our ability to attract, motivate, and retain qualified personnel. We are highly dependent on the continued contributions and customer relationships of our management, and particularly on the services of Alexander Karp, our Chief Executive Officer. Mr. Karp was part of our founding team and has been integral to our growth since our founding. We believe that Mr. Karp’s management experience would be difficult to replace. All of our executive officers and many key personnel are at-will employees and may terminate their employment relationship with us at any time. The loss of the services of our key personnel and any of our other executive officers, and our inability to find suitable replacements, could result in a decline in sales, delays in product development, and harm to our business and operations.",
+                  "after": "At times, we have experienced, and we may continue to experience, difficulty in hiring and retaining personnel with appropriate qualifications, and we may not be able to fill positions in a timely manner or at all. Our recruiting personnel, methodology, and approach may need to be altered to address a changing candidate pool and profile. We may not be able to identify or implement such changes in a timely manner. In addition, we may incur significant costs to attract and recruit skilled personnel, and we may lose new personnel to our competitors or other technology companies before we realize the benefit of our investment in recruiting and training them. As we move into new geographies, we will need to attract and recruit skilled personnel in those geographic areas, but it may be challenging for us to compete with traditional local employers in these regions for talent. If we fail to attract new personnel or fail to retain and motivate our current personnel who are capable of meeting our growing technical, operational, and managerial requirements on a timely basis or at all, our business may be harmed.",
+                  "quote_start_in_paragraph": 148,
+                  "quote_end_in_paragraph": 329
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:28+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 6,
+            "summary": "Management concluded disclosure controls and COSO-2013 ICFR were effective as of December 31, 2024 with Ernst & Young LLP attestation, and a Code of Conduct applies company-wide. Concentrated multi-class founder voting power (Class F stock) and potential controlled-company status keep it in 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "Based on our evaluation, management concluded that our internal control over financial reporting was effective as of December 31, 2024.",
+                "char_start": 1791,
+                "char_end": 1926,
+                "context": {
+                  "before": "Management’s Report on Internal Control Over Financial Reporting",
+                  "paragraph": "Our management is responsible for establishing and maintaining adequate internal control over financial reporting, as defined in Rule 13a-15(f) of the Exchange Act. Under the supervision and with the participation of our principal executive officer and principal financial officer and oversight of the Board of Directors, we conducted an evaluation of the effectiveness of our internal control over financial reporting based on the criteria set forth in Internal Control—Integrated Framework issued by the Committee of Sponsoring Organizations of the Treadway Commission (2013 framework). Based on our evaluation, management concluded that our internal control over financial reporting was effective as of December 31, 2024.",
+                  "after": "Our independent registered public accounting firm, Ernst & Young LLP, has issued an audit report with respect to our internal control over financial reporting, which is included in Part II, Item 8, “Financial Statements and Supplementary Data”, of this Annual Report on Form 10-K.",
+                  "quote_start_in_paragraph": 589,
+                  "quote_end_in_paragraph": 724
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "Our independent registered public accounting firm, Ernst & Young LLP, has issued an audit report with respect to our internal control over financial reporting, which is included in Part II",
+                "char_start": 1927,
+                "char_end": 2115,
+                "context": {
+                  "before": "Our management is responsible for establishing and maintaining adequate internal control over financial reporting, as defined in Rule 13a-15(f) of the Exchange Act. Under the supervision and with the participation of our principal executive officer and principal financial officer and oversight of the Board of Directors, we conducted an evaluation of the effectiveness of our internal control over financial reporting based on the criteria set forth in Internal Control—Integrated Framework issued by the Committee of Sponsoring Organizations of the Treadway Commission (2013 framework). Based on our evaluation, management concluded that our internal control over financial reporting was effective as of December 31, 2024.",
+                  "paragraph": "Our independent registered public accounting firm, Ernst & Young LLP, has issued an audit report with respect to our internal control over financial reporting, which is included in Part II, Item 8, “Financial Statements and Supplementary Data”, of this Annual Report on Form 10-K.",
+                  "after": "Changes in Internal Controls Over Financial Reporting",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 188
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "we may in the future become a controlled company due to the concentration of voting power among our Founders and their affiliates resulting from the issuance of our Class F common stock.",
+                "char_start": 248705,
+                "char_end": 248891,
+                "context": {
+                  "before": "Although we currently are not considered to be a “controlled company” under The Nasdaq Stock Market LLC (“Nasdaq”) corporate governance rules, we may in the future become a controlled company due to the concentration of voting power among our Founders and their affiliates.",
+                  "paragraph": "Although we currently are not considered to be a “controlled company” under the Nasdaq corporate governance rules, we may in the future become a controlled company due to the concentration of voting power among our Founders and their affiliates resulting from the issuance of our Class F common stock. See “Risks Related to the Multiple Class Structure of our Common Stock, the Founder Voting Trust Agreement, and the Founder Voting Agreement” below. A “controlled company” pursuant to the Nasdaq corporate governance rules is a company of which more than 50% of the voting power is held by an individual, group, or another company. In the event that our Founders and their affiliates or other stockholders acquire more than 50% of the voting power of the Company, we may in the future be able to rely on the “controlled company” exemptions under the Nasdaq corporate governance rules due to this concentration of voting power and the ability of our Founders and their affiliates to act as a group. If we were a controlled company, we would be eligible, and could elect, not to comply with certain of the Nasdaq corporate governance standards. Such standards include the requirement that a majority of directors on our Board of Directors are independent directors, subject to certain phase-in periods, and the requirement that our compensation, nominating and governance committee consist entirely of independent directors. In such a case, if the interests of our stockholders differ from the group of stockholders holding a majority of the voting power, our stockholders would not have the same protection afforded to stockholders of companies that are subject to all of the Nasdaq corporate governance standards, and the ability of our independent directors to influence our business policies and corporate matters may be reduced.",
+                  "after": "We do not expect to pay dividends in the foreseeable future.",
+                  "quote_start_in_paragraph": 115,
+                  "quote_end_in_paragraph": 301
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:28+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2023,

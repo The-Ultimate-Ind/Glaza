@@ -1365,7 +1365,797 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-10T06:47:29+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 8,
+            "summary": "Tesla discloses Audit Committee quarterly oversight, ISO/IEC 27001:2013 certification, tabletop exercises, penetration testing, a bug bounty program, and third- and fourth-party vendor risk management. It stays in the 7-8 band rather than 9-10 because no single CISO is named and Item 1C cross-references Item 1A instead of making an explicit no-material-impact statement.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "As of 2024, our Information Security Management System has been certified to conform to the requirements of ISO/IEC 27001:2013.",
+                "char_start": 2569,
+                "char_end": 2696,
+                "context": {
+                  "before": "We also conduct tabletop exercises to simulate responses to cybersecurity incidents. Our team of cybersecurity professionals then collaborate with technical and business stakeholders across our business units to further analyze the risk to the company, and form detection, mitigation and remediation strategies.",
+                  "paragraph": "As part of the above processes, we regularly engage external auditors and consultants to assess our internal cybersecurity programs and compliance with applicable practices and standards. As of 2024, our Information Security Management System has been certified to conform to the requirements of ISO/IEC 27001:2013.",
+                  "after": "Our risk management program also assesses third party risks, and we perform third-party risk management to identify and mitigate risks from third parties such as vendors, suppliers, and other business partners associated with our use of third-party service providers. Cybersecurity risks are evaluated when determining the selection and oversight of applicable third-party service providers and potential fourth-party risks when handling and/or processing our employee, business or customer data. In addition to new vendor onboarding, we perform risk management during third-party cybersecurity compromise incidents to identify and mitigate risks to us from third-party incidents.",
+                  "quote_start_in_paragraph": 188,
+                  "quote_end_in_paragraph": 315
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "Members of the Audit Committee receive updates on a quarterly basis from senior management, including leaders from our Information Security, Product Security, Compliance and Legal teams regarding matters of cybersecurity.",
+                "char_start": 4368,
+                "char_end": 4589,
+                "context": {
+                  "before": "Cybersecurity Governance",
+                  "paragraph": "Cybersecurity is an important part of our risk management processes and an area of focus for our Board and management. Our Audit Committee is responsible for the oversight of risks from cybersecurity threats. Members of the Audit Committee receive updates on a quarterly basis from senior management, including leaders from our Information Security, Product Security, Compliance and Legal teams regarding matters of cybersecurity. This includes existing and new cybersecurity risks, status on how management is addressing and/or mitigating those risks, cybersecurity and data privacy incidents (if any) and status on key information security initiatives. Our Board members also engage in ad hoc conversations with management on cybersecurity-related news events and discuss any updates to our cybersecurity risk management and strategy programs.",
+                  "after": "Our cybersecurity risk management and strategy processes are overseen by leaders from our Information Security, Product Security, Compliance and Legal teams. Such individuals have an average of over 15 years of prior work experience in various roles involving information technology, including security, auditing, compliance, systems and programming. These individuals are informed about, and monitor the prevention, mitigation, detection and remediation of cybersecurity incidents through their management of, and participation in, the cybersecurity risk management and strategy processes described above, including the operation of our incident response plan, and report to the Audit Committee on any appropriate items.",
+                  "quote_start_in_paragraph": 209,
+                  "quote_end_in_paragraph": 430
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "Our risk management program also assesses third party risks, and we perform third-party risk management to identify and mitigate risks from third parties such as vendors, suppliers, and other business partners",
+                "char_start": 2697,
+                "char_end": 2906,
+                "context": {
+                  "before": "As part of the above processes, we regularly engage external auditors and consultants to assess our internal cybersecurity programs and compliance with applicable practices and standards. As of 2024, our Information Security Management System has been certified to conform to the requirements of ISO/IEC 27001:2013.",
+                  "paragraph": "Our risk management program also assesses third party risks, and we perform third-party risk management to identify and mitigate risks from third parties such as vendors, suppliers, and other business partners associated with our use of third-party service providers. Cybersecurity risks are evaluated when determining the selection and oversight of applicable third-party service providers and potential fourth-party risks when handling and/or processing our employee, business or customer data. In addition to new vendor onboarding, we perform risk management during third-party cybersecurity compromise incidents to identify and mitigate risks to us from third-party incidents.",
+                  "after": "We describe whether and how risks from identified cybersecurity threats, including as a result of any previous cybersecurity incidents, have materially affected or are reasonably likely to materially affect us, including our business strategy, results of operations, or financial condition, under the heading “Our information technology systems or data, or those of our service providers or customers or users could be subject to cyber-attacks or other security incidents, which could result in data breaches, intellectual property theft, claims, litigation, regulatory investigations, significant liability, reputational damage and other adverse consequences” included as part of our risk factor disclosures at Item 1A of this Annual Report on Form 10-K.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 209
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:29+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 8,
+            "summary": "Item 1 details Board-overseen ESG governance and substantive programs across E, S, and G, including factory waste/resource efficiency, OECD-aligned supplier labor standards, battery recycling, and workforce development with reported results (86% survey participation, declining safety incidents per vehicle). It misses 9-10 because dated quantitative environmental targets are not provided.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Our Sustainability and Impact team, in conjunction with leaders from across our Company, regularly presents to our Board of Directors, which oversees our ESG impacts, initiatives and priorities.",
+                "char_start": 38032,
+                "char_end": 38226,
+                "context": {
+                  "before": "We are committed to sourcing only responsibly produced materials, and our suppliers are required to provide evidence of management systems that ensure social, environmental and sustainability best practices in their own operations, as well as to demonstrate a commitment to responsible sourcing into their supply chains. We have a zero-tolerance policy when it comes to child or forced labor and human trafficking by our suppliers and we look to the Organization for Economic Co-operation and Development Due Diligence Guidelines to inform our process and use feedback from our internal and external stakeholders to find ways to continually improve. We are also driving safety in our own factories by focusing on worker engagement. Our incidents per vehicle continue to drop even as our production volumes increase. We also strive to be an employer of choice by offering compelling, impactful jobs with best in-industry benefits.",
+                  "paragraph": "We believe that sound corporate governance is critical to helping us achieve our goals, including with respect to ESG. We continue to evolve a governance framework that exercises appropriate oversight of responsibilities at all levels throughout the company and manages its affairs consistent with high principles of business ethics. Our Sustainability and Impact team, in conjunction with leaders from across our Company, regularly presents to our Board of Directors, which oversees our ESG impacts, initiatives and priorities.",
+                  "after": "Human Capital Resources",
+                  "quote_start_in_paragraph": 334,
+                  "quote_end_in_paragraph": 528
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We have a zero-tolerance policy when it comes to child or forced labor and human trafficking by our suppliers and we look to the Organization for Economic Co-operation and Development Due Diligence Guidelines",
+                "char_start": 37089,
+                "char_end": 37297,
+                "context": {
+                  "before": "The very purpose of Tesla's existence is to accelerate the world's transition to sustainable energy. We believe the world cannot reduce carbon emissions without addressing both energy generation and consumption, and we are designing and manufacturing a complete energy and transportation ecosystem to achieve this goal. As we expand, we are building each new factory to be more efficient and sustainably designed than the previous one, including with respect to per-unit waste reduction and resource consumption, including water and energy usage. We are focused on further enhancing sustainability of operations outside of our direct control, including reducing the carbon footprint of our supply chain.",
+                  "paragraph": "We are committed to sourcing only responsibly produced materials, and our suppliers are required to provide evidence of management systems that ensure social, environmental and sustainability best practices in their own operations, as well as to demonstrate a commitment to responsible sourcing into their supply chains. We have a zero-tolerance policy when it comes to child or forced labor and human trafficking by our suppliers and we look to the Organization for Economic Co-operation and Development Due Diligence Guidelines to inform our process and use feedback from our internal and external stakeholders to find ways to continually improve. We are also driving safety in our own factories by focusing on worker engagement. Our incidents per vehicle continue to drop even as our production volumes increase. We also strive to be an employer of choice by offering compelling, impactful jobs with best in-industry benefits.",
+                  "after": "We believe that sound corporate governance is critical to helping us achieve our goals, including with respect to ESG. We continue to evolve a governance framework that exercises appropriate oversight of responsibilities at all levels throughout the company and manages its affairs consistent with high principles of business ethics. Our Sustainability and Impact team, in conjunction with leaders from across our Company, regularly presents to our Board of Directors, which oversees our ESG impacts, initiatives and priorities.",
+                  "quote_start_in_paragraph": 321,
+                  "quote_end_in_paragraph": 529
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Our incidents per vehicle continue to drop even as our production volumes increase.",
+                "char_start": 37500,
+                "char_end": 37583,
+                "context": {
+                  "before": "The very purpose of Tesla's existence is to accelerate the world's transition to sustainable energy. We believe the world cannot reduce carbon emissions without addressing both energy generation and consumption, and we are designing and manufacturing a complete energy and transportation ecosystem to achieve this goal. As we expand, we are building each new factory to be more efficient and sustainably designed than the previous one, including with respect to per-unit waste reduction and resource consumption, including water and energy usage. We are focused on further enhancing sustainability of operations outside of our direct control, including reducing the carbon footprint of our supply chain.",
+                  "paragraph": "We are committed to sourcing only responsibly produced materials, and our suppliers are required to provide evidence of management systems that ensure social, environmental and sustainability best practices in their own operations, as well as to demonstrate a commitment to responsible sourcing into their supply chains. We have a zero-tolerance policy when it comes to child or forced labor and human trafficking by our suppliers and we look to the Organization for Economic Co-operation and Development Due Diligence Guidelines to inform our process and use feedback from our internal and external stakeholders to find ways to continually improve. We are also driving safety in our own factories by focusing on worker engagement. Our incidents per vehicle continue to drop even as our production volumes increase. We also strive to be an employer of choice by offering compelling, impactful jobs with best in-industry benefits.",
+                  "after": "We believe that sound corporate governance is critical to helping us achieve our goals, including with respect to ESG. We continue to evolve a governance framework that exercises appropriate oversight of responsibilities at all levels throughout the company and manages its affairs consistent with high principles of business ethics. Our Sustainability and Impact team, in conjunction with leaders from across our Company, regularly presents to our Board of Directors, which oversees our ESG impacts, initiatives and priorities.",
+                  "quote_start_in_paragraph": 732,
+                  "quote_end_in_paragraph": 815
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:29+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 9,
+            "summary": "Tesla's core EV, solar, battery storage, and regulatory-credit businesses are directly favored by the low-carbon transition and IRA clean-energy tax incentives. Physical factory exposures to earthquakes, Shanghai flooding, and severe weather plus environmental compliance costs prevent a 10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "The very purpose of Tesla's existence is to accelerate the world's transition to sustainable energy.",
+                "char_start": 36064,
+                "char_end": 36164,
+                "context": {
+                  "before": "ESG",
+                  "paragraph": "The very purpose of Tesla's existence is to accelerate the world's transition to sustainable energy. We believe the world cannot reduce carbon emissions without addressing both energy generation and consumption, and we are designing and manufacturing a complete energy and transportation ecosystem to achieve this goal. As we expand, we are building each new factory to be more efficient and sustainably designed than the previous one, including with respect to per-unit waste reduction and resource consumption, including water and energy usage. We are focused on further enhancing sustainability of operations outside of our direct control, including reducing the carbon footprint of our supply chain.",
+                  "after": "We are committed to sourcing only responsibly produced materials, and our suppliers are required to provide evidence of management systems that ensure social, environmental and sustainability best practices in their own operations, as well as to demonstrate a commitment to responsible sourcing into their supply chains. We have a zero-tolerance policy when it comes to child or forced labor and human trafficking by our suppliers and we look to the Organization for Economic Co-operation and Development Due Diligence Guidelines to inform our process and use feedback from our internal and external stakeholders to find ways to continually improve. We are also driving safety in our own factories by focusing on worker engagement. Our incidents per vehicle continue to drop even as our production volumes increase. We also strive to be an employer of choice by offering compelling, impactful jobs with best in-industry benefits.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 100
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We earn tradable credits in the operation of our business under various regulations related to zero-emission vehicles (“ZEVs”), greenhouse gas, fuel economy and clean fuel.",
+                "char_start": 21678,
+                "char_end": 21850,
+                "context": {
+                  "before": "Automotive Regulatory Credits",
+                  "paragraph": "We earn tradable credits in the operation of our business under various regulations related to zero-emission vehicles (“ZEVs”), greenhouse gas, fuel economy and clean fuel. We sell these credits to other regulated entities who can use the credits to comply with emission standards and other regulatory requirements. Sales of these credits are recognized within automotive regulatory credits revenue in our consolidated statements of operations included elsewhere in this Annual Report on Form 10-K.",
+                  "after": "Energy Storage System Incentives and Policies",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 172
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "For example, our Fremont Factory and Gigafactory Nevada are located in seismically active regions in Northern California and Nevada, and our Gigafactory Shanghai is located in a flood-prone area.",
+                "char_start": 58342,
+                "char_end": 58537,
+                "context": {
+                  "before": "Our operations could be adversely affected by events outside of our control, such as natural disasters, wars or health epidemics.",
+                  "paragraph": "We may be impacted by natural disasters, wars, health epidemics, weather conditions, the long-term effects of climate change, power outages or other events outside of our control. For example, our Fremont Factory and Gigafactory Nevada are located in seismically active regions in Northern California and Nevada, and our Gigafactory Shanghai is located in a flood-prone area. Moreover, the area in which our Gigafactory Texas is located experienced severe winter storms in the first quarter of 2021 that had a widespread impact on utilities and transportation. If major disasters such as earthquakes, floods or other climate-related events occur, or our information system or communication breaks down or operates improperly, our headquarters and production facilities may be seriously damaged, or we may have to stop or delay production and shipment of our products. Also, the broader consequences in the current conflict between Russia and Ukraine, which may include further embargoes, regional instability and geopolitical shifts; airspace bans relating to certain routes, or strategic decisions to alter certain routes; and potential retaliatory action by the Russian government against companies, and the extent of the conflict on our business and operating results cannot be predicted. We may incur expenses or delays relating to such events outside of our control, which could have a material adverse impact on our business, operating results and financial condition.",
+                  "after": "Risks Related to Government Laws and Regulations",
+                  "quote_start_in_paragraph": 180,
+                  "quote_end_in_paragraph": 375
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:29+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 7,
+            "summary": "Management emphasizes profitable growth, self-funding cash generation, 31.4 GWh storage deployment, and AI/autonomy investments. Tone remains measured rather than 9-10 because management candidly flags pricing and margin pressure from macroeconomic headwinds, high interest rates, rising competition, and multi-continent launch risks.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "We are focused on profitable growth, including by leveraging existing factories and production lines to introduce new and more affordable products, further improving and deploying our FSD (Supervised) capabilities",
+                "char_start": 1379,
+                "char_end": 1592,
+                "context": {
+                  "before": "Our mission is to accelerate the world’s transition to sustainable energy. We design, develop, manufacture, lease and sell high-performance fully electric vehicles, solar energy generation systems and energy storage products. We also offer maintenance, installation, operation, charging, insurance, financial and other services related to our products. Additionally, we are increasingly focused on products and services based on AI, robotics and automation.",
+                  "paragraph": "In 2024, we produced approximately 1,773,000 consumer vehicles and delivered approximately 1,789,000 consumer vehicles. We are focused on profitable growth, including by leveraging existing factories and production lines to introduce new and more affordable products, further improving and deploying our FSD (Supervised) capabilities, including future autonomous capabilities through our purpose-built Robotaxi product, Cybercab, reducing costs, increasing vehicle production, utilized capacity and delivery capabilities, improving and developing our vehicles and battery technologies, vertically integrating and localizing our supply chain, and expanding our global infrastructure, including our service and charging infrastructure.",
+                  "after": "In 2024, we deployed 31.4 GWh of energy storage products. We are focused on ramping the production and increasing the market penetration of our energy storage products.",
+                  "quote_start_in_paragraph": 120,
+                  "quote_end_in_paragraph": 333
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Overall growth has allowed our business to generally fund itself, and we will continue investing in a number of capital-intensive projects and research and development in upcoming periods.",
+                "char_start": 3402,
+                "char_end": 3590,
+                "context": {
+                  "before": "In 2024, we recognized total revenues of $97.69 billion, representing an increase of $917 million compared to the prior year. In 2024, our net income attributable to common stockholders was $7.09 billion, representing a decrease of $7.91 billion compared to the prior year, primarily due to the impact of releasing $6.54 billion of our valuation allowance associated with U.S. federal and state deferred tax assets in the fourth quarter of 2023.We continue to ramp production and build and optimize our manufacturing capacity, expand our operations while focusing on further cost reductions and operational efficiencies to enable increased deliveries and deployments of our products, and invest in research and development to accelerate our AI, software, and fleet-based profits for further revenue growth.",
+                  "paragraph": "We ended 2024 with $36.56 billion in cash and cash equivalents and investments, representing an increase of $7.47 billion from the end of 2023. Our cash flows provided by operating activities were $14.92 billion in 2024 compared to $13.26 billion in 2023, representing an increase of $1.67 billion. Capital expenditures amounted to $11.34 billion in 2024 compared to $8.90 billion in 2023, representing an increase of $2.44 billion. Overall growth has allowed our business to generally fund itself, and we will continue investing in a number of capital-intensive projects and research and development in upcoming periods.",
+                  "after": "Management Opportunities, Challenges and Uncertainties and 2025 Outlook",
+                  "quote_start_in_paragraph": 433,
+                  "quote_end_in_paragraph": 621
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "These macroeconomic and industry trends have had, and will likely continue to have, an impact on the pricing of, and order rate for our vehicles, and in turn our operating margin.",
+                "char_start": 8241,
+                "char_end": 8420,
+                "context": {
+                  "before": "Our cost reduction efforts, cost innovation strategies, and additional localized procurement and manufacturing are key to our vehicles’ affordability and have allowed us to competitively price our vehicles. We will also continue to generate demand by improving our vehicles’ performance and functionality, including through product offerings and features based on artificial intelligence such as Autopilot, FSD (Supervised), and other software, and delivering new vehicles and vehicle options, such as our launch of the updated Model 3 in 2024, and the New Model Y in the first quarter of 2025. In addition, we have been increasing awareness, and expanding our vehicle financing programs, including attractive leasing terms for our customers.",
+                  "paragraph": "However, we operate in a cyclical industry that is sensitive to shifting consumer trends, political and regulatory uncertainty, including with respect to trade and the environment, all of which can be compounded by inflationary pressures, rising energy prices, interest rate fluctuations and the liquidity of enterprise customers. For example, as inflationary pressures increased across the markets in which we operate, central banks in developed countries raised interest rates rapidly and substantially, which impacted the affordability of vehicle lease and finance arrangements. Further, sales of vehicles in the automotive industry also tend to be cyclical in many markets, which may expose us to increased volatility as we expand and adjust our operations. Moreover, as additional competitors enter the marketplace and help bring the world closer to sustainable transportation, we will have to adjust and continue to execute well to maintain our momentum. Additionally, our suppliers’ liquidity and allocation plans may be affected by current challenges in the North American automotive industry, which could reduce our access to components or result in unfavorable changes to cost. These macroeconomic and industry trends have had, and will likely continue to have, an impact on the pricing of, and order rate for our vehicles, and in turn our operating margin. Changes in government and economic policies, incentives or tariffs may also impact our production, sales, cost structure and the competitive landscape. We will continue to adjust accordingly to such developments, and we believe our ongoing cost reduction, including improved production innovation and efficiency at our newest factories and lower logistics costs, and focus on operating leverage will continue to benefit us in relation to our competitors, while our new products will help enable future growth.",
+                  "after": "As our production increases, we must work constantly to similarly increase vehicle delivery capability so that it does not become a bottleneck on our total deliveries. We are also committed to reducing the percentage of vehicles delivered in the third month of each quarter, which will help to reduce the cost per vehicle. As we expand our manufacturing operations globally, we will also have to continue to increase and staff our delivery, servicing and charging infrastructure accordingly, maintain our vehicle reliability and optimize our Supercharger locations to ensure cost effectiveness and customer satisfaction. In particular, as other automotive manufacturers have announced their adoption of the North American Charging Standard (“NACS”) and agreements with us to utilize our Superchargers, we must correspondingly expand our network in order to ensure adequate availability to meet customer demands. We also remain focused on continued enhancements of the capability and efficiency of our servicing operations.",
+                  "quote_start_in_paragraph": 1188,
+                  "quote_end_in_paragraph": 1367
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:29+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 8,
+            "summary": "Tesla clearly lays out priorities across affordable next-gen vehicles, FSD and a 2025 Robotaxi launch, energy storage scaling, proprietary battery cells, and supply-chain localization, backed by over $11.00 billion in annual 2025-2027 capex guidance. Absence of quantified volume or return milestones keeps it in the 7-8 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "In 2025, we intend to begin launching our Robotaxi business, a ride-hailing network that will eventually operate fully autonomous vehicles.",
+                "char_start": 7409,
+                "char_end": 7548,
+                "context": {
+                  "before": "Currently, we offer in our vehicles certain advanced driver assist systems under our Autopilot and FSD (Supervised) options. Although at present, same as in the past, the driver is responsible for remaining fully engaged in the driving operation, our systems provide safety and convenience functionality that can relieve drivers of many tedious and potentially dangerous aspects of road travel much like the system that airplane pilots use, when conditions permit. As with other vehicle systems, we improve these functions in our vehicles over time through over-the-air software updates.",
+                  "paragraph": "In 2025, we intend to begin launching our Robotaxi business, a ride-hailing network that will eventually operate fully autonomous vehicles. We expect this business will open access to a new customer base even as modes of transportation evolve. We believe our capabilities and advancements in AI, including the deployment of Cortex, our training cluster at Gigafactory Texas, differentiates us from our competitors.",
+                  "after": "We are also applying our artificial intelligence learnings from self-driving technology to the field of robotics, such as through Optimus, a robotic humanoid in development, which is controlled by the same AI system.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 139
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We are focused on growing our manufacturing capacity, which includes capacity for manufacturing newer vehicle models such as our Cybertruck, Tesla Semi and future vehicles utilizing aspects of our next generation platform",
+                "char_start": 4187,
+                "char_end": 4408,
+                "context": {
+                  "before": "TBD | Roadster | In development",
+                  "paragraph": "We are focused on growing our manufacturing capacity, which includes capacity for manufacturing newer vehicle models such as our Cybertruck, Tesla Semi and future vehicles utilizing aspects of our next generation platform, and ramping the production at our Gigafactories to their installed production capacities as well as increasing production rate and efficiency at our current factories. The next phase of production growth will depend on the continued ramp at our factories and be initiated by advances in autonomy and the introduction of new products, including those built on our next generation vehicle platform, as well as our ability to add to our available sources of battery cell supply by manufacturing our own cells that we are developing to have high-volume output, lower capital and production costs and longer range. Our goals are to improve vehicle performance, decrease production costs and increase affordability and customer awareness.",
+                  "after": "These plans are subject to uncertainties inherent in establishing and ramping manufacturing operations, which may be exacerbated by new product and manufacturing technologies we introduce, the number of concurrent international projects, any industry-wide component constraints, labor shortages and any future impact from events outside of our control. For example, during the first quarter of 2024, we experienced a sequential decline in production volumes partially caused by the early phase of the production ramp of the updated Model 3 at our Fremont factory, and factory shutdowns at Gigafactory Berlin-Brandenburg resulting from shipping diversions caused by the Red Sea conflict and an arson attack. In the first quarter of 2025, as we launch our New Model Y worldwide, we may similarly experience delays or declines in production volumes due to simultaneous manufacturing ramps in facilities on three continents. Moreover, we have set ambitious technological targets with our plans for battery cells as well as for iterative manufacturing and design improvements for our vehicles with each new factory.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 221
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "we currently expect our capital expenditures to exceed $11.00 billion in 2025 and in each of the following two fiscal years.",
+                "char_start": 11784,
+                "char_end": 11908,
+                "context": {
+                  "before": "Cash Flow and Capital Expenditure Trends",
+                  "paragraph": "Our capital expenditures are typically difficult to project beyond the short-term given the number and breadth of our core projects at any given time, and may further be impacted by uncertainties in future global market conditions. We are simultaneously developing and ramping new products, building or ramping manufacturing facilities on three continents, piloting the development and manufacture of new battery cell technologies, expanding our Supercharger network and investing in autonomy and other artificial intelligence enabled training and products, and the pace of our capital spend may vary depending on overall priority among projects, the pace at which we meet milestones, production adjustments to and among our various products, increased capital efficiencies and the addition of new projects. Owing and subject to the foregoing as well as the pipeline of announced projects under development, all other continuing infrastructure growth and varying levels of inflation, we currently expect our capital expenditures to exceed $11.00 billion in 2025 and in each of the following two fiscal years.",
+                  "after": "Our business has generally been consistently generating cash flow from operations in excess of our level of capital spend, and with better working capital management resulting in shorter days sales outstanding than days payable outstanding, our sales growth is also generally facilitating positive cash generation. We have and will continue to utilize such cash flows, among other things, to invest in autonomy, do more vertical integration, expand our product roadmap and provide financing options to our customers. At the same time, we are likely to see heightened levels of capital expenditures during certain periods depending on the specific pace of our capital-intensive projects and other potential variables such as rising material prices and increases in supply chain and labor expenses resulting from changes in global trade conditions and labor availability. Overall, we expect our ability to be self-funding to continue as long as macroeconomic factors support current trends in our sales.",
+                  "quote_start_in_paragraph": 984,
+                  "quote_end_in_paragraph": 1108
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:29+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 7,
+            "summary": "Tesla leverages vertical integration, direct sales, brand strength, and industry-wide automaker adoption of its NACS charging standard alongside AI and storage scale. However, intense EV competition from well-funded rivals, price reductions, and market-share risks limit it to 7 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We believe that this mission, along with our engineering expertise, vertically integrated business model and focus on user experience differentiate us from other companies.",
+                "char_start": 989,
+                "char_end": 1161,
+                "context": {
+                  "before": "We design, develop, manufacture, sell and lease high-performance fully electric vehicles and energy generation and storage systems, and offer services related to our products. We generally sell our products directly to customers, and continue to grow our customer-facing infrastructure through a global network of vehicle showrooms and service centers, Mobile Service, body shops, Supercharger stations and Destination Chargers to accelerate the widespread adoption of our products. We emphasize performance, attractive styling and the safety of our users and workforce in the design and manufacture of our products and are continuing to develop full self-driving technology for improved safety. We also strive to lower the cost of ownership for our customers through continuous efforts to reduce manufacturing costs and by offering financial and other services tailored to our products.",
+                  "paragraph": "Our mission is to accelerate the world’s transition to sustainable energy. We believe that this mission, along with our engineering expertise, vertically integrated business model and focus on user experience differentiate us from other companies.",
+                  "after": "Segment Information",
+                  "quote_start_in_paragraph": 75,
+                  "quote_end_in_paragraph": 247
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Following this, all major automotive companies announced their adoption of NACS in certain markets, with their access to the Supercharger network beginning in phases in 2024",
+                "char_start": 13251,
+                "char_end": 13424,
+                "context": {
+                  "before": "Public Charging",
+                  "paragraph": "We have a growing global network of Tesla Superchargers, which are our industrial-grade, high-speed vehicle chargers. Where possible, we co-locate Superchargers with our solar and energy storage systems to reduce costs and promote renewable power. Supercharger stations are typically placed along well-traveled routes and in and around dense city centers to allow vehicle owners the ability to enjoy quick, reliable charging along an extensive network with convenient stops. Use of the Supercharger network either requires payment of a fee or is free under certain sales programs. In November 2021, we began to offer Supercharger access to non-Tesla vehicles in certain locations in support of our mission to accelerate the world’s transition to sustainable energy, and in November 2022, we opened up our previously proprietary charging connector as the North American Charging Standard (NACS). This enables electric vehicles and charging stations to interoperate — which makes charging easier and more efficient for everyone and advances our mission to accelerate the world’s transition to sustainable energy. Following this, all major automotive companies announced their adoption of NACS in certain markets, with their access to the Supercharger network beginning in phases in 2024 and their production of NACS vehicles beginning no later than 2025. We also engaged SAE International to govern NACS as an industry standard, now named J3400. We continue to monitor and increase our network of Tesla Superchargers in anticipation of future demand.",
+                  "after": "We also work with a wide variety of hospitality, retail and public destinations, as well as businesses with commuting employees, to offer additional charging options for our customers, as well as single-family homeowners and multi-family residential entities, to deploy home charging solutions.",
+                  "quote_start_in_paragraph": 1111,
+                  "quote_end_in_paragraph": 1284
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Increased competition could result in our lower vehicle unit sales, price reductions, revenue shortfalls, loss of customers and loss of market share, which may harm our business, financial condition and operating results.",
+                "char_start": 18295,
+                "char_end": 18516,
+                "context": {
+                  "before": "We face strong competition for our products and services from a growing list of established and new competitors.",
+                  "paragraph": "The worldwide automotive market is highly competitive today and we expect it will become even more so in the future. A significant and growing number of established and new automobile manufacturers, as well as other companies, have entered, or are reported to have plans to enter, the market for electric and other alternative fuel vehicles, including hybrid, plug-in hybrid and fully electric vehicles, as well as the market for self-driving technology and other vehicle applications and software platforms. In some cases, our competitors offer or will offer electric vehicles in important markets such as China and Europe, and/or have announced an intention to produce electric vehicles exclusively at some point in the future. In addition, certain government and economic incentives which provide benefits to manufacturers who assemble domestically or have local suppliers, may provide a greater benefit to our competitors, which could negatively impact our profitability. Many of our competitors have significantly more or better-established resources than we do to devote to the design, development, manufacturing, distribution, promotion, sale and support of their products. Increased competition could result in our lower vehicle unit sales, price reductions, revenue shortfalls, loss of customers and loss of market share, which may harm our business, financial condition and operating results.",
+                  "after": "We also face competition in our energy generation and storage business from other manufacturers, developers, installers and service providers of competing energy technologies, as well as from large utilities. In addition, decreases in the retail or wholesale prices of electricity from utilities or other renewable energy sources could make our products less attractive to customers and lead to an increased rate of customer defaults.",
+                  "quote_start_in_paragraph": 1181,
+                  "quote_end_in_paragraph": 1402
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:29+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 9,
+            "summary": "Tesla sells vehicles and energy products primarily directly to a global mass-market consumer and commercial/utility base through its website and company-owned stores, with no material customer concentration disclosed. It scores 9 rather than 10 only because it notes limited demand-forecasting experience across this broad global demographic.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We generally sell our products directly to customers, and continue to grow our customer-facing infrastructure through a global network of vehicle showrooms and service centers",
+                "char_start": 202,
+                "char_end": 377,
+                "context": {
+                  "before": "Overview",
+                  "paragraph": "We design, develop, manufacture, sell and lease high-performance fully electric vehicles and energy generation and storage systems, and offer services related to our products. We generally sell our products directly to customers, and continue to grow our customer-facing infrastructure through a global network of vehicle showrooms and service centers, Mobile Service, body shops, Supercharger stations and Destination Chargers to accelerate the widespread adoption of our products. We emphasize performance, attractive styling and the safety of our users and workforce in the design and manufacture of our products and are continuing to develop full self-driving technology for improved safety. We also strive to lower the cost of ownership for our customers through continuous efforts to reduce manufacturing costs and by offering financial and other services tailored to our products.",
+                  "after": "Our mission is to accelerate the world’s transition to sustainable energy. We believe that this mission, along with our engineering expertise, vertically integrated business model and focus on user experience differentiate us from other companies.",
+                  "quote_start_in_paragraph": 176,
+                  "quote_end_in_paragraph": 351
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We are targeting a global mass demographic with a broad range of potential customers, in which we have relatively limited experience projecting demand and pricing our products.",
+                "char_start": 8829,
+                "char_end": 9005,
+                "context": {
+                  "before": "We may be unable to grow our global product sales, delivery and installation capabilities and our servicing and vehicle charging networks, or we may be unable to accurately project and effectively manage our growth.",
+                  "paragraph": "Our success will depend on our ability to continue to expand our sales capabilities. We are targeting a global mass demographic with a broad range of potential customers, in which we have relatively limited experience projecting demand and pricing our products. We currently produce numerous international variants at a limited number of factories, and if our specific demand expectations for these variants prove inaccurate, we may not be able to timely generate deliveries matched to the vehicles that we produce in the same timeframe or that are commensurate with the size of our operations in a given region. Likewise, as we develop and grow our energy products and services worldwide, our success will depend on our ability to correctly forecast demand in various markets.",
+                  "after": "Because we do not have independent dealer networks, we are responsible for delivering all of our vehicles to our customers. As our production volumes continue to grow, we have faced in the past, and may face challenges with deliveries at increasing volumes, particularly in international markets requiring significant transit times. We have also deployed a number of delivery models, such as deliveries to customers’ homes and workplaces and touchless deliveries, but there is no guarantee that such models will be scalable or be accepted globally. Likewise, as we ramp our energy products, we are working to substantially increase our production and installation capabilities. If we experience production delays or inaccurately forecast demand, our business, financial condition and operating results may be harmed.",
+                  "quote_start_in_paragraph": 85,
+                  "quote_end_in_paragraph": 261
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:29+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 4,
+            "summary": "Tesla relies on single-source direct suppliers for vehicle parts, a very limited number of qualified battery cell suppliers (Panasonic and CATL) with limited switching flexibility, and volatile raw materials like lithium, nickel, and cobalt. In-house cell efforts and localization mitigate but do not eliminate this concentration.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Our products contain thousands of parts purchased globally from hundreds of suppliers, including single-source direct suppliers, which exposes us to multiple potential sources of component shortages.",
+                "char_start": 3577,
+                "char_end": 3776,
+                "context": {
+                  "before": "Our suppliers may fail to deliver components according to schedules, prices, quality and volumes that are acceptable to us, or we may be unable to manage these components effectively.",
+                  "paragraph": "Our products contain thousands of parts purchased globally from hundreds of suppliers, including single-source direct suppliers, which exposes us to multiple potential sources of component shortages. Unexpected changes in business conditions, materials pricing, including inflation of raw material costs, labor issues, wars, trade policies, natural disasters, health epidemics, trade and shipping disruptions, port congestions, cyberattacks and other factors beyond our or our suppliers’ control could also affect these suppliers’ ability to deliver technologies or components to us or to remain solvent and operational. Additionally, if our suppliers do not accurately forecast and effectively allocate production or if they are not willing to allocate sufficient production to us, or face other challenges such as insolvency, it may reduce our access to components and require us to search for new suppliers. The unavailability of any component or supplier could result in production delays, idle manufacturing facilities, product design changes and loss of access to important technology and tools for producing and supporting our products, as well as impact our capacity expansion and our ability to fulfill our obligations under customer contracts. Moreover, significant increases in our production or product design changes by us have required and may in the future require us to procure additional components in a short amount of time. We have faced in the past, and may face suppliers who are unwilling or unable to sustainably meet our timelines or our cost, quality and volume needs, which may increase our costs or require us to replace them with other sources. Finally, as we construct new manufacturing facilities and add production lines to existing facilities, we may experience issues in correspondingly increasing the level of localized procurement at those facilities. While we believe that we will be able to secure additional or alternate sources or develop our own replacements for most of our components, there is no assurance that we will be able to do so quickly or at all. Additionally, we may be unsuccessful in our continuous efforts to negotiate with existing suppliers to obtain cost reductions and avoid unfavorable changes to terms, source less expensive suppliers for certain parts and redesign certain parts to make them less expensive to produce, especially in the case of increases in materials pricing. Any of these occurrences may harm our business, prospects, financial condition and operating results.",
+                  "after": "As the scale of our vehicle production increases, we will also need to accurately forecast, purchase, warehouse and transport components at high volumes to our manufacturing facilities and servicing locations internationally. If we are unable to accurately match the timing and quantities of component purchases to our actual needs or successfully implement automation, inventory management and other systems to accommodate the increased complexity in our supply chain and parts management, we may incur unexpected production disruption, storage, transportation and write-off costs, which may harm our business and operating results.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 199
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Currently, we rely on suppliers such as Panasonic and Contemporary Amperex Technology Co. Limited (CATL) for these cells. We have to date fully qualified only a very limited number of such suppliers",
+                "char_start": 12390,
+                "char_end": 12588,
+                "context": {
+                  "before": "We will need to maintain and significantly grow our access to battery cells, including through the development and manufacture of our own cells, and control our related costs.",
+                  "paragraph": "We are dependent on the continued supply of lithium-ion battery cells for our vehicles and energy storage products, and we will require substantially more cells to grow our business according to our plans. Currently, we rely on suppliers such as Panasonic and Contemporary Amperex Technology Co. Limited (CATL) for these cells. We have to date fully qualified only a very limited number of such suppliers and have limited flexibility in changing suppliers. Any disruption in the supply of battery cells from our suppliers could limit production of our vehicles and energy storage products. In the long term, we intend to supplement cells from our suppliers with cells manufactured by us, which we believe will be more efficient, manufacturable at greater volumes and more cost-effective than currently available cells. However, our efforts to develop and manufacture such battery cells have required, and may continue to require, significant investments, and there can be no assurance that we will be able to achieve these targets in the timeframes that we have planned or at all. If we are",
+                  "after": "unable to do so, we may have to curtail our planned vehicle and energy storage product production or procure additional cells from suppliers at potentially greater costs, either of which may harm our business and operating results.",
+                  "quote_start_in_paragraph": 206,
+                  "quote_end_in_paragraph": 404
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "depends in part upon the prices and availability of raw materials such as lithium, nickel, cobalt and/or other metals.",
+                "char_start": 13615,
+                "char_end": 13733,
+                "context": {
+                  "before": "unable to do so, we may have to curtail our planned vehicle and energy storage product production or procure additional cells from suppliers at potentially greater costs, either of which may harm our business and operating results.",
+                  "paragraph": "In addition, the cost and mass production of battery cells, whether manufactured by our suppliers or by us, depends in part upon the prices and availability of raw materials such as lithium, nickel, cobalt and/or other metals. The prices for these materials fluctuate and their available supply may be unstable, depending on market conditions and global demand for these materials. For example, as a result of increased global production of electric vehicles and energy storage products, suppliers of these raw materials may be unable to meet our volume needs. Additionally, our suppliers may not be willing or able to reliably meet our timelines or our cost and quality needs, which may require us to replace them with other sources. Any reduced availability of these materials may impact our access to cells and our growth, and any increases in their prices may reduce our profitability if we cannot recoup such costs through increased prices. Moreover, our inability to meet demand and any product price increases may harm our brand, growth, prospects and operating results.",
+                  "after": "Our future growth and success are dependent upon consumers’ demand for electric vehicles and specifically our vehicles in an automotive industry that is generally competitive, cyclical and volatile.",
+                  "quote_start_in_paragraph": 108,
+                  "quote_end_in_paragraph": 226
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:29+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 4,
+            "summary": "Tesla faces ongoing SEC, DOJ, and other government investigations (referenced to Note 14), vehicle safety/ADAS reporting and recall exposure, stockholder class actions, NLRB labor charges, tax-credit audits, and global privacy/autonomy regulations. These notable active inquiries and strict regulatory burdens place it in the 3-4 band.",
+            "confidence": "medium",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "We are cooperating with certain government investigations as discussed in Note 14, Commitments and Contingencies, to the consolidated financial statements included elsewhere in this Annual Report on Form 10-K.",
+                "char_start": 70600,
+                "char_end": 70809,
+                "context": {
+                  "before": "We could be subject to liability, penalties and other restrictive sanctions and adverse consequences arising out of certain governmental investigations and proceedings.",
+                  "paragraph": "We are cooperating with certain government investigations as discussed in Note 14, Commitments and Contingencies, to the consolidated financial statements included elsewhere in this Annual Report on Form 10-K. To our knowledge, no government agency in any such ongoing investigation has concluded that any wrongdoing occurred. However, we cannot predict the outcome or impact of any such ongoing matters, and there exists the possibility that we could be subject to liability, penalties and other restrictive sanctions and adverse consequences if the SEC, the U.S. Department of Justice or any other government agency were to pursue legal action in the future. Moreover, we expect to incur costs in responding to related requests for information and subpoenas, and if instituted, in defending against any governmental proceedings.",
+                  "after": "We may face regulatory challenges to or limitations on our ability to sell vehicles directly.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 209
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "there exists the possibility that we could be subject to liability, penalties and other restrictive sanctions and adverse consequences if the SEC, the U.S. Department of Justice or any other government agency",
+                "char_start": 71009,
+                "char_end": 71217,
+                "context": {
+                  "before": "We could be subject to liability, penalties and other restrictive sanctions and adverse consequences arising out of certain governmental investigations and proceedings.",
+                  "paragraph": "We are cooperating with certain government investigations as discussed in Note 14, Commitments and Contingencies, to the consolidated financial statements included elsewhere in this Annual Report on Form 10-K. To our knowledge, no government agency in any such ongoing investigation has concluded that any wrongdoing occurred. However, we cannot predict the outcome or impact of any such ongoing matters, and there exists the possibility that we could be subject to liability, penalties and other restrictive sanctions and adverse consequences if the SEC, the U.S. Department of Justice or any other government agency were to pursue legal action in the future. Moreover, we expect to incur costs in responding to related requests for information and subpoenas, and if instituted, in defending against any governmental proceedings.",
+                  "after": "We may face regulatory challenges to or limitations on our ability to sell vehicles directly.",
+                  "quote_start_in_paragraph": 409,
+                  "quote_end_in_paragraph": 617
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "we may voluntarily or involuntarily initiate recalls or field actions if any of our products are determined by us or a regulator to contain a safety defect",
+                "char_start": 44496,
+                "char_end": 44651,
+                "context": {
+                  "before": "We may choose to or be compelled to undertake product recalls or take other similar actions.",
+                  "paragraph": "As a manufacturing company, we must manage the risk of product recalls with respect to our products. Recalls for our vehicles have resulted from various hardware and software-related safety or non-compliance determinations. In addition to recalls initiated by us for various causes, testing of or investigations into our products by government regulators or industry groups may compel us to initiate product recalls or may result in negative public perceptions about the safety of our products, even if we disagree with the defect determination or have data that contradicts it. In the future, we may voluntarily or involuntarily initiate recalls or field actions if any of our products are determined by us or a regulator to contain a safety defect or be noncompliant with applicable laws and regulations, such as U.S. Federal Motor Vehicle Safety Standards, or provide certain functionalities. Such recalls or field actions, whether voluntary or involuntary or caused by systems or components engineered or manufactured by us or our suppliers, could result in significant expense, supply chain complications and service burdens, and may harm our brand, business, prospects, financial condition and operating results.",
+                  "after": "Our current and future warranty reserves may be insufficient to cover future warranty claims.",
+                  "quote_start_in_paragraph": 594,
+                  "quote_end_in_paragraph": 749
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:29+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 9,
+            "summary": "Innovation is central to Tesla, with $4,540 million in 2024 R&D spending (up 14% year-over-year), Cortex AI training deployment, FSD, Optimus robotics, and proprietary battery cells. Execution and timeline uncertainties on autonomous Robotaxis and in-house battery scaling keep it at 9 rather than 10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We believe our capabilities and advancements in AI, including the deployment of Cortex, our training cluster at Gigafactory Texas, differentiates us from our competitors.",
+                "char_start": 7653,
+                "char_end": 7823,
+                "context": {
+                  "before": "Currently, we offer in our vehicles certain advanced driver assist systems under our Autopilot and FSD (Supervised) options. Although at present, same as in the past, the driver is responsible for remaining fully engaged in the driving operation, our systems provide safety and convenience functionality that can relieve drivers of many tedious and potentially dangerous aspects of road travel much like the system that airplane pilots use, when conditions permit. As with other vehicle systems, we improve these functions in our vehicles over time through over-the-air software updates.",
+                  "paragraph": "In 2025, we intend to begin launching our Robotaxi business, a ride-hailing network that will eventually operate fully autonomous vehicles. We expect this business will open access to a new customer base even as modes of transportation evolve. We believe our capabilities and advancements in AI, including the deployment of Cortex, our training cluster at Gigafactory Texas, differentiates us from our competitors.",
+                  "after": "We are also applying our artificial intelligence learnings from self-driving technology to the field of robotics, such as through Optimus, a robotic humanoid in development, which is controlled by the same AI system.",
+                  "quote_start_in_paragraph": 244,
+                  "quote_end_in_paragraph": 414
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We are also applying our artificial intelligence learnings from self-driving technology to the field of robotics, such as through Optimus, a robotic humanoid in development, which is controlled by the same AI system.",
+                "char_start": 7824,
+                "char_end": 8040,
+                "context": {
+                  "before": "In 2025, we intend to begin launching our Robotaxi business, a ride-hailing network that will eventually operate fully autonomous vehicles. We expect this business will open access to a new customer base even as modes of transportation evolve. We believe our capabilities and advancements in AI, including the deployment of Cortex, our training cluster at Gigafactory Texas, differentiates us from our competitors.",
+                  "paragraph": "We are also applying our artificial intelligence learnings from self-driving technology to the field of robotics, such as through Optimus, a robotic humanoid in development, which is controlled by the same AI system.",
+                  "after": "Energy Generation and Storage",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 216
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The cash we generate from our core operations enables us to fund ongoing operations and production, our research and development projects for new products and technologies including our proprietary battery cells",
+                "char_start": 42052,
+                "char_end": 42263,
+                "context": {
+                  "before": "Liquidity and Capital Resources",
+                  "paragraph": "We expect to continue to generate net positive operating cash flow. The cash we generate from our core operations enables us to fund ongoing operations and production, our research and development projects for new products and technologies including our proprietary battery cells, additional manufacturing ramps at existing manufacturing facilities, the construction of future factories, and the continued expansion of our retail and service locations, body shops, Mobile Service fleet, Supercharger, including to support NACS, energy product installation capabilities and autonomy and other artificial intelligence enabled products.",
+                  "after": "In addition, because a large portion of our future expenditures will be to fund our growth, we expect that if needed we will be able to adjust our capital and operating expenditures by operating segment. For example, if our near-term manufacturing operations decrease in scale or ramp more slowly than expected, including due to global economic or business conditions, we may choose to correspondingly slow the pace of our capital expenditures. Finally, we continually evaluate our cash needs and may decide it is best to raise additional capital or seek alternative financing sources to fund the rapid growth of our business, including through drawdowns on existing or new debt facilities or financing funds. Conversely, we may also from time to time determine that it is in our best interests to voluntarily repay certain indebtedness early.",
+                  "quote_start_in_paragraph": 68,
+                  "quote_end_in_paragraph": 279
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:29+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 8,
+            "summary": "Tesla ended 2024 with $36.56 billion in cash and investments, $5.00 billion in unused credit lines, and $14.92 billion in operating cash flow covering $11.34 billion in capex. High multi-year capital intensity (>$11 billion annually) and lack of cash capital returns keep it in the 7-8 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "We ended 2024 with $36.56 billion in cash and cash equivalents and investments, representing an increase of $7.47 billion from the end of 2023.",
+                "char_start": 2969,
+                "char_end": 3112,
+                "context": {
+                  "before": "In 2024, we recognized total revenues of $97.69 billion, representing an increase of $917 million compared to the prior year. In 2024, our net income attributable to common stockholders was $7.09 billion, representing a decrease of $7.91 billion compared to the prior year, primarily due to the impact of releasing $6.54 billion of our valuation allowance associated with U.S. federal and state deferred tax assets in the fourth quarter of 2023.We continue to ramp production and build and optimize our manufacturing capacity, expand our operations while focusing on further cost reductions and operational efficiencies to enable increased deliveries and deployments of our products, and invest in research and development to accelerate our AI, software, and fleet-based profits for further revenue growth.",
+                  "paragraph": "We ended 2024 with $36.56 billion in cash and cash equivalents and investments, representing an increase of $7.47 billion from the end of 2023. Our cash flows provided by operating activities were $14.92 billion in 2024 compared to $13.26 billion in 2023, representing an increase of $1.67 billion. Capital expenditures amounted to $11.34 billion in 2024 compared to $8.90 billion in 2023, representing an increase of $2.44 billion. Overall growth has allowed our business to generally fund itself, and we will continue investing in a number of capital-intensive projects and research and development in upcoming periods.",
+                  "after": "Management Opportunities, Challenges and Uncertainties and 2025 Outlook",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 143
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Our cash flows provided by operating activities were $14.92 billion in 2024 compared to $13.26 billion in 2023, representing an increase of $1.67 billion.",
+                "char_start": 3113,
+                "char_end": 3267,
+                "context": {
+                  "before": "In 2024, we recognized total revenues of $97.69 billion, representing an increase of $917 million compared to the prior year. In 2024, our net income attributable to common stockholders was $7.09 billion, representing a decrease of $7.91 billion compared to the prior year, primarily due to the impact of releasing $6.54 billion of our valuation allowance associated with U.S. federal and state deferred tax assets in the fourth quarter of 2023.We continue to ramp production and build and optimize our manufacturing capacity, expand our operations while focusing on further cost reductions and operational efficiencies to enable increased deliveries and deployments of our products, and invest in research and development to accelerate our AI, software, and fleet-based profits for further revenue growth.",
+                  "paragraph": "We ended 2024 with $36.56 billion in cash and cash equivalents and investments, representing an increase of $7.47 billion from the end of 2023. Our cash flows provided by operating activities were $14.92 billion in 2024 compared to $13.26 billion in 2023, representing an increase of $1.67 billion. Capital expenditures amounted to $11.34 billion in 2024 compared to $8.90 billion in 2023, representing an increase of $2.44 billion. Overall growth has allowed our business to generally fund itself, and we will continue investing in a number of capital-intensive projects and research and development in upcoming periods.",
+                  "after": "Management Opportunities, Challenges and Uncertainties and 2025 Outlook",
+                  "quote_start_in_paragraph": 144,
+                  "quote_end_in_paragraph": 298
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Accordingly, we believe that our current sources of funds will provide us with adequate liquidity during the 12-month period following December 31, 2024, as well as in the long-term.",
+                "char_start": 43462,
+                "char_end": 43644,
+                "context": {
+                  "before": "In addition, because a large portion of our future expenditures will be to fund our growth, we expect that if needed we will be able to adjust our capital and operating expenditures by operating segment. For example, if our near-term manufacturing operations decrease in scale or ramp more slowly than expected, including due to global economic or business conditions, we may choose to correspondingly slow the pace of our capital expenditures. Finally, we continually evaluate our cash needs and may decide it is best to raise additional capital or seek alternative financing sources to fund the rapid growth of our business, including through drawdowns on existing or new debt facilities or financing funds. Conversely, we may also from time to time determine that it is in our best interests to voluntarily repay certain indebtedness early.",
+                  "paragraph": "Accordingly, we believe that our current sources of funds will provide us with adequate liquidity during the 12-month period following December 31, 2024, as well as in the long-term.",
+                  "after": "See the sections below for more details regarding the material requirements for cash in our business and our sources of liquidity to meet such needs.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 182
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:29+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 8,
+            "summary": "Total debt of $7.91 billion ($2.35 billion current) plus $7.05 billion in lease obligations is modest against $36.56 billion in cash and investments and positive free cash flow. Debt covenant restrictions, change-in-control acceleration clauses, and capital-intensive funding needs keep it at 8 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "As of December 31, 2024, we and our subsidiaries had outstanding $7.91 billion in aggregate principal amount of indebtedness, of which $2.35 billion is current.",
+                "char_start": 44855,
+                "char_end": 45015,
+                "context": {
+                  "before": "As discussed in and subject to the considerations referenced in Part II, Item 7, Management's Discussion and Analysis of Financial Condition and Results of Operations—Management Opportunities, Challenges and Uncertainties and 2025 Outlook—Cash Flow and Capital Expenditure Trends in this Annual Report on Form 10-K, we currently expect our capital expenditures to support our projects globally to exceed $11.00 billion in 2025 and in each of the following two fiscal years.",
+                  "paragraph": "As of December 31, 2024, we and our subsidiaries had outstanding $7.91 billion in aggregate principal amount of indebtedness, of which $2.35 billion is current. As of December 31, 2024, our total minimum lease payments was $7.05 billion, of which $1.19 billion is due in the succeeding 12 months. For details regarding our indebtedness and lease obligations, refer to Note 10, Debt, and Note 11, Leases, to the consolidated financial statements included elsewhere in this Annual Report on Form 10-K.",
+                  "after": "Sources and Conditions of Liquidity",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 160
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "The terms of certain of our debt facilities contain, and any of our other future debt agreements may contain, covenant restrictions that may limit our ability to operate our business",
+                "char_start": 47987,
+                "char_end": 48169,
+                "context": {
+                  "before": "Our debt agreements contain covenant restrictions that may limit our ability to operate our business.",
+                  "paragraph": "The terms of certain of our debt facilities contain, and any of our other future debt agreements may contain, covenant restrictions that may limit our ability to operate our business, including restrictions on our and/or our subsidiaries’ ability to, among other things, incur additional debt or create liens. In addition, under certain circumstances we are required to maintain a certain amount of liquidity. As a result of these covenants, our ability to respond to changes in business and economic conditions and engage in beneficial transactions, including to obtain additional financing as needed, may be restricted. Furthermore, our failure to comply with our debt covenants could result in a default under our debt agreements, which could permit the holders to accelerate our obligation to repay the debt. If any of our debt is accelerated, we may not have sufficient funds available to repay it.",
+                  "after": "Additional funds may not be available to us when we need or want them.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 182
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:29+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 4,
+            "summary": "Tesla has major manufacturing and commercial exposure in China and Europe, relies on CATL for battery cells, faces China privacy/localization rules and potential tariffs, and suffered Gigafactory Berlin shutdowns in Q1 2024 from Red Sea shipping diversions. These concrete exposures fit the 3-4 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Our operations in such jurisdictions, particularly as a company based in the U.S., with additional manufacturing operations in China and Europe, create risks relating to conforming our products to regulatory and safety requirements",
+                "char_start": 20826,
+                "char_end": 21057,
+                "context": {
+                  "before": "We face risks associated with maintaining and expanding our international operations, including unfavorable and uncertain regulatory, political, economic, tax and labor conditions.",
+                  "paragraph": "We are subject to legal and regulatory requirements, political uncertainty and social, environmental and economic conditions in numerous jurisdictions, including markets in which we generate significant sales, over which we have little control and which are inherently unpredictable. Our operations in such jurisdictions, particularly as a company based in the U.S., with additional manufacturing operations in China and Europe, create risks relating to conforming our products to regulatory and safety requirements and charging and other electric infrastructures; organizing local operating entities; establishing, staffing and managing foreign business locations; attracting local customers; navigating foreign government taxes, regulations and permit requirements; enforceability of our contractual rights; trade restrictions, customs regulations, tariffs and price or exchange controls; and preferences in foreign nations for domestically manufactured products. For example, we monitor tax legislation changes on a global basis, including changes arising as a result of the Organization for Economic Cooperation and Development’s multi-jurisdictional plan of action to address base erosion and profit shifting. Such conditions may increase our costs, impact our ability to sell our products and require significant management attention, and may harm our business if we are unable to manage them effectively.",
+                  "after": "Our business may suffer if our products or features contain defects, fail to perform as expected or take longer than expected to become fully functional.",
+                  "quote_start_in_paragraph": 284,
+                  "quote_end_in_paragraph": 515
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Finally, additional privacy and cybersecurity laws have come into effect in China, and other jurisdictions where Tesla has a market presence.",
+                "char_start": 68867,
+                "char_end": 69008,
+                "context": {
+                  "before": "Any failure by us to comply with a variety of U.S. and international privacy and consumer protection laws may harm us.",
+                  "paragraph": "Any failure by us or our vendors or other business partners to comply with our public privacy notice or with federal, state or international privacy, data protection, artificial intelligence or security laws or regulations relating to the processing, collection, use, retention, security and transfer of personally identifiable information could result in regulatory or litigation-related actions against us, legal liability, fines, damages, ongoing audit requirements and other significant costs. Substantial expenses and operational changes may be required in connection with maintaining compliance with such laws, and even an unsuccessful challenge by customers or regulatory authorities of our activities could result in adverse publicity and could require a costly response from and defense by us. In addition, certain privacy laws are still subject to a high degree of uncertainty as to their interpretation, application and impact, and may require extensive system and operational changes, be difficult to implement, increase our operating costs, adversely impact the cost or attractiveness of the products or services we offer, or result in adverse publicity and harm our reputation. For example, the General Data Protection Regulation applies to the processing of personal information collected from individuals located in the European Union requiring certain data protection measures when handling, with a significant risk of fines for noncompliance. Similarly, our North American operations are subject to complex and changing federal and US state-specific data privacy laws and regulations, such as the California Consumer Privacy Act which imposes certain legal obligations on our use and processing of personal information related to California residents. Finally, additional privacy and cybersecurity laws have come into effect in China, and other jurisdictions where Tesla has a market presence.",
+                  "after": "These laws continue to develop and may be inconsistent from jurisdiction to jurisdiction. Complying with emerging and changing requirements may cause us to incur substantial costs and make enhancements to relevant data practices. Noncompliance could result in significant penalties or legal liability.",
+                  "quote_start_in_paragraph": 1770,
+                  "quote_end_in_paragraph": 1911
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "factory shutdowns at Gigafactory Berlin-Brandenburg resulting from shipping diversions caused by the Red Sea conflict and an arson attack.",
+                "char_start": 5711,
+                "char_end": 5849,
+                "context": {
+                  "before": "We are focused on growing our manufacturing capacity, which includes capacity for manufacturing newer vehicle models such as our Cybertruck, Tesla Semi and future vehicles utilizing aspects of our next generation platform, and ramping the production at our Gigafactories to their installed production capacities as well as increasing production rate and efficiency at our current factories. The next phase of production growth will depend on the continued ramp at our factories and be initiated by advances in autonomy and the introduction of new products, including those built on our next generation vehicle platform, as well as our ability to add to our available sources of battery cell supply by manufacturing our own cells that we are developing to have high-volume output, lower capital and production costs and longer range. Our goals are to improve vehicle performance, decrease production costs and increase affordability and customer awareness.",
+                  "paragraph": "These plans are subject to uncertainties inherent in establishing and ramping manufacturing operations, which may be exacerbated by new product and manufacturing technologies we introduce, the number of concurrent international projects, any industry-wide component constraints, labor shortages and any future impact from events outside of our control. For example, during the first quarter of 2024, we experienced a sequential decline in production volumes partially caused by the early phase of the production ramp of the updated Model 3 at our Fremont factory, and factory shutdowns at Gigafactory Berlin-Brandenburg resulting from shipping diversions caused by the Red Sea conflict and an arson attack. In the first quarter of 2025, as we launch our New Model Y worldwide, we may similarly experience delays or declines in production volumes due to simultaneous manufacturing ramps in facilities on three continents. Moreover, we have set ambitious technological targets with our plans for battery cells as well as for iterative manufacturing and design improvements for our vehicles with each new factory.",
+                  "after": "Automotive—Demand, Sales, Deliveries and Infrastructure",
+                  "quote_start_in_paragraph": 568,
+                  "quote_end_in_paragraph": 706
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:29+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 6,
+            "summary": "Tesla highlights strong internal career mobility, 86% Pulse survey participation, improving factory safety, and structured training pipelines across 125,665 employees. However, heavy reliance on CEO Elon Musk with no fixed-term employment contracts, intense engineering talent competition, and NLRB union organizing disputes cap the score at 6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "As of December 31, 2024, our employee headcount worldwide was 125,665.",
+                "char_start": 38563,
+                "char_end": 38633,
+                "context": {
+                  "before": "Human Capital Resources",
+                  "paragraph": "Tesla’s ability to attract, develop and retain a talented workforce is a competitive advantage. During the past year, Tesla provided its workforce with opportunities to contribute to its mission and grow professionally, earning Tesla among the Top 100 Employers of Choice in the 2024 American Opportunity Index. As of December 31, 2024, our employee headcount worldwide was 125,665.",
+                  "after": "Employees can participate in Tesla stock ownership programs (of which 92% have been given the opportunity to as part of their total rewards package), while accessing industry-leading benefits, such as free counseling, paid parental leave, paid time off, company sponsored 401(k) plans, no cost fertility and adoption programs and zero-premium medical plan options that are made available on the first day of employment.",
+                  "quote_start_in_paragraph": 312,
+                  "quote_end_in_paragraph": 382
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Pulse, Tesla's semiannual employee survey, aims to capture the employee experience and generated 86% global participation.",
+                "char_start": 46871,
+                "char_end": 46993,
+                "context": {
+                  "before": "In addition to anti-harassment training, we offer a range of leadership development programs throughout the year to further enhance leaders' skills. These programs are designed to help leaders manage teams, communicate effectively, drive a culture of accountability and resolve disputes.",
+                  "paragraph": "At Tesla, we listen to our employees. Our engagement strategy is to listen, act and report back to employees on progress. Pulse, Tesla's semiannual employee survey, aims to capture the employee experience and generated 86% global participation. The crucial feedback garnered from these efforts helps shape Tesla’s future goals, plans and projects.",
+                  "after": "The safety and health of our employees is a core value. Everyone across Tesla works to ensure a healthy and safe workplace. Employees are encouraged to speak up regarding misconduct or safety concerns and can do so by contacting the integrity line, submitting concerns through our Take Charge process, or notifying their Human Resource Partner or any member of management. Concerns are reviewed in accordance with established protocols by investigators with expertise, who also review for trends and outcomes for remediation and appropriate controls. Responding to questions timely is key so Human Resource Partners for each functional area are visible throughout facilities and engaging employees.",
+                  "quote_start_in_paragraph": 122,
+                  "quote_end_in_paragraph": 244
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "In particular, we are highly dependent on the services of Elon Musk, Technoking of Tesla and our Chief Executive Officer. None of our key employees is bound by an employment agreement for any specific term",
+                "char_start": 33218,
+                "char_end": 33423,
+                "context": {
+                  "before": "If we are unable to attract, hire and retain key employees and qualified personnel, our ability to compete may be harmed.",
+                  "paragraph": "The loss of the services of any of our key employees or any significant portion of our workforce could disrupt our operations or delay the development, introduction and ramp of our products and services. In particular, we are highly dependent on the services of Elon Musk, Technoking of Tesla and our Chief Executive Officer. None of our key employees is bound by an employment agreement for any specific term and we may not be able to successfully attract and retain senior leadership necessary to grow our business. Our future success also depends upon our ability to attract, hire and retain a large number of engineering, manufacturing, marketing, sales and delivery, service, installation, technology and support personnel, especially to support our planned high-volume product sales, market and geographical expansion and technological innovations. If we are not successful in managing these risks, our business, financial condition and operating results may be harmed.",
+                  "after": "Employees may leave Tesla or choose other employers over Tesla due to various factors, such as a very competitive labor market for talented individuals with automotive or technology experience, or any negative publicity related to us. In regions where we have or will have operations, particularly significant engineering and manufacturing centers, there is strong competition for individuals with skillsets needed for our business, including specialized knowledge of electric vehicles, engineering and electrical and building construction expertise. We also compete with both mature and prosperous companies that have far greater financial resources than we do and start-ups and emerging companies that promise short-term growth opportunities.",
+                  "quote_start_in_paragraph": 204,
+                  "quote_end_in_paragraph": 409
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:29+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 7,
+            "summary": "Management concluded disclosure controls and ICFR under COSO 2013 were effective as of December 31, 2024 with PricewaterhouseCoopers LLP audit attestation and no Q4 control changes. Omission of Item 10 details in the excerpt and Item 1A anti-takeover and IT-scaling control risks keep it at 7 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "Our management concluded that our internal control over financial reporting was effective as of December 31, 2024.",
+                "char_start": 3223,
+                "char_end": 3337,
+                "context": {
+                  "before": "Our management is responsible for establishing and maintaining adequate internal control over financial reporting. Internal control over financial reporting is a process designed by, or under the supervision of, our Chief Executive Officer and Chief Financial Officer to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements for external purposes in accordance with generally accepted accounting principles and includes those policies and procedures that (1) pertain to the maintenance of records that in reasonable detail accurately and fairly reflect the transactions and dispositions of our assets; (2) provide reasonable assurance that transactions are recorded as necessary to permit preparation of financial statements in accordance with generally accepted accounting principles, and that our receipts and expenditures are being made only in accordance with authorizations of our management and directors and (3) provide reasonable assurance regarding prevention or timely detection of unauthorized acquisition, use or disposition of our assets that could have a material effect on the financial statements.",
+                  "paragraph": "Under the supervision and with the participation of our management, including our Chief Executive Officer and Chief Financial Officer, we conducted an evaluation of the effectiveness of our internal control over financial reporting based on criteria established in Internal Control – Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission (“COSO”). Our management concluded that our internal control over financial reporting was effective as of December 31, 2024.",
+                  "after": "Our independent registered public accounting firm, PricewaterhouseCoopers LLP, has audited the effectiveness of our internal control over financial reporting as of December 31, 2024, as stated in their report which is included herein.",
+                  "quote_start_in_paragraph": 401,
+                  "quote_end_in_paragraph": 515
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "Our independent registered public accounting firm, PricewaterhouseCoopers LLP, has audited the effectiveness of our internal control over financial reporting as of December 31, 2024, as stated in their report which is included herein.",
+                "char_start": 3338,
+                "char_end": 3572,
+                "context": {
+                  "before": "Under the supervision and with the participation of our management, including our Chief Executive Officer and Chief Financial Officer, we conducted an evaluation of the effectiveness of our internal control over financial reporting based on criteria established in Internal Control – Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission (“COSO”). Our management concluded that our internal control over financial reporting was effective as of December 31, 2024.",
+                  "paragraph": "Our independent registered public accounting firm, PricewaterhouseCoopers LLP, has audited the effectiveness of our internal control over financial reporting as of December 31, 2024, as stated in their report which is included herein.",
+                  "after": "Limitations on the Effectiveness of Controls",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 234
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Our certificate of formation and bylaws afford certain rights and powers to our board of directors that may facilitate the delay or prevention of an acquisition that it deems undesirable.",
+                "char_start": 78625,
+                "char_end": 78812,
+                "context": {
+                  "before": "Anti-takeover provisions contained in our governing documents, applicable laws and certain of our debt facilities could impair a takeover attempt.",
+                  "paragraph": "Our certificate of formation and bylaws afford certain rights and powers to our board of directors that may facilitate the delay or prevention of an acquisition that it deems undesirable. We are also subject to Section 21.606 of the Texas Business Organizations Code and other provisions of Texas law that limit the ability of stockholders in certain situations to effect certain business combinations. In addition, a change in control may cause the acceleration of certain of our debt facilities. Any of the foregoing provisions and terms that has the effect of delaying or deterring a change in control could limit the opportunity for our stockholders to receive a premium for their shares of our common stock, and could also affect the price that some investors are willing to pay for our common stock.",
+                  "after": "",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 187
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:29+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2023,

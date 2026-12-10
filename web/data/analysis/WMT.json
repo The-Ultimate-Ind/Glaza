@@ -1340,7 +1340,797 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-10T06:47:32+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 8,
+            "summary": "Walmart discloses strong governance with Audit Committee oversight, an experienced CISO, NIST-CSF alignment, third-party risk management, tabletop exercises, and an explicit no-material-impact statement. It stops short of 9-10 because reporting is described only as periodic and Item 1A notes fiscal 2025 incidents and incomplete logging.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "Our Board of Directors, which has primary responsibility for overseeing risk management, has delegated risk management oversight responsibility for information systems, information security, data privacy and cybersecurity to the Audit Committee.",
+                "char_start": 1018,
+                "char_end": 1263,
+                "context": {
+                  "before": "Board of Directors' oversight of risks from cybersecurity threats",
+                  "paragraph": "Our Board of Directors, which has primary responsibility for overseeing risk management, has delegated risk management oversight responsibility for information systems, information security, data privacy and cybersecurity to the Audit Committee. Several of our Board members, including certain members of our Audit Committee, have backgrounds or professional experience in risk management, digital platforms, information technology or cybersecurity.",
+                  "after": "The Audit Committee receives periodic updates from our Chief Information Security Officer (\"CISO\"), Chief Technology Officer (\"CTO\") and other members of management on risks related to information systems, information security, data privacy and cybersecurity. Specific topics may include updates to our company's approach to cybersecurity risk management; recent developments; key initiatives; the threat landscape; trends; and the results of certain assessments and testing. The Board of Directors receives regular reports from the Audit Committee chair on these and other risk-related matters as deemed necessary. Our CISO or other members of management provide information to the Audit Committee pursuant to risk-based escalation protocols for cybersecurity incidents that exceed established reporting thresholds.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 245
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "Our cybersecurity program is informed by various industry frameworks including the National Institute of Standards and Technology Cybersecurity Framework (NIST-CSF), which are reflected in our related policies, standards, processes and practices.",
+                "char_start": 3672,
+                "char_end": 3918,
+                "context": {
+                  "before": "Risk Management and Strategy",
+                  "paragraph": "Our cybersecurity program is informed by various industry frameworks including the National Institute of Standards and Technology Cybersecurity Framework (NIST-CSF), which are reflected in our related policies, standards, processes and practices. We may implement changes to our cybersecurity program when deemed appropriate based on updates to laws or industry standards among other things. We have multiple layers of security designed to detect and prevent cybersecurity events, as well as dedicated teams of cybersecurity personnel and professionals, which assist our CISO in helping to assess, identify, monitor, detect and manage cybersecurity risks, threats, vulnerabilities and incidents. We collaborate with public and private entities and industry groups and engage third-party service providers to expand the capabilities and capacity of our cybersecurity program when deemed appropriate. Certain key components of our cybersecurity program include the following:",
+                  "after": "Protecting our technology and information systems: When we implement significant changes to our technologies or information systems, we conduct risk-based security and privacy impact assessments and deploy technical safeguards that are designed to reasonably protect our technology and information systems from cybersecurity threats. We actively monitor and proactively research potential cybersecurity threats to our technologies and information systems. We use what we learn to evolve our security controls over time to mitigate risks posed by such threats.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 246
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "we are not aware of any risks from cybersecurity threats, including as a result of any cybersecurity incidents, which have materially affected us or are reasonably likely to materially affect us",
+                "char_start": 7006,
+                "char_end": 7200,
+                "context": {
+                  "before": "Assessments and testing: We engage in periodic assessment and testing of our policies, standards, processes and practices that are designed to address cybersecurity threats. These efforts include tabletop exercises, threat modeling, vulnerability testing and other exercises focused on evaluating the effectiveness of our cybersecurity measures and planning. We regularly engage assessors, consultants, auditors or other third parties to assist with our assessments and testing. Where appropriate we adjust our cybersecurity policies, standards, processes and practices accordingly based on internal and external assessment and testing results.",
+                  "paragraph": "Certain of Walmart's systems and those of our third-party service providers have experienced cybersecurity incidents and threats. Based on the information available as of the date of this Annual Report on Form 10-K, we are not aware of any risks from cybersecurity threats, including as a result of any cybersecurity incidents, which have materially affected us or are reasonably likely to materially affect us, including our business strategy, results of operations, or financial condition. Despite our security measures, however, there can be no assurance that we, or the third parties with which we interact, will not experience a cybersecurity incident in the future that will materially affect us. Additional information about cybersecurity risks we face is discussed in \"Item 1A. Risk Factors,\" which should be read in conjunction with the information above.",
+                  "after": "",
+                  "quote_start_in_paragraph": 216,
+                  "quote_end_in_paragraph": 410
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:32+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 6,
+            "summary": "The filing names priorities across opportunity, sustainability, community, and ethics along with workforce and environmental initiatives, fitting the 5-6 band. It does not reach 7-8 because measurable ESG goals and progress are kept on Walmart's website and explicitly excluded from the 10-K.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Our current priorities are categorized into four broad themes: opportunity, sustainability, community and ethics and integrity.",
+                "char_start": 26017,
+                "char_end": 26144,
+                "context": {
+                  "before": "We seek to operate our business in a way that creates shared value: We believe we maximize long-term value and create competitive advantage for the Company by delivering for our stakeholders, including our customers, associates, shareholders, suppliers, business partners and communities. We believe that addressing their needs builds the value of our business, including by enhancing trust, creating new business opportunities, managing cost and risk, building capabilities for future advantage and strengthening the underlying systems on which we rely.",
+                  "paragraph": "We prioritize issues that offer the greatest potential for Walmart to create long-term shared value: Issues that rank high in relevance to our business, importance to building and maintaining stakeholder trust and in which Walmart has the ability to be an effective actor. Our current priorities are categorized into four broad themes: opportunity, sustainability, community and ethics and integrity.",
+                  "after": "•Opportunity. We believe that promoting economic opportunity helps Walmart attract and retain the talent we need to run our business, respond to customer needs, and promote economic resilience in the places where we operate. Our approach includes creating opportunities for Walmart associates (as further described in the Human Capital Management section below), our suppliers, workers in supply chains and the communities we serve. We offer good entry-level jobs in addition to multiple career pathways; endeavor to cultivate a culture of belonging—rooted in respect for the individual—where associates and customers feel seen, supported and connected; and provide tens of thousands of local, national and global suppliers the opportunity to grow with us.",
+                  "quote_start_in_paragraph": 273,
+                  "quote_end_in_paragraph": 400
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "With respect to the environment, our efforts aim to enhance the sustainability of product supply chains; preserve, protect, and restore nature; reduce waste; procure renewable sources of energy; and reduce greenhouse gas emissions.",
+                "char_start": 27358,
+                "char_end": 27589,
+                "context": {
+                  "before": "•Opportunity. We believe that promoting economic opportunity helps Walmart attract and retain the talent we need to run our business, respond to customer needs, and promote economic resilience in the places where we operate. Our approach includes creating opportunities for Walmart associates (as further described in the Human Capital Management section below), our suppliers, workers in supply chains and the communities we serve. We offer good entry-level jobs in addition to multiple career pathways; endeavor to cultivate a culture of belonging—rooted in respect for the individual—where associates and customers feel seen, supported and connected; and provide tens of thousands of local, national and global suppliers the opportunity to grow with us.",
+                  "paragraph": "•Sustainability. Walmart's sustainability efforts endeavor to create and preserve long-term business value through increasing the efficiency and resilience of our operations, promoting surety of supply, sourcing responsibly and enhancing our product assortment. With respect to people, we aim to respect the dignity of people throughout our supply chain, create economic opportunity for people working in supply chains, and sell safer, healthier products. With respect to the environment, our efforts aim to enhance the sustainability of product supply chains; preserve, protect, and restore nature; reduce waste; procure renewable sources of energy; and reduce greenhouse gas emissions.",
+                  "after": "•Community. We believe that Walmart thrives in strong, resilient communities, and we endeavor to help communities thrive. We aim to strengthen communities by providing convenient access to affordable, quality goods and services through our omni-channel retail model and everyday low prices; contributing to the economic vitality of communities by providing quality jobs, training and career paths; investing in local suppliers; and supporting organizations and causes that matter to our customers and associates.",
+                  "quote_start_in_paragraph": 456,
+                  "quote_end_in_paragraph": 687
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Our workforce strategy includes the following strategic priorities: belonging, well-being, growth and digital.",
+                "char_start": 30127,
+                "char_end": 30237,
+                "context": {
+                  "before": "Our associates – powered by technology – play a critical role in delivering on our purpose to help people save money and live better. Our business is focused on serving people and this is delivered by our approximately 2.1 million associates around the world with approximately 1.6 million associates in the U.S. and approximately 0.5 million associates internationally. In the U.S., approximately 92% of our associates are hourly and approximately 68% of our associates are full-time.",
+                  "paragraph": "We believe our people make the difference, and we are focused on investing in the growth and well-being of our associates, investing in digital experiences to improve their quality of work and creating a culture of belonging. An important part of our focus is to provide opportunities for associates to grow and learn. For some, we are a foundational entry point to develop critical skills that are relevant for a variety of careers. We are focused on developing, rewarding and retaining associates in an ever-changing environment. Our people ultimately make Walmart a better place to work and a better place to shop. Our workforce strategy includes the following strategic priorities: belonging, well-being, growth and digital.",
+                  "after": "Belonging - Focus on creating a workplace where all associates feel seen, supported and connected through a culture of belonging. We publish our workforce representation and hold ourselves accountable to providing recurring belonging updates to senior leadership – including our President and CEO – and members of the Board of Directors. Of the approximately 2.1 million associates employed worldwide, 51% are women. In the U.S., 51% of the approximately 1.6 million associates are people of color.",
+                  "quote_start_in_paragraph": 618,
+                  "quote_end_in_paragraph": 728
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:32+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "Walmart faces real physical and transition climate exposures across its global store network and supply chains, including hurricanes in fiscal 2025 that had no material consolidated financial impact. Exposure is broad and ordinary for a global retailer rather than threatening its core model.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "In fiscal 2025, Hurricanes Helene and Milton impacted our stores, operations and supply chains in the Southeastern U.S., although such events did not materially impact our consolidated financial performance.",
+                "char_start": 18472,
+                "char_end": 18679,
+                "context": {
+                  "before": "…tropical storms, typhoons, floods, wildfires, cyclones, tornadoes, winter storms, droughts, and extreme temperatures, any of which may be exacerbated by a changing climate, as well as other natural disasters such as earthquakes and tsunamis. Moreover, geopolitical tensions or events; and catastrophic and other events, such as war, civil unrest (including theft, looting or vandalism), terrorist attacks or other acts of violence, including active shooter situations (such as those that have occurred in our U.S. stores), or the loss of merchandise as a result of shrink or theft in countries in which we operate, in which our suppliers are located or regions goods are transported from or through, or in other areas of the world (such as in Ukraine and Israel, armed hostilities in the Red Sea and surrounding areas through which ocean carrier vessels travel to the Suez Canal and delays that have occurred traversing the Panama Canal resulting from drought) could adversely affect our operations and financial performance. Protecting the safety of our associates, including our senior leaders, is critical to preventing business disruption and executing on our business strategies and objectives.",
+                  "paragraph": "Any of the events described above could result in physical damage to, or the complete loss of, one or more of our properties, the closure of one or more stores, clubs and distribution or fulfillment centers, limitations on store or club operating hours, the lack of an adequate work force in a market, the inability of customers and associates to reach or have transportation to our stores and clubs affected by such events, the evacuation of the populace from areas in which our stores, clubs and distribution and fulfillment centers are located, the unavailability of our digital platforms to our customers, changes in the purchasing patterns of consumers (including the frequency of visits by consumers to physical retail locations, whether as a result of limitations on large gatherings, travel and movement limitations or otherwise), temporary or long-term disruption in the supply of products from some suppliers or disruption or delay in the delivery of goods to our distribution and fulfillment centers or stores within a country in which we are operating and could negatively impact our operations and financial performance. In fiscal 2025, Hurricanes Helene and Milton impacted our stores, operations and supply chains in the Southeastern U.S., although such events did not materially impact our consolidated financial performance. Moreover, these disasters and events can negatively impact consumers' disposable income, the temporary or long-term disruption in the supply of products from some suppliers, the disruption in the transport of goods from overseas, the disruption or delay in the delivery of goods to our distribution and fulfillment centers or stores within a country in which we are operating, the reduction in the availability of products in our",
+                  "after": "stores, increases in the costs of procuring products as a result of either reduced availability or economic sanctions, increased transportation costs (whether due to fuel prices, fuel supply or otherwise), the disruption (whether directly or indirectly) of critical infrastructure systems, banking systems, utility services or energy availability to our stores, clubs and our facilities and the disruption in our communications with our stores, clubs and our other facilities.",
+                  "quote_start_in_paragraph": 1134,
+                  "quote_end_in_paragraph": 1341
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "the long-term impacts of climate change, whether involving physical risks (such as extreme weather conditions, drought or rising sea levels) or transition risks (such as regulatory or technology changes) may be widespread and are unpredictable.",
+                "char_start": 19600,
+                "char_end": 19844,
+                "context": {
+                  "before": "stores, increases in the costs of procuring products as a result of either reduced availability or economic sanctions, increased transportation costs (whether due to fuel prices, fuel supply or otherwise), the disruption (whether directly or indirectly) of critical infrastructure systems, banking systems, utility services or energy availability to our stores, clubs and our facilities and the disruption in our communications with our stores, clubs and our other facilities.",
+                  "paragraph": "Furthermore, the long-term impacts of climate change, whether involving physical risks (such as extreme weather conditions, drought or rising sea levels) or transition risks (such as regulatory or technology changes) may be widespread and are unpredictable. Certain impacts of physical risk may include: temperature changes that increase the heating and cooling costs at stores, clubs and distribution or fulfillment centers; extreme weather patterns that affect the production or sourcing of certain commodities; flooding and extreme storms that damage or destroy our buildings and inventory; disruption of electrical grids or utilities required to operate our stores, clubs and information systems; and heat and extreme weather events that cause long-term disruption or threats to the habitability of the communities in which we operate. Relative to transition risk, certain impacts may include: changes in energy and commodity prices driven by climate-related weather events; prolonged climate-related events affecting macroeconomic conditions with related effects on consumer spending and confidence; stakeholder perception of our engagement in climate-related policies; and new regulatory requirements resulting in higher compliance risk and operational costs.",
+                  "after": "We bear the risk of losses incurred as a result of physical damage to, or destruction of, any stores, clubs and distribution or fulfillment centers; theft, loss or spoilage of inventory; and business interruption caused by such events. These events and their impacts could otherwise disrupt and adversely affect our operations and could materially adversely affect our financial performance. Moreover, our operations in the U.S. comprise a significant portion of our financial and operational performance. Therefore, any of the above matters that uniquely impact or are specifically concentrated in the U.S. could materially adversely affect our financial and operational performance.",
+                  "quote_start_in_paragraph": 13,
+                  "quote_end_in_paragraph": 257
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:32+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 8,
+            "summary": "Management highlights strong comparable sales, eCommerce growth, membership fee expansion, and operating income leverage in fiscal 2025, placing the tone in the 7-8 band. It stops below 9-10 because management explicitly notes foreign currency headwinds, lower fuel sales, and higher capital expenditures.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Our total revenues increased $32.9 billion or 5.1% and $36.8 billion or 6.0% for fiscal 2025 and 2024, respectively, when compared to the previous fiscal year.",
+                "char_start": 24585,
+                "char_end": 24744,
+                "context": {
+                  "before": "(2) Gross profit is defined as net sales less cost of sales. Operating expenses refers to operating, selling, general and administrative expenses.",
+                  "paragraph": "Our total revenues increased $32.9 billion or 5.1% and $36.8 billion or 6.0% for fiscal 2025 and 2024, respectively, when compared to the previous fiscal year. These increases in revenues were primarily due to increases in net sales, which increased $31.9 billion or 5.0% and $36.8 billion or 6.1% for fiscal 2025 and 2024, respectively, when compared to the previous fiscal year. The increases were primarily due to strong positive comparable sales across our U.S. segments and international markets, driven primarily by growth in transactions and unit volumes, which included strength in eCommerce as well as strong sales in grocery, and health and wellness. Net sales were negatively impacted by $3.2 billion and positively impacted by $3.0 billion of fluctuations in currency exchange rates during fiscal 2025 and 2024, respectively. Membership and other income increased $1.0 billion and $0.1 billion for fiscal 2025 and fiscal 2024, primarily driven by growth in membership fee income globally.",
+                  "after": "Our gross profit rate increased 40 and 27 basis points for fiscal 2025 and 2024, respectively, when compared to the previous fiscal year. The increases were primarily driven by the Walmart U.S. segment, due to managing prices aligned to our competitive historic price gaps, as well as growth in higher margin businesses globally, partially offset by mix shifts into lower margin merchandise categories. Additionally, the increase in fiscal 2024 benefited from lapping higher markdowns incurred in the prior year.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 159
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Net sales were negatively impacted by $3.2 billion and positively impacted by $3.0 billion of fluctuations in currency exchange rates during fiscal 2025 and 2024, respectively.",
+                "char_start": 25246,
+                "char_end": 25422,
+                "context": {
+                  "before": "(2) Gross profit is defined as net sales less cost of sales. Operating expenses refers to operating, selling, general and administrative expenses.",
+                  "paragraph": "Our total revenues increased $32.9 billion or 5.1% and $36.8 billion or 6.0% for fiscal 2025 and 2024, respectively, when compared to the previous fiscal year. These increases in revenues were primarily due to increases in net sales, which increased $31.9 billion or 5.0% and $36.8 billion or 6.1% for fiscal 2025 and 2024, respectively, when compared to the previous fiscal year. The increases were primarily due to strong positive comparable sales across our U.S. segments and international markets, driven primarily by growth in transactions and unit volumes, which included strength in eCommerce as well as strong sales in grocery, and health and wellness. Net sales were negatively impacted by $3.2 billion and positively impacted by $3.0 billion of fluctuations in currency exchange rates during fiscal 2025 and 2024, respectively. Membership and other income increased $1.0 billion and $0.1 billion for fiscal 2025 and fiscal 2024, primarily driven by growth in membership fee income globally.",
+                  "after": "Our gross profit rate increased 40 and 27 basis points for fiscal 2025 and 2024, respectively, when compared to the previous fiscal year. The increases were primarily driven by the Walmart U.S. segment, due to managing prices aligned to our competitive historic price gaps, as well as growth in higher margin businesses globally, partially offset by mix shifts into lower margin merchandise categories. Additionally, the increase in fiscal 2024 benefited from lapping higher markdowns incurred in the prior year.",
+                  "quote_start_in_paragraph": 661,
+                  "quote_end_in_paragraph": 837
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The strength and stability of our operations have historically supplied us with a significant source of liquidity.",
+                "char_start": 38778,
+                "char_end": 38892,
+                "context": {
+                  "before": "Liquidity",
+                  "paragraph": "The strength and stability of our operations have historically supplied us with a significant source of liquidity. Our cash flows provided by operating activities, supplemented with our long-term debt and short-term borrowings, have been sufficient to fund our operations while allowing us to invest in activities that support the long-term growth of our operations. Generally, some or all of the remaining available cash flow has been used to fund dividends on our common stock and share repurchases. We believe our sources of liquidity will continue to be sufficient to fund operations, finance our investment activities, pay dividends and fund our share repurchases for at least the next 12 months and for the foreseeable future.",
+                  "after": "Net Cash Provided by Operating Activities",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 114
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:32+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 8,
+            "summary": "The filing clearly defines Walmart's EDLP/EDLC omni-channel strategy, financial framework metrics (operating income leverage, ROI, free cash flow), and $21 billion to $25 billion fiscal 2026 capex focus. It stays in 7-8 rather than 9-10 because multi-year numerical return or margin targets are not specified.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Our strategy is to make every day easier for busy families, operate with discipline, sharpen our culture and become more digital, and make trust a competitive advantage.",
+                "char_start": 675,
+                "char_end": 844,
+                "context": {
+                  "before": "Walmart Inc. (\"Walmart,\" the \"Company\" or \"we\") is a people-led, technology-powered omni-channel retailer dedicated to helping people around the world save money and live better by providing the opportunity to shop in both retail stores and through eCommerce, and to access our other service offerings. Through innovation, we strive to continuously improve a customer-centric experience that seamlessly integrates our eCommerce and retail stores in an omni-channel offering that saves time for our customers. Each week, we serve approximately 270 million customers who visit more than 10,750 stores and numerous eCommerce websites in 19 countries.",
+                  "paragraph": "Our strategy is to make every day easier for busy families, operate with discipline, sharpen our culture and become more digital, and make trust a competitive advantage. Making life easier for busy families includes our commitment to price leadership, which has been and will remain a cornerstone of our business, as well as increasing convenience to save our customers time. By leading on price, we earn the trust of our customers every day by providing a broad assortment of quality merchandise and services at everyday low prices (\"EDLP\"). EDLP is our pricing philosophy under which we price items at a low price every day so our customers trust that our prices will not change under frequent promotional activity. Everyday low cost (\"EDLC\") is our commitment to control expenses so our cost savings can be passed along to our customers.",
+                  "after": "Our operations comprise three reportable segments: Walmart U.S., Walmart International and Sam's Club U.S. Our fiscal year ends on January 31 for our United States (\"U.S.\") and Canadian operations. We consolidate all other operations generally using a one-month lag and on a calendar year basis. Our discussion is as of, and for the fiscal years ended, January 31, 2025 (\"fiscal 2025\"), January 31, 2024 (\"fiscal 2024\") and January 31, 2023 (\"fiscal 2023\"). During fiscal 2025, we generated total revenues of $681.0 billion, which primarily comprised net sales of $674.5 billion.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 169
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Our objective is to achieve operating income leverage, which we define as growing operating income at a faster rate than net sales.",
+                "char_start": 12518,
+                "char_end": 12649,
+                "context": {
+                  "before": "Margin",
+                  "paragraph": "Our objective of prioritizing margin focuses on growth with a focus on incremental margin accretion through a combination of productivity improvements as well as category and business mix. We invest in technology and process improvements to increase productivity, manage inventory and reduce costs and we operate with discipline by managing expenses and optimizing the efficiency of how we work. We measure operating discipline through expense leverage, which we define as net sales growing at a faster rate than operating, selling, general and administrative (\"operating\") expenses. Additionally, we focus on our mix of businesses, including expanding our ecosystem in higher margin areas, such as digital advertising and marketplace. Our objective is to achieve operating income leverage, which we define as growing operating income at a faster rate than net sales.",
+                  "after": "Fiscal Years Ended January 31,",
+                  "quote_start_in_paragraph": 736,
+                  "quote_end_in_paragraph": 867
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "For the fiscal year ending January 31, 2026 (\"fiscal 2026\"), we project capital expenditures will be approximately $21 billion to $25 billion, with a focus on technology, supply chain and customer-facing initiatives.",
+                "char_start": 43480,
+                "char_end": 43696,
+                "context": {
+                  "before": "Capital expenditures",
+                  "paragraph": "Refer to the \"Strategic Capital Allocation\" section in our Company Performance Metrics for capital expenditure detail for fiscal 2025 and 2024. For the fiscal year ending January 31, 2026 (\"fiscal 2026\"), we project capital expenditures will be approximately $21 billion to $25 billion, with a focus on technology, supply chain and customer-facing initiatives.",
+                  "after": "Net Cash Used in Financing Activities",
+                  "quote_start_in_paragraph": 144,
+                  "quote_end_in_paragraph": 360
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:32+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 8,
+            "summary": "Walmart demonstrates massive scale with 10,750+ stores, 270 million weekly customers, EDLP pricing leadership, and integrated pickup and delivery infrastructure. Intense competition from well-funded omni-channel and nimble eCommerce rivals keeps it from the 9-10 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Each week, we serve approximately 270 million customers who visit more than 10,750 stores and numerous eCommerce websites in 19 countries.",
+                "char_start": 536,
+                "char_end": 674,
+                "context": {
+                  "before": "General",
+                  "paragraph": "Walmart Inc. (\"Walmart,\" the \"Company\" or \"we\") is a people-led, technology-powered omni-channel retailer dedicated to helping people around the world save money and live better by providing the opportunity to shop in both retail stores and through eCommerce, and to access our other service offerings. Through innovation, we strive to continuously improve a customer-centric experience that seamlessly integrates our eCommerce and retail stores in an omni-channel offering that saves time for our customers. Each week, we serve approximately 270 million customers who visit more than 10,750 stores and numerous eCommerce websites in 19 countries.",
+                  "after": "Our strategy is to make every day easier for busy families, operate with discipline, sharpen our culture and become more digital, and make trust a competitive advantage. Making life easier for busy families includes our commitment to price leadership, which has been and will remain a cornerstone of our business, as well as increasing convenience to save our customers time. By leading on price, we earn the trust of our customers every day by providing a broad assortment of quality merchandise and services at everyday low prices (\"EDLP\"). EDLP is our pricing philosophy under which we price items at a low price every day so our customers trust that our prices will not change under frequent promotional activity. Everyday low cost (\"EDLC\") is our commitment to control expenses so our cost savings can be passed along to our customers.",
+                  "quote_start_in_paragraph": 509,
+                  "quote_end_in_paragraph": 647
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "To date, we now have over 8,000 pickup and delivery locations globally.",
+                "char_start": 3352,
+                "char_end": 3423,
+                "context": {
+                  "before": "The businesses conducted by our founders began in 1945 when Sam M. Walton opened a franchise Ben Franklin variety store in Newport, Arkansas. In 1946, his brother, James L. Walton, opened a similar store in Versailles, Missouri. Until 1962, our founders' business was devoted entirely to the operation of variety stores, at which time we began to open discount stores. We completed our initial public offering in 1970. In 1983, we opened our first Sam's Club, and in 1988, we opened our first supercenter. In 1998, we opened our first Walmart Neighborhood Market. In 1991, we began our first international initiative when we entered into a joint venture in Mexico and, as of January 31, 2025, our Walmart International segment conducted business in 18 countries.",
+                  "paragraph": "In 1996, we began our first eCommerce initiative by creating both walmart.com and samsclub.com. Since then, our eCommerce presence has continued to grow. In 2007, leveraging our physical stores, walmart.com launched its Site-to-Store service, enabling customers to make a purchase online and pick up merchandise in stores. To date, we now have over 8,000 pickup and delivery locations globally. In 2018, we expanded our eCommerce and digital presence through acquisitions with our majority stakes in Flipkart and PhonePe in India. We continue to heavily invest in omni-channel and eCommerce innovation, which enables us to leverage technology, talent and expertise, and expand our assortment and service offerings.",
+                  "after": "We are enhancing our omni-channel capabilities through a combination of stores, eCommerce websites and service offerings, as well as our supply chain, combined with approximately 2.1 million associates as of January 31, 2025, to better serve our customers. Together, these elements produce a global retail ecosystem that we believe allows customers to view Walmart as their primary retail destination. In the U.S., our Walmart+ membership incorporates several service offerings which provide enhanced omni-channel shopping experiences and benefits for members. As we execute on our strategy globally, our business is expanding through offerings such as advertising, marketplace and fulfillment services, and financial services. These offerings represent mutually reinforcing pieces of our omni-channel model centered on our customers around the world who are increasingly seeking convenience.",
+                  "quote_start_in_paragraph": 323,
+                  "quote_end_in_paragraph": 394
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "The omni-channel retail landscape is highly competitive and rapidly evolving, and the entry of new, well-funded competitors may increase competitive pressures.",
+                "char_start": 8181,
+                "char_end": 8340,
+                "context": {
+                  "before": "We face strong competition from other retailers, wholesale club operators, omni-channel retailers and other businesses which could materially adversely affect our financial performance.",
+                  "paragraph": "Each of our segments competes for customers, employees, digital prominence, products and services and in other important aspects of its business with many other local, regional, national and global physical, eCommerce and omni-channel retailers, social commerce platforms, wholesale club operators and retail intermediaries, as well as companies that offer services in digital advertising, data analytics/insights, fulfillment and delivery services, health and wellness and financial services. The omni-channel retail landscape is highly competitive and rapidly evolving, and the entry of new, well-funded competitors may increase competitive pressures. In addition, for eCommerce and other internet-based businesses, newer or smaller businesses may be better able to innovate and compete with us.",
+                  "after": "We compete in a variety of ways, including the prices at which we sell our merchandise, merchandise selection and availability, services offered to customers, location, store hours, in-store amenities, the shopping convenience and overall shopping experience we offer, the attractiveness and ease of use of our digital platforms, quality and accessibility of data for customers, suppliers, and associates, and cost, speed of and options for accurate delivery to customers of merchandise purchased through our digital platforms or through our omni-channel integration of our physical and digital operations.",
+                  "quote_start_in_paragraph": 494,
+                  "quote_end_in_paragraph": 653
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:32+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 10,
+            "summary": "Walmart has an explicitly broad mass-market customer base serving roughly 270 million customers weekly across 19 countries, eliminating single-customer concentration risk. It squarely fits the 9-10 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Each week, we serve approximately 270 million customers who visit more than 10,750 stores and numerous eCommerce websites in 19 countries.",
+                "char_start": 536,
+                "char_end": 674,
+                "context": {
+                  "before": "General",
+                  "paragraph": "Walmart Inc. (\"Walmart,\" the \"Company\" or \"we\") is a people-led, technology-powered omni-channel retailer dedicated to helping people around the world save money and live better by providing the opportunity to shop in both retail stores and through eCommerce, and to access our other service offerings. Through innovation, we strive to continuously improve a customer-centric experience that seamlessly integrates our eCommerce and retail stores in an omni-channel offering that saves time for our customers. Each week, we serve approximately 270 million customers who visit more than 10,750 stores and numerous eCommerce websites in 19 countries.",
+                  "after": "Our strategy is to make every day easier for busy families, operate with discipline, sharpen our culture and become more digital, and make trust a competitive advantage. Making life easier for busy families includes our commitment to price leadership, which has been and will remain a cornerstone of our business, as well as increasing convenience to save our customers time. By leading on price, we earn the trust of our customers every day by providing a broad assortment of quality merchandise and services at everyday low prices (\"EDLP\"). EDLP is our pricing philosophy under which we price items at a low price every day so our customers trust that our prices will not change under frequent promotional activity. Everyday low cost (\"EDLC\") is our commitment to control expenses so our cost savings can be passed along to our customers.",
+                  "quote_start_in_paragraph": 509,
+                  "quote_end_in_paragraph": 647
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "During fiscal 2025, we generated total revenues of $681.0 billion, which primarily comprised net sales of $674.5 billion.",
+                "char_start": 1974,
+                "char_end": 2095,
+                "context": {
+                  "before": "Our strategy is to make every day easier for busy families, operate with discipline, sharpen our culture and become more digital, and make trust a competitive advantage. Making life easier for busy families includes our commitment to price leadership, which has been and will remain a cornerstone of our business, as well as increasing convenience to save our customers time. By leading on price, we earn the trust of our customers every day by providing a broad assortment of quality merchandise and services at everyday low prices (\"EDLP\"). EDLP is our pricing philosophy under which we price items at a low price every day so our customers trust that our prices will not change under frequent promotional activity. Everyday low cost (\"EDLC\") is our commitment to control expenses so our cost savings can be passed along to our customers.",
+                  "paragraph": "Our operations comprise three reportable segments: Walmart U.S., Walmart International and Sam's Club U.S. Our fiscal year ends on January 31 for our United States (\"U.S.\") and Canadian operations. We consolidate all other operations generally using a one-month lag and on a calendar year basis. Our discussion is as of, and for the fiscal years ended, January 31, 2025 (\"fiscal 2025\"), January 31, 2024 (\"fiscal 2024\") and January 31, 2023 (\"fiscal 2023\"). During fiscal 2025, we generated total revenues of $681.0 billion, which primarily comprised net sales of $674.5 billion.",
+                  "after": "We maintain our principal offices in Bentonville, Arkansas. Our common stock trades on the New York Stock Exchange under the symbol \"WMT.\"",
+                  "quote_start_in_paragraph": 458,
+                  "quote_end_in_paragraph": 579
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:32+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "Walmart sources from a wide variety of domestic and international suppliers supported by extensive distribution networks, placing it in the 5-6 band. However, heavy reliance on foreign manufacturing for U.S. general merchandise and global shipping chokepoints prevent a higher score.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "The products we sell are sourced from a wide variety of domestic and international suppliers.",
+                "char_start": 21635,
+                "char_end": 21728,
+                "context": {
+                  "before": "Risks associated with our suppliers could materially adversely affect our financial performance.",
+                  "paragraph": "The products we sell are sourced from a wide variety of domestic and international suppliers. Global sourcing of many of the products we sell is an important factor in our financial performance. We expect our suppliers to comply with applicable laws, including labor, safety, anti-corruption and environmental laws, and to otherwise meet our required supplier standards of conduct. Our ability to find qualified suppliers who uphold our standards and to access products in a timely and efficient manner and in the large volumes we may demand, are significant challenges, especially with respect to suppliers located and goods sourced outside the U.S.",
+                  "after": "Political and economic instability, as well as other impactful events and circumstances (such as we previously experienced (and could experience again) with the pandemic recovery related challenges, including supply chain disruption and production, labor shortages and increases in labor costs) in the countries in which our suppliers and their manufacturers are located or regions goods are transported from or through, the financial instability of suppliers, suppliers not having the financial ability or capacity to fulfill their indemnification obligations to us if called upon, thereby exposing us to the full cost of risks and claims, suppliers' failure to meet our terms and conditions or our supplier standards (including our responsible sourcing standards), labor problems experienced by our suppliers and their manufacturers, the availability of raw materials to suppliers, extreme weather events impacting the growing, manufacturing, mining and harvesting of commodities and products, merchandise safety and quality issues, disruption or delay in the transportation of merchandise from the suppliers and manufacturers to our stores, clubs and other facilities, including as a result of ex…",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 93
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "A significant portion of the general merchandise we sell in our U.S. stores and clubs is manufactured in other countries.",
+                "char_start": 65962,
+                "char_end": 66083,
+                "context": {
+                  "before": "Changes in tax and trade laws, regulations and interpretations could materially adversely affect our financial performance.",
+                  "paragraph": "In fiscal 2025, our Walmart U.S. and Sam's Club U.S. operating segments generated approximately 82% of our consolidated net sales. Significant changes in tax and trade policies, including tariffs, trade barriers, other restrictions on the exportation and importation of goods and government regulations affecting trade between the U.S. and other countries where we source many of the products we sell in our stores and clubs could have an adverse effect on our business and financial performance. A significant portion of the general merchandise we sell in our U.S. stores and clubs is manufactured in other countries. Any such actions, including the imposition of further tariffs on imports could increase the cost to us of such merchandise (whether imported directly or indirectly) and cause increases in the prices at which we sell such merchandise to our customers, which could materially adversely affect the financial performance of our U.S. and international operations as well as our business.",
+                  "after": "We are subject to income taxes, other taxes and tax collection and reporting obligations in both the U.S. and the foreign jurisdictions in which we currently operate or have historically operated. The determination of our worldwide provision for income taxes and current and deferred tax assets and liabilities requires judgment and estimation. Our taxes could be materially adversely affected by earnings being lower than anticipated in jurisdictions that have lower statutory tax rates and higher than anticipated in jurisdictions that have higher statutory tax rates, by changes in the valuation of our deferred tax assets and liabilities, or by changes in worldwide tax laws, tax rates, regulations or accounting principles and the interpretations of those rules. In addition, we also may not have sufficient notice to enable us to build systems and adopt processes to properly comply with new reporting or collection obligations by the effective date of those obligations.",
+                  "quote_start_in_paragraph": 497,
+                  "quote_end_in_paragraph": 618
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "armed hostilities in the Red Sea and surrounding areas through which ocean carrier vessels travel to the Suez Canal and delays that have occurred traversing the Panama Canal resulting from drought",
+                "char_start": 16901,
+                "char_end": 17097,
+                "context": {
+                  "before": "Natural disasters, climate change, geopolitical events, catastrophic and other events could materially adversely affect our financial performance.",
+                  "paragraph": "Natural disasters, weather conditions, geopolitical tensions and other catastrophic events may have a material adverse effect on our operations and financial performance. These may include extreme weather-related events such as hurricanes, tropical storms, typhoons, floods, wildfires, cyclones, tornadoes, winter storms, droughts, and extreme temperatures, any of which may be exacerbated by a changing climate, as well as other natural disasters such as earthquakes and tsunamis. Moreover, geopolitical tensions or events; and catastrophic and other events, such as war, civil unrest (including theft, looting or vandalism), terrorist attacks or other acts of violence, including active shooter situations (such as those that have occurred in our U.S. stores), or the loss of merchandise as a result of shrink or theft in countries in which we operate, in which our suppliers are located or regions goods are transported from or through, or in other areas of the world (such as in Ukraine and Israel, armed hostilities in the Red Sea and surrounding areas through which ocean carrier vessels travel to the Suez Canal and delays that have occurred traversing the Panama Canal resulting from drought) could adversely affect our operations and financial performance. Protecting the safety of our associates, including our senior leaders, is critical to preventing business disruption and executing on our business strategies and objectives.",
+                  "after": "Any of the events described above could result in physical damage to, or the complete loss of, one or more of our properties, the closure of one or more stores, clubs and distribution or fulfillment centers, limitations on store or club operating hours, the lack of an adequate work force in a market, the inability of customers and associates to reach or have transportation to our stores and clubs affected by such events, the evacuation of the populace from areas in which our stores, clubs and distribution and fulfillment centers are located, the unavailability of our digital platforms to our customers, changes in the purchasing patterns of consumers (including the frequency of visits by consumers to physical retail locations, whether as a result of limitations on large gatherings, travel and movement limitations or otherwise), temporary or long-term disruption in the supply of products from some suppliers or disruption or delay in the delivery of goods to our distribution and fulfillment centers or stores within a country in which we are operating and could negatively impact our operations and financial performance. In fiscal 2025, Hurricanes Helene and Milton impacted our stores,…",
+                  "quote_start_in_paragraph": 1003,
+                  "quote_end_in_paragraph": 1199
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:32+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 4,
+            "summary": "Walmart operates in a heavily regulated, litigious global environment and discloses several major proceedings, including opioid litigation, FTC/DOJ money transfer matters, Mexico antitrust proceedings, and an India FDI show cause notice. These active matters pull the score into 3-4 rather than 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "We operate in a highly regulated and litigious environment.",
+                "char_start": 84887,
+                "char_end": 84946,
+                "context": {
+                  "before": "We are subject to risks related to litigation and other legal proceedings that may materially adversely affect our results of operations, financial position and liquidity.",
+                  "paragraph": "We operate in a highly regulated and litigious environment. We are or may be involved in legal proceedings, including litigation, arbitration and other claims, investigations, inspections, audits, claims, inquiries and similar actions by pharmacy, healthcare, tax, consumer protection, employment, environmental and other governmental authorities as well as private individuals. We may also be involved in legal proceedings brought by regulatory authorities, organizations and individuals relating to product packaging, including that such packaging is made of plastic, is not appropriately disposed, contains PFAS, or contains misrepresentations about its recyclability, compostability, biodegradability or reusability. We may also have indemnification obligations for legal commitments of certain business customers we contract with and businesses we have",
+                  "after": "divested. Legal proceedings, in general, and securities, derivative actions, class and representative actions and multi-district litigation, in particular, can be expensive and disruptive. Some of these suits may purport or may be determined to be class actions and/or involve parties seeking large and/or indeterminate amounts, including punitive or exemplary damages, and may remain unresolved for several years. For example, we are currently a defendant in a number of cases containing class, representative or collective action allegations in which the plaintiffs have brought claims under federal, state and local wage and hour and employment laws, as well as a number of cases containing class-action allegations in which the plaintiffs have brought claims under federal and state competition and consumer protection laws.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 59
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We reference various legal proceedings related to the Prescription Opiate Litigation, the DOJ Opioid Civil Litigation, Opioids-Related Securities Class Actions, Shareholder Derivative Litigation and False Claims Act Litigation; Asda Equal Value Claims",
+                "char_start": 55999,
+                "char_end": 56250,
+                "context": {
+                  "before": "Other Matters",
+                  "paragraph": "In Note 10 to our Consolidated Financial Statements, which is captioned \"Contingencies\" and appears in Part II of this Annual Report on Form 10-K under the caption \"Item 8. Financial Statements and Supplementary Data,\" we discuss, under the sub-captions \"Settlement of Certain Opioid-Related Matters,\" and \"Ongoing Opioid-Related Litigation,\" certain opioid-related matters, as well as the Prescription Opiate Litigation, and other matters, including certain risks arising therefrom. In that Note 10, we discuss \"Asda Equal Value Claims\" the Company's indemnification obligation for the Asda Equal Value Claims matter, \"Money Transfer Agent Services Matters,\" a United States Federal Trade Commission complaint related to money transfers and the Company's anti-fraud program and a government investigation by the U.S. Attorney's Office for the Middle District of Pennsylvania into the Company's consumer fraud prevention and anti-money laundering compliance related to the Company's money transfer agent services, as well as matters related to independent contractor drivers on our Spark platform under \"Driver Platform Matters.\" In Note 10, under \"Mexico Antitrust Matter,\" we also discuss a quasi-judicial administrative process initiated by COFECE against Walmex and Walmex's related constitutional challenge. In Note 10, we also discuss a show cause notice and requests issued by the Directorate of Enforcement to Flipkart regarding Foreign Direct Investment rules and regulations in India and an India Antitrust Matter. We reference various legal proceedings related to the Prescription Opiate Litigation, the DOJ Opioid Civil Litigation, Opioids-Related Securities Class Actions, Shareholder Derivative Litigation and False Claims Act Litigation; Asda Equal Value Claims; Money Transfer Agent Services Litigation; Driver Platform Litigation; and Mexico Antitrust Matter in Part I of this Annual Report on Form 10-K under the caption \"Item 3. Legal Proceedings,\" under the sub-caption \"I. Supplemental Information.\" The foregoing matters and other matters described elsewhere in this Annual Report on Form 10-K represent contingent liabilities of the Company that may or may not result in the incurrence of a material liability by the Company upon their final resolution.",
+                  "after": "Summary of Critical Accounting Estimates",
+                  "quote_start_in_paragraph": 1525,
+                  "quote_end_in_paragraph": 1776
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "In Note 10, we also discuss a show cause notice and requests issued by the Directorate of Enforcement to Flipkart regarding Foreign Direct Investment rules and regulations in India and an India Antitrust Matter.",
+                "char_start": 55787,
+                "char_end": 55998,
+                "context": {
+                  "before": "Other Matters",
+                  "paragraph": "In Note 10 to our Consolidated Financial Statements, which is captioned \"Contingencies\" and appears in Part II of this Annual Report on Form 10-K under the caption \"Item 8. Financial Statements and Supplementary Data,\" we discuss, under the sub-captions \"Settlement of Certain Opioid-Related Matters,\" and \"Ongoing Opioid-Related Litigation,\" certain opioid-related matters, as well as the Prescription Opiate Litigation, and other matters, including certain risks arising therefrom. In that Note 10, we discuss \"Asda Equal Value Claims\" the Company's indemnification obligation for the Asda Equal Value Claims matter, \"Money Transfer Agent Services Matters,\" a United States Federal Trade Commission complaint related to money transfers and the Company's anti-fraud program and a government investigation by the U.S. Attorney's Office for the Middle District of Pennsylvania into the Company's consumer fraud prevention and anti-money laundering compliance related to the Company's money transfer agent services, as well as matters related to independent contractor drivers on our Spark platform under \"Driver Platform Matters.\" In Note 10, under \"Mexico Antitrust Matter,\" we also discuss a quasi-judicial administrative process initiated by COFECE against Walmex and Walmex's related constitutional challenge. In Note 10, we also discuss a show cause notice and requests issued by the Directorate of Enforcement to Flipkart regarding Foreign Direct Investment rules and regulations in India and an India Antitrust Matter. We reference various legal proceedings related to the Prescription Opiate Litigation, the DOJ Opioid Civil Litigation, Opioids-Related Securities Class Actions, Shareholder Derivative Litigation and False Claims Act Litigation; Asda Equal Value Claims; Money Transfer Agent Services Litigation; Driver Platform Litigation; and Mexico Antitrust Matter in Part I of this Annual Report on Form 10-K under the caption \"Item 3. Legal Proceedings,\" under the sub-caption \"I. Supplemental Information.\" The foregoing matters and other matters described elsewhere in this Annual Report on Form 10-K represent contingent liabilities of the Company that may or may not result in the incurrence of a material liability by the Company upon their final resolution.",
+                  "after": "Summary of Critical Accounting Estimates",
+                  "quote_start_in_paragraph": 1313,
+                  "quote_end_in_paragraph": 1524
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:32+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 7,
+            "summary": "Technology and omni-channel innovation are central to Walmart's strategy, backed by substantial capital allocation toward supply chain automation, eCommerce, and customer-facing technology. It scores 7 rather than 9-10 because standalone R&D spending and product pipelines are not broken out.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Walmart Inc. (\"Walmart,\" the \"Company\" or \"we\") is a people-led, technology-powered omni-channel retailer dedicated to helping people around the world save money and live better",
+                "char_start": 27,
+                "char_end": 204,
+                "context": {
+                  "before": "General",
+                  "paragraph": "Walmart Inc. (\"Walmart,\" the \"Company\" or \"we\") is a people-led, technology-powered omni-channel retailer dedicated to helping people around the world save money and live better by providing the opportunity to shop in both retail stores and through eCommerce, and to access our other service offerings. Through innovation, we strive to continuously improve a customer-centric experience that seamlessly integrates our eCommerce and retail stores in an omni-channel offering that saves time for our customers. Each week, we serve approximately 270 million customers who visit more than 10,750 stores and numerous eCommerce websites in 19 countries.",
+                  "after": "Our strategy is to make every day easier for busy families, operate with discipline, sharpen our culture and become more digital, and make trust a competitive advantage. Making life easier for busy families includes our commitment to price leadership, which has been and will remain a cornerstone of our business, as well as increasing convenience to save our customers time. By leading on price, we earn the trust of our customers every day by providing a broad assortment of quality merchandise and services at everyday low prices (\"EDLP\"). EDLP is our pricing philosophy under which we price items at a low price every day so our customers trust that our prices will not change under frequent promotional activity. Everyday low cost (\"EDLC\") is our commitment to control expenses so our cost savings can be passed along to our customers.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 177
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We continue to heavily invest in omni-channel and eCommerce innovation, which enables us to leverage technology, talent and expertise, and expand our assortment and service offerings.",
+                "char_start": 3560,
+                "char_end": 3743,
+                "context": {
+                  "before": "The businesses conducted by our founders began in 1945 when Sam M. Walton opened a franchise Ben Franklin variety store in Newport, Arkansas. In 1946, his brother, James L. Walton, opened a similar store in Versailles, Missouri. Until 1962, our founders' business was devoted entirely to the operation of variety stores, at which time we began to open discount stores. We completed our initial public offering in 1970. In 1983, we opened our first Sam's Club, and in 1988, we opened our first supercenter. In 1998, we opened our first Walmart Neighborhood Market. In 1991, we began our first international initiative when we entered into a joint venture in Mexico and, as of January 31, 2025, our Walmart International segment conducted business in 18 countries.",
+                  "paragraph": "In 1996, we began our first eCommerce initiative by creating both walmart.com and samsclub.com. Since then, our eCommerce presence has continued to grow. In 2007, leveraging our physical stores, walmart.com launched its Site-to-Store service, enabling customers to make a purchase online and pick up merchandise in stores. To date, we now have over 8,000 pickup and delivery locations globally. In 2018, we expanded our eCommerce and digital presence through acquisitions with our majority stakes in Flipkart and PhonePe in India. We continue to heavily invest in omni-channel and eCommerce innovation, which enables us to leverage technology, talent and expertise, and expand our assortment and service offerings.",
+                  "after": "We are enhancing our omni-channel capabilities through a combination of stores, eCommerce websites and service offerings, as well as our supply chain, combined with approximately 2.1 million associates as of January 31, 2025, to better serve our customers. Together, these elements produce a global retail ecosystem that we believe allows customers to view Walmart as their primary retail destination. In the U.S., our Walmart+ membership incorporates several service offerings which provide enhanced omni-channel shopping experiences and benefits for members. As we execute on our strategy globally, our business is expanding through offerings such as advertising, marketplace and fulfillment services, and financial services. These offerings represent mutually reinforcing pieces of our omni-channel model centered on our customers around the world who are increasingly seeking convenience.",
+                  "quote_start_in_paragraph": 531,
+                  "quote_end_in_paragraph": 714
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Our strategy includes allocating the majority of our capital to higher-return areas focused on automation such as eCommerce, supply chain and store and club investments.",
+                "char_start": 18598,
+                "char_end": 18767,
+                "context": {
+                  "before": "Strategic Capital Allocation",
+                  "paragraph": "Our strategy includes allocating the majority of our capital to higher-return areas focused on automation such as eCommerce, supply chain and store and club investments. The following table provides additional detail regarding our capital expenditures:",
+                  "after": "(Amounts in millions) | Fiscal Years Ended January 31,",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 169
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:32+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 9,
+            "summary": "Walmart generated $36.4 billion in operating cash flow, holds $15.0 billion in undrawn U.S. credit lines, and returned $11.2 billion via dividends and share repurchases while raising its fiscal 2026 dividend. Higher capex reduced free cash flow and $3.3 billion of cash faces transfer restrictions, preventing a 10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "We had net cash provided by operating activities of $36.4 billion, $35.7 billion and $28.8 billion for fiscal 2025, 2024 and 2023, respectively.",
+                "char_start": 20151,
+                "char_end": 20295,
+                "context": {
+                  "before": "Free cash flow is considered a non-GAAP financial measure. Management believes, however, that free cash flow, which measures our ability to generate additional cash from our business operations, is an important financial measure for use in evaluating the Company's financial performance. Free cash flow should be considered in addition to, rather than as a substitute for, consolidated net income as a measure of our performance and net cash provided by operating activities as a measure of our liquidity. See Liquidity and Capital Resources for discussions of GAAP metrics including net cash provided by operating activities, net cash used in investing activities and net cash used in financing activities.",
+                  "paragraph": "We define free cash flow as net cash provided by operating activities in a period minus payments for property and equipment made in that period. We had net cash provided by operating activities of $36.4 billion, $35.7 billion and $28.8 billion for fiscal 2025, 2024 and 2023, respectively. We generated free cash flow of $12.7 billion, $15.1 billion and $12.0 billion for fiscal 2025, 2024 and 2023, respectively. The increase in net cash provided by operating activities in fiscal 2025 is primarily due to an increase in cash provided by operating income and lapping the payment of accrued opioid legal charges in the prior year, partially offset by increased inventory purchases. Free cash flow for fiscal 2025 decreased when compared to fiscal 2024 due to an increase of $3.2 billion in capital expenditures to support our investment strategy, partially offset by the increase in net cash provided by operating activities described above. Net cash provided by operating activities for fiscal 2024 increased when compared to fiscal 2023 primarily due to higher cash provided by operating income, as well as timing of certain payments and strategic inventory management as part of working capital initiatives, partially offset by payment of the remaining accrued opioid legal charges. Free cash flow for fiscal 2024 increased when compared to fiscal 2023 due to the increase in net cash provided by operating activities described above, partially offset by an increase of $3.7 billion in capital expenditures to support our investment strategy.",
+                  "after": "Walmart's definition of free cash flow is limited in that it does not represent residual cash flows available for discretionary expenditures due to the fact that the measure does not deduct the payments required for debt service and other contractual obligations or payments made for business acquisitions. Therefore, we believe it is important to view free cash flow as a measure that provides supplemental information to our Consolidated Statements of Cash Flows.",
+                  "quote_start_in_paragraph": 145,
+                  "quote_end_in_paragraph": 289
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We also have $15.0 billion of various undrawn committed lines of credit in the U.S. as of January 31, 2025 that provide additional liquidity, if needed.",
+                "char_start": 46194,
+                "char_end": 46346,
+                "context": {
+                  "before": "Annual weighted-average interest rate | 5.1 | % | 5.1 | % | 2.4 | %",
+                  "paragraph": "Short-term borrowings as of January 31, 2025 and 2024 were $3.1 billion and $0.9 billion, respectively, with weighted-average interest rates of 5.3% and 7.7%, respectively. We also have $15.0 billion of various undrawn committed lines of credit in the U.S. as of January 31, 2025 that provide additional liquidity, if needed. Additionally, we maintain access to various credit facilities outside of the U.S. to further support our Walmart International segment operations, as needed.",
+                  "after": "As of January 31, 2025, we have $2.1 billion of syndicated and fronted letters of credit available, of which $1.5 billion was drawn and represents an unrecorded current obligation.",
+                  "quote_start_in_paragraph": 173,
+                  "quote_end_in_paragraph": 325
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Our total dividend payments were $6.7 billion, $6.1 billion and $6.1 billion for fiscal 2025, 2024 and 2023, respectively.",
+                "char_start": 47809,
+                "char_end": 47931,
+                "context": {
+                  "before": "Dividends",
+                  "paragraph": "Our total dividend payments were $6.7 billion, $6.1 billion and $6.1 billion for fiscal 2025, 2024 and 2023, respectively. Effective February 20, 2025, the Company approved the fiscal 2026 annual dividend of $0.94 per share, an increase over the fiscal 2025 annual dividend of $0.83 per share. For fiscal 2026, the annual dividend will be paid in four quarterly installments of $0.235 per share, according to the following record and payable dates:",
+                  "after": "Record Date | Payable Date",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 122
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:32+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 8,
+            "summary": "Walmart reduced total long-term debt by $3.6 billion in fiscal 2025, maintains strong commercial paper and long-term debt ratings, and limits variable-rate exposure to 20% of total debt. Potential downgrade sensitivity and $18.2 billion in estimated future interest payments keep it at 8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Our total outstanding long-term debt decreased $3.6 billion during fiscal 2025, primarily due to maturities of certain long-term debt.",
+                "char_start": 47169,
+                "char_end": 47303,
+                "context": {
+                  "before": "Balances as of January 31, 2025 | $ | 2,598 | $ | 33,401 | $ | 35,999",
+                  "paragraph": "Our total outstanding long-term debt decreased $3.6 billion during fiscal 2025, primarily due to maturities of certain long-term debt. Refer to Note 6 to our Consolidated Financial Statements for details on the issuances of long-term debt.",
+                  "after": "Estimated contractual interest payments associated with our long-term debt amount to $18.2 billion, with approximately $1.7 billion expected to be paid in fiscal 2026. Estimated interest payments are based on our principal amounts and expected maturities of all debt outstanding as of January 31, 2025, and assumes interest rates remain at current levels for our variable rate instruments.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 134
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We have strong commercial paper and long-term debt ratings that have enabled and should continue to enable us to refinance our debt as it becomes due at favorable rates in capital markets.",
+                "char_start": 52606,
+                "char_end": 52794,
+                "context": {
+                  "before": "We believe our cash flows from operations, current cash position, short-term borrowings and access to capital markets will continue to be sufficient to meet our anticipated cash requirements and contractual obligations, which includes funding seasonal buildups in merchandise inventories and funding our capital expenditures, acquisitions, dividend payments and share repurchases.",
+                  "paragraph": "We have strong commercial paper and long-term debt ratings that have enabled and should continue to enable us to refinance our debt as it becomes due at favorable rates in capital markets. As of January 31, 2025, the ratings assigned to our commercial paper and rated series of our outstanding long-term debt were as follows:",
+                  "after": "Rating agency | Commercial paper | Long-term debt",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 188
+                }
+              },
+              {
+                "section_id": "item_7a",
+                "quote": "As of January 31, 2025, our variable rate borrowings, including the effect of our commercial paper and interest rate swaps, represented 20% of our total short-term and long-term debt.",
+                "char_start": 2778,
+                "char_end": 2961,
+                "context": {
+                  "before": "(1) Includes deferred loan costs, discounts, fair value hedges, foreign-held debt and secured debt.",
+                  "paragraph": "As of January 31, 2025, our variable rate borrowings, including the effect of our commercial paper and interest rate swaps, represented 20% of our total short-term and long-term debt. Based on January 31, 2025 debt levels, a 100 basis point change in prevailing market rates would cause our annual interest costs to change by approximately $0.1 billion.",
+                  "after": "Foreign Currency Risk",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 183
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:32+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 5,
+            "summary": "While 82% of net sales are domestic, Walmart International generates 18% of net sales across 18 countries and U.S. operations import a large share of general merchandise, creating exposure to tariffs, trade barriers, and currency volatility. This fits the 5-6 band rather than 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "During fiscal 2025, our Walmart International operations generated approximately 18% of our consolidated net sales.",
+                "char_start": 60762,
+                "char_end": 60877,
+                "context": {
+                  "before": "In addition to our U.S. operations, we operate retail and eCommerce businesses in Africa, Canada, Central America, Chile, China, India and Mexico.",
+                  "paragraph": "During fiscal 2025, our Walmart International operations generated approximately 18% of our consolidated net sales. Walmart International's operations in various countries also source goods and services from other countries. Our future operating results in these countries could be negatively affected by a variety of factors, most of which are beyond our control. These factors include political conditions, including political instability, local and global economic conditions; legal and regulatory constraints, such as regulation of product and service offerings including regulatory restrictions (such as foreign ownership restrictions) on eCommerce and retail operations in international markets, such as in India; restrictive governmental actions, such as trade protection measures or nationalization; antitrust and competition law regulatory matters, such as those underway in Canada, Mexico and India (relating to our Flipkart subsidiary); local product safety and environmental laws; tax regulations; local labor laws; anti-money laundering laws and regulations; trade policies; foreign exchange or currency regulations; laws and regulations regarding consumer and data protection; and other matters in any of the countries or regions in which we operate, now or in the future.",
+                  "after": "Changing our operations in accordance with new or changed restrictions on international trade or newly imposed sanctions can be expensive, time-consuming and disruptive to our operations. Such restrictions can be announced with little or no advance notice and we may not be able to effectively mitigate all adverse impacts from such measures. In addition, tensions between nation-state governments and conflicts of laws may lead to challenges for our operations. If disputes and conflicts further escalate in the future, actions by governments in response, or consumer boycotts in certain regions, could be significantly more severe and restrictive and could adversely affect our business or financial performance and our reputation. Political uncertainty surrounding trade and other international disputes could also have a negative effect on consumer confidence and spending, which could also adversely affect our business or financial performance and our reputation. The economies of some of the countries in which we have operations have in the past suffered from high rates of inflation and currency devaluations, which, if they recur, could adversely affect our financial performance. Other fa…",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 115
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "A significant portion of the general merchandise we sell in our U.S. stores and clubs is manufactured in other countries.",
+                "char_start": 65962,
+                "char_end": 66083,
+                "context": {
+                  "before": "Changes in tax and trade laws, regulations and interpretations could materially adversely affect our financial performance.",
+                  "paragraph": "In fiscal 2025, our Walmart U.S. and Sam's Club U.S. operating segments generated approximately 82% of our consolidated net sales. Significant changes in tax and trade policies, including tariffs, trade barriers, other restrictions on the exportation and importation of goods and government regulations affecting trade between the U.S. and other countries where we source many of the products we sell in our stores and clubs could have an adverse effect on our business and financial performance. A significant portion of the general merchandise we sell in our U.S. stores and clubs is manufactured in other countries. Any such actions, including the imposition of further tariffs on imports could increase the cost to us of such merchandise (whether imported directly or indirectly) and cause increases in the prices at which we sell such merchandise to our customers, which could materially adversely affect the financial performance of our U.S. and international operations as well as our business.",
+                  "after": "We are subject to income taxes, other taxes and tax collection and reporting obligations in both the U.S. and the foreign jurisdictions in which we currently operate or have historically operated. The determination of our worldwide provision for income taxes and current and deferred tax assets and liabilities requires judgment and estimation. Our taxes could be materially adversely affected by earnings being lower than anticipated in jurisdictions that have lower statutory tax rates and higher than anticipated in jurisdictions that have higher statutory tax rates, by changes in the valuation of our deferred tax assets and liabilities, or by changes in worldwide tax laws, tax rates, regulations or accounting principles and the interpretations of those rules. In addition, we also may not have sufficient notice to enable us to build systems and adopt processes to properly comply with new reporting or collection obligations by the effective date of those obligations.",
+                  "quote_start_in_paragraph": 497,
+                  "quote_end_in_paragraph": 618
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Changing our operations in accordance with new or changed restrictions on international trade or newly imposed sanctions can be expensive, time-consuming and disruptive to our operations.",
+                "char_start": 62049,
+                "char_end": 62236,
+                "context": {
+                  "before": "… our consolidated net sales. Walmart International's operations in various countries also source goods and services from other countries. Our future operating results in these countries could be negatively affected by a variety of factors, most of which are beyond our control. These factors include political conditions, including political instability, local and global economic conditions; legal and regulatory constraints, such as regulation of product and service offerings including regulatory restrictions (such as foreign ownership restrictions) on eCommerce and retail operations in international markets, such as in India; restrictive governmental actions, such as trade protection measures or nationalization; antitrust and competition law regulatory matters, such as those underway in Canada, Mexico and India (relating to our Flipkart subsidiary); local product safety and environmental laws; tax regulations; local labor laws; anti-money laundering laws and regulations; trade policies; foreign exchange or currency regulations; laws and regulations regarding consumer and data protection; and other matters in any of the countries or regions in which we operate, now or in the future.",
+                  "paragraph": "Changing our operations in accordance with new or changed restrictions on international trade or newly imposed sanctions can be expensive, time-consuming and disruptive to our operations. Such restrictions can be announced with little or no advance notice and we may not be able to effectively mitigate all adverse impacts from such measures. In addition, tensions between nation-state governments and conflicts of laws may lead to challenges for our operations. If disputes and conflicts further escalate in the future, actions by governments in response, or consumer boycotts in certain regions, could be significantly more severe and restrictive and could adversely affect our business or financial performance and our reputation. Political uncertainty surrounding trade and other international disputes could also have a negative effect on consumer confidence and spending, which could also adversely affect our business or financial performance and our reputation. The economies of some of the countries in which we have operations have in the past suffered from high rates of inflation and currency devaluations, which, if they recur, could adversely affect our financial performance. Other factors which may impact our international operations include foreign trade, monetary and fiscal policies of the U.S. and other countries, laws, regulations and other activities of foreign governments, agencies and similar organizations, and risks associated with having numerous facilities located in countries that have historically been less stable than the U.S. Additional risks inherent in our international operations generally include, among others, the costs and difficulties of managing international operations, adverse tax consequences and greater difficulty in enforcing intellectual property rights in countries other than the U.S. The various risks inherent in doing business in the U.S. generally also exist when doing business outside of the U.S., and may be exaggerated by the difficulty of doing business in numerous sovereign jurisdictions due to differences in culture, geopolitical tensions or events, laws and regulations.",
+                  "after": "In foreign countries in which we have operations, a risk exists that our associates, contractors or agents could, in contravention of our policies, engage in business practices prohibited by U.S. laws and regulations applicable to us, such as the Foreign Corrupt Practices Act or U.S. sanctions laws and regulations or the laws and regulations of other countries. Our global policies designed to regulate such business practices and our global compliance programs designed to ensure compliance with these laws and regulations may not be adequate to prevent the risk that one or more of our associates, contractors or agents, including those based in or from countries where practices that violate such U.S. laws and regulations or the laws and regulations of other countries may be customary, will engage in business practices that are appropriately regulated by our policies, circumvent our compliance programs and, by doing so, violate such laws and regulations. Any such violations, even if prohibited by our internal policies, could subject us to fines and penalties and adversely affect our business or financial performance and our reputation.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 187
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:32+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 6,
+            "summary": "Walmart details its 2.1 million global workforce composition and outlines strategic priorities across belonging, well-being, growth, and digital tools. However, intense competition for retail and tech talent, wage cost pressures, and workplace safety risks keep the score at 6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Our business is focused on serving people and this is delivered by our approximately 2.1 million associates around the world with approximately 1.6 million associates in the U.S. and approximately 0.5 million associates internationally.",
+                "char_start": 29157,
+                "char_end": 29393,
+                "context": {
+                  "before": "Human Capital Management",
+                  "paragraph": "Our associates – powered by technology – play a critical role in delivering on our purpose to help people save money and live better. Our business is focused on serving people and this is delivered by our approximately 2.1 million associates around the world with approximately 1.6 million associates in the U.S. and approximately 0.5 million associates internationally. In the U.S., approximately 92% of our associates are hourly and approximately 68% of our associates are full-time.",
+                  "after": "We believe our people make the difference, and we are focused on investing in the growth and well-being of our associates, investing in digital experiences to improve their quality of work and creating a culture of belonging. An important part of our focus is to provide opportunities for associates to grow and learn. For some, we are a foundational entry point to develop critical skills that are relevant for a variety of careers. We are focused on developing, rewarding and retaining associates in an ever-changing environment. Our people ultimately make Walmart a better place to work and a better place to shop. Our workforce strategy includes the following strategic priorities: belonging, well-being, growth and digital.",
+                  "quote_start_in_paragraph": 134,
+                  "quote_end_in_paragraph": 370
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "In the U.S., approximately 92% of our associates are hourly and approximately 68% of our associates are full-time.",
+                "char_start": 29394,
+                "char_end": 29508,
+                "context": {
+                  "before": "Human Capital Management",
+                  "paragraph": "Our associates – powered by technology – play a critical role in delivering on our purpose to help people save money and live better. Our business is focused on serving people and this is delivered by our approximately 2.1 million associates around the world with approximately 1.6 million associates in the U.S. and approximately 0.5 million associates internationally. In the U.S., approximately 92% of our associates are hourly and approximately 68% of our associates are full-time.",
+                  "after": "We believe our people make the difference, and we are focused on investing in the growth and well-being of our associates, investing in digital experiences to improve their quality of work and creating a culture of belonging. An important part of our focus is to provide opportunities for associates to grow and learn. For some, we are a foundational entry point to develop critical skills that are relevant for a variety of careers. We are focused on developing, rewarding and retaining associates in an ever-changing environment. Our people ultimately make Walmart a better place to work and a better place to shop. Our workforce strategy includes the following strategic priorities: belonging, well-being, growth and digital.",
+                  "quote_start_in_paragraph": 371,
+                  "quote_end_in_paragraph": 485
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Increased competition among potential employers at all levels, including senior management and executive levels, could result in increased associate costs or make it more difficult to recruit and retain associates.",
+                "char_start": 54970,
+                "char_end": 55184,
+                "context": {
+                  "before": "Our failure to attract and retain qualified associates, increases in wage and benefit costs, changes in laws and other labor issues could materially adversely affect our financial performance.",
+                  "paragraph": "Our ability to continue to conduct and expand our operations depends on our ability to attract and retain a large and growing number of qualified associates globally. Our ability to meet our labor needs, including our ability to find qualified personnel to fill positions that become vacant at our existing stores, clubs, distribution and fulfillment centers and corporate offices, while controlling our associate wage and related labor costs, is generally subject to numerous external factors, including the availability of a sufficient number of qualified persons in the work force of the markets in which we operate, unemployment levels within those markets, prevailing wage rates, changing demographics, health and other insurance costs and adoption of new or revised employment and labor laws and regulations. Additionally, our ability to successfully execute organizational changes, including our enterprise strategy and management transitions within our senior leadership, and to effectively motivate and retain associates are critical to our business success. We compete for talent with other retail and non-retail businesses, including, for example, technology, health and wellness and fintech businesses, and invest significant resources in training and motivating our associates. Increased competition among potential employers at all levels, including senior management and executive levels, could result in increased associate costs or make it more difficult to recruit and retain associates. If we are unable to locate, attract or retain qualified personnel, or manage leadership transition successfully, the quality of service we provide to our customers may decrease and our financial performance may be adversely affected.",
+                  "after": "In addition, if our costs of labor or related costs increase for other reasons or if new, revised or novel interpretations of existing labor laws, rules or regulations or healthcare laws, including those related to worker classification, are adopted or implemented that further increase our labor costs, our financial performance could be materially adversely affected.",
+                  "quote_start_in_paragraph": 1291,
+                  "quote_end_in_paragraph": 1505
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:32+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 8,
+            "summary": "Management concluded disclosure controls and internal control over financial reporting were effective under COSO (2013) with an Ernst & Young LLP audit attestation and no material changes. It sits in 7-8 rather than 9-10 because Item 10 incorporates governance details by reference and Item 1A notes compliance limits.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "Management concluded that based on its assessment, Walmart's internal control over financial reporting was effective as of January 31, 2025.",
+                "char_start": 3497,
+                "char_end": 3637,
+                "context": {
+                  "before": "Report on Internal Control Over Financial Reporting",
+                  "paragraph": "Management has responsibility for establishing and maintaining adequate internal control over financial reporting. Internal control over financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements for external reporting purposes in accordance with accounting principles generally accepted in the United States. Because of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Management has assessed the effectiveness of the Company's internal control over financial reporting as of January 31, 2025. In making its assessment, management has utilized the criteria set forth by the Committee of Sponsoring Organizations (\"COSO\") of the Treadway Commission in Internal Control-Integrated Framework (2013). Management concluded that based on its assessment, Walmart's internal control over financial reporting was effective as of January 31, 2025. The Company's internal control over financial reporting as of January 31, 2025, has been audited by Ernst & Young LLP as stated in their report which appears herein.",
+                  "after": "Changes in Internal Control Over Financial Reporting",
+                  "quote_start_in_paragraph": 866,
+                  "quote_end_in_paragraph": 1006
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "The Company's internal control over financial reporting as of January 31, 2025, has been audited by Ernst & Young LLP as stated in their report which appears herein.",
+                "char_start": 3638,
+                "char_end": 3803,
+                "context": {
+                  "before": "Report on Internal Control Over Financial Reporting",
+                  "paragraph": "Management has responsibility for establishing and maintaining adequate internal control over financial reporting. Internal control over financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements for external reporting purposes in accordance with accounting principles generally accepted in the United States. Because of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Management has assessed the effectiveness of the Company's internal control over financial reporting as of January 31, 2025. In making its assessment, management has utilized the criteria set forth by the Committee of Sponsoring Organizations (\"COSO\") of the Treadway Commission in Internal Control-Integrated Framework (2013). Management concluded that based on its assessment, Walmart's internal control over financial reporting was effective as of January 31, 2025. The Company's internal control over financial reporting as of January 31, 2025, has been audited by Ernst & Young LLP as stated in their report which appears herein.",
+                  "after": "Changes in Internal Control Over Financial Reporting",
+                  "quote_start_in_paragraph": 1007,
+                  "quote_end_in_paragraph": 1172
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "In making its assessment, management has utilized the criteria set forth by the Committee of Sponsoring Organizations (\"COSO\") of the Treadway Commission in Internal Control-Integrated Framework (2013).",
+                "char_start": 3294,
+                "char_end": 3496,
+                "context": {
+                  "before": "Report on Internal Control Over Financial Reporting",
+                  "paragraph": "Management has responsibility for establishing and maintaining adequate internal control over financial reporting. Internal control over financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements for external reporting purposes in accordance with accounting principles generally accepted in the United States. Because of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Management has assessed the effectiveness of the Company's internal control over financial reporting as of January 31, 2025. In making its assessment, management has utilized the criteria set forth by the Committee of Sponsoring Organizations (\"COSO\") of the Treadway Commission in Internal Control-Integrated Framework (2013). Management concluded that based on its assessment, Walmart's internal control over financial reporting was effective as of January 31, 2025. The Company's internal control over financial reporting as of January 31, 2025, has been audited by Ernst & Young LLP as stated in their report which appears herein.",
+                  "after": "Changes in Internal Control Over Financial Reporting",
+                  "quote_start_in_paragraph": 663,
+                  "quote_end_in_paragraph": 865
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:32+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2024,

@@ -1,0 +1,1598 @@
+{
+  "ticker": "COST",
+  "available": true,
+  "current_fiscal_year": 2026,
+  "previous_fiscal_year": 2025,
+  "generated_at": "2026-12-10T06:36:18+00:00",
+  "sections": {
+    "item_1a": {
+      "counts": {
+        "prev_paragraphs": 72,
+        "curr_paragraphs": 68,
+        "added": 3,
+        "removed": 7,
+        "modified": 13,
+        "unchanged": 52,
+        "churn_pct": 30.7
+      },
+      "added": [
+        {
+          "text": "those managed by third parties such as cloud providers or suppliers that otherwise host or have access to confidential information, periodically have vulnerabilities, which may go unnoticed for a period of time. Our logging capabilities, or the logging capabilities of third parties, are also not always complete or sufficiently detailed, affecting our ability to fully investigate and understand the scope of security events. While our cybersecurity and compliance efforts seek to mitigate such risks, there can be no guarantee that the actions and controls we and our third-party service providers have implemented and are implementing will be sufficient to protect our systems, information, or other property."
+        },
+        {
+          "text": "contamination or spoilage, including the presence of foreign objects, substances, chemicals, other agents, or residues introduced during the growing, manufacturing, storage, handling, and transportation phases, or faulty design. Our suppliers are generally contractually required to comply with product safety laws, and we are dependent on them to ensure that the products we buy comply with safety and other standards. While we are subject to governmental inspection and regulations and work to comply in all material respects with applicable laws and regulations, we cannot be sure that consumption or use of our products will not cause illness or injury or that we will not be subject to claims, lawsuits, or government investigations relating to such matters, resulting in costly product recalls and other liabilities that could adversely affect our business and results of operations. Even if a product liability claim is unsuccessful or is not fully pursued, negative publicity could adversely affect our reputation with existing and potential members and our corporate and brand image, and these effects could be long-term."
+        },
+        {
+          "text": "disruption in the supply of products from some local or overseas suppliers, the temporary disruption in the transport of goods to or from overseas, delays in the delivery of goods to our warehouses or depots, delays in online merchandise delivery, the temporary reduction in the availability of products in our warehouses, and long-term disruption or threats to the habitability of key markets in which we operate. These events could also reduce demand for our products or make it difficult or impossible to procure products. We may be required to suspend operations in some or all of our locations, which could have a material adverse effect on our business, financial condition and results of operations."
+        }
+      ],
+      "removed": [
+        {
+          "text": "cybersecurity incidents. In addition, data we collect, store and process is subject to a variety of U.S. and international laws and regulations (such as the European Union General Data Protection Regulation, California Consumer Privacy Act, Health Insurance Portability and Accountability Act, and China's Personal Information Protection Act), evolving rules concerning artificial intelligence, and other privacy and cybersecurity laws and restrictions on use of member information that may also impair our ability to utilize data, consistent with member consents and preferences, which may carry significant potential penalties for noncompliance."
+        },
+        {
+          "text": "unable to make, improve, or develop relevant member-facing technology in a timely manner, our ability to compete and our results of operations could be adversely affected."
+        },
+        {
+          "text": "failure could lead to recalls and litigation and otherwise damage our reputation and our brands, increase costs, and otherwise adversely impact our business."
+        },
+        {
+          "text": "•Evolving macroeconomic factors, including general economic uncertainty, unemployment rates, and recessionary pressures;"
+        },
+        {
+          "text": "•Unknown consequences on our business performance and initiatives stemming from the substantial investment of time and other resources to the pandemic response;"
+        },
+        {
+          "text": "Changes in rules or interpretation or changes in underlying assumptions, estimates or judgments by our management could significantly change our reported or expected financial performance and have a material impact on our consolidated financial statements."
+        },
+        {
+          "text": "Our operations require the treatment and disposal of wastewater, stormwater and agricultural and food processing wastes, the use and maintenance of refrigeration systems, noise, odor and dust management, the operation of mechanized processing equipment, and other operations that potentially could affect the"
+        }
+      ],
+      "modified": [
+        {
+          "similarity": 0.463,
+          "before": "Membership loyalty and growth are essential to our business. The extent to which we achieve growth in our membership base, increase the penetration of Executive membership, and sustain high renewal rates materially influences our profitability. Damage to our brands or reputation may negatively impact comparable sales, diminish member trust, and reduce renewal rates and, accordingly, net sales and membership fee revenue, negatively impacting our results of operations.",
+          "after": "Membership loyalty and growth are essential to our business. The extent to which we achieve growth in our membership base, increase the penetration of Executive membership, and sustain high renewal rates materially influences our profitability. Achieving these metrics relies heavily on member trust and our long-standing culture focused on value, integrity, member service, and always striving to do what is right. Damage to our brands, reputation, or culture may negatively impact comparable sales, diminish member trust, and reduce renewal rates and, accordingly, net sales and membership fee revenue, negatively impacting our results of operations.",
+          "segments": [
+            [
+              "eq",
+              "Membership loyalty and growth are essential to our business. The extent to which we achieve growth in our membership base, increase the penetration of Executive membership, and sustain high renewal rates materially influences our profitability."
+            ],
+            [
+              "ins",
+              "Achieving these metrics relies heavily on member trust and our long-standing culture focused on value, integrity, member service, and always striving to do what is right."
+            ],
+            [
+              "eq",
+              "Damage to our"
+            ],
+            [
+              "del",
+              "brands"
+            ],
+            [
+              "ins",
+              "brands, reputation,"
+            ],
+            [
+              "eq",
+              "or"
+            ],
+            [
+              "del",
+              "reputation"
+            ],
+            [
+              "ins",
+              "culture"
+            ],
+            [
+              "eq",
+              "may negatively impact comparable sales, diminish member trust, and reduce renewal rates and, accordingly, net sales and membership fee revenue, negatively impacting our results of operations."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.474,
+          "before": "If our merchandise, including food and prepared food products for human consumption, drugs, children's products, pet products and durable goods, do not meet or are perceived not to meet applicable safety or labeling standards or our members' expectations, we could experience lost sales, increased costs, litigation or reputational harm. The sale of these items involves the risk of illness or injury to our members. Such illnesses or injuries could result from tampering by unauthorized third parties, product contamination or spoilage, including the presence of foreign objects, substances, chemicals, other agents, or residues introduced during the growing, manufacturing, storage, handling and transportation phases, or faulty design. Our suppliers are generally contractually required to comply with product safety laws, and we are dependent on them to ensure that the products we buy comply with safety and other standards. While we are subject to governmental inspection and regulations and work to comply in all material respects with applicable laws and regulations, we cannot be sure that consumption or use of our products will not cause illness or injury or that we will not be subject to claims, lawsuits, or government investigations relating to such matters, resulting in costly product recalls and other liabilities that could adversely affect our business and results of operations. Even if a product liability claim is unsuccessful or is not fully pursued, negative publicity could adversely affect our reputation with existing and potential members and our corporate and brand image, and these effects could be long-term.",
+          "after": "If our merchandise, including food and prepared food products for human consumption, drugs, children's products, pet products, and durable goods, do not meet or are perceived not to meet applicable safety or labeling standards or our members' expectations, we could experience lost sales, increased costs, litigation, or reputational harm. The sale of these items involves the risk of illness or injury to our members. Such illnesses or injuries could result from tampering by unauthorized third parties, product",
+          "segments": [
+            [
+              "eq",
+              "If our merchandise, including food and prepared food products for human consumption, drugs, children's products, pet"
+            ],
+            [
+              "del",
+              "products"
+            ],
+            [
+              "ins",
+              "products,"
+            ],
+            [
+              "eq",
+              "and durable goods, do not meet or are perceived not to meet applicable safety or labeling standards or our members' expectations, we could experience lost sales, increased costs,"
+            ],
+            [
+              "del",
+              "litigation"
+            ],
+            [
+              "ins",
+              "litigation,"
+            ],
+            [
+              "eq",
+              "or reputational harm. The sale of these items involves the risk of illness or injury to our members. Such illnesses or injuries could result from tampering by unauthorized third parties, product"
+            ],
+            [
+              "del",
+              "contamination or spoilage, including the presence of foreign objects, substances, chemicals, other agents, or residues introduced during the growing, manufacturing, storage, handling and transportation phases, or faulty design. Our suppliers are generally contractually required to comply with product safety laws, and we are dependent on them to ensure that the products we buy comply with safety and other standards. While we are subject to governmental inspection and regulations and work to comply in all material respects with applicable laws and regulations, we cannot be sure that consumption or use of our products will not cause illness or injury or that we will not be subject to claims, lawsuits, or government investigations relating to such matters, resulting in costly product recalls and other liabilities that could adversely affect our business and results of operations. Even if a product liability claim is unsuccessful or is not fully pursued, negative publicity could adversely affect our reputation with existing and potential members and our corporate and brand image, and these effects could be long-term."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.52,
+          "before": "Increased security threats and more sophisticated cyber misconduct pose a risk to our systems, networks, products and services. We rely upon IT systems and networks, some of which are managed by or belong to third parties, including suppliers, partners, vendors, and service providers. Additionally, we collect, store and process sensitive information relating to our business, members, employees, and other third parties. Operating these IT systems and networks and processing and maintaining this data in a secure manner, are critical to our business operations and strategy. Remote work has also expanded possible attack surfaces. Attempts to gain unauthorized access to systems, networks and data, both ours and third parties with whom we work, are increasing in frequency and sophistication, and in some cases, these attempts are successful. Cybersecurity attacks may range from random attempts to coordinated and targeted attacks, including sophisticated computer crimes and advanced persistent threats. Phishing attacks have emerged as particularly prominent, including as vectors for ransomware attacks, which have increased in breadth and frequency. While we train our employees as part of our security efforts, that training cannot be completely effective. These threats pose a risk to the security of our systems and networks and the confidentiality, integrity, and availability of our data. Our IT systems and networks, or those managed by third parties such as cloud providers or suppliers that otherwise host or have access to confidential information, periodically have vulnerabilities, which may go unnoticed for a period of time. Our logging capabilities, or the logging capabilities of third parties, are also not always complete or sufficiently detailed, affecting our ability to fully investigate and understand the scope of security events. While our cybersecurity and compliance efforts seek to mitigate such risks, there can be no guarantee that the actions and controls we and our third-party service providers have implemented and are implementing, will be sufficient to protect our systems, information or other property.",
+          "after": "Increased security threats and more sophisticated cyber misconduct pose a risk to our systems, networks, products and services. We rely upon IT systems and networks, some of which are managed by or belong to third parties, including suppliers, partners, vendors, and service providers. Additionally, we collect, store, and process sensitive information relating to our business, members, employees, and other third parties. Operating these IT systems and networks and processing and maintaining this data in a secure manner are critical to our business operations and strategy. Remote work has also expanded possible attack surfaces. Attempts to gain unauthorized access to systems, networks, and data, both ours and third parties with whom we work, are increasing in frequency and sophistication, and in some cases, these attempts are successful. Cybersecurity attacks may range from random attempts to coordinated and targeted attacks, including sophisticated computer crimes and advanced persistent threats. Phishing attacks are particularly prominent, including as vectors for ransomware attacks, which have increased in breadth and frequency. While we train our employees as part of our security efforts, that training cannot be completely effective. The rapid evolution of AI has automated and accelerated the scale of cybersecurity threats, potentially reducing the time for us to detect and mitigate potential information security incidents. If our security infrastructure fails to keep pace with these evolving threats, it could lead to more frequent or sophisticated compromises of our systems, networks, or data, adversely affecting our operations and member confidence. These threats pose a risk to the security of our systems and networks and the confidentiality, integrity, and availability of our data. Our IT systems and networks, or",
+          "segments": [
+            [
+              "eq",
+              "Increased security threats and more sophisticated cyber misconduct pose a risk to our systems, networks, products and services. We rely upon IT systems and networks, some of which are managed by or belong to third parties, including suppliers, partners, vendors, and service providers. Additionally, we collect,"
+            ],
+            [
+              "del",
+              "store"
+            ],
+            [
+              "ins",
+              "store,"
+            ],
+            [
+              "eq",
+              "and process sensitive information relating to our business, members, employees, and other third parties. Operating these IT systems and networks and processing and maintaining this data in a secure"
+            ],
+            [
+              "del",
+              "manner,"
+            ],
+            [
+              "ins",
+              "manner"
+            ],
+            [
+              "eq",
+              "are critical to our business operations and strategy. Remote work has also expanded possible attack surfaces. Attempts to gain unauthorized access to systems,"
+            ],
+            [
+              "del",
+              "networks"
+            ],
+            [
+              "ins",
+              "networks,"
+            ],
+            [
+              "eq",
+              "and data, both ours and third parties with whom we work, are increasing in frequency and sophistication, and in some cases, these attempts are successful. Cybersecurity attacks may range from random attempts to coordinated and targeted attacks, including sophisticated computer crimes and advanced persistent threats. Phishing attacks"
+            ],
+            [
+              "del",
+              "have emerged as"
+            ],
+            [
+              "ins",
+              "are"
+            ],
+            [
+              "eq",
+              "particularly prominent, including as vectors for ransomware attacks, which have increased in breadth and frequency. While we train our employees as part of our security efforts, that training cannot be completely effective."
+            ],
+            [
+              "ins",
+              "The rapid evolution of AI has automated and accelerated the scale of cybersecurity threats, potentially reducing the time for us to detect and mitigate potential information security incidents. If our security infrastructure fails to keep pace with these evolving threats, it could lead to more frequent or sophisticated compromises of our systems, networks, or data, adversely affecting our operations and member confidence."
+            ],
+            [
+              "eq",
+              "These threats pose a risk to the security of our systems and networks and the confidentiality, integrity, and availability of our data. Our IT systems and networks, or"
+            ],
+            [
+              "del",
+              "those managed by third parties such as cloud providers or suppliers that otherwise host or have access to confidential information, periodically have vulnerabilities, which may go unnoticed for a period of time. Our logging capabilities, or the logging capabilities of third parties, are also not always complete or sufficiently detailed, affecting our ability to fully investigate and understand the scope of security events. While our cybersecurity and compliance efforts seek to mitigate such risks, there can be no guarantee that the actions and controls we and our third-party service providers have implemented and are implementing, will be sufficient to protect our systems, information or other property."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.556,
+          "before": "We are committed to doing what is right for the business, our members, employees and shareholders over the long-term. Costco has set public targets and disclosed intentions for future action regarding sustainability. There are dependencies outside of our control impacting our ability to meet our goals, including but not limited to: economic conditions, ability to access technology at an appropriate cost or scale, the ability to procure sufficient clean energy at competitive market rates to meet future operational and supplier needs, unforeseen operational and implementation challenges, termination or contraction of policies or systems which support our capital investments, and collaboration with third parties. For example, multiple states are implementing extended producer responsibility laws that will require us to enact policies and processes and will increase expenses in the form of fees paid to the state governments, else be subject to fines and penalties, among other effects. We may not make adequate and timely investments or successfully implement strategies that will effectively achieve our sustainability-related goals. Furthermore, federal, state and local regulatory authorities, private organizations and individuals may challenge our approach to ESG issues, including allegations that we failed in our efforts, should not have undertaken such efforts or that we improperly engaged other entities in our approach to ESG issues. A failure or perceived failure to meet our goals or otherwise meet evolving and diverse stakeholder expectations could lead to reputational harm.",
+          "after": "We are committed to doing what is right for the business, our members, employees, and shareholders over the long-term. Costco has set public targets and disclosed intentions for future action regarding sustainability. There are dependencies outside of our control impacting our ability to meet our goals, including but not limited to: economic conditions, ability to access technology at an appropriate cost or scale, the ability to procure sufficient clean energy at competitive market rates to meet future operational and supplier needs, unforeseen operational and implementation challenges, termination or contraction of policies or systems which support our capital investments, and collaboration with third parties. We may not make adequate and timely investments or successfully implement strategies that will effectively achieve our sustainability-related goals. Furthermore, international, federal, state, and local regulatory authorities, private organizations and individuals may challenge our approach to ESG issues, including allegations that we failed in our efforts, should not have undertaken such efforts, or that we improperly engaged other entities in our approach to ESG issues. A failure or perceived failure to meet our goals or otherwise meet evolving and diverse stakeholder expectations could lead to reputational harm. Multiple states have enacted or proposed extended producer responsibility laws requiring us to enact policies and processes and will increase expenses in the form of fees paid to the state governments, or subject us to fines and penalties, among other effects.",
+          "segments": [
+            [
+              "eq",
+              "We are committed to doing what is right for the business, our members,"
+            ],
+            [
+              "del",
+              "employees"
+            ],
+            [
+              "ins",
+              "employees,"
+            ],
+            [
+              "eq",
+              "and shareholders over the long-term. Costco has set public targets and disclosed intentions for future action regarding sustainability. There are dependencies outside of our control impacting our ability to meet our goals, including but not limited to: economic conditions, ability to access technology at an appropriate cost or scale, the ability to procure sufficient clean energy at competitive market rates to meet future operational and supplier needs, unforeseen operational and implementation challenges, termination or contraction of policies or systems which support our capital investments, and collaboration with third parties."
+            ],
+            [
+              "del",
+              "For example, multiple states are implementing extended producer responsibility laws that will require us to enact policies and processes and will increase expenses in the form of fees paid to the state governments, else be subject to fines and penalties, among other effects."
+            ],
+            [
+              "eq",
+              "We may not make adequate and timely investments or successfully implement strategies that will effectively achieve our sustainability-related goals. Furthermore,"
+            ],
+            [
+              "ins",
+              "international,"
+            ],
+            [
+              "eq",
+              "federal,"
+            ],
+            [
+              "del",
+              "state"
+            ],
+            [
+              "ins",
+              "state,"
+            ],
+            [
+              "eq",
+              "and local regulatory authorities, private organizations and individuals may challenge our approach to ESG issues, including allegations that we failed in our efforts, should not have undertaken such"
+            ],
+            [
+              "del",
+              "efforts"
+            ],
+            [
+              "ins",
+              "efforts,"
+            ],
+            [
+              "eq",
+              "or that we improperly engaged other entities in our approach to ESG issues. A failure or perceived failure to meet our goals or otherwise meet evolving and diverse stakeholder expectations could lead to reputational harm."
+            ],
+            [
+              "ins",
+              "Multiple states have enacted or proposed extended producer responsibility laws requiring us to enact policies and processes and will increase expenses in the form of fees paid to the state governments, or subject us to fines and penalties, among other effects."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.592,
+          "before": "The potential impacts of a cybersecurity attack include reputational damage, litigation, government enforcement actions, penalties, disruption to systems and operations, unauthorized release of confidential or otherwise protected information, corruption of data, diminution in the value of our investment in IT systems and increased cybersecurity protection and remediation costs. This could adversely affect our competitiveness, results of operations and financial condition and, critically in light of our business model, loss of member confidence. Further, the insurance coverage we maintain and indemnification arrangements with third parties may be inadequate to cover claims, costs, and liabilities relating to",
+          "after": "The potential impacts of a cybersecurity attack include reputational damage, litigation, government enforcement actions, penalties, disruption to systems and operations, unauthorized release of confidential or otherwise protected information, corruption of data, diminution in the value of our investment in IT systems, and increased cybersecurity protection and remediation costs. This could adversely affect our competitiveness, results of operations and financial condition and, critically in light of our business model, loss of member confidence. Further, the insurance coverage we maintain and indemnification arrangements with third parties may be inadequate to cover claims, costs, and liabilities relating to cybersecurity incidents. In addition, data we collect, store, and process is subject to a variety of U.S. and international laws and regulations (such as the European Union General Data Protection Regulation, California Consumer Privacy Act, Health Insurance Portability and Accountability Act, and China's Personal Information Protection Act), evolving rules concerning AI, and other privacy and cybersecurity laws. The use of AI carries risks related to the accuracy and reliability of its outputs. If these tools provide incorrect information to our members or our employees, or if the content generated inadvertently infringes upon the intellectual property rights of third parties, it could lead to reputational damage, legal claims, and increased regulatory scrutiny. Laws and restrictions on use of member information may also impair our ability to utilize data, consistent with member consents and preferences, which may carry significant potential penalties for noncompliance.",
+          "segments": [
+            [
+              "eq",
+              "The potential impacts of a cybersecurity attack include reputational damage, litigation, government enforcement actions, penalties, disruption to systems and operations, unauthorized release of confidential or otherwise protected information, corruption of data, diminution in the value of our investment in IT"
+            ],
+            [
+              "del",
+              "systems"
+            ],
+            [
+              "ins",
+              "systems,"
+            ],
+            [
+              "eq",
+              "and increased cybersecurity protection and remediation costs. This could adversely affect our competitiveness, results of operations and financial condition and, critically in light of our business model, loss of member confidence. Further, the insurance coverage we maintain and indemnification arrangements with third parties may be inadequate to cover claims, costs, and liabilities relating to"
+            ],
+            [
+              "ins",
+              "cybersecurity incidents. In addition, data we collect, store, and process is subject to a variety of U.S. and international laws and regulations (such as the European Union General Data Protection Regulation, California Consumer Privacy Act, Health Insurance Portability and Accountability Act, and China's Personal Information Protection Act), evolving rules concerning AI, and other privacy and cybersecurity laws. The use of AI carries risks related to the accuracy and reliability of its outputs. If these tools provide incorrect information to our members or our employees, or if the content generated inadvertently infringes upon the intellectual property rights of third parties, it could lead to reputational damage, legal claims, and increased regulatory scrutiny. Laws and restrictions on use of member information may also impair our ability to utilize data, consistent with member consents and preferences, which may carry significant potential penalties for noncompliance."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.643,
+          "before": "The emergence, severity, magnitude and duration of global or regional health crises are uncertain and difficult to predict. A pandemic could affect certain business operations, demand for our products and services, in-stock positions, costs of doing business, availability of labor, access to inventory, supply chain operations, our ability to predict future performance, exposure to litigation, and our financial performance, among other things. Other factors and uncertainties include, but are not limited to:",
+          "after": "The emergence, severity, magnitude, and duration of global or regional health crises are uncertain and difficult to predict. A pandemic could affect certain business operations, demand for our products and services, in-stock positions, costs of doing business, availability of labor, access to inventory, supply chain operations, our ability to predict future performance, exposure to litigation, and our financial performance, among other things. Other factors and uncertainties include, but are not limited to: the severity and duration of pandemics; evolving macroeconomic factors including general economic uncertainty, unemployment rates, and recessionary pressures; changes in labor markets affecting us and our suppliers; unknown consequences on our business performance and initiatives stemming from the substantial investment of time and other resources to the pandemic response; the pace of post-pandemic recovery; the long-term impact of the pandemic on our business, including consumer behaviors; and disruption and volatility within the financial and credit markets.",
+          "segments": [
+            [
+              "eq",
+              "The emergence, severity,"
+            ],
+            [
+              "del",
+              "magnitude"
+            ],
+            [
+              "ins",
+              "magnitude,"
+            ],
+            [
+              "eq",
+              "and duration of global or regional health crises are uncertain and difficult to predict. A pandemic could affect certain business operations, demand for our products and services, in-stock positions, costs of doing business, availability of labor, access to inventory, supply chain operations, our ability to predict future performance, exposure to litigation, and our financial performance, among other things. Other factors and uncertainties include, but are not limited to:"
+            ],
+            [
+              "ins",
+              "the severity and duration of pandemics; evolving macroeconomic factors including general economic uncertainty, unemployment rates, and recessionary pressures; changes in labor markets affecting us and our suppliers; unknown consequences on our business performance and initiatives stemming from the substantial investment of time and other resources to the pandemic response; the pace of post-pandemic recovery; the long-term impact of the pandemic on our business, including consumer behaviors; and disruption and volatility within the financial and credit markets."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.689,
+          "before": "environment and public health and safety. Failure to comply with current and future environmental, health and safety standards could result in the imposition of fines and penalties, illness or injury of our employees, and claims or lawsuits related to such illnesses or injuries, and temporary closures or limits on the operations of facilities.",
+          "after": "Our operations require the treatment and disposal of wastewater, stormwater, and agricultural and food processing wastes, the use and maintenance of refrigeration systems, noise, odor, and dust management, the operation of mechanized processing equipment, and other operations that potentially could affect the environment and public health and safety. Failure to comply with current and future environmental, health and safety standards could result in the imposition of fines and penalties, illness or injury of our employees, and claims or lawsuits related to such illnesses or injuries, and temporary closures or limits on the operations of facilities.",
+          "segments": [
+            [
+              "ins",
+              "Our operations require the treatment and disposal of wastewater, stormwater, and agricultural and food processing wastes, the use and maintenance of refrigeration systems, noise, odor, and dust management, the operation of mechanized processing equipment, and other operations that potentially could affect the"
+            ],
+            [
+              "eq",
+              "environment and public health and safety. Failure to comply with current and future environmental, health and safety standards could result in the imposition of fines and penalties, illness or injury of our employees, and claims or lawsuits related to such illnesses or injuries, and temporary closures or limits on the operations of facilities."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.701,
+          "before": "Accounting principles and related pronouncements, implementation guidelines, and interpretations we apply to a wide range of matters that are relevant to our business, including self-insurance liabilities, are highly complex and involve subjective assumptions, estimates and judgments by our management.",
+          "after": "Accounting principles and related pronouncements, implementation guidelines, and interpretations we apply to a wide range of matters that are relevant to our business, including self-insurance liabilities, are highly complex and involve subjective assumptions, estimates, and judgments by our management. Changes in rules or interpretation or changes in underlying assumptions, estimates, or judgments by our management could significantly change our reported or expected financial performance and have a material impact on our consolidated financial statements.",
+          "segments": [
+            [
+              "eq",
+              "Accounting principles and related pronouncements, implementation guidelines, and interpretations we apply to a wide range of matters that are relevant to our business, including self-insurance liabilities, are highly complex and involve subjective assumptions,"
+            ],
+            [
+              "del",
+              "estimates"
+            ],
+            [
+              "ins",
+              "estimates,"
+            ],
+            [
+              "eq",
+              "and judgments by our management."
+            ],
+            [
+              "ins",
+              "Changes in rules or interpretation or changes in underlying assumptions, estimates, or judgments by our management could significantly change our reported or expected financial performance and have a material impact on our consolidated financial statements."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.721,
+          "before": "Natural disasters, extreme weather conditions, and other catastrophic events, including those impacted by climate change, such as extreme temperatures, hurricanes, typhoons, floods, earthquakes, wildfires, droughts; acts of terrorism or violence, including active shooter situations; and energy shortages; particularly in California or Washington state, where our centralized operating systems and administrative personnel are located, could negatively affect our operations and financial performance. Such events could result in physical damage to our properties or inventory, additional heating, cooling, and refrigeration costs, limitations on store operating hours, less frequent visits by members to physical locations, the temporary closure of warehouses, depots, manufacturing or home office facilities, the temporary lack of an adequate work force, disruptions to our IT systems, the temporary or long-term disruption in the supply of products from some local or overseas suppliers, the temporary disruption in the transport of goods to or from overseas, delays in the delivery of goods to our warehouses or depots, delays in online merchandise delivery, the temporary reduction in the availability of products in our warehouses, and long-term disruption or threats to the habitability of key markets in which we operate. These events could also reduce demand for our products or make it difficult or impossible to procure products. We may be required to suspend operations in some or all of our locations, which could have a material adverse effect on our business, financial condition and results of operations.",
+          "after": "Natural disasters, extreme weather conditions, and other catastrophic events, including those impacted by climate change, such as extreme temperatures, hurricanes, typhoons, floods, earthquakes, wildfires, droughts; acts of terrorism or violence, including active shooter situations; and energy shortages; particularly in California or Washington state, where our centralized operating systems and administrative personnel are located, could negatively affect our operations and financial performance. Such events could result in physical damage to our properties or inventory, additional heating, cooling, and refrigeration costs, limitations on store operating hours, less frequent visits by members to physical locations, the temporary closure of warehouses, depots, manufacturing, or home office facilities, the temporary lack of an adequate work force, disruptions to our IT systems, the temporary or long-term",
+          "segments": [
+            [
+              "eq",
+              "Natural disasters, extreme weather conditions, and other catastrophic events, including those impacted by climate change, such as extreme temperatures, hurricanes, typhoons, floods, earthquakes, wildfires, droughts; acts of terrorism or violence, including active shooter situations; and energy shortages; particularly in California or Washington state, where our centralized operating systems and administrative personnel are located, could negatively affect our operations and financial performance. Such events could result in physical damage to our properties or inventory, additional heating, cooling, and refrigeration costs, limitations on store operating hours, less frequent visits by members to physical locations, the temporary closure of warehouses, depots,"
+            ],
+            [
+              "del",
+              "manufacturing"
+            ],
+            [
+              "ins",
+              "manufacturing,"
+            ],
+            [
+              "eq",
+              "or home office facilities, the temporary lack of an adequate work force, disruptions to our IT systems, the temporary or long-term"
+            ],
+            [
+              "del",
+              "disruption in the supply of products from some local or overseas suppliers, the temporary disruption in the transport of goods to or from overseas, delays in the delivery of goods to our warehouses or depots, delays in online merchandise delivery, the temporary reduction in the availability of products in our warehouses, and long-term disruption or threats to the habitability of key markets in which we operate. These events could also reduce demand for our products or make it difficult or impossible to procure products. We may be required to suspend operations in some or all of our locations, which could have a material adverse effect on our business, financial condition and results of operations."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.775,
+          "before": "We must keep pace with changing member expectations and new developments by our competitors. Our members are increasingly using mobile phones, tablets, computers, and other devices to shop and otherwise interact with us. We are making investments in our websites and mobile applications. If we are",
+          "after": "We must keep pace with changing member expectations and new developments by our competitors. Our members are increasingly using mobile phones, tablets, computers, and other devices to shop and otherwise interact with us. We are making investments in our websites and mobile applications. If we are unable to make, improve, or develop relevant member-facing technology in a timely manner, our ability to compete and our results of operations could be adversely affected.",
+          "segments": [
+            [
+              "eq",
+              "We must keep pace with changing member expectations and new developments by our competitors. Our members are increasingly using mobile phones, tablets, computers, and other devices to shop and otherwise interact with us. We are making investments in our websites and mobile applications. If we are"
+            ],
+            [
+              "ins",
+              "unable to make, improve, or develop relevant member-facing technology in a timely manner, our ability to compete and our results of operations could be adversely affected."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.79,
+          "before": "The retail business is highly competitive. We compete for members, employees, sites, products and services and in other important respects with a wide range of local, regional and national wholesalers and retailers, both in the United States and in foreign countries, including other warehouse-club operators, supermarkets, supercenters, online retailers, gasoline stations, pharmacies, hard discounters, department and specialty stores and operators selling a single category or narrow range of merchandise or services. Such retailers and warehouse club operators compete vigorously and in a variety of ways, including pricing, selection and availability, services, location, convenience, store hours, and the attractiveness and ease of use of websites and mobile applications. The evolution of retailing in online and mobile channels has improved the ability of customers to comparison shop, which has enhanced competition. Some competitors have greater financial resources and technology capabilities, including the faster adoption of artificial intelligence, better access to merchandise, and greater market penetration than we do. Our inability to respond effectively to competitive pressures, changes in the retail markets or customer expectations could result in lost market share and negatively affect our financial results.",
+          "after": "The retail business is highly competitive. We compete for members, employees, sites, products and services, and in other important respects with a wide range of local, regional and national wholesalers and retailers, both in the United States and in foreign countries, including other warehouse-club operators, supermarkets, supercenters, online retailers, gasoline stations, pharmacies, hard discounters, department and specialty stores and operators selling a single category or narrow range of merchandise or services. Such retailers and warehouse club operators compete vigorously and in a variety of ways, including pricing, selection and availability, services, location, convenience, store hours, and the attractiveness, and ease of use of websites and mobile applications. The evolution of retailing in online and mobile channels has improved the ability of customers to comparison shop, which has enhanced competition. Additionally, the emergence of AI tools may change consumer shopping habits and increase the competition we face. AI may also present inaccurate pricing or product data, or fail to capture the full value of our membership offering, impacting member purchasing decisions by prioritizing immediate or inaccurate price comparison or logistics over member loyalty. Some competitors have greater technology capabilities, including the faster adoption of AI technologies, and greater market penetration than we do. Our inability to respond effectively to competitive pressures, changes in the retail markets or customer expectations could result in lost market share and negatively affect our financial results.",
+          "segments": [
+            [
+              "eq",
+              "The retail business is highly competitive. We compete for members, employees, sites, products and"
+            ],
+            [
+              "del",
+              "services"
+            ],
+            [
+              "ins",
+              "services,"
+            ],
+            [
+              "eq",
+              "and in other important respects with a wide range of local, regional and national wholesalers and retailers, both in the United States and in foreign countries, including other warehouse-club operators, supermarkets, supercenters, online retailers, gasoline stations, pharmacies, hard discounters, department and specialty stores and operators selling a single category or narrow range of merchandise or services. Such retailers and warehouse club operators compete vigorously and in a variety of ways, including pricing, selection and availability, services, location, convenience, store hours, and the"
+            ],
+            [
+              "del",
+              "attractiveness"
+            ],
+            [
+              "ins",
+              "attractiveness,"
+            ],
+            [
+              "eq",
+              "and ease of use of websites and mobile applications. The evolution of retailing in online and mobile channels has improved the ability of customers to comparison shop, which has enhanced competition."
+            ],
+            [
+              "ins",
+              "Additionally, the emergence of AI tools may change consumer shopping habits and increase the competition we face. AI may also present inaccurate pricing or product data, or fail to capture the full value of our membership offering, impacting member purchasing decisions by prioritizing immediate or inaccurate price comparison or logistics over member loyalty."
+            ],
+            [
+              "eq",
+              "Some competitors have greater"
+            ],
+            [
+              "del",
+              "financial resources and"
+            ],
+            [
+              "eq",
+              "technology capabilities, including the faster adoption of"
+            ],
+            [
+              "del",
+              "artificial intelligence, better access to merchandise,"
+            ],
+            [
+              "ins",
+              "AI technologies,"
+            ],
+            [
+              "eq",
+              "and greater market penetration than we do. Our inability to respond effectively to competitive pressures, changes in the retail markets or customer expectations could result in lost market share and negatively affect our financial results."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.831,
+          "before": "IT systems play a crucial role in conducting our business. These systems are utilized to, among other things, process a very high volume of transactions, conduct payment transactions, track and value our inventory and produce reports critical for making business decisions. Failure or disruption of these systems could have an adverse impact on our ability to buy products and services from our suppliers, produce goods in our manufacturing plants, move products in an efficient manner to our warehouses, and sell products to our members. Given the high volume of transactions we process, it is important that we build strong resiliency to lessen disruption from events such as power outages, computer and telecommunications failures, viruses, internal or external security breaches and other cybersecurity incidents, errors by employees, extreme weather, and catastrophic events. Any debilitating failure of our critical IT systems, data centers and backup systems would require significant investments in resources to restore services and may cause serious impairment in our business operations, including loss of business services, increased cost of moving merchandise and failure to provide service to our members. We are currently making substantial investments in technology and IT projects, including maintaining and enhancing our digital resiliency, and failure or delay in these projects could be costly and harmful to our business. Failure to deliver IT projects efficiently and effectively could result in the loss of our competitive position and adversely impact our financial condition and results of operations. Insufficient IT capacity could also impact our capacity for timely, complete and accurate financial and non-financial reporting required by law.",
+          "after": "IT systems play a crucial role in conducting our business. These systems are utilized to, among other things, process a very high volume of transactions, conduct payment transactions, track and value our inventory, and produce reports critical for making business decisions. Failure or disruption of these systems could have an adverse impact on our ability to buy products and services from our suppliers, produce goods in our manufacturing plants, move products in an efficient manner to our warehouses, and sell products to our members. Given the high volume of transactions we process, it is important that we build strong resiliency to lessen disruption from events such as power outages, computer and telecommunications failures, viruses, internal or external security breaches and other cybersecurity incidents, errors by employees, extreme weather, and catastrophic events. Any debilitating failure of our critical IT systems, data centers, and backup systems would require significant investments in resources to restore services and may cause serious impairment in our business operations, including loss of business services, increased cost of moving merchandise and failure to provide service to our members. We are currently making substantial investments in technology and IT projects, including maintaining and enhancing our digital resiliency, and failure or delay in these projects could be costly and harmful to our business. We must also effectively monitor competitive technology trends, including the evolution of artificial intelligence (AI). Any failure to effectively incorporate these technologies could adversely affect our ability to compete. Additionally, the autonomous nature of AI presents unique challenges, particularly regarding third-party systems which may operate in ways that are difficult to monitor. There is a risk that these autonomous systems could bypass internal controls, lack adequate third-party governance, or result in unauthorized access to data, data leakage, and non-compliance with applicable data privacy laws. These systems may also produce inaccurate outputs, leading to unintended operational decisions. Failure to deliver IT projects efficiently and effectively could result in the loss of our competitive position and adversely impact our financial condition and results of operations. Insufficient IT capacity could also impact our capacity for timely, complete and accurate financial and non-financial reporting required by law.",
+          "segments": [
+            [
+              "eq",
+              "IT systems play a crucial role in conducting our business. These systems are utilized to, among other things, process a very high volume of transactions, conduct payment transactions, track and value our"
+            ],
+            [
+              "del",
+              "inventory"
+            ],
+            [
+              "ins",
+              "inventory,"
+            ],
+            [
+              "eq",
+              "and produce reports critical for making business decisions. Failure or disruption of these systems could have an adverse impact on our ability to buy products and services from our suppliers, produce goods in our manufacturing plants, move products in an efficient manner to our warehouses, and sell products to our members. Given the high volume of transactions we process, it is important that we build strong resiliency to lessen disruption from events such as power outages, computer and telecommunications failures, viruses, internal or external security breaches and other cybersecurity incidents, errors by employees, extreme weather, and catastrophic events. Any debilitating failure of our critical IT systems, data"
+            ],
+            [
+              "del",
+              "centers"
+            ],
+            [
+              "ins",
+              "centers,"
+            ],
+            [
+              "eq",
+              "and backup systems would require significant investments in resources to restore services and may cause serious impairment in our business operations, including loss of business services, increased cost of moving merchandise and failure to provide service to our members. We are currently making substantial investments in technology and IT projects, including maintaining and enhancing our digital resiliency, and failure or delay in these projects could be costly and harmful to our business."
+            ],
+            [
+              "ins",
+              "We must also effectively monitor competitive technology trends, including the evolution of artificial intelligence (AI). Any failure to effectively incorporate these technologies could adversely affect our ability to compete. Additionally, the autonomous nature of AI presents unique challenges, particularly regarding third-party systems which may operate in ways that are difficult to monitor. There is a risk that these autonomous systems could bypass internal controls, lack adequate third-party governance, or result in unauthorized access to data, data leakage, and non-compliance with applicable data privacy laws. These systems may also produce inaccurate outputs, leading to unintended operational decisions."
+            ],
+            [
+              "eq",
+              "Failure to deliver IT projects efficiently and effectively could result in the loss of our competitive position and adversely impact our financial condition and results of operations. Insufficient IT capacity could also impact our capacity for timely, complete and accurate financial and non-financial reporting required by law."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.855,
+          "before": "Inflationary factors such as increases in merchandise costs may adversely affect our business, financial condition and results of operations. We may not be able to adjust prices to sufficiently offset the effect of cost increases without negatively impacting consumer demand.",
+          "after": "Inflationary factors, such as increases in merchandise costs, may adversely affect our business, financial condition and results of operations. We may not be able to adjust prices to sufficiently offset the effect of cost increases without negatively impacting consumer demand.",
+          "segments": [
+            [
+              "eq",
+              "Inflationary"
+            ],
+            [
+              "del",
+              "factors"
+            ],
+            [
+              "ins",
+              "factors,"
+            ],
+            [
+              "eq",
+              "such as increases in merchandise"
+            ],
+            [
+              "del",
+              "costs"
+            ],
+            [
+              "ins",
+              "costs,"
+            ],
+            [
+              "eq",
+              "may adversely affect our business, financial condition and results of operations. We may not be able to adjust prices to sufficiently offset the effect of cost increases without negatively impacting consumer demand."
+            ]
+          ]
+        }
+      ]
+    },
+    "item_7": {
+      "counts": {
+        "prev_paragraphs": 52,
+        "curr_paragraphs": 55,
+        "added": 17,
+        "removed": 14,
+        "modified": 13,
+        "unchanged": 25,
+        "churn_pct": 63.8
+      },
+      "added": [
+        {
+          "text": "exchange and gasoline prices are intended as supplemental information and are not a substitute for net sales presented in accordance with U.S. GAAP and should be reviewed in conjunction with results reported in accordance with U.S. GAAP."
+        },
+        {
+          "text": "•Net income increased 14% to $9,226, $20.76 per diluted share, compared to $8,099, $18.21 per diluted share in 2025; and"
+        },
+        {
+          "text": "Beginning in February 2025, the United States imposed tariffs under the International Emergency Economic Powers Act (IEEPA) on certain goods, materials, and products imported into the United States. We paid the government approximately $500 in IEEPA tariffs. In February 2026, the U.S. Supreme Court ruled that the IEEPA tariffs were unlawful. Following this ruling, the government launched a program to administer IEEPA refunds."
+        },
+        {
+          "text": "We applied the gain contingency model, in accordance with Accounting Standards Codification (ASC) 450-30, “Gain Contingencies,” recognizing recoveries in our consolidated statements of operations only as they were realized. During 2026, we began filing for refunds and received $184, made up of $174 in refunds, recorded as a reduction to merchandise costs, and $10 recorded as interest income. A portion of these refunds was invested in reducing prices for members. Subsequent to 2026, we received $155 in additional refunds and we intend to continue to invest the majority of the refunds in increased value for the member. For a small percentage of transactions where corrections are required, refunds may be delayed as the government continues to implement the IEEPA refund process."
+        },
+        {
+          "text": "Net sales increased $27,335 or 10% during 2026. The improvement was primarily attributable to an increase in comparable sales of $22,457 or 8%. Comparable sales were positively impacted by increases of 5% in average ticket and 3% in shopping frequency. The remaining increase in net sales was driven by sales at the 25 net new warehouses opened since the end of 2025."
+        },
+        {
+          "text": "Digitally-enabled comparable sales increased 21% during 2026, both as reported and excluding the impact of changes in foreign currencies."
+        },
+        {
+          "text": "Higher gasoline prices positively impacted net sales by $3,501, or 130 basis points, with a 12% increase in the average price per gallon. The volume of gasoline sold increased 7%, positively impacting net sales by $1,913, or 71 basis points."
+        },
+        {
+          "text": "Membership fee revenue increased 11% in 2026, driven by new member sign-ups, membership fee increases, and upgrades to Executive memberships. At the end of 2026, member renewal rates were 92.3% in the U.S. and Canada and 89.8% worldwide."
+        },
+        {
+          "text": "Gross margin percentage decreased three basis points. Excluding the impact of gasoline price inflation on net sales, gross margin percentage was 11.22%, an increase of 10 basis points. This increase was positively impacted by 19 basis points in warehouse ancillary and other businesses, primarily gasoline and pharmacy, offset by an 11 basis point decrease in core merchandise categories. The majority of the increase in warehouse ancillary and other businesses and the decrease in core merchandise categories was due to the change in sales mix as warehouse ancillary and other businesses sales grew at a faster rate than core merchandise categories. Core merchandise categories were also negatively impacted by our co-branded credit card program as a result of reward costs associated with higher gasoline sales. IEEPA tariff refunds, net of investment in price reductions for members, positively impacted gross margin by three basis points."
+        },
+        {
+          "text": "Changes in foreign currencies relative to the U.S. dollar positively impacted gross margin by $137, attributable to our Other International and Canadian operations."
+        },
+        {
+          "text": "SG&A expenses as a percentage of net sales decreased 10 basis points compared to 2025. SG&A expenses as a percentage of net sales excluding the impact of gasoline price inflation was 9.26%, an increase of one basis point. Changes in foreign currencies relative to the U.S. dollar increased SG&A expenses by $126, attributable to our Other International and Canadian operations. SG&A expenses as a percentage of net sales increased in our Canadian and Other International segments and were flat in our U.S. segment compared to 2025."
+        },
+        {
+          "text": "Interest expense is primarily related to Senior Notes and financing leases. For more information on our debt arrangements, refer to the consolidated financial statements included in Item 8 of this Report."
+        },
+        {
+          "text": "The effective tax rate for 2026 was favorably impacted by net discrete tax benefits of $83 and $72 related to research and development credits and stock compensation. The effective tax rate for 2025 was favorably impacted by discrete tax benefits of $100 related to stock compensation"
+        },
+        {
+          "text": "Our cash flow provided by operations is primarily from net sales and membership fees. Cash flow used in operations generally consists of payments to merchandise suppliers, warehouse operating costs, including wages and employee benefits, utilities, credit and debit card processing fees, and operating leases. Cash used in operations also includes payments for income taxes. Changes in our net investment in merchandise inventories (the difference between merchandise inventories and accounts payable) is impacted by several factors, including inventory levels and turnover, payment terms with suppliers, and early payments to obtain discounts. Net cash provided by operating activities totaled $15,817 in 2026, compared to $13,335 in 2025. The increase was primarily due to higher operating income, as well as reduced net investment in merchandise inventories. The latter was a result of faster inventory turns and improved payment terms with suppliers."
+        },
+        {
+          "text": "Proceeds from long-term debt in 2026 included three series of Guaranteed Senior Notes totaling approximately $500, at fixed interest rates ranging from 2.620% to 3.680%, issued by our Japan subsidiary, as compared to no proceeds in 2025. Repayments of long-term debt in 2026 totaled $69, as compared to $103 in 2025."
+        }
+      ],
+      "removed": [
+        {
+          "text": "sales presented in accordance with U.S. GAAP and should be reviewed in conjunction with results reported in accordance with U.S. GAAP."
+        },
+        {
+          "text": "•Net income increased 10% to $8,099, or $18.21 per diluted share compared to $7,367, or $16.56 per diluted share in 2024. Foreign-exchange rates had a negative impact on net income of $97, $0.22 per diluted share; and"
+        },
+        {
+          "text": "Net sales increased $20,287 or 8% during 2025. The improvement was primarily attributable to an increase in comparable sales of $14,788 or 6%. Comparable sales were positively impacted by increases of 5% in shopping frequency and approximately 1% in average ticket. The remaining increase in net sales was driven by sales at the 24 net new warehouses opened since the end of 2024."
+        },
+        {
+          "text": "including through digital promotions, entering the renewal rate calculation. These members renew at a slightly lower rate on average."
+        },
+        {
+          "text": "Gross margin percentage increased 20 basis points. Excluding the impact of gasoline price deflation on net sales, gross margin percentage was 11.03%, an increase of 11 basis points. This increase was positively impacted by 19 basis points in our core merchandise categories, primarily due to fresh foods and our co-branded credit card program. Gross margin percentage was negatively impacted by seven basis points due to a LIFO charge in 2025 for higher merchandise costs and one basis point in warehouse ancillary and other businesses. Changes in foreign currencies relative to the U.S. dollar negatively impacted gross margin by approximately $224, attributable to our Other International and Canadian operations."
+        },
+        {
+          "text": "Gross margin on a segment basis, when expressed as a percentage of the segment's own sales and excluding the impact of changes in gasoline prices on net sales (segment gross margin percentage), increased in our U.S. segment, which performed similarly to the consolidated results above. Our Canadian and Other International segments gross margin increased, primarily due to increases in core merchandise categories and warehouse ancillary and other businesses."
+        },
+        {
+          "text": "SG&A expenses as a percentage of net sales increased 11 basis points. SG&A expenses as a percentage of net sales excluding the impact of gasoline price deflation was 9.17%, an increase of three basis points. The comparison to last year was negatively impacted by three basis points due to warehouse operations and other businesses. Changes in foreign currencies relative to the U.S. dollar decreased SG&A expenses by approximately $127, attributable to our Canadian and Other International operations."
+        },
+        {
+          "text": "Interest expense is primarily related to Senior Notes and financing leases. The decrease was primarily due to repayment of the 2.750% Senior Notes in May 2024. For more information on our debt arrangements, refer to the consolidated financial statements included in Item 8 of this Report."
+        },
+        {
+          "text": "The effective tax rate for 2024 was favorably impacted by discrete tax benefits of $94 related to the portion of the special cash dividend payable through our 401(k) plan, a net non-recurring tax benefit of $63 related to a transfer pricing settlement and certain true-ups of tax reserves, and $45 related to stock compensation."
+        },
+        {
+          "text": "Net cash provided by operating activities totaled $13,335 in 2025, compared to $11,339 in 2024. Our cash flow provided by operations is primarily from net sales and membership fees. Cash flow used in operations generally consists of payments to merchandise suppliers, warehouse operating costs, including wages and employee benefits, utilities, credit and debit card processing fees, and operating leases. Cash used in operations also includes payments for income taxes. Changes in our net investment in merchandise inventories (the difference between merchandise inventories and accounts payable) is impacted by several factors, including inventory levels and turnover, payment terms with suppliers, and early payments to obtain discounts."
+        },
+        {
+          "text": "Repayments of long-term debt in 2025 totaled $103, as compared to $1,077 in 2024. Repayments in 2024 included the $1,000 outstanding principal balance on our 2.750% Senior Notes. There were no proceeds from long-term debt in 2025, as compared to $498 in 2024. Proceeds in 2024 included four Guaranteed Senior Notes issued by our Japan subsidiary."
+        },
+        {
+          "text": "Cash dividends declared in 2025 totaled $2,183 or $4.92 per share, as compared to $8,589 or $19.36 per share in 2024. Dividends in 2024 included a special dividend of $15 per share, resulting in a payment of"
+        },
+        {
+          "text": "approximately $6,655. In April 2025, the Board of Directors increased our quarterly cash dividend from $1.16 to $1.30 per share."
+        },
+        {
+          "text": "We maintain bank credit facilities for working capital and general corporate purposes. At August 31, 2025, we had borrowing capacity under these facilities of $1,220. Our international operations maintain $721 of this capacity under bank credit facilities, of which $199 is guaranteed by the Company. Short-term borrowings outstanding under the bank credit facilities, which are included in other current liabilities on the consolidated balance sheets, were immaterial at the end of 2025 and 2024."
+        }
+      ],
+      "modified": [
+        {
+          "similarity": 0.464,
+          "before": "The gross margin in core merchandise categories, when expressed as a percentage of core merchandise sales (rather than total net sales), increased 16 basis points. The increase was primarily due to fresh foods and foods and sundries, partially offset by non-foods. This measure eliminates the impact of changes in sales penetration and gross margin from our warehouse ancillary and other businesses.",
+          "after": "The gross margin in core merchandise categories when expressed as a percentage of their own sales increased 15 basis points. The increase was across all categories. Gross margin in warehouse ancillary and other businesses when expressed as a percentage of their own sales decreased 14 basis points, primarily due to gasoline and pharmacy.",
+          "segments": [
+            [
+              "eq",
+              "The gross margin in core merchandise"
+            ],
+            [
+              "del",
+              "categories,"
+            ],
+            [
+              "ins",
+              "categories"
+            ],
+            [
+              "eq",
+              "when expressed as a percentage of"
+            ],
+            [
+              "del",
+              "core merchandise"
+            ],
+            [
+              "ins",
+              "their own"
+            ],
+            [
+              "eq",
+              "sales"
+            ],
+            [
+              "del",
+              "(rather than total net sales),"
+            ],
+            [
+              "eq",
+              "increased"
+            ],
+            [
+              "del",
+              "16"
+            ],
+            [
+              "ins",
+              "15"
+            ],
+            [
+              "eq",
+              "basis points. The increase was"
+            ],
+            [
+              "del",
+              "primarily due to fresh foods and foods and sundries, partially offset by non-foods. This measure eliminates the impact of changes"
+            ],
+            [
+              "ins",
+              "across all categories. Gross margin"
+            ],
+            [
+              "eq",
+              "in"
+            ],
+            [
+              "del",
+              "sales penetration and gross margin from our"
+            ],
+            [
+              "eq",
+              "warehouse ancillary and other"
+            ],
+            [
+              "del",
+              "businesses."
+            ],
+            [
+              "ins",
+              "businesses when expressed as a percentage of their own sales decreased 14 basis points, primarily due to gasoline and pharmacy."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.529,
+          "before": "Our primary requirements for capital are acquiring land, buildings, and equipment for new and remodeled warehouses, information systems, and manufacturing and distribution facilities. In 2025, we spent $5,498 on capital expenditures, and it is our current intention to spend $6,000 to $6,500 during fiscal 2026. These expenditures are expected to be financed with cash from operations, cash and cash equivalents, and short-term investments. We opened 27 new warehouses, including three relocations, in 2025, and plan to open up to 35 new warehouses, including five relocations, in 2026. There can be no assurance that current expectations will be realized, and plans are subject to change upon further review of our capital expenditure needs and the economic environment.",
+          "after": "Our primary requirements for capital are acquiring land, buildings, and equipment for new and remodeled warehouses, information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed with cash from operations, cash and cash equivalents, and short-term investments. We opened 28 new warehouses, including three relocations, in 2026, and plan to open up to 33 new warehouses, including five relocations, in 2027. There can be no assurance that current expectations will be realized, and plans are subject to change upon further review of our capital expenditure needs and the economic environment.",
+          "segments": [
+            [
+              "eq",
+              "Our primary requirements for capital are acquiring land, buildings, and equipment for new and remodeled warehouses, information systems, and manufacturing and distribution facilities. In"
+            ],
+            [
+              "del",
+              "2025,"
+            ],
+            [
+              "ins",
+              "2026,"
+            ],
+            [
+              "eq",
+              "we spent"
+            ],
+            [
+              "del",
+              "$5,498"
+            ],
+            [
+              "ins",
+              "$6,435"
+            ],
+            [
+              "eq",
+              "on capital expenditures, and it is our current intention to spend"
+            ],
+            [
+              "del",
+              "$6,000 to $6,500"
+            ],
+            [
+              "ins",
+              "approximately $7,500"
+            ],
+            [
+              "eq",
+              "during fiscal"
+            ],
+            [
+              "del",
+              "2026."
+            ],
+            [
+              "ins",
+              "2027."
+            ],
+            [
+              "eq",
+              "These expenditures are expected to be financed with cash from operations, cash and cash equivalents, and short-term investments. We opened"
+            ],
+            [
+              "del",
+              "27"
+            ],
+            [
+              "ins",
+              "28"
+            ],
+            [
+              "eq",
+              "new warehouses, including three relocations, in"
+            ],
+            [
+              "del",
+              "2025,"
+            ],
+            [
+              "ins",
+              "2026,"
+            ],
+            [
+              "eq",
+              "and plan to open up to"
+            ],
+            [
+              "del",
+              "35"
+            ],
+            [
+              "ins",
+              "33"
+            ],
+            [
+              "eq",
+              "new warehouses, including five relocations, in"
+            ],
+            [
+              "del",
+              "2026."
+            ],
+            [
+              "ins",
+              "2027."
+            ],
+            [
+              "eq",
+              "There can be no assurance that current expectations will be realized, and plans are subject to change upon further review of our capital expenditure needs and the economic environment."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.555,
+          "before": "Our fiscal year ends on the Sunday closest to August 31. References to 2025 and 2024 relate to the 52-week fiscal years ended August 31, 2025, and September 1, 2024. References to 2023 relate to the 53-week fiscal year ended September 3, 2023. Certain percentages presented are calculated using actual results prior to rounding.",
+          "after": "Our fiscal year ends on the Sunday closest to August 31. References to 2026, 2025, and 2024 relate to the 52-week fiscal years ended August 30, 2026, August 31, 2025, and September 1, 2024. Certain percentages presented are calculated using actual results prior to rounding.",
+          "segments": [
+            [
+              "eq",
+              "Our fiscal year ends on the Sunday closest to August 31. References to"
+            ],
+            [
+              "del",
+              "2025"
+            ],
+            [
+              "ins",
+              "2026, 2025,"
+            ],
+            [
+              "eq",
+              "and 2024 relate to the 52-week fiscal years ended August"
+            ],
+            [
+              "ins",
+              "30, 2026, August"
+            ],
+            [
+              "eq",
+              "31, 2025, and September 1, 2024."
+            ],
+            [
+              "del",
+              "References to 2023 relate to the 53-week fiscal year ended September 3, 2023."
+            ],
+            [
+              "eq",
+              "Certain percentages presented are calculated using actual results prior to rounding."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.562,
+          "before": "Membership fee revenue increased 10% in 2025, driven by new member sign-ups and membership fee increases. At the end of 2025, our member renewal rates were 92.3% in the U.S. and Canada and 89.8% worldwide. Renewal rates were negatively impacted by a higher number of memberships sold online,",
+          "after": "•Membership fee revenue increased 11% to $5,907, driven by new member sign-ups, membership fee increases, and upgrades to Executive membership;",
+          "segments": [
+            [
+              "del",
+              "Membership"
+            ],
+            [
+              "ins",
+              "•Membership"
+            ],
+            [
+              "eq",
+              "fee revenue increased"
+            ],
+            [
+              "del",
+              "10% in 2025,"
+            ],
+            [
+              "ins",
+              "11% to $5,907,"
+            ],
+            [
+              "eq",
+              "driven by new member"
+            ],
+            [
+              "del",
+              "sign-ups and"
+            ],
+            [
+              "ins",
+              "sign-ups,"
+            ],
+            [
+              "eq",
+              "membership fee"
+            ],
+            [
+              "del",
+              "increases. At the end of 2025, our member renewal rates were 92.3% in the U.S."
+            ],
+            [
+              "ins",
+              "increases,"
+            ],
+            [
+              "eq",
+              "and"
+            ],
+            [
+              "del",
+              "Canada and 89.8% worldwide. Renewal rates were negatively impacted by a higher number of memberships sold online,"
+            ],
+            [
+              "ins",
+              "upgrades to Executive membership;"
+            ]
+          ]
+        },
+        {
+          "similarity": 0.605,
+          "before": "The decrease in interest income in 2025 was due to lower interest rates, partially offset by higher cash balances. Foreign-currency transaction gains, net, include revaluation or settlement of monetary assets and liabilities, and mark-to-market adjustments for forward foreign-exchange contracts. See Derivatives and Foreign-Currency sections in Note 1 to the consolidated financial statements included in Item 8 of this Report.",
+          "after": "The increase in interest income in 2026 was due to higher cash balances, partially offset by lower interest rates. Foreign-currency transaction gains, net, include revaluation or settlement of monetary assets and liabilities by our Canadian and Other International operations and mark-to-market adjustments for forward foreign-exchange contracts. See Derivatives and Foreign-Currency sections in Note 1 to the consolidated financial statements included in Item 8 of this Report.",
+          "segments": [
+            [
+              "eq",
+              "The"
+            ],
+            [
+              "del",
+              "decrease"
+            ],
+            [
+              "ins",
+              "increase"
+            ],
+            [
+              "eq",
+              "in interest income in"
+            ],
+            [
+              "del",
+              "2025"
+            ],
+            [
+              "ins",
+              "2026"
+            ],
+            [
+              "eq",
+              "was due to"
+            ],
+            [
+              "del",
+              "lower interest rates,"
+            ],
+            [
+              "ins",
+              "higher cash balances,"
+            ],
+            [
+              "eq",
+              "partially offset by"
+            ],
+            [
+              "del",
+              "higher cash balances."
+            ],
+            [
+              "ins",
+              "lower interest rates."
+            ],
+            [
+              "eq",
+              "Foreign-currency transaction gains, net, include revaluation or settlement of monetary assets and"
+            ],
+            [
+              "del",
+              "liabilities,"
+            ],
+            [
+              "ins",
+              "liabilities by our Canadian and Other International operations"
+            ],
+            [
+              "eq",
+              "and mark-to-market adjustments for forward foreign-exchange contracts. See Derivatives and Foreign-Currency sections in Note 1 to the consolidated financial statements included in Item 8 of this Report."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.64,
+          "before": "Lower gasoline prices negatively impacted net sales by $2,329, or 93 basis points, with an 8% decrease in the average price per gallon. The volume of gasoline sold increased approximately 2%, positively impacting net sales by $440, or 18 basis points.",
+          "after": "•Higher gasoline prices positively impacted net sales by $3,501, or 130 basis points, and changes in foreign currencies positively impacted net sales by $1,332, or 49 basis points;",
+          "segments": [
+            [
+              "del",
+              "Lower"
+            ],
+            [
+              "ins",
+              "•Higher"
+            ],
+            [
+              "eq",
+              "gasoline prices"
+            ],
+            [
+              "del",
+              "negatively"
+            ],
+            [
+              "ins",
+              "positively"
+            ],
+            [
+              "eq",
+              "impacted net sales by"
+            ],
+            [
+              "del",
+              "$2,329,"
+            ],
+            [
+              "ins",
+              "$3,501,"
+            ],
+            [
+              "eq",
+              "or"
+            ],
+            [
+              "del",
+              "93"
+            ],
+            [
+              "ins",
+              "130"
+            ],
+            [
+              "eq",
+              "basis points,"
+            ],
+            [
+              "del",
+              "with an 8% decrease"
+            ],
+            [
+              "ins",
+              "and changes"
+            ],
+            [
+              "eq",
+              "in"
+            ],
+            [
+              "del",
+              "the average price per gallon. The volume of gasoline sold increased approximately 2%,"
+            ],
+            [
+              "ins",
+              "foreign currencies"
+            ],
+            [
+              "eq",
+              "positively"
+            ],
+            [
+              "del",
+              "impacting"
+            ],
+            [
+              "ins",
+              "impacted"
+            ],
+            [
+              "eq",
+              "net sales by"
+            ],
+            [
+              "del",
+              "$440,"
+            ],
+            [
+              "ins",
+              "$1,332,"
+            ],
+            [
+              "eq",
+              "or"
+            ],
+            [
+              "del",
+              "18"
+            ],
+            [
+              "ins",
+              "49"
+            ],
+            [
+              "eq",
+              "basis"
+            ],
+            [
+              "del",
+              "points."
+            ],
+            [
+              "ins",
+              "points;"
+            ]
+          ]
+        },
+        {
+          "similarity": 0.679,
+          "before": "Our primary sources of liquidity are cash flows from operations, cash and cash equivalents, and short-term investments. Cash and cash equivalents and short-term investments were $15,284 and $11,144 at August 31, 2025, and September 1, 2024. Of these balances, unsettled credit and debit card receivables represented approximately $2,670 and $2,519. These receivables generally settle within four days.",
+          "after": "Our primary sources of liquidity are cash flows from operations, cash and cash equivalents, and short-term investments. Cash and cash equivalents and short-term investments were $21,301 and $15,284 at August 30, 2026, and August 31, 2025. Of these balances, unsettled credit and debit card receivables represented $2,842 and $2,670. These receivables generally settle within four days.",
+          "segments": [
+            [
+              "eq",
+              "Our primary sources of liquidity are cash flows from operations, cash and cash equivalents, and short-term investments. Cash and cash equivalents and short-term investments were"
+            ],
+            [
+              "ins",
+              "$21,301 and"
+            ],
+            [
+              "eq",
+              "$15,284"
+            ],
+            [
+              "del",
+              "and $11,144"
+            ],
+            [
+              "eq",
+              "at August"
+            ],
+            [
+              "ins",
+              "30, 2026, and August"
+            ],
+            [
+              "eq",
+              "31,"
+            ],
+            [
+              "del",
+              "2025, and September 1, 2024."
+            ],
+            [
+              "ins",
+              "2025."
+            ],
+            [
+              "eq",
+              "Of these balances, unsettled credit and debit card receivables represented"
+            ],
+            [
+              "del",
+              "approximately $2,670"
+            ],
+            [
+              "ins",
+              "$2,842"
+            ],
+            [
+              "eq",
+              "and"
+            ],
+            [
+              "del",
+              "$2,519."
+            ],
+            [
+              "ins",
+              "$2,670."
+            ],
+            [
+              "eq",
+              "These receivables generally settle within four days."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.728,
+          "before": "net sales (gross margin percentage) in the near term. Our e-commerce business, domestically and internationally, has a lower gross-margin percentage than our warehouse operations.",
+          "after": "net sales (gross margin percentage) in the near term. Gross margin is also impacted by our digitally-enabled businesses, domestically and internationally, some of which have a lower gross-margin percentage than our warehouse operations.",
+          "segments": [
+            [
+              "eq",
+              "net sales (gross margin percentage) in the near term."
+            ],
+            [
+              "del",
+              "Our e-commerce business,"
+            ],
+            [
+              "ins",
+              "Gross margin is also impacted by our digitally-enabled businesses,"
+            ],
+            [
+              "eq",
+              "domestically and internationally,"
+            ],
+            [
+              "del",
+              "has"
+            ],
+            [
+              "ins",
+              "some of which have"
+            ],
+            [
+              "eq",
+              "a lower gross-margin percentage than our warehouse operations."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.752,
+          "before": "•We opened 27 new warehouses, including three relocations, for a total of 24 net new warehouses: 15 in the U.S., two in our Canadian segment, and seven in our Other International segment, compared to 30 new warehouses, including one relocation, in 2024;",
+          "after": "•We opened 28 new warehouses, including three relocations, for a total of 25 net new warehouses: 18 in the U.S., five in our Canadian segment, and two in our Other International segment, compared to 27 new warehouses, including three relocations, in 2025;",
+          "segments": [
+            [
+              "eq",
+              "•We opened"
+            ],
+            [
+              "del",
+              "27"
+            ],
+            [
+              "ins",
+              "28"
+            ],
+            [
+              "eq",
+              "new warehouses, including three relocations, for a total of"
+            ],
+            [
+              "del",
+              "24"
+            ],
+            [
+              "ins",
+              "25"
+            ],
+            [
+              "eq",
+              "net new warehouses:"
+            ],
+            [
+              "del",
+              "15"
+            ],
+            [
+              "ins",
+              "18"
+            ],
+            [
+              "eq",
+              "in the U.S.,"
+            ],
+            [
+              "del",
+              "two"
+            ],
+            [
+              "ins",
+              "five"
+            ],
+            [
+              "eq",
+              "in our Canadian segment, and"
+            ],
+            [
+              "del",
+              "seven"
+            ],
+            [
+              "ins",
+              "two"
+            ],
+            [
+              "eq",
+              "in our Other International segment, compared to"
+            ],
+            [
+              "del",
+              "30"
+            ],
+            [
+              "ins",
+              "27"
+            ],
+            [
+              "eq",
+              "new warehouses, including"
+            ],
+            [
+              "del",
+              "one relocation,"
+            ],
+            [
+              "ins",
+              "three relocations,"
+            ],
+            [
+              "eq",
+              "in"
+            ],
+            [
+              "del",
+              "2024;"
+            ],
+            [
+              "ins",
+              "2025;"
+            ]
+          ]
+        },
+        {
+          "similarity": 0.799,
+          "before": "Net cash used in financing activities totaled $3,775 in 2025, compared to $10,764 in 2024. Cash flow used in financing activities primarily related to the payment of dividends, repayments of long-term debt and short-term borrowings, repurchases of common stock, and withholding taxes on stock-based awards. Cash flow provided by financing activities included proceeds from short-term borrowings and issuance of long-term debt.",
+          "after": "Net cash used in financing activities totaled $3,355 in 2026, compared to $3,775 in 2025. Cash flow used in financing activities primarily related to the payment of dividends, repurchases of common stock, repayments of short-term borrowings and long-term debt, and withholding taxes on stock-based awards. Cash flow provided by financing activities included proceeds from short-term borrowings and issuance of long-term debt.",
+          "segments": [
+            [
+              "eq",
+              "Net cash used in financing activities totaled"
+            ],
+            [
+              "ins",
+              "$3,355 in 2026, compared to"
+            ],
+            [
+              "eq",
+              "$3,775 in"
+            ],
+            [
+              "del",
+              "2025, compared to $10,764 in 2024."
+            ],
+            [
+              "ins",
+              "2025."
+            ],
+            [
+              "eq",
+              "Cash flow used in financing activities primarily related to the payment of dividends,"
+            ],
+            [
+              "del",
+              "repayments of long-term debt and short-term borrowings,"
+            ],
+            [
+              "eq",
+              "repurchases of common stock,"
+            ],
+            [
+              "ins",
+              "repayments of short-term borrowings and long-term debt,"
+            ],
+            [
+              "eq",
+              "and withholding taxes on stock-based awards. Cash flow provided by financing activities included proceeds from short-term borrowings and issuance of long-term debt."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.837,
+          "before": "Management's Discussion and Analysis of Financial Condition and Results of Operations (MD&A) is intended to promote understanding of the results of operations and financial condition. MD&A is provided as a supplement to, and should be read in conjunction with, our consolidated financial statements and the accompanying Notes to Financial Statements (Part II, Item 8 of this Form 10-K). This section generally discusses the results of operations for 2025 compared to 2024. For discussion related to the results of operations and changes in financial condition for 2024 compared to 2023 refer to Part II, Item 7, Management's Discussion and Analysis of Financial Condition and Results of Operations in our fiscal year 2024 Form 10-K, which was filed with the Securities and Exchange Commission (SEC) on October 9, 2024.",
+          "after": "Management's Discussion and Analysis of Financial Condition and Results of Operations (MD&A) is intended to promote understanding of the results of operations and financial condition. MD&A is provided as a supplement to, and should be read in conjunction with our consolidated financial statements and the accompanying Notes to Financial Statements (Part II, Item 8 of this Form 10-K). This section generally discusses the results of operations for 2026 compared to 2025. For discussion related to the results of operations and changes in financial condition for 2025 compared to 2024 refer to Part II, Item 7, Management's Discussion and Analysis of Financial Condition and Results of Operations in our fiscal year 2025 Form 10-K, which was filed with the Securities and Exchange Commission on October 8, 2025.",
+          "segments": [
+            [
+              "eq",
+              "Management's Discussion and Analysis of Financial Condition and Results of Operations (MD&A) is intended to promote understanding of the results of operations and financial condition. MD&A is provided as a supplement to, and should be read in conjunction"
+            ],
+            [
+              "del",
+              "with,"
+            ],
+            [
+              "ins",
+              "with"
+            ],
+            [
+              "eq",
+              "our consolidated financial statements and the accompanying Notes to Financial Statements (Part II, Item 8 of this Form 10-K). This section generally discusses the results of operations for"
+            ],
+            [
+              "del",
+              "2025"
+            ],
+            [
+              "ins",
+              "2026"
+            ],
+            [
+              "eq",
+              "compared to"
+            ],
+            [
+              "del",
+              "2024."
+            ],
+            [
+              "ins",
+              "2025."
+            ],
+            [
+              "eq",
+              "For discussion related to the results of operations and changes in financial condition for"
+            ],
+            [
+              "del",
+              "2024"
+            ],
+            [
+              "ins",
+              "2025"
+            ],
+            [
+              "eq",
+              "compared to"
+            ],
+            [
+              "del",
+              "2023"
+            ],
+            [
+              "ins",
+              "2024"
+            ],
+            [
+              "eq",
+              "refer to Part II, Item 7, Management's Discussion and Analysis of Financial Condition and Results of Operations in our fiscal year"
+            ],
+            [
+              "del",
+              "2024"
+            ],
+            [
+              "ins",
+              "2025"
+            ],
+            [
+              "eq",
+              "Form 10-K, which was filed with the Securities and Exchange Commission"
+            ],
+            [
+              "del",
+              "(SEC)"
+            ],
+            [
+              "eq",
+              "on October"
+            ],
+            [
+              "del",
+              "9, 2024."
+            ],
+            [
+              "ins",
+              "8, 2025."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.837,
+          "before": "•Gross margin percentage increased 20 basis points; 11 basis points excluding the impact of gasoline price deflation on net sales;",
+          "after": "•Gross margin percentage decreased three basis points; it increased 10 basis points excluding the impact of gasoline price inflation;",
+          "segments": [
+            [
+              "eq",
+              "•Gross margin percentage"
+            ],
+            [
+              "del",
+              "increased 20"
+            ],
+            [
+              "ins",
+              "decreased three"
+            ],
+            [
+              "eq",
+              "basis points;"
+            ],
+            [
+              "del",
+              "11"
+            ],
+            [
+              "ins",
+              "it increased 10"
+            ],
+            [
+              "eq",
+              "basis points excluding the impact of gasoline price"
+            ],
+            [
+              "del",
+              "deflation on net sales;"
+            ],
+            [
+              "ins",
+              "inflation;"
+            ]
+          ]
+        },
+        {
+          "similarity": 0.877,
+          "before": "Sales increased $19,086 or 10% in core merchandise categories, increasing in all categories. Sales in warehouse ancillary and other businesses increased $1,201, or 2%.",
+          "after": "Sales increased $17,136 or 8% in core merchandise categories, increasing in all categories. Sales in warehouse ancillary and other businesses increased $10,199, or 20%, led by gasoline and pharmacy.",
+          "segments": [
+            [
+              "eq",
+              "Sales increased"
+            ],
+            [
+              "del",
+              "$19,086"
+            ],
+            [
+              "ins",
+              "$17,136"
+            ],
+            [
+              "eq",
+              "or"
+            ],
+            [
+              "del",
+              "10%"
+            ],
+            [
+              "ins",
+              "8%"
+            ],
+            [
+              "eq",
+              "in core merchandise categories, increasing in all categories. Sales in warehouse ancillary and other businesses increased"
+            ],
+            [
+              "del",
+              "$1,201,"
+            ],
+            [
+              "ins",
+              "$10,199,"
+            ],
+            [
+              "eq",
+              "or"
+            ],
+            [
+              "del",
+              "2%."
+            ],
+            [
+              "ins",
+              "20%, led by gasoline and pharmacy."
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

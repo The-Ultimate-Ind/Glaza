@@ -1353,7 +1353,823 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-10T06:47:11+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 6,
+            "summary": "Berkshire's Audit Committee oversees cybersecurity and internal audit penetration testing and attack simulations, while each Business Group's CISO reports at least annually to senior management and monitors third-party providers. Decentralized execution without a named corporate CISO, named standard framework, fixed Audit Committee cadence, or explicit no-material-impact statement caps the score in the 5-6 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "The Audit Committee of Berkshire’s Board of Directors has responsibility for oversight of Berkshire’s cybersecurity risk management program.",
+                "char_start": 2063,
+                "char_end": 2203,
+                "context": {
+                  "before": "Berkshire and its Business Groups rely on third-party service providers for a variety of products and services to run their information systems. This dependence exposes Berkshire and the Business Groups, along with others who use these service providers, to the impact of a cyber-attack on their service providers. On occasion, a cyber-attack at a third party service provider could have a significant financial, operational or reputational impact to Berkshire. Berkshire and its Business Groups continuously monitor the risks associated with its service providers.",
+                  "paragraph": "The Audit Committee of Berkshire’s Board of Directors has responsibility for oversight of Berkshire’s cybersecurity risk management program. The Audit Committee receives periodic reports regarding the number of and impact from cybersecurity incidents reported through Berkshire’s cybersecurity incident reporting process. Additionally, the Audit Committee is updated on cybersecurity trends and related issues. Furthermore, the Audit Committee approves and receives updates on the workplan performed by Berkshire’s internal audit group that focuses on information technology and cybersecurity risks. This includes audit procedures related to internal and external penetration testing, attack simulations, vulnerability assessments, cybersecurity program reviews and other audits designed to investigate specific risks. The frequency of these updates is determined by the Audit Committee in conjunction with Berkshire’s senior management.",
+                  "after": "In addition to the Audit Committee’s oversight, the senior management of Berkshire’s Businesses Groups are responsible for the day-to-day operations of protecting their businesses’ information systems. Each Business Group is required to report significant cybersecurity events to Berkshire. Berkshire’s senior management reviews incident reports to determine whether a cyber incident report should be filed with the SEC.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 140
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "Each Business Group’s Chief Information Security Officer (“CISO”) on at least an annual basis is to provide a report to the Business Group’s senior management",
+                "char_start": 770,
+                "char_end": 928,
+                "context": {
+                  "before": "Berkshire recognizes that maintaining processes for identifying, assessing, and managing cybersecurity threats is important in dealing with its significant business risks. As such, Berkshire has implemented a framework for cybersecurity and cyber-related information management across Berkshire’s diverse groups of businesses. The framework permits each Berkshire Business Group (“Business Group”) to tailor solutions to identify, manage, and mitigate risks based on their own assessment of their unique cybersecurity risks in conjunction with each Business Group’s overall risk management processes. At the same time, the framework helps enable consistent and appropriate compliance in reporting material cyber events and risks across Berkshire.",
+                  "paragraph": "Each Business Group’s Chief Information Security Officer (“CISO”) on at least an annual basis is to provide a report to the Business Group’s senior management, regarding the state of their cybersecurity program and its material cyber risks. These reports are also shared with Berkshire’s internal audit group to inform and enhance the overall company’s risk management processes. In addition, each Business Group is required to maintain an incident reporting process to report significant cybersecurity events to Berkshire. Berkshire and its Business Groups engage and partner with a wide range of third parties to assess, audit, educate, implement, operate, protect, and remediate various cybersecurity related elements.",
+                  "after": "K-27",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 158
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "This includes audit procedures related to internal and external penetration testing, attack simulations, vulnerability assessments, cybersecurity program reviews and other audits designed to investigate specific risks.",
+                "char_start": 2663,
+                "char_end": 2881,
+                "context": {
+                  "before": "Berkshire and its Business Groups rely on third-party service providers for a variety of products and services to run their information systems. This dependence exposes Berkshire and the Business Groups, along with others who use these service providers, to the impact of a cyber-attack on their service providers. On occasion, a cyber-attack at a third party service provider could have a significant financial, operational or reputational impact to Berkshire. Berkshire and its Business Groups continuously monitor the risks associated with its service providers.",
+                  "paragraph": "The Audit Committee of Berkshire’s Board of Directors has responsibility for oversight of Berkshire’s cybersecurity risk management program. The Audit Committee receives periodic reports regarding the number of and impact from cybersecurity incidents reported through Berkshire’s cybersecurity incident reporting process. Additionally, the Audit Committee is updated on cybersecurity trends and related issues. Furthermore, the Audit Committee approves and receives updates on the workplan performed by Berkshire’s internal audit group that focuses on information technology and cybersecurity risks. This includes audit procedures related to internal and external penetration testing, attack simulations, vulnerability assessments, cybersecurity program reviews and other audits designed to investigate specific risks. The frequency of these updates is determined by the Audit Committee in conjunction with Berkshire’s senior management.",
+                  "after": "In addition to the Audit Committee’s oversight, the senior management of Berkshire’s Businesses Groups are responsible for the day-to-day operations of protecting their businesses’ information systems. Each Business Group is required to report significant cybersecurity events to Berkshire. Berkshire’s senior management reviews incident reports to determine whether a cyber incident report should be filed with the SEC.",
+                  "quote_start_in_paragraph": 600,
+                  "quote_end_in_paragraph": 818
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 8,
+            "summary": "Item 1 discloses concrete sustainability commitments and reported results at major subsidiaries, including BHE's $35.4 billion renewable/storage investments, 38%+ GHG reduction since 2005 and 50% 2030 target, and BNSF's 30% 2030 GHG reduction goal, alongside subsidiary safety and Code of Ethics governance. Lack of enterprise-wide measurable ESG targets keeps it at 8 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "anticipated to result in a 30% reduction in BNSF Railway’s GHG emissions by 2030 from its baseline year of 2018.",
+                "char_start": 34756,
+                "char_end": 34868,
+                "context": {
+                  "before": "Many of BNSF’s land holdings are or have been used for industrial or transportation-related purposes or leased to commercial or industrial companies whose activities may have resulted in discharges onto the property. Under federal statutes (in particular, the Comprehensive Environmental Response, Compensation and Liability Act) and state statutes, BNSF may be held jointly and severally liable for cleanup and enforcement costs associated with a particular site without regard to fault or the legality of the original conduct. BNSF may also be subject to claims by third parties for investigation, cleanup, restoration or other environmental costs under environmental statutes or common law with respect to properties they own that have been impacted by BNSF operations.",
+                  "paragraph": "Consumption of diesel fuel by locomotives accounted for approximately 80% of BNSF Railway’s greenhouse gas (“GHG”) emissions in its baseline year of 2018. BNSF management has committed to a broad sustainability model, applying science-based approaches, that is anticipated to result in a 30% reduction in BNSF Railway’s GHG emissions by 2030 from its baseline year of 2018. BNSF Railway intends to continue improvements in fuel efficiency and increased utilization of renewable diesel fuel. Long-term solutions, such as battery-electric and hydrogen locomotives, are also being evaluated and field-tested.",
+                  "after": "Competition",
+                  "quote_start_in_paragraph": 261,
+                  "quote_end_in_paragraph": 373
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Over the years, BHE has invested heavily in owned renewable generation and storage, with cumulative investments of $35.4 billion through December 31, 2024.",
+                "char_start": 54414,
+                "char_end": 54569,
+                "context": {
+                  "before": "In November 2021, the EPA proposed rules that would reduce methane emissions from both new and existing sources in the oil and natural gas industry. The proposals would expand and strengthen emission reduction requirements for new, modified and reconstructed oil and natural gas sources and would require states to reduce methane emissions from existing sources nationwide. The EPA issued a supplemental proposal in November 2022 to further strengthen emission requirements. The rule was finalized in December 2023. Affected sources may have up to five years from the rule’s effective date to comply with requirements identified in state implementation plans. The rule has been challenged in the D.C. Circuit Court of Appeals. The Trump administration is expected to ask the court to abate litigation while it reevaluates the rule. Because the rule is final and in effect, additional rulemaking would be required to rescind and potentially replace the emissions standards.",
+                  "paragraph": "BHE and its energy subsidiaries continue to focus on delivering reliable, affordable, safe and clean energy to its customers and on actions to mitigate its GHG emissions. BHE’s primary source of GHG emissions is the generation of electricity from its power plants that are fueled by coal or natural gas. In managing its electricity generation, BHE’s subsidiaries work with their regulators to protect the energy and economic needs of customers by considering costs, reliability and sources of electric generation. Over the years, BHE has invested heavily in owned renewable generation and storage, with cumulative investments of $35.4 billion through December 31, 2024. Additionally, BHE has ceased coal operations at 18 generation units. As a result, as of December 31, 2024, BHE has reduced its annual GHG emissions by more than 38% as compared to 2005 levels. To the extent it is beneficial for customers and consistent with regulatory provisions, BHE plans to continue investing in renewable and other low-carbon generation and storage in the future and to cease coal operations at additional coal generation units in a reliable and cost-effective manner, thereby achieving a 50% reduction in GHG emissions from 2005 levels in 2030.",
+                  "after": "K-10",
+                  "quote_start_in_paragraph": 514,
+                  "quote_end_in_paragraph": 669
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "As a result, as of December 31, 2024, BHE has reduced its annual GHG emissions by more than 38% as compared to 2005 levels.",
+                "char_start": 54639,
+                "char_end": 54762,
+                "context": {
+                  "before": "In November 2021, the EPA proposed rules that would reduce methane emissions from both new and existing sources in the oil and natural gas industry. The proposals would expand and strengthen emission reduction requirements for new, modified and reconstructed oil and natural gas sources and would require states to reduce methane emissions from existing sources nationwide. The EPA issued a supplemental proposal in November 2022 to further strengthen emission requirements. The rule was finalized in December 2023. Affected sources may have up to five years from the rule’s effective date to comply with requirements identified in state implementation plans. The rule has been challenged in the D.C. Circuit Court of Appeals. The Trump administration is expected to ask the court to abate litigation while it reevaluates the rule. Because the rule is final and in effect, additional rulemaking would be required to rescind and potentially replace the emissions standards.",
+                  "paragraph": "BHE and its energy subsidiaries continue to focus on delivering reliable, affordable, safe and clean energy to its customers and on actions to mitigate its GHG emissions. BHE’s primary source of GHG emissions is the generation of electricity from its power plants that are fueled by coal or natural gas. In managing its electricity generation, BHE’s subsidiaries work with their regulators to protect the energy and economic needs of customers by considering costs, reliability and sources of electric generation. Over the years, BHE has invested heavily in owned renewable generation and storage, with cumulative investments of $35.4 billion through December 31, 2024. Additionally, BHE has ceased coal operations at 18 generation units. As a result, as of December 31, 2024, BHE has reduced its annual GHG emissions by more than 38% as compared to 2005 levels. To the extent it is beneficial for customers and consistent with regulatory provisions, BHE plans to continue investing in renewable and other low-carbon generation and storage in the future and to cease coal operations at additional coal generation units in a reliable and cost-effective manner, thereby achieving a 50% reduction in GHG emissions from 2005 levels in 2030.",
+                  "after": "K-10",
+                  "quote_start_in_paragraph": 739,
+                  "quote_end_in_paragraph": 862
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 4,
+            "summary": "Berkshire faces substantial physical catastrophe exposure in insurance ($1.2 billion after-tax losses from Hurricanes Helene and Milton in 2024) and utility wildfire liability, plus transition and GHG regulatory risk at BNSF and BHE (over 90% of direct emissions). Underwriting discipline and BHE renewable investments partly mitigate but do not eliminate these material exposures.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "influence costs for our businesses to comply with those policies, including BNSF and BHE, which combined represent more than 90% of Berkshire’s direct emissions.",
+                "char_start": 11728,
+                "char_end": 11889,
+                "context": {
+                  "before": "Climate and weather-related events and the regulation of GHG emissions could impact our businesses to varying degrees. Climate-related events, including hurricanes, floods, wildfires, and other extreme weather events may increase the physical risks and impacts to our operations. An increase in the frequency or intensity of extreme weather events and storms could negatively impact the physical assets of our non-insurance operations and could produce losses affecting our businesses. Similarly, extreme weather events may produce losses affecting our insurance operations as their primary business is to monitor, assess and price risk, including climate-related risk, at an expected economic profit to address the risk-transfer needs of their insurance customers.",
+                  "paragraph": "Additional GHG and climate-related policies, including legislation, may emerge that influence the transition to a lower GHG-emitting economy and could, in turn, influence costs for our businesses to comply with those policies, including BNSF and BHE, which combined represent more than 90% of Berkshire’s direct emissions. The failure to comply with new or existing regulations or reinterpretation of existing regulations relating to climate change could have a significant adverse effect on our financial results.",
+                  "after": "Risks unique to our regulated businesses",
+                  "quote_start_in_paragraph": 161,
+                  "quote_end_in_paragraph": 322
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Furthermore, our regulated energy subsidiaries are exposed to losses arising from wildfires and related litigation and judicial outcomes.",
+                "char_start": 19529,
+                "char_end": 19666,
+                "context": {
+                  "before": "BNSF derives significant amounts of revenue from the transportation of energy-related commodities, particularly coal. To the extent that changes in government policies limit or restrict the usage of coal as a fuel source in generating electricity or alternate fuels, such as natural gas, or otherwise displace coal as an energy source, revenues and earnings could be adversely affected. As a common carrier, BNSF is also required to transport toxic inhalation hazard chemicals and other hazardous materials. A release of hazardous materials could expose BNSF to significant claims, losses, penalties and environmental remediation obligations. Changes in the regulation of the rail industry could negatively impact BNSF’s ability to determine prices for rail services and to make capital improvements to its rail network, resulting in an adverse effect on our results of operations, financial condition and/or liquidity.",
+                  "paragraph": "Our utilities and energy businesses operated under BHE are highly regulated by numerous federal, state, local and foreign governmental authorities in the jurisdictions in which they operate. These laws and regulations are complex, dynamic and subject to new interpretations or change. Regulations affect almost every aspect of our utilities and energy businesses. Regulations broadly apply and may limit management’s ability to independently make and implement decisions regarding numerous matters including: acquiring businesses; constructing, acquiring, disposing or retiring of operating assets; operating and maintaining generating facilities and transmission and distribution system assets; complying with pipeline safety and integrity and environmental requirements; setting rates charged to customers; establishing capital structures and issuing debt; managing and reporting transactions between our domestic utilities and our other subsidiaries and affiliates; and paying dividends or similar distributions. Failure to comply with or reinterpretations of existing regulations and new legislation or regulations, such as those relating to air quality, climate change, emissions performance standards, water quality, coal ash disposal and other environmental matters, or changes in the nature of the regulatory process may have a significant adverse impact on our financial results. Furthermore, our regulated energy subsidiaries are exposed to losses arising from wildfires and related litigation and judicial outcomes. The energy rates charged by our regulated energy subsidiaries to customers are based on the costs of the business and require regulatory approval. To the extent costs are not recoverable through approved rates, the operating results and financial condition of these businesses can be negatively impacted, perhaps materially.",
+                  "after": "Our railroad business requires significant ongoing capital investment to improve and maintain its railroad network so that transportation services can be safely and reliably provided to customers on a timely basis. Our utilities and energy businesses also require significant amounts of capital to construct, operate and maintain generation, transmission and distribution systems to meet their customers’ needs and reliability criteria. System assets may need to be operational for long periods of time to justify the financial investment. The operational or financial failure of capital projects may not be recoverable through rates that are charged to customers. Further, a significant portion of costs of capital improvements may be funded through debt issued by BNSF and BHE and their subsidiaries. Disruptions in debt capital markets that restrict access to funding when needed could adversely affect the results of operations, liquidity and/or capital resources of these businesses.",
+                  "quote_start_in_paragraph": 1389,
+                  "quote_end_in_paragraph": 1526
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Underwriting results in 2024 also included estimated claims from Hurricanes Helene and Milton ($1.2 billion after-tax)",
+                "char_start": 1795,
+                "char_end": 1913,
+                "context": {
+                  "before": "Our periodic operating results may be affected in future periods due to impacts of ongoing macroeconomic and geopolitical events, as well as changes in industry or company-specific factors or events. We cannot reliably predict the future economic effects of these factors or events on our businesses.",
+                  "paragraph": "Insurance underwriting generated after-tax earnings of $9.0 billion in 2024 and $5.4 billion in 2023 and losses of $30 million in 2022. Earnings in 2024 and 2023 benefited from significantly improved operating results at GEICO, which generated a significant loss in 2022. Underwriting results in 2024 also included estimated claims from Hurricanes Helene and Milton ($1.2 billion after-tax) and accruals in connection with a bankruptcy settlement agreement related to a non-insurance affiliate. Underwriting results in 2023 and 2022 included after-tax losses from significant catastrophe events of approximately $725 million and $2.4 billion, respectively. After-tax earnings from insurance investment income increased $4.1 billion in 2024 and $3.1 billion in 2023 compared to corresponding prior years, driven by higher interest income from short-term investments.",
+                  "after": "After-tax earnings of BNSF declined 1.1% in 2024 compared to 2023 and 14.4% in 2023 compared to 2022. Earnings in 2024 benefited from higher unit volume, improvements in employee productivity and lower other operating costs, and were negatively impacted by charges related to a labor agreement in the fourth quarter of 2024 and litigation charges related to an ongoing legal case. The decrease in 2023 was primarily attributable to lower overall freight volumes and higher non-fuel operating costs, partially offset by lower fuel costs.",
+                  "quote_start_in_paragraph": 272,
+                  "quote_end_in_paragraph": 390
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 6,
+            "summary": "Management's tone is characteristically factual and balanced, highlighting strong GEICO underwriting recovery, higher Treasury investment income, BHE recovery, and a robust balance sheet. At the same time, it candidly reports declines at Pilot, BNSF, and retailing/service and cautions that future macroeconomic and geopolitical effects cannot be reliably predicted.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "We cannot reliably predict the future economic effects of these factors or events on our businesses.",
+                "char_start": 1422,
+                "char_end": 1522,
+                "context": {
+                  "before": "Through our subsidiaries, we engage in numerous diverse business activities. The business segment data (Note 26 to the accompanying Consolidated Financial Statements) should be referenced in conjunction with this discussion.",
+                  "paragraph": "Our periodic operating results may be affected in future periods due to impacts of ongoing macroeconomic and geopolitical events, as well as changes in industry or company-specific factors or events. We cannot reliably predict the future economic effects of these factors or events on our businesses.",
+                  "after": "Insurance underwriting generated after-tax earnings of $9.0 billion in 2024 and $5.4 billion in 2023 and losses of $30 million in 2022. Earnings in 2024 and 2023 benefited from significantly improved operating results at GEICO, which generated a significant loss in 2022. Underwriting results in 2024 also included estimated claims from Hurricanes Helene and Milton ($1.2 billion after-tax) and accruals in connection with a bankruptcy settlement agreement related to a non-insurance affiliate. Underwriting results in 2023 and 2022 included after-tax losses from significant catastrophe events of approximately $725 million and $2.4 billion, respectively. After-tax earnings from insurance investment income increased $4.1 billion in 2024 and $3.1 billion in 2023 compared to corresponding prior years, driven by higher interest income from short-term investments.",
+                  "quote_start_in_paragraph": 200,
+                  "quote_end_in_paragraph": 300
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Earnings in 2024 and 2023 benefited from significantly improved operating results at GEICO, which generated a significant loss in 2022.",
+                "char_start": 1659,
+                "char_end": 1794,
+                "context": {
+                  "before": "Our periodic operating results may be affected in future periods due to impacts of ongoing macroeconomic and geopolitical events, as well as changes in industry or company-specific factors or events. We cannot reliably predict the future economic effects of these factors or events on our businesses.",
+                  "paragraph": "Insurance underwriting generated after-tax earnings of $9.0 billion in 2024 and $5.4 billion in 2023 and losses of $30 million in 2022. Earnings in 2024 and 2023 benefited from significantly improved operating results at GEICO, which generated a significant loss in 2022. Underwriting results in 2024 also included estimated claims from Hurricanes Helene and Milton ($1.2 billion after-tax) and accruals in connection with a bankruptcy settlement agreement related to a non-insurance affiliate. Underwriting results in 2023 and 2022 included after-tax losses from significant catastrophe events of approximately $725 million and $2.4 billion, respectively. After-tax earnings from insurance investment income increased $4.1 billion in 2024 and $3.1 billion in 2023 compared to corresponding prior years, driven by higher interest income from short-term investments.",
+                  "after": "After-tax earnings of BNSF declined 1.1% in 2024 compared to 2023 and 14.4% in 2023 compared to 2022. Earnings in 2024 benefited from higher unit volume, improvements in employee productivity and lower other operating costs, and were negatively impacted by charges related to a labor agreement in the fourth quarter of 2024 and litigation charges related to an ongoing legal case. The decrease in 2023 was primarily attributable to lower overall freight volumes and higher non-fuel operating costs, partially offset by lower fuel costs.",
+                  "quote_start_in_paragraph": 136,
+                  "quote_end_in_paragraph": 271
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Our Consolidated Balance Sheet continues to reflect significant liquidity and a very strong capital base.",
+                "char_start": 88616,
+                "char_end": 88721,
+                "context": {
+                  "before": "Financial Condition",
+                  "paragraph": "Our Consolidated Balance Sheet continues to reflect significant liquidity and a very strong capital base. Berkshire’s shareholders’ equity at December 31, 2024 was $649.4 billion, an increase of $88.1 billion since December 31, 2023. Net earnings attributable to Berkshire shareholders were $89.0 billion for 2024 and included after-tax investment gains of approximately $41.6 billion. Investment gains and losses from changes in the market prices of our investments in equity securities usually produce significant volatility in our earnings.",
+                  "after": "Berkshire’s common stock repurchase program, as amended, permits Berkshire to repurchase its Class A and Class B shares at prices below Berkshire’s intrinsic value, as conservatively determined by Warren Buffett, Berkshire’s Chairman of the Board and Chief Executive Officer. We are not committed to a minimum or subject to a maximum repurchase amount. We will not repurchase our stock if it reduces our consolidated cash, cash equivalents and U.S. Treasury Bills holdings to below $30 billion. Financial strength and redundant liquidity will always be of paramount importance at Berkshire. Berkshire paid $2.9 billion in 2024 to repurchase its common stock.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 105
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 7,
+            "summary": "Berkshire clearly articulates its decentralized operating model, centralized capital allocation, concentrated long-term equity investing, and strict $30 billion cash/T-bill floor governing share buybacks. It stays in the 7-8 band rather than 9-10 because decentralized subsidiaries do not share consolidated quantitative operational targets.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Berkshire’s operating subsidiaries are managed on an unusually decentralized basis. There are few centralized or integrated business functions.",
+                "char_start": 645,
+                "char_end": 788,
+                "context": {
+                  "before": "Berkshire Hathaway Inc. (“Berkshire,” “Company” or “Registrant”) is a holding company owning subsidiaries engaged in numerous diverse business activities. The most important of these are insurance businesses conducted on both a primary basis and a reinsurance basis, a freight rail transportation business and a group of utility and energy generation and distribution businesses. Berkshire also owns and operates numerous other businesses engaged in a variety of manufacturing, services and retailing activities. Berkshire is domiciled in the state of Delaware, and its corporate headquarters is in Omaha, Nebraska.",
+                  "paragraph": "Berkshire’s operating subsidiaries are managed on an unusually decentralized basis. There are few centralized or integrated business functions. Berkshire’s Chairman and Chief Executive Officer, Vice Chairman of Insurance Operations and Vice Chairman of Non-Insurance Operations participate in and are ultimately responsible for significant capital allocation decisions, investment activities and the selection of the Chief Executive to head each of the operating businesses.",
+                  "after": "Berkshire’s senior corporate management is responsible for establishing and monitoring Berkshire’s corporate governance practices, including monitoring governance efforts, including those at the operating businesses, and participating in the resolution of governance-related issues as needed. Berkshire’s Board of Directors is responsible for selecting an appropriate successor to the Chief Executive Officer. The Berkshire Code of Business Conduct and Ethics emphasizes, among other things, the commitment to ethics and compliance with government laws and regulations and provides basic standards for ethical and legal behavior of its employees.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 143
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We will not repurchase our stock if it reduces our consolidated cash, cash equivalents and U.S. Treasury Bills holdings to below $30 billion.",
+                "char_start": 89513,
+                "char_end": 89654,
+                "context": {
+                  "before": "Our Consolidated Balance Sheet continues to reflect significant liquidity and a very strong capital base. Berkshire’s shareholders’ equity at December 31, 2024 was $649.4 billion, an increase of $88.1 billion since December 31, 2023. Net earnings attributable to Berkshire shareholders were $89.0 billion for 2024 and included after-tax investment gains of approximately $41.6 billion. Investment gains and losses from changes in the market prices of our investments in equity securities usually produce significant volatility in our earnings.",
+                  "paragraph": "Berkshire’s common stock repurchase program, as amended, permits Berkshire to repurchase its Class A and Class B shares at prices below Berkshire’s intrinsic value, as conservatively determined by Warren Buffett, Berkshire’s Chairman of the Board and Chief Executive Officer. We are not committed to a minimum or subject to a maximum repurchase amount. We will not repurchase our stock if it reduces our consolidated cash, cash equivalents and U.S. Treasury Bills holdings to below $30 billion. Financial strength and redundant liquidity will always be of paramount importance at Berkshire. Berkshire paid $2.9 billion in 2024 to repurchase its common stock.",
+                  "after": "At December 31, 2024, our insurance and other businesses held cash, cash equivalents and U.S. Treasury Bills (net of payables for unsettled purchases) of $318.0 billion. Investments in equity and fixed maturity securities, excluding our investments in Kraft Heinz and Occidental common stock, were $287.0 billion. During 2024, we paid $9.2 billion to acquire equity securities and we received $143.4 billion from sales of equity securities.",
+                  "quote_start_in_paragraph": 353,
+                  "quote_end_in_paragraph": 494
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Strategically, we strive to invest in businesses that possess excellent economics and management, and we prefer to invest a meaningful amount in each company.",
+                "char_start": 117928,
+                "char_end": 118086,
+                "context": {
+                  "before": "Equity Price Risk",
+                  "paragraph": "Investments in equity securities represent the most significant portion of our consolidated investment portfolio. Strategically, we strive to invest in businesses that possess excellent economics and management, and we prefer to invest a meaningful amount in each company. Historically, our investments have been concentrated in relatively few issuers. At December 31, 2024, approximately 71% of the aggregate fair value of our investments in equity securities was concentrated in five companies.",
+                  "after": "We often hold our investments for long periods and short-term price volatility has occurred in the past and will occur in the future. We also maintain significant levels of shareholder capital and ample liquidity to provide a margin of safety against short-term price volatility.",
+                  "quote_start_in_paragraph": 114,
+                  "quote_end_in_paragraph": 272
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 8,
+            "summary": "Berkshire's insurers hold unmatched $310 billion statutory surplus and AA+/A++ ratings, alongside irreplaceable BNSF rail and Northern Natural pipeline networks and leading brands like GEICO, Duracell, Forest River, and PCC. Intense competition across operating units and low insurance entry barriers prevent a 9-10 rating.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Berkshire’s insurance companies maintain capital strength at exceptionally high levels, which differentiates them from their competitors. The combined statutory surplus of Berkshire’s U.S.-based insurers was approximately $310 billion at December 31, 2024.",
+                "char_start": 9007,
+                "char_end": 9263,
+                "context": {
+                  "before": "The Nebraska Department of Insurance (“Nebraska DOI”) acts as the lead supervisor for Berkshire’s insurance group and chairs the Berkshire supervisory college. The Nebraska DOI adopted the GCC tool, and Berkshire’s insurance subsidiaries are required to submit an annual GCC to it.",
+                  "paragraph": "Berkshire’s insurance companies maintain capital strength at exceptionally high levels, which differentiates them from their competitors. The combined statutory surplus of Berkshire’s U.S.-based insurers was approximately $310 billion at December 31, 2024. Berkshire’s major insurance subsidiaries are rated AA+ by Standard & Poor’s and A++ (superior) by A.M. Best with respect to their financial condition and claims paying ability.",
+                  "after": "The Terrorism Risk Insurance Act of 2002 established a Terrorism Insurance Program (“Program”) within the U.S. Department of the Treasury to provide federal reinsurance of certified terrorism losses incurred by U.S. commercial property and casualty insurers. The Program extends to December 31, 2027 through the Terrorism Risk Insurance Program Reauthorization Act of 2019. Hereinafter these Acts are collectively referred to as TRIA. The Department of the Treasury is responsible for certifying acts of terrorism under TRIA. Federal reinsurance under TRIA may apply if the industry insured loss for certified events occurring during the calendar year exceeds $200 million.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 256
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Berkshire’s major insurance subsidiaries are rated AA+ by Standard & Poor’s and A++ (superior) by A.M. Best with respect to their financial condition and claims paying ability.",
+                "char_start": 9264,
+                "char_end": 9440,
+                "context": {
+                  "before": "The Nebraska Department of Insurance (“Nebraska DOI”) acts as the lead supervisor for Berkshire’s insurance group and chairs the Berkshire supervisory college. The Nebraska DOI adopted the GCC tool, and Berkshire’s insurance subsidiaries are required to submit an annual GCC to it.",
+                  "paragraph": "Berkshire’s insurance companies maintain capital strength at exceptionally high levels, which differentiates them from their competitors. The combined statutory surplus of Berkshire’s U.S.-based insurers was approximately $310 billion at December 31, 2024. Berkshire’s major insurance subsidiaries are rated AA+ by Standard & Poor’s and A++ (superior) by A.M. Best with respect to their financial condition and claims paying ability.",
+                  "after": "The Terrorism Risk Insurance Act of 2002 established a Terrorism Insurance Program (“Program”) within the U.S. Department of the Treasury to provide federal reinsurance of certified terrorism losses incurred by U.S. commercial property and casualty insurers. The Program extends to December 31, 2027 through the Terrorism Risk Insurance Program Reauthorization Act of 2019. Hereinafter these Acts are collectively referred to as TRIA. The Department of the Treasury is responsible for certifying acts of terrorism under TRIA. Federal reinsurance under TRIA may apply if the industry insured loss for certified events occurring during the calendar year exceeds $200 million.",
+                  "quote_start_in_paragraph": 257,
+                  "quote_end_in_paragraph": 433
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Each of our operating businesses face intense competition within markets in which they operate.",
+                "char_start": 7186,
+                "char_end": 7281,
+                "context": {
+                  "before": "Competition and technology may erode our business franchises and result in lower earnings.",
+                  "paragraph": "Each of our operating businesses face intense competition within markets in which they operate. While we manage our businesses with the objective of achieving long-term sustainable growth by developing and strengthening competitive advantages, many factors, including technological changes, may erode or prevent the strengthening of competitive advantages. Accordingly, our future operating results will depend to some degree on our operating units successfully protecting and enhancing their competitive advantages. If our operating businesses are unsuccessful in these efforts, our periodic operating results in the future may decline.",
+                  "after": "Unfavorable general economic conditions may significantly reduce our operating earnings and impair our ability to access capital markets at a reasonable cost.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 95
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 9,
+            "summary": "Berkshire's consolidated revenue is broadly diversified across insurance policyholders, regulated utility ratepayers, rail shippers, retail consumers, and global industrial buyers, with Lubrizol reporting no 10% customer and Pilot's top 10 diesel buyers at ~10%. Only subsidiary-level concentration at McLane keeps it at 9 rather than 10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Berkshire Hathaway Inc. (“Berkshire,” “Company” or “Registrant”) is a holding company owning subsidiaries engaged in numerous diverse business activities.",
+                "char_start": 29,
+                "char_end": 183,
+                "context": {
+                  "before": "Item 1. Business Description",
+                  "paragraph": "Berkshire Hathaway Inc. (“Berkshire,” “Company” or “Registrant”) is a holding company owning subsidiaries engaged in numerous diverse business activities. The most important of these are insurance businesses conducted on both a primary basis and a reinsurance basis, a freight rail transportation business and a group of utility and energy generation and distribution businesses. Berkshire also owns and operates numerous other businesses engaged in a variety of manufacturing, services and retailing activities. Berkshire is domiciled in the state of Delaware, and its corporate headquarters is in Omaha, Nebraska.",
+                  "after": "Berkshire’s operating subsidiaries are managed on an unusually decentralized basis. There are few centralized or integrated business functions. Berkshire’s Chairman and Chief Executive Officer, Vice Chairman of Insurance Operations and Vice Chairman of Non-Insurance Operations participate in and are ultimately responsible for significant capital allocation decisions, investment activities and the selection of the Chief Executive to head each of the operating businesses.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 154
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Some of Lubrizol’s largest customers also may be suppliers, although no single customer represented more than 10% of Lubrizol’s consolidated revenues in 2024.",
+                "char_start": 65532,
+                "char_end": 65690,
+                "context": {
+                  "before": "Lubrizol uses its technological leadership position and applies its scientific capabilities, formulation know-how and market expertise in product development to improve the demand, quality and value of its products. Lubrizol also leverages its scientific and applications knowledge to meet and exceed customer performance and sustainability requirements. While Lubrizol typically has patents that expire each year, it invests resources to protect its intellectual property and to develop or acquire innovative products for the markets it serves. Lubrizol uses many specialty and commodity chemical raw materials in its manufacturing processes. Raw materials are primarily feedstocks derived from petroleum and petrochemicals and, generally, are obtainable from several sources. The materials that Lubrizol chooses to purchase from a single source typically are subject to long-term supply contracts to ensure reliability.",
+                  "paragraph": "Lubrizol operates its business on a global basis through more than 100 offices, laboratories, production facilities and warehouses on six continents, the most significant of which are North America, Europe, Asia and South America. Lubrizol markets its products worldwide through direct sales, sales agents and distributors. Lubrizol’s customers principally consist of major global and regional oil companies and industrial and consumer products companies. Some of Lubrizol’s largest customers also may be suppliers, although no single customer represented more than 10% of Lubrizol’s consolidated revenues in 2024. In recent years, supply chain disruptions arising from various sources and severe weather affected the availability of raw materials and fulfillment of customer orders and otherwise disrupted Lubrizol’s operations.",
+                  "after": "Lubrizol expends significant capital to ensure the safety of its employees and the communities where it operates, as well as delivering on its commitments to operational excellence and cybersecurity. Lubrizol also makes significant capital investments to ensure reliable supply and compliance with regulations governing its operations, while reducing its environmental footprint.",
+                  "quote_start_in_paragraph": 456,
+                  "quote_end_in_paragraph": 614
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "These businesses have several significant customers and a reduction in purchasing by any of these customers could have an adverse impact on McLane’s revenues and earnings.",
+                "char_start": 81614,
+                "char_end": 81785,
+                "context": {
+                  "before": "McLane",
+                  "paragraph": "McLane Company, Inc. (“McLane”) operates a wholesale distribution business that provides grocery and non-food consumer products to retailers and convenience stores (“retail”) and to restaurants (“restaurant”). McLane also operates businesses that are wholesale distributors of distilled spirits, wine and beer (“beverage”). The retail and restaurant businesses generate high sales and very low profit margins. The retail business sales represented 63% of McLane’s consolidated sales in 2024 with the restaurant business generating most of the remainder. These businesses have several significant customers and a reduction in purchasing by any of these customers could have an adverse impact on McLane’s revenues and earnings.",
+                  "after": "2024 versus 2023",
+                  "quote_start_in_paragraph": 554,
+                  "quote_end_in_paragraph": 725
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 6,
+            "summary": "Berkshire's supply chains are broadly diversified across businesses, though PCC relies on geographically concentrated specialty metals and aerospace OEM recovery, Pilot sources 54% of fuel from 10 suppliers, and Lubrizol uses long-term contracts for single-source inputs. Overall dependence is ordinary and partly mitigated.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Several raw materials used in PCC products, including certain metals such as nickel, titanium, cobalt, tantalum, hafnium and molybdenum, are found in only a few parts of the world.",
+                "char_start": 61662,
+                "char_end": 61842,
+                "context": {
+                  "before": "PCC is subject to substantial competition in all of its markets. Components and similar products may be produced by competitors, who use either the same types of manufacturing processes as PCC or other processes. Although PCC believes its manufacturing processes, technology and experience provide its customers with advantages, such as high quality, competitive prices and physical properties that often meet more stringent demands, alternative forms of manufacturing can be used to produce many of the same components and products. Nevertheless, PCC is a leading supplier in most of its principal markets. Several factors, including long-standing customer relationships, technical expertise, state-of-the-art facilities and dedicated employees, aid PCC in maintaining competitive advantages.",
+                  "paragraph": "Several raw materials used in PCC products, including certain metals such as nickel, titanium, cobalt, tantalum, hafnium and molybdenum, are found in only a few parts of the world. These metals are required for the alloys used in manufactured products. The availability and costs of these metals may be influenced by private or governmental cartels, changes in world politics, labor relations between the metal producers and their workforces and inflation.",
+                  "after": "PCC is subject to various federal, state and foreign environmental laws concerning, among other things, water discharges, air emissions, waste management, toxic materials use reduction and environmental cleanup. Environmental laws and regulations continue to evolve, particularly related to air and water quality and climate change, including reporting of GHG emissions. As a result, it is also reasonably likely that PCC will be regularly required to make additional expenditures, including capital expenditures, which could be significant, relating to environmental matters.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 180
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The materials that Lubrizol chooses to purchase from a single source typically are subject to long-term supply contracts to ensure reliability.",
+                "char_start": 64932,
+                "char_end": 65075,
+                "context": {
+                  "before": "Lubrizol Additives’ products are used in a broad range of applications including engine oils, transmission fluids, gear oils, specialty driveline lubricants, fuels, metalworking fluids and compressor lubricants for transportation and industrial applications. Lubrizol Advanced Materials’ products are used in many different types of applications including beauty, personal care, home care, over-the-counter pharmaceuticals, medical devices, performance coatings, sporting goods, plumbing and fire sprinkler systems. Lubrizol is an industry leader in many of the markets in which it competes. Lubrizol Additives’ principal competitors are Infineum International Ltd., Chevron Oronite Company and Afton Chemical Corporation. Lubrizol Advanced Materials’ businesses compete in many markets with a variety of competitors in each product line.",
+                  "paragraph": "Lubrizol uses its technological leadership position and applies its scientific capabilities, formulation know-how and market expertise in product development to improve the demand, quality and value of its products. Lubrizol also leverages its scientific and applications knowledge to meet and exceed customer performance and sustainability requirements. While Lubrizol typically has patents that expire each year, it invests resources to protect its intellectual property and to develop or acquire innovative products for the markets it serves. Lubrizol uses many specialty and commodity chemical raw materials in its manufacturing processes. Raw materials are primarily feedstocks derived from petroleum and petrochemicals and, generally, are obtainable from several sources. The materials that Lubrizol chooses to purchase from a single source typically are subject to long-term supply contracts to ensure reliability.",
+                  "after": "Lubrizol operates its business on a global basis through more than 100 offices, laboratories, production facilities and warehouses on six continents, the most significant of which are North America, Europe, Asia and South America. Lubrizol markets its products worldwide through direct sales, sales agents and distributors. Lubrizol’s customers principally consist of major global and regional oil companies and industrial and consumer products companies. Some of Lubrizol’s largest customers also may be suppliers, although no single customer represented more than 10% of Lubrizol’s consolidated revenues in 2024. In recent years, supply chain disruptions arising from various sources and severe weather affected the availability of raw materials and fulfillment of customer orders and otherwise disrupted Lubrizol’s operations.",
+                  "quote_start_in_paragraph": 778,
+                  "quote_end_in_paragraph": 921
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "as well as from improvements in industry supply chains and labor relations, which have been constraining commercial aircraft production at original equipment manufacturers.",
+                "char_start": 52494,
+                "char_end": 52666,
+                "context": {
+                  "before": "Revenues of the industrial products group in 2024 increased $949 million (2.7%) and pre-tax earnings increased $331 million (5.8%) compared to 2023. Pre-tax earnings as a percentage of revenues in 2024 were 16.8%, an increase of 0.5 percentage points compared to 2023.",
+                  "paragraph": "PCC’s revenues were $10.4 billion in 2024, an increase of 12.0% compared to 2023. The revenue increase was primarily attributable to higher demand for aerospace products, and to a lesser degree, power generation products. Long-term industry forecasts continue to show growth and considerable demand for air travel and aerospace products. PCC’s pre-tax earnings increased 24.4% in 2024 compared to 2023, primarily attributable to sales increases and improved manufacturing and operating efficiencies. Continued growth in revenues and earnings will be predicated on PCC’s ability to successfully increase production levels to match the expected growth in aerospace products, as well as from improvements in industry supply chains and labor relations, which have been constraining commercial aircraft production at original equipment manufacturers.",
+                  "after": "Lubrizol’s revenues were $6.4 billion in 2024, relatively unchanged compared to 2023, as higher volumes were essentially offset by lower selling prices and unfavorable product mix. Sales volumes in 2024 increased 4% compared to 2023, reflecting higher volumes in both the additives and advanced materials businesses. Lubrizol’s pre-tax earnings increased 30.7% in 2024, primarily attributable to lower raw material costs, higher sales volumes and lower manufacturing costs, partially offset by the impact of lower selling prices and higher selling, general and administrative expenses.",
+                  "quote_start_in_paragraph": 673,
+                  "quote_end_in_paragraph": 845
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "Core insurance, railroad (BNSF), and utility (BHE) operations face extensive rate, solvency, safety, and environmental regulation alongside notable PacifiCorp wildfire litigation and BNSF legal accruals. Other pending legal actions disclosed in Item 3 are not expected to be material on a consolidated basis.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Our utilities and energy businesses operated under BHE are highly regulated by numerous federal, state, local and foreign governmental authorities in the jurisdictions in which they operate.",
+                "char_start": 18140,
+                "char_end": 18330,
+                "context": {
+                  "before": "BNSF derives significant amounts of revenue from the transportation of energy-related commodities, particularly coal. To the extent that changes in government policies limit or restrict the usage of coal as a fuel source in generating electricity or alternate fuels, such as natural gas, or otherwise displace coal as an energy source, revenues and earnings could be adversely affected. As a common carrier, BNSF is also required to transport toxic inhalation hazard chemicals and other hazardous materials. A release of hazardous materials could expose BNSF to significant claims, losses, penalties and environmental remediation obligations. Changes in the regulation of the rail industry could negatively impact BNSF’s ability to determine prices for rail services and to make capital improvements to its rail network, resulting in an adverse effect on our results of operations, financial condition and/or liquidity.",
+                  "paragraph": "Our utilities and energy businesses operated under BHE are highly regulated by numerous federal, state, local and foreign governmental authorities in the jurisdictions in which they operate. These laws and regulations are complex, dynamic and subject to new interpretations or change. Regulations affect almost every aspect of our utilities and energy businesses. Regulations broadly apply and may limit management’s ability to independently make and implement decisions regarding numerous matters including: acquiring businesses; constructing, acquiring, disposing or retiring of operating assets; operating and maintaining generating facilities and transmission and distribution system assets; complying with pipeline safety and integrity and environmental requirements; setting rates charged to customers; establishing capital structures and issuing debt; managing and reporting transactions between our domestic utilities and our other subsidiaries and affiliates; and paying dividends or similar distributions. Failure to comply with or reinterpretations of existing regulations and new legislation or regulations, such as those relating to air quality, climate change, emissions performance standards, water quality, coal ash disposal and other environmental matters, or changes in the nature of the regulatory process may have a significant adverse impact on our financial results. Furthermore, our regulated energy subsidiaries are exposed to losses arising from wildfires and related litigation and judicial outcomes. The energy rates charged by our regulated energy subsidiaries to customers are based on the costs of the business and require regulatory approval. To the extent costs are not recoverable through approved rates, the operating results and financial condition of these businesses can be negatively impacted, perhaps materially.",
+                  "after": "Our railroad business requires significant ongoing capital investment to improve and maintain its railroad network so that transportation services can be safely and reliably provided to customers on a timely basis. Our utilities and energy businesses also require significant amounts of capital to construct, operate and maintain generation, transmission and distribution systems to meet their customers’ needs and reliability criteria. System assets may need to be operational for long periods of time to justify the financial investment. The operational or financial failure of capital projects may not be recoverable through rates that are charged to customers. Further, a significant portion of costs of capital improvements may be funded through debt issued by BNSF and BHE and their subsidiaries. Disruptions in debt capital markets that restrict access to funding when needed could adversely affect the results of operations, liquidity and/or capital resources of these businesses.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 190
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Furthermore, our regulated energy subsidiaries are exposed to losses arising from wildfires and related litigation and judicial outcomes.",
+                "char_start": 19529,
+                "char_end": 19666,
+                "context": {
+                  "before": "BNSF derives significant amounts of revenue from the transportation of energy-related commodities, particularly coal. To the extent that changes in government policies limit or restrict the usage of coal as a fuel source in generating electricity or alternate fuels, such as natural gas, or otherwise displace coal as an energy source, revenues and earnings could be adversely affected. As a common carrier, BNSF is also required to transport toxic inhalation hazard chemicals and other hazardous materials. A release of hazardous materials could expose BNSF to significant claims, losses, penalties and environmental remediation obligations. Changes in the regulation of the rail industry could negatively impact BNSF’s ability to determine prices for rail services and to make capital improvements to its rail network, resulting in an adverse effect on our results of operations, financial condition and/or liquidity.",
+                  "paragraph": "Our utilities and energy businesses operated under BHE are highly regulated by numerous federal, state, local and foreign governmental authorities in the jurisdictions in which they operate. These laws and regulations are complex, dynamic and subject to new interpretations or change. Regulations affect almost every aspect of our utilities and energy businesses. Regulations broadly apply and may limit management’s ability to independently make and implement decisions regarding numerous matters including: acquiring businesses; constructing, acquiring, disposing or retiring of operating assets; operating and maintaining generating facilities and transmission and distribution system assets; complying with pipeline safety and integrity and environmental requirements; setting rates charged to customers; establishing capital structures and issuing debt; managing and reporting transactions between our domestic utilities and our other subsidiaries and affiliates; and paying dividends or similar distributions. Failure to comply with or reinterpretations of existing regulations and new legislation or regulations, such as those relating to air quality, climate change, emissions performance standards, water quality, coal ash disposal and other environmental matters, or changes in the nature of the regulatory process may have a significant adverse impact on our financial results. Furthermore, our regulated energy subsidiaries are exposed to losses arising from wildfires and related litigation and judicial outcomes. The energy rates charged by our regulated energy subsidiaries to customers are based on the costs of the business and require regulatory approval. To the extent costs are not recoverable through approved rates, the operating results and financial condition of these businesses can be negatively impacted, perhaps materially.",
+                  "after": "Our railroad business requires significant ongoing capital investment to improve and maintain its railroad network so that transportation services can be safely and reliably provided to customers on a timely basis. Our utilities and energy businesses also require significant amounts of capital to construct, operate and maintain generation, transmission and distribution systems to meet their customers’ needs and reliability criteria. System assets may need to be operational for long periods of time to justify the financial investment. The operational or financial failure of capital projects may not be recoverable through rates that are charged to customers. Further, a significant portion of costs of capital improvements may be funded through debt issued by BNSF and BHE and their subsidiaries. Disruptions in debt capital markets that restrict access to funding when needed could adversely affect the results of operations, liquidity and/or capital resources of these businesses.",
+                  "quote_start_in_paragraph": 1389,
+                  "quote_end_in_paragraph": 1526
+                }
+              },
+              {
+                "section_id": "item_3",
+                "quote": "We currently believe that any liability that may arise from other pending legal actions will not have a material effect on our consolidated financial condition or results of operations.",
+                "char_start": 864,
+                "char_end": 1049,
+                "context": {
+                  "before": "Berkshire and its subsidiaries are parties in a variety of legal actions that routinely arise out of the normal course of business, including legal actions seeking to establish liability directly through insurance contracts or indirectly through reinsurance contracts issued by Berkshire subsidiaries. Plaintiffs occasionally seek punitive or exemplary damages. We do not believe that such normal and routine litigation will have a material effect on our financial condition or results of operations.",
+                  "paragraph": "Reference is made to Note 27 to the accompanying Consolidated Financial Statements for information concerning certain litigation involving Berkshire subsidiaries. Berkshire and certain of its subsidiaries are also involved in other kinds of legal actions, some of which assert or may assert claims or seek to impose fines and penalties. We currently believe that any liability that may arise from other pending legal actions will not have a material effect on our consolidated financial condition or results of operations.",
+                  "after": "",
+                  "quote_start_in_paragraph": 337,
+                  "quote_end_in_paragraph": 522
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 5,
+            "summary": "Innovation is not central to Berkshire's overall conglomerate model and consolidated R&D spending is not reported. However, industrial subsidiaries such as PCC, Lubrizol, FlightSafety, JM, and BNSF conduct substantive R&D in aerospace composites, specialty chemicals, flight simulators, and battery/hydrogen locomotives.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "PCC also manufactures high temperature carbon and ceramic composite components, including ceramic matrix composites, for use in next-generation aerospace engines.",
+                "char_start": 58721,
+                "char_end": 58883,
+                "context": {
+                  "before": "Precision Castparts Corp. (“PCC”), based in Lake Oswego, Oregon, manufactures complex metal components and products and provides high-quality investment castings, forgings, fasteners/fastener systems and aerostructures for critical aerospace and power and energy applications. PCC also manufactures (1) investment castings and forgings for general industrial, armament, medical and other applications; (2) nickel, titanium and cobalt alloys in all standard mill forms, including specialty alloys used to produce investment castings and forgings for the aerospace, chemical processing, oil and gas, pollution control and other industries; (3) fasteners and engineered products for automotive and general industrial markets; and (4) other products and services for various markets and applications.",
+                  "paragraph": "Investment casting technology involves a multi-step process that uses ceramic molds in the manufacture of metal components with more complex shapes, closer tolerances and finer surface finishes than parts manufactured using other methods. PCC uses this process to manufacture products for aircraft engines, industrial gas turbine and other aeroderivative engines, airframes, medical implants, armament, unmanned aerial vehicles and other industrial applications. PCC also manufactures high temperature carbon and ceramic composite components, including ceramic matrix composites, for use in next-generation aerospace engines.",
+                  "after": "PCC uses forging processes to manufacture components for the aerospace and power generation markets. PCC manufactures high-performance, nickel-based alloys, as well as titanium alloys and products. PCC’s nickel-based alloys are used to produce forged components and investment castings for aerospace and non-aerospace applications in such markets as oil and gas, chemical processing and pollution control. PCC’s titanium products are used to manufacture components for the commercial and military aerospace, power generation, energy, medical and industrial end markets.",
+                  "quote_start_in_paragraph": 463,
+                  "quote_end_in_paragraph": 625
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "FlightSafety invests in research and development, further advancing the delivery of new equipment and training programs.",
+                "char_start": 107862,
+                "char_end": 107982,
+                "context": {
+                  "before": "FlightSafety International Inc. (“FlightSafety”) is an industry leading provider of professional aviation training services and flight simulation products. FlightSafety and FlightSafety Textron Aviation Training, a joint venture with Textron, provide high technology training to pilots, aircraft maintenance technicians, flight attendants and dispatchers who operate and support a wide variety of business, commercial and military aircraft. The training is provided using a large fleet of advanced full flight simulators at learning centers and training locations in the U.S., Australia, Brazil, Canada, France, Japan, Norway, Singapore, South Africa and the U.K. Compliance with applicable environmental regulations is an inherent requirement to operate the facilities. The vast majority of the instructors, training programs and flight simulators are qualified by the United States Federal Aviation Administration (“FAA”) and other aviation regulatory agencies around the world.",
+                  "paragraph": "FlightSafety is also a leader in the design and manufacturing of full flight simulators, visual systems, displays and other advanced technology training devices. This equipment is used to support FlightSafety training programs and is offered for sale to airlines and governments around the world. Manufacturing facilities are located in Oklahoma and Illinois. FlightSafety strives to maintain and manufacture simulators and develop courseware using state-of-the-art technology, incorporating critical safety standards and procedures. FlightSafety invests in research and development, further advancing the delivery of new equipment and training programs.",
+                  "after": "NetJets",
+                  "quote_start_in_paragraph": 534,
+                  "quote_end_in_paragraph": 654
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Long-term solutions, such as battery-electric and hydrogen locomotives, are also being evaluated and field-tested.",
+                "char_start": 34986,
+                "char_end": 35100,
+                "context": {
+                  "before": "Many of BNSF’s land holdings are or have been used for industrial or transportation-related purposes or leased to commercial or industrial companies whose activities may have resulted in discharges onto the property. Under federal statutes (in particular, the Comprehensive Environmental Response, Compensation and Liability Act) and state statutes, BNSF may be held jointly and severally liable for cleanup and enforcement costs associated with a particular site without regard to fault or the legality of the original conduct. BNSF may also be subject to claims by third parties for investigation, cleanup, restoration or other environmental costs under environmental statutes or common law with respect to properties they own that have been impacted by BNSF operations.",
+                  "paragraph": "Consumption of diesel fuel by locomotives accounted for approximately 80% of BNSF Railway’s greenhouse gas (“GHG”) emissions in its baseline year of 2018. BNSF management has committed to a broad sustainability model, applying science-based approaches, that is anticipated to result in a 30% reduction in BNSF Railway’s GHG emissions by 2030 from its baseline year of 2018. BNSF Railway intends to continue improvements in fuel efficiency and increased utilization of renewable diesel fuel. Long-term solutions, such as battery-electric and hydrogen locomotives, are also being evaluated and field-tested.",
+                  "after": "Competition",
+                  "quote_start_in_paragraph": 491,
+                  "quote_end_in_paragraph": 605
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 10,
+            "summary": "Berkshire's liquidity and capital base are exceptional, with $649.4 billion in shareholders' equity, $30.6 billion in 2024 net operating cash flow (after $28.5 billion in tax payments), and a strict $30 billion cash/T-bill floor. This comfortably supports operations, $2.9 billion in share buybacks, and $5.5 billion in subsidiary minority buyouts.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Berkshire’s shareholders’ equity at December 31, 2024 was $649.4 billion, an increase of $88.1 billion since December 31, 2023.",
+                "char_start": 88722,
+                "char_end": 88849,
+                "context": {
+                  "before": "Financial Condition",
+                  "paragraph": "Our Consolidated Balance Sheet continues to reflect significant liquidity and a very strong capital base. Berkshire’s shareholders’ equity at December 31, 2024 was $649.4 billion, an increase of $88.1 billion since December 31, 2023. Net earnings attributable to Berkshire shareholders were $89.0 billion for 2024 and included after-tax investment gains of approximately $41.6 billion. Investment gains and losses from changes in the market prices of our investments in equity securities usually produce significant volatility in our earnings.",
+                  "after": "Berkshire’s common stock repurchase program, as amended, permits Berkshire to repurchase its Class A and Class B shares at prices below Berkshire’s intrinsic value, as conservatively determined by Warren Buffett, Berkshire’s Chairman of the Board and Chief Executive Officer. We are not committed to a minimum or subject to a maximum repurchase amount. We will not repurchase our stock if it reduces our consolidated cash, cash equivalents and U.S. Treasury Bills holdings to below $30 billion. Financial strength and redundant liquidity will always be of paramount importance at Berkshire. Berkshire paid $2.9 billion in 2024 to repurchase its common stock.",
+                  "quote_start_in_paragraph": 106,
+                  "quote_end_in_paragraph": 233
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Financial strength and redundant liquidity will always be of paramount importance at Berkshire. Berkshire paid $2.9 billion in 2024 to repurchase its common stock.",
+                "char_start": 89655,
+                "char_end": 89818,
+                "context": {
+                  "before": "Our Consolidated Balance Sheet continues to reflect significant liquidity and a very strong capital base. Berkshire’s shareholders’ equity at December 31, 2024 was $649.4 billion, an increase of $88.1 billion since December 31, 2023. Net earnings attributable to Berkshire shareholders were $89.0 billion for 2024 and included after-tax investment gains of approximately $41.6 billion. Investment gains and losses from changes in the market prices of our investments in equity securities usually produce significant volatility in our earnings.",
+                  "paragraph": "Berkshire’s common stock repurchase program, as amended, permits Berkshire to repurchase its Class A and Class B shares at prices below Berkshire’s intrinsic value, as conservatively determined by Warren Buffett, Berkshire’s Chairman of the Board and Chief Executive Officer. We are not committed to a minimum or subject to a maximum repurchase amount. We will not repurchase our stock if it reduces our consolidated cash, cash equivalents and U.S. Treasury Bills holdings to below $30 billion. Financial strength and redundant liquidity will always be of paramount importance at Berkshire. Berkshire paid $2.9 billion in 2024 to repurchase its common stock.",
+                  "after": "At December 31, 2024, our insurance and other businesses held cash, cash equivalents and U.S. Treasury Bills (net of payables for unsettled purchases) of $318.0 billion. Investments in equity and fixed maturity securities, excluding our investments in Kraft Heinz and Occidental common stock, were $287.0 billion. During 2024, we paid $9.2 billion to acquire equity securities and we received $143.4 billion from sales of equity securities.",
+                  "quote_start_in_paragraph": 495,
+                  "quote_end_in_paragraph": 658
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "In 2024, our diverse group of businesses generated net operating cash flows of $30.6 billion, which was net of income tax payments of $28.5 billion.",
+                "char_start": 92618,
+                "char_end": 92766,
+                "context": {
+                  "before": "BNSF’s outstanding debt was $23.5 billion as of December 31, 2024, relatively unchanged from December 31, 2023. In 2024, BNSF issued $1.3 billion of 5.5% debentures due in 2055 and repaid approximately $1.3 billion of debentures. BHE’s aggregate borrowings were approximately $56.4 billion at December 31, 2024, relatively unchanged from December 31, 2023. In 2024, BHE subsidiaries issued $6.4 billion of term debt with a weighted average interest rate of 5.4% and maturity dates ranging from 2029 to 2055 and BHE and its subsidiaries repaid term debt and short-term borrowings aggregating approximately $5.9 billion. In 2025, BHE subsidiaries issued term debt of $1.5 billion, with maturities ranging from 2035 to 2055 and a weighted average interest rate of 6.0%. Berkshire does not guarantee the repayment of debt issued by BNSF, BHE or any of their subsidiaries or affiliates.",
+                  "paragraph": "In 2024, our diverse group of businesses generated net operating cash flows of $30.6 billion, which was net of income tax payments of $28.5 billion. Income tax payments in 2024 included significant U.S. Federal income tax payments derived from taxable gains on sales of equity securities. The gross proceeds from such sales were included in cash flows from investing activities.",
+                  "after": "Our consolidated capital expenditures for property, plant and equipment and equipment held for lease were $19.0 billion in 2024, which included capital expenditures by BNSF and BHE of $12.7 billion. BNSF and BHE maintain very large investments in capital assets (property, plant and equipment) and regularly make significant capital expenditures in the normal course of business. BHE and BNSF forecast capital expenditures in 2025 of approximately $14.0 billion.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 148
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 8,
+            "summary": "While consolidated borrowings total $124.8 billion, $79.9 billion sits at BNSF and BHE without a Berkshire parent guarantee, parent debt carries low coupons and long maturities out to 2054-2055, and Berkshire prioritizes high credit ratings. Subsidiary capital-market reliance keeps it at 8 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Our consolidated borrowings at December 31, 2024 were $124.8 billion, of which over 95% were issued by the Berkshire parent company and BHFC, or by BNSF and BHE and its subsidiaries.",
+                "char_start": 90504,
+                "char_end": 90686,
+                "context": {
+                  "before": "On January 16, 2024, we acquired the remaining 20% noncontrolling ownership interest in Pilot for $2.6 billion. On September 30, 2024, BHE repurchased shares of its common stock held by certain noncontrolling BHE shareholders for $2.9 billion.",
+                  "paragraph": "Our consolidated borrowings at December 31, 2024 were $124.8 billion, of which over 95% were issued by the Berkshire parent company and BHFC, or by BNSF and BHE and its subsidiaries. Berkshire parent company debt outstanding at December 31, 2024 was $21.1 billion, an increase of $2.3 billion from December 31, 2023. At various dates in 2024, Berkshire issued approximately ¥837.4 billion (approximately $5.5 billion) of senior note issuances and term loan agreements. The borrowings have interest rates ranging from 0.974% to 2.625% and maturity dates ranging from 2027 to 2054. In 2024, senior note maturities were $1.9 billion. Additionally, the carrying value of Berkshire parent company non-U.S. Dollar denominated debt declined $1.4 billion in 2024 due to changes in foreign currency exchange rates.",
+                  "after": "Senior note borrowings of BHFC, a wholly-owned financing subsidiary, were approximately $17.9 billion at December 31, 2024, relatively unchanged from December 31, 2023. BHFC’s borrowings are used to fund a portion of loans originated and acquired by Clayton Homes and equipment held for lease by our railcar leasing business. Berkshire guarantees BHFC’s senior notes for the full and timely payment of principal and interest.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 182
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Berkshire does not guarantee the repayment of debt issued by BNSF, BHE or any of their subsidiaries or affiliates.",
+                "char_start": 92503,
+                "char_end": 92617,
+                "context": {
+                  "before": "Senior note borrowings of BHFC, a wholly-owned financing subsidiary, were approximately $17.9 billion at December 31, 2024, relatively unchanged from December 31, 2023. BHFC’s borrowings are used to fund a portion of loans originated and acquired by Clayton Homes and equipment held for lease by our railcar leasing business. Berkshire guarantees BHFC’s senior notes for the full and timely payment of principal and interest.",
+                  "paragraph": "BNSF’s outstanding debt was $23.5 billion as of December 31, 2024, relatively unchanged from December 31, 2023. In 2024, BNSF issued $1.3 billion of 5.5% debentures due in 2055 and repaid approximately $1.3 billion of debentures. BHE’s aggregate borrowings were approximately $56.4 billion at December 31, 2024, relatively unchanged from December 31, 2023. In 2024, BHE subsidiaries issued $6.4 billion of term debt with a weighted average interest rate of 5.4% and maturity dates ranging from 2029 to 2055 and BHE and its subsidiaries repaid term debt and short-term borrowings aggregating approximately $5.9 billion. In 2025, BHE subsidiaries issued term debt of $1.5 billion, with maturities ranging from 2035 to 2055 and a weighted average interest rate of 6.0%. Berkshire does not guarantee the repayment of debt issued by BNSF, BHE or any of their subsidiaries or affiliates.",
+                  "after": "In 2024, our diverse group of businesses generated net operating cash flows of $30.6 billion, which was net of income tax payments of $28.5 billion. Income tax payments in 2024 included significant U.S. Federal income tax payments derived from taxable gains on sales of equity securities. The gross proceeds from such sales were included in cash flows from investing activities.",
+                  "quote_start_in_paragraph": 767,
+                  "quote_end_in_paragraph": 881
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We attempt to maintain high credit ratings to minimize the cost of our debt.",
+                "char_start": 120086,
+                "char_end": 120162,
+                "context": {
+                  "before": "Interest Rate Risk",
+                  "paragraph": "We also invest in bonds, loans or other interest rate sensitive instruments. Our strategy is to acquire or originate such instruments at prices or with interest rates considered appropriate relative to the perceived credit risk. We also issue debt in the ordinary course of business to fund business operations and for general purposes. We attempt to maintain high credit ratings to minimize the cost of our debt. We generally do not utilize derivative products, such as interest rate swaps, to manage interest rate risks and we do not attempt to match maturities of assets and liabilities.",
+                  "after": "The fair values of our fixed maturity investments, loans and finance receivables and notes payable and other borrowings will fluctuate in response to changes in market interest rates. Increases and decreases in interest rates generally translate into decreases and increases in fair values of these instruments. Additionally, fair values of interest rate sensitive instruments may be affected by the perceived credit risk, prepayment options, liquidity and other factors, as well as general market conditions.",
+                  "quote_start_in_paragraph": 337,
+                  "quote_end_in_paragraph": 413
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 6,
+            "summary": "Approximately 80% of Berkshire's 392,400 employees and its largest insurance, rail, and U.S. utility businesses are domestic, limiting concentration. However, international manufacturing across 61 countries—including IMC's major production in Israel—alongside rising armed-conflict, tariff, and FX risks place it in the 5-6 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Berkshire and its operating subsidiaries employed approximately 392,400 people worldwide at the end of 2024, of which approximately 80% were in the United States (“U.S.”) and 20% were represented by unions.",
+                "char_start": 1862,
+                "char_end": 2068,
+                "context": {
+                  "before": "Berkshire’s senior corporate management is responsible for establishing and monitoring Berkshire’s corporate governance practices, including monitoring governance efforts, including those at the operating businesses, and participating in the resolution of governance-related issues as needed. Berkshire’s Board of Directors is responsible for selecting an appropriate successor to the Chief Executive Officer. The Berkshire Code of Business Conduct and Ethics emphasizes, among other things, the commitment to ethics and compliance with government laws and regulations and provides basic standards for ethical and legal behavior of its employees.",
+                  "paragraph": "Human capital and resources are an integral and essential component of Berkshire’s businesses. Berkshire and its operating subsidiaries employed approximately 392,400 people worldwide at the end of 2024, of which approximately 80% were in the United States (“U.S.”) and 20% were represented by unions. Employees engage in a wide variety of occupations. Consistent with Berkshire’s decentralized management philosophy, Berkshire’s operating subsidiaries each establish specific policies and practices concerning the attraction and retention of personnel within their organizations. Given the wide variations in the nature and size of business activities, specific policies and practices vary among Berkshire’s operating subsidiaries. Policies and practices commonly address, among other things: maintaining a safe work environment and minimizing or eliminating workplace injuries; offering competitive compensation, which includes various health insurance and retirement benefits, as well as incentives to recognize and reward performance; wellness programs; training, learning and career advancement opportunities; and hiring practices intended to identify qualified candidates. Berkshire’s combined U.S. workforce data, based on U.S. Equal Employment Opportunity Commission guidelines, is available on its website (https://www.berkshirehathaway.com), under sustainability.",
+                  "after": "Insurance Businesses",
+                  "quote_start_in_paragraph": 95,
+                  "quote_end_in_paragraph": 301
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We believe risks of adverse effects from geopolitical events are rising, through armed and diplomatic conflicts involving governments in various parts of the world.",
+                "char_start": 3446,
+                "char_end": 3610,
+                "context": {
+                  "before": "Geopolitical events could cause losses to our business and losses in the values of securities we own.",
+                  "paragraph": "We believe risks of adverse effects from geopolitical events are rising, through armed and diplomatic conflicts involving governments in various parts of the world. Government policies and actions taken in the U.S. and elsewhere, including responses of other governments to such actions may adversely affect our operating businesses through reduced sales, increased costs, restricted supply chains, physical damage to our properties and loss of life of our employees and losses in the values of the securities we own. In addition, international trade policies in the U.S. and elsewhere, including tariffs and other barriers, could negatively impact our operating results. We share these risks with all businesses.",
+                  "after": "We are dependent on a few key people for our major investment and capital allocation decisions.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 164
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "IMC operates globally and a large portion of its products are manufactured in Israel. IMC’s operations in Israel have not been significantly impacted by the conflicts in the region.",
+                "char_start": 55248,
+                "char_end": 55429,
+                "context": {
+                  "before": "Marmon’s pre-tax earnings declined 8.7% in 2024 compared to 2023, reflecting lower earnings from the Transportation Products, Metals Services and Retail Solutions groups due to the revenue declines, as well as lower earnings from the Crane Services group, attributable to lower revenues and higher costs, and the Electrical group, reflecting higher materials costs and unfavorable business mix changes. These declines were partially offset by higher earnings in the Rail & Leasing, Medical, Water Technologies and Foodservice Technologies groups.",
+                  "paragraph": "IMC’s revenues were approximately $3.9 billion in 2024, a decrease of 2.2% compared to 2023. The decline reflected lower organic sales attributable to sluggish customer demand across all major regions, and unfavorable foreign currency translation from a stronger U.S. Dollar, partially offset by the impact of business acquisitions and higher investment income. The decline in organic sales was attributable to weaker general economic conditions and ongoing geopolitical conflicts. IMC’s pre-tax earnings declined 7.8% in 2024 compared to 2023, primarily attributable to lower sales and gross margin rates and increased selling, general and administrative expenses, partially offset by higher investment and other income. IMC operates globally and a large portion of its products are manufactured in Israel. IMC’s operations in Israel have not been significantly impacted by the conflicts in the region.",
+                  "after": "2023 versus 2022",
+                  "quote_start_in_paragraph": 722,
+                  "quote_end_in_paragraph": 903
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 5,
+            "summary": "Subsidiaries maintain decentralized safety, benefits, and training programs across 392,400 workers, and the Board has designated Gregory Abel to succeed 94-year-old CEO Warren Buffett. Nevertheless, acute key-person reliance on Buffett alongside 20% unionization and BNSF labor agreement charges keeps risk at an ordinary-to-moderate 5.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Major investment decisions and all major capital allocation decisions are made by Warren E. Buffett, Chairman of the Board of Directors and Chief Executive Officer, age 94.",
+                "char_start": 4256,
+                "char_end": 4428,
+                "context": {
+                  "before": "We are dependent on a few key people for our major investment and capital allocation decisions.",
+                  "paragraph": "Major investment decisions and all major capital allocation decisions are made by Warren E. Buffett, Chairman of the Board of Directors and Chief Executive Officer, age 94. Mr. Gregory Abel is Vice Chairman of Berkshire’s non-insurance operations and Mr. Ajit Jain is Vice Chairman of Berkshire’s insurance operations. Mr. Abel and Mr. Jain each report directly to Mr. Buffett.",
+                  "after": "If for any reason the services of our key personnel, particularly Mr. Buffett, were to become unavailable, there could be a material adverse effect on our operations. Should a replacement for Mr. Buffett be needed currently, Berkshire’s Board of Directors has agreed that Mr. Abel should replace Mr. Buffett. The Board continually monitors this risk and could alter its current view regarding a replacement for Mr. Buffett in the future. We believe that the Board’s succession plan, together with the outstanding managers running our numerous and highly diversified operating units, helps to mitigate this risk.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 172
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "If for any reason the services of our key personnel, particularly Mr. Buffett, were to become unavailable, there could be a material adverse effect on our operations.",
+                "char_start": 4634,
+                "char_end": 4800,
+                "context": {
+                  "before": "Major investment decisions and all major capital allocation decisions are made by Warren E. Buffett, Chairman of the Board of Directors and Chief Executive Officer, age 94. Mr. Gregory Abel is Vice Chairman of Berkshire’s non-insurance operations and Mr. Ajit Jain is Vice Chairman of Berkshire’s insurance operations. Mr. Abel and Mr. Jain each report directly to Mr. Buffett.",
+                  "paragraph": "If for any reason the services of our key personnel, particularly Mr. Buffett, were to become unavailable, there could be a material adverse effect on our operations. Should a replacement for Mr. Buffett be needed currently, Berkshire’s Board of Directors has agreed that Mr. Abel should replace Mr. Buffett. The Board continually monitors this risk and could alter its current view regarding a replacement for Mr. Buffett in the future. We believe that the Board’s succession plan, together with the outstanding managers running our numerous and highly diversified operating units, helps to mitigate this risk.",
+                  "after": "K-24",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 166
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Consistent with Berkshire’s decentralized management philosophy, Berkshire’s operating subsidiaries each establish specific policies and practices concerning the attraction and retention of personnel within their organizations.",
+                "char_start": 2120,
+                "char_end": 2347,
+                "context": {
+                  "before": "Berkshire’s senior corporate management is responsible for establishing and monitoring Berkshire’s corporate governance practices, including monitoring governance efforts, including those at the operating businesses, and participating in the resolution of governance-related issues as needed. Berkshire’s Board of Directors is responsible for selecting an appropriate successor to the Chief Executive Officer. The Berkshire Code of Business Conduct and Ethics emphasizes, among other things, the commitment to ethics and compliance with government laws and regulations and provides basic standards for ethical and legal behavior of its employees.",
+                  "paragraph": "Human capital and resources are an integral and essential component of Berkshire’s businesses. Berkshire and its operating subsidiaries employed approximately 392,400 people worldwide at the end of 2024, of which approximately 80% were in the United States (“U.S.”) and 20% were represented by unions. Employees engage in a wide variety of occupations. Consistent with Berkshire’s decentralized management philosophy, Berkshire’s operating subsidiaries each establish specific policies and practices concerning the attraction and retention of personnel within their organizations. Given the wide variations in the nature and size of business activities, specific policies and practices vary among Berkshire’s operating subsidiaries. Policies and practices commonly address, among other things: maintaining a safe work environment and minimizing or eliminating workplace injuries; offering competitive compensation, which includes various health insurance and retirement benefits, as well as incentives to recognize and reward performance; wellness programs; training, learning and career advancement opportunities; and hiring practices intended to identify qualified candidates. Berkshire’s combined U.S. workforce data, based on U.S. Equal Employment Opportunity Commission guidelines, is available on its website (https://www.berkshirehathaway.com), under sustainability.",
+                  "after": "Insurance Businesses",
+                  "quote_start_in_paragraph": 353,
+                  "quote_end_in_paragraph": 580
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 7,
+            "summary": "The CEO and CFO concluded disclosure controls and procedures were effective as of year-end with no Q4 ICFR changes, and Item 9A incorporates management's ICFR report and independent auditor attestation by reference. Omission of Item 10 and full ICFR report text in the excerpt prevents a higher score.",
+            "confidence": "medium",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "Based upon that evaluation, the Chairman (Chief Executive Officer) and the Senior Vice President (Chief Financial Officer) concluded that the Corporation’s disclosure controls and procedures are effective in timely alerting them to material information",
+                "char_start": 476,
+                "char_end": 728,
+                "context": {
+                  "before": "Item 9A. Controls and Procedures",
+                  "paragraph": "At the end of the period covered by this Annual Report on Form 10-K, the Corporation carried out an evaluation, under the supervision and with the participation of the Corporation’s management, including the Chairman (Chief Executive Officer) and the Senior Vice President (Chief Financial Officer), of the effectiveness of the design and operation of the Corporation’s disclosure controls and procedures pursuant to Exchange Act Rule 13a-15. Based upon that evaluation, the Chairman (Chief Executive Officer) and the Senior Vice President (Chief Financial Officer) concluded that the Corporation’s disclosure controls and procedures are effective in timely alerting them to material information relating to the Corporation (including its consolidated subsidiaries) required to be included in the Corporation’s periodic SEC filings. The report called for by Item 308(a) of Regulation S-K is incorporated herein by reference to Management’s Report on Internal Control Over Financial Reporting, included on page K-63 of this report. The attestation report called for by Item 308(b) of Regulation S-K is incorporated herein by reference to the Report of Independent Registered Public Accounting Firm, included on page K-64 of this report. There has been no change in the Corporation’s internal control over financial reporting during the quarter ended December 31, 2024 that has materially affected, or is reasonably likely to materially affect, the Corporation’s internal control over financial reporting.",
+                  "after": "",
+                  "quote_start_in_paragraph": 443,
+                  "quote_end_in_paragraph": 695
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "The attestation report called for by Item 308(b) of Regulation S-K is incorporated herein by reference to the Report of Independent Registered Public Accounting Firm, included on page K-64 of this report.",
+                "char_start": 1064,
+                "char_end": 1268,
+                "context": {
+                  "before": "Item 9A. Controls and Procedures",
+                  "paragraph": "At the end of the period covered by this Annual Report on Form 10-K, the Corporation carried out an evaluation, under the supervision and with the participation of the Corporation’s management, including the Chairman (Chief Executive Officer) and the Senior Vice President (Chief Financial Officer), of the effectiveness of the design and operation of the Corporation’s disclosure controls and procedures pursuant to Exchange Act Rule 13a-15. Based upon that evaluation, the Chairman (Chief Executive Officer) and the Senior Vice President (Chief Financial Officer) concluded that the Corporation’s disclosure controls and procedures are effective in timely alerting them to material information relating to the Corporation (including its consolidated subsidiaries) required to be included in the Corporation’s periodic SEC filings. The report called for by Item 308(a) of Regulation S-K is incorporated herein by reference to Management’s Report on Internal Control Over Financial Reporting, included on page K-63 of this report. The attestation report called for by Item 308(b) of Regulation S-K is incorporated herein by reference to the Report of Independent Registered Public Accounting Firm, included on page K-64 of this report. There has been no change in the Corporation’s internal control over financial reporting during the quarter ended December 31, 2024 that has materially affected, or is reasonably likely to materially affect, the Corporation’s internal control over financial reporting.",
+                  "after": "",
+                  "quote_start_in_paragraph": 1031,
+                  "quote_end_in_paragraph": 1235
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "There has been no change in the Corporation’s internal control over financial reporting during the quarter ended December 31, 2024 that has materially affected",
+                "char_start": 1269,
+                "char_end": 1428,
+                "context": {
+                  "before": "Item 9A. Controls and Procedures",
+                  "paragraph": "At the end of the period covered by this Annual Report on Form 10-K, the Corporation carried out an evaluation, under the supervision and with the participation of the Corporation’s management, including the Chairman (Chief Executive Officer) and the Senior Vice President (Chief Financial Officer), of the effectiveness of the design and operation of the Corporation’s disclosure controls and procedures pursuant to Exchange Act Rule 13a-15. Based upon that evaluation, the Chairman (Chief Executive Officer) and the Senior Vice President (Chief Financial Officer) concluded that the Corporation’s disclosure controls and procedures are effective in timely alerting them to material information relating to the Corporation (including its consolidated subsidiaries) required to be included in the Corporation’s periodic SEC filings. The report called for by Item 308(a) of Regulation S-K is incorporated herein by reference to Management’s Report on Internal Control Over Financial Reporting, included on page K-63 of this report. The attestation report called for by Item 308(b) of Regulation S-K is incorporated herein by reference to the Report of Independent Registered Public Accounting Firm, included on page K-64 of this report. There has been no change in the Corporation’s internal control over financial reporting during the quarter ended December 31, 2024 that has materially affected, or is reasonably likely to materially affect, the Corporation’s internal control over financial reporting.",
+                  "after": "",
+                  "quote_start_in_paragraph": 1236,
+                  "quote_end_in_paragraph": 1395
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:11+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2023,

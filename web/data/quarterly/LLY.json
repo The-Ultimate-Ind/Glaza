@@ -1,0 +1,1103 @@
+{
+  "ticker": "LLY",
+  "statement_type": "standard",
+  "generated_at": "2026-12-10T06:36:06+00:00",
+  "quarters": [
+    {
+      "label": "FY2026 Q3",
+      "period_end": "2026-09-30",
+      "filed": "2026-10-29",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q3",
+      "line_items": {
+        "revenue": {
+          "value": 24397000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Revenues",
+          "note": null
+        },
+        "cost_of_revenue": {
+          "value": 3933000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CostOfGoodsAndServicesSold",
+          "note": null
+        },
+        "gross_profit": {
+          "value": 20464000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "note": "Revenue minus cost of revenue."
+        },
+        "operating_income": {
+          "value": null,
+          "unit": "USD",
+          "status": "missing",
+          "tag": null,
+          "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+        },
+        "net_income": {
+          "value": 6451000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetIncomeLoss",
+          "note": null
+        },
+        "eps_diluted": {
+          "value": 7.22,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareDiluted",
+          "note": null
+        },
+        "cash": {
+          "value": 4885000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "note": null
+        },
+        "total_debt": {
+          "value": 46986000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "note": "Long-term debt incl. current portion; no short-term borrowings reported. Excludes leases."
+        },
+        "equity": {
+          "value": 40271000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "StockholdersEquity",
+          "note": null
+        },
+        "total_assets": {
+          "value": 148072000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Assets",
+          "note": null
+        },
+        "operating_cash_flow": {
+          "value": 11397000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "note": "Derived as YTD (2026-09-30) minus prior YTD (2026-06-30)."
+        },
+        "capex": {
+          "value": 3178000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": "PaymentsToAcquireOtherPropertyPlantAndEquipment",
+          "note": "Derived as YTD (2026-09-30) minus prior YTD (2026-06-30)."
+        }
+      },
+      "ratios": {
+        "gross_margin": {
+          "value": 0.8388,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "operating_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "missing",
+          "tag": null,
+          "note": "Input not available: operating income."
+        },
+        "net_margin": {
+          "value": 0.2644,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "free_cash_flow": {
+          "value": 8219000000.0,
+          "unit": "USD",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "revenue_yoy_q": {
+          "value": 0.3861,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "net_income_yoy_q": {
+          "value": 0.1555,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        }
+      }
+    },
+    {
+      "label": "FY2026 Q2",
+      "period_end": "2026-06-30",
+      "filed": "2026-08-05",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q2",
+      "line_items": {
+        "revenue": {
+          "value": 22974000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Revenues",
+          "note": null
+        },
+        "cost_of_revenue": {
+          "value": 3268000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CostOfGoodsAndServicesSold",
+          "note": null
+        },
+        "gross_profit": {
+          "value": 19706000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "note": "Revenue minus cost of revenue."
+        },
+        "operating_income": {
+          "value": null,
+          "unit": "USD",
+          "status": "missing",
+          "tag": null,
+          "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+        },
+        "net_income": {
+          "value": 7095000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetIncomeLoss",
+          "note": null
+        },
+        "eps_diluted": {
+          "value": 7.94,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareDiluted",
+          "note": null
+        },
+        "cash": {
+          "value": 8950000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "note": null
+        },
+        "total_debt": {
+          "value": 47858000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "note": "Long-term debt incl. current portion; no short-term borrowings reported. Excludes leases."
+        },
+        "equity": {
+          "value": 33879000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "StockholdersEquity",
+          "note": null
+        },
+        "total_assets": {
+          "value": 142283000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Assets",
+          "note": null
+        },
+        "operating_cash_flow": {
+          "value": 10690000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "note": "Derived as YTD (2026-06-30) minus prior YTD (2026-03-31)."
+        },
+        "capex": {
+          "value": 2933000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": "PaymentsToAcquireOtherPropertyPlantAndEquipment",
+          "note": "Derived as YTD (2026-06-30) minus prior YTD (2026-03-31)."
+        }
+      },
+      "ratios": {
+        "gross_margin": {
+          "value": 0.8578,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "operating_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "missing",
+          "tag": null,
+          "note": "Input not available: operating income."
+        },
+        "net_margin": {
+          "value": 0.3088,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "free_cash_flow": {
+          "value": 7757000000.0,
+          "unit": "USD",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "revenue_yoy_q": {
+          "value": 0.4767,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "net_income_yoy_q": {
+          "value": 0.2533,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        }
+      }
+    },
+    {
+      "label": "FY2026 Q1",
+      "period_end": "2026-03-31",
+      "filed": "2026-04-30",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "line_items": {
+        "revenue": {
+          "value": 19799000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Revenues",
+          "note": null
+        },
+        "cost_of_revenue": {
+          "value": 3577000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CostOfGoodsAndServicesSold",
+          "note": null
+        },
+        "gross_profit": {
+          "value": 16222000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "note": "Revenue minus cost of revenue."
+        },
+        "operating_income": {
+          "value": null,
+          "unit": "USD",
+          "status": "missing",
+          "tag": null,
+          "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+        },
+        "net_income": {
+          "value": 7396000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetIncomeLoss",
+          "note": null
+        },
+        "eps_diluted": {
+          "value": 8.26,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareDiluted",
+          "note": null
+        },
+        "cash": {
+          "value": 5282000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "note": null
+        },
+        "total_debt": {
+          "value": 39370000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "note": "Long-term debt incl. current portion; no short-term borrowings reported. Excludes leases."
+        },
+        "equity": {
+          "value": 31198000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "StockholdersEquity",
+          "note": null
+        },
+        "total_assets": {
+          "value": 116576000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Assets",
+          "note": null
+        },
+        "operating_cash_flow": {
+          "value": 5333000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "note": null
+        },
+        "capex": {
+          "value": 2326000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "PaymentsToAcquireOtherPropertyPlantAndEquipment",
+          "note": null
+        }
+      },
+      "ratios": {
+        "gross_margin": {
+          "value": 0.8193,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "operating_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "missing",
+          "tag": null,
+          "note": "Input not available: operating income."
+        },
+        "net_margin": {
+          "value": 0.3736,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "free_cash_flow": {
+          "value": 3007000000.0,
+          "unit": "USD",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "revenue_yoy_q": {
+          "value": 0.5554,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "net_income_yoy_q": {
+          "value": 1.6807,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        }
+      }
+    },
+    {
+      "label": "FY2026 Q3",
+      "period_end": "2025-09-30",
+      "filed": "2026-10-29",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q3",
+      "line_items": {
+        "revenue": {
+          "value": 17601000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Revenues",
+          "note": null
+        },
+        "cost_of_revenue": {
+          "value": 3008000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CostOfGoodsAndServicesSold",
+          "note": null
+        },
+        "gross_profit": {
+          "value": 14593000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "note": "Revenue minus cost of revenue."
+        },
+        "operating_income": {
+          "value": null,
+          "unit": "USD",
+          "status": "missing",
+          "tag": null,
+          "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+        },
+        "net_income": {
+          "value": 5583000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetIncomeLoss",
+          "note": null
+        },
+        "eps_diluted": {
+          "value": 6.21,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareDiluted",
+          "note": null
+        },
+        "cash": {
+          "value": 9791900000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "note": null
+        },
+        "total_debt": {
+          "value": 40873600000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "note": "Long-term debt incl. current portion; no short-term borrowings reported. Excludes leases."
+        },
+        "equity": {
+          "value": 23793300000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "StockholdersEquity",
+          "note": null
+        },
+        "total_assets": {
+          "value": 114935400000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Assets",
+          "note": null
+        },
+        "operating_cash_flow": {
+          "value": 8835000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "note": "Derived as YTD (2025-09-30) minus prior YTD (2025-06-30)."
+        },
+        "capex": {
+          "value": 2087000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": "PaymentsToAcquireOtherPropertyPlantAndEquipment",
+          "note": "Derived as YTD (2025-09-30) minus prior YTD (2025-06-30)."
+        }
+      },
+      "ratios": {
+        "gross_margin": {
+          "value": 0.8291,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "operating_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "missing",
+          "tag": null,
+          "note": "Input not available: operating income."
+        },
+        "net_margin": {
+          "value": 0.3172,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "free_cash_flow": {
+          "value": 6748000000.0,
+          "unit": "USD",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "revenue_yoy_q": {
+          "value": 0.5387,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "net_income_yoy_q": {
+          "value": 4.7539,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        }
+      }
+    },
+    {
+      "label": "FY2026 Q2",
+      "period_end": "2025-06-30",
+      "filed": "2026-08-05",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q2",
+      "line_items": {
+        "revenue": {
+          "value": 15558000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Revenues",
+          "note": null
+        },
+        "cost_of_revenue": {
+          "value": 2448000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CostOfGoodsAndServicesSold",
+          "note": null
+        },
+        "gross_profit": {
+          "value": 13110000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "note": "Revenue minus cost of revenue."
+        },
+        "operating_income": {
+          "value": null,
+          "unit": "USD",
+          "status": "missing",
+          "tag": null,
+          "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+        },
+        "net_income": {
+          "value": 5661000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetIncomeLoss",
+          "note": null
+        },
+        "eps_diluted": {
+          "value": 6.29,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareDiluted",
+          "note": null
+        },
+        "cash": {
+          "value": 3375900000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "note": null
+        },
+        "total_debt": {
+          "value": 34180100000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "note": "Long-term debt incl. current portion; no short-term borrowings reported. Excludes leases."
+        },
+        "equity": {
+          "value": 18272900000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "StockholdersEquity",
+          "note": null
+        },
+        "total_assets": {
+          "value": 100922600000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Assets",
+          "note": null
+        },
+        "operating_cash_flow": {
+          "value": 3087000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "note": "Derived as YTD (2025-06-30) minus prior YTD (2025-03-31)."
+        },
+        "capex": {
+          "value": 1697000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": "PaymentsToAcquireOtherPropertyPlantAndEquipment",
+          "note": "Derived as YTD (2025-06-30) minus prior YTD (2025-03-31)."
+        }
+      },
+      "ratios": {
+        "gross_margin": {
+          "value": 0.8427,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "operating_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "missing",
+          "tag": null,
+          "note": "Input not available: operating income."
+        },
+        "net_margin": {
+          "value": 0.3639,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "free_cash_flow": {
+          "value": 1390000000.0,
+          "unit": "USD",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "revenue_yoy_q": {
+          "value": 0.3765,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "net_income_yoy_q": {
+          "value": 0.908,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        }
+      }
+    },
+    {
+      "label": "FY2026 Q1",
+      "period_end": "2025-03-31",
+      "filed": "2026-04-30",
+      "fiscal_year": 2026,
+      "fiscal_period": "Q1",
+      "line_items": {
+        "revenue": {
+          "value": 12729000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Revenues",
+          "note": null
+        },
+        "cost_of_revenue": {
+          "value": 2225000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CostOfGoodsAndServicesSold",
+          "note": null
+        },
+        "gross_profit": {
+          "value": 10504000000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "note": "Revenue minus cost of revenue."
+        },
+        "operating_income": {
+          "value": null,
+          "unit": "USD",
+          "status": "missing",
+          "tag": null,
+          "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+        },
+        "net_income": {
+          "value": 2759000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetIncomeLoss",
+          "note": null
+        },
+        "eps_diluted": {
+          "value": 3.06,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareDiluted",
+          "note": null
+        },
+        "cash": {
+          "value": 3093300000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "note": null
+        },
+        "total_debt": {
+          "value": 34499500000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "note": "Long-term debt incl. current portion; no short-term borrowings reported. Excludes leases."
+        },
+        "equity": {
+          "value": 15764800000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "StockholdersEquity",
+          "note": null
+        },
+        "total_assets": {
+          "value": 89388800000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Assets",
+          "note": null
+        },
+        "operating_cash_flow": {
+          "value": 1666000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "note": null
+        },
+        "capex": {
+          "value": 1510000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "PaymentsToAcquireOtherPropertyPlantAndEquipment",
+          "note": null
+        }
+      },
+      "ratios": {
+        "gross_margin": {
+          "value": 0.8252,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "operating_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "missing",
+          "tag": null,
+          "note": "Input not available: operating income."
+        },
+        "net_margin": {
+          "value": 0.2167,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "free_cash_flow": {
+          "value": 156000000.0,
+          "unit": "USD",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "revenue_yoy_q": {
+          "value": 0.4518,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "net_income_yoy_q": {
+          "value": 0.2301,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        }
+      }
+    },
+    {
+      "label": "FY2025 Q3",
+      "period_end": "2024-09-30",
+      "filed": "2025-10-30",
+      "fiscal_year": 2025,
+      "fiscal_period": "Q3",
+      "line_items": {
+        "revenue": {
+          "value": 11439100000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Revenues",
+          "note": null
+        },
+        "cost_of_revenue": {
+          "value": 2170800000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CostOfGoodsAndServicesSold",
+          "note": null
+        },
+        "gross_profit": {
+          "value": 9268300000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "note": "Revenue minus cost of revenue."
+        },
+        "operating_income": {
+          "value": null,
+          "unit": "USD",
+          "status": "missing",
+          "tag": null,
+          "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+        },
+        "net_income": {
+          "value": 970300000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetIncomeLoss",
+          "note": null
+        },
+        "eps_diluted": {
+          "value": 1.07,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareDiluted",
+          "note": null
+        },
+        "cash": {
+          "value": 3369000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "note": null
+        },
+        "total_debt": {
+          "value": 29045400000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "note": "Long-term debt incl. current portion; no short-term borrowings reported. Excludes leases."
+        },
+        "equity": {
+          "value": 14240000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "StockholdersEquity",
+          "note": null
+        },
+        "total_assets": {
+          "value": 75606900000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Assets",
+          "note": null
+        },
+        "operating_cash_flow": {
+          "value": 3711900000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "note": "Derived as YTD (2024-09-30) minus prior YTD (2024-06-30)."
+        },
+        "capex": {
+          "value": 1350700000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": "PaymentsToAcquireOtherPropertyPlantAndEquipment",
+          "note": "Derived as YTD (2024-09-30) minus prior YTD (2024-06-30)."
+        }
+      },
+      "ratios": {
+        "gross_margin": {
+          "value": 0.8102,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "operating_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "missing",
+          "tag": null,
+          "note": "Input not available: operating income."
+        },
+        "net_margin": {
+          "value": 0.0848,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "free_cash_flow": {
+          "value": 2361200000.0,
+          "unit": "USD",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "revenue_yoy_q": {
+          "value": 0.2043,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "net_income_yoy_q": {
+          "value": null,
+          "unit": "ratio",
+          "status": "not_meaningful",
+          "tag": null,
+          "note": "Prior-year net income is zero or negative, so growth is not meaningful."
+        }
+      }
+    },
+    {
+      "label": "FY2025 Q2",
+      "period_end": "2024-06-30",
+      "filed": "2025-08-07",
+      "fiscal_year": 2025,
+      "fiscal_period": "Q2",
+      "line_items": {
+        "revenue": {
+          "value": 11302800000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Revenues",
+          "note": null
+        },
+        "cost_of_revenue": {
+          "value": 2170200000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CostOfGoodsAndServicesSold",
+          "note": null
+        },
+        "gross_profit": {
+          "value": 9132600000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "note": "Revenue minus cost of revenue."
+        },
+        "operating_income": {
+          "value": null,
+          "unit": "USD",
+          "status": "missing",
+          "tag": null,
+          "note": "None of the tags in xbrl_tag_map.yaml is reported for this period."
+        },
+        "net_income": {
+          "value": 2967000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "NetIncomeLoss",
+          "note": null
+        },
+        "eps_diluted": {
+          "value": 3.28,
+          "unit": "USD/shares",
+          "status": "reported",
+          "tag": "EarningsPerShareDiluted",
+          "note": null
+        },
+        "cash": {
+          "value": 3223600000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "note": null
+        },
+        "total_debt": {
+          "value": 23730400000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": null,
+          "note": "Long-term debt incl. current portion; no short-term borrowings reported. Excludes leases."
+        },
+        "equity": {
+          "value": 13562000000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "StockholdersEquity",
+          "note": null
+        },
+        "total_assets": {
+          "value": 71874800000.0,
+          "unit": "USD",
+          "status": "reported",
+          "tag": "Assets",
+          "note": null
+        },
+        "operating_cash_flow": {
+          "value": 1466200000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "note": "Derived as YTD (2024-06-30) minus prior YTD (2024-03-31)."
+        },
+        "capex": {
+          "value": 1224800000.0,
+          "unit": "USD",
+          "status": "derived",
+          "tag": "PaymentsToAcquireOtherPropertyPlantAndEquipment",
+          "note": "Derived as YTD (2024-06-30) minus prior YTD (2024-03-31)."
+        }
+      },
+      "ratios": {
+        "gross_margin": {
+          "value": 0.808,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "operating_margin": {
+          "value": null,
+          "unit": "ratio",
+          "status": "missing",
+          "tag": null,
+          "note": "Input not available: operating income."
+        },
+        "net_margin": {
+          "value": 0.2625,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "free_cash_flow": {
+          "value": 241400000.0,
+          "unit": "USD",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "revenue_yoy_q": {
+          "value": 0.3598,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        },
+        "net_income_yoy_q": {
+          "value": 0.6827,
+          "unit": "ratio",
+          "status": "computed",
+          "tag": null,
+          "note": null
+        }
+      }
+    }
+  ]
+}

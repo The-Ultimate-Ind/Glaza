@@ -6,15 +6,27 @@ import argparse
 import functools
 import inspect
 import json
-import os
 import threading
 import uuid
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Any
 
-from .cache import add_ticker, cache_status, queue_ticker_for_scoring, remove_ticker
-from .config import ROOT, load_config, save_sec_contact_email
+from . import chat, insiders, market, screener_data
+from .cache import (
+    add_ticker,
+    backfill_historical_scores,
+    cache_status,
+    queue_ticker_for_scoring,
+    remove_ticker,
+)
+from .config import (
+    ROOT,
+    load_config,
+    local_settings_summary,
+    save_local_settings,
+    save_sec_contact_email,
+)
 from .fetch import SecClient
 from .filings import filing_dir, stored_filings
 from .jobs import Paths, list_jobs, now, read_json
@@ -26,7 +38,7 @@ from .sections import load_sections
 from .updates import check_for_new_filings
 
 WEB = ROOT / "web"
-MAX_BODY = 100_000
+MAX_BODY = 200_000
 WRITE_LOCK = threading.Lock()
 TASKS_LOCK = threading.Lock()
 TASKS: dict[str, dict[str, Any]] = {}
@@ -124,7 +136,6 @@ class Handler(SimpleHTTPRequestHandler):
         cfg, paths = load_config(), Paths()
         try:
             if self.path == "/api/status":
-                sec_email = os.environ.get("SEC_CONTACT_EMAIL") or cfg.sec.contact_email
                 scored_cos = 0
                 for t in cfg.universe.tickers:
                     p = OUTPUT / f"{t}.json"
@@ -139,7 +150,7 @@ class Handler(SimpleHTTPRequestHandler):
                         scored_cos += 1
                 self.reply(
                     {
-                        "api_version": 2,
+                        "api_version": 3,
                         "runner": cfg.llm.runner,
                         "scoring_model": cfg.ai.scoring_model or cfg.ai.api_model,
                         "jobs_waiting": len(list_jobs(paths)),
@@ -149,13 +160,12 @@ class Handler(SimpleHTTPRequestHandler):
                         "coverage": coverage(cfg.universe.tickers),
                         "companies_total": len(cfg.universe.tickers),
                         "companies_scored": scored_cos,
-                        "sec_email_configured": bool(sec_email),
-                        "sec_contact_email": sec_email,
                         "api_spent_usd": spent(paths),
                         "api_budget_usd": cfg.ai.max_api_usd,
                         "tickers": cfg.universe.tickers,
                         "sections": SECTION_IDS,
                         "cache": cache_status(cfg, paths),
+                        **local_settings_summary(cfg),
                     }
                 )
             elif self.path == "/api/cache":
@@ -235,6 +245,59 @@ class Handler(SimpleHTTPRequestHandler):
             if self.path == "/api/settings/sec-email":
                 saved = save_sec_contact_email(str(body.get("email") or ""))
                 self.reply({"sec_email_configured": True, "sec_contact_email": saved})
+                return
+            if self.path == "/api/settings/local":
+                summary = save_local_settings(body)
+                self.reply(summary)
+                return
+            if self.path == "/api/chat":
+                tickers_raw = body.get("tickers")
+                tickers = [str(t).strip().upper() for t in tickers_raw] if tickers_raw else None
+                res = chat.answer_question(
+                    question=str(body.get("question") or ""),
+                    tickers=tickers,
+                    mode=str(body.get("mode") or "research"),
+                    cfg=cfg,
+                    paths=paths,
+                    provider=str(body.get("provider") or "auto"),
+                    history=body.get("history") or [],
+                )
+                self.reply(res)
+                return
+            if self.path == "/api/market/refresh":
+                tickers_raw = body.get("tickers")
+                tickers = [str(t).strip().upper() for t in tickers_raw] if tickers_raw else None
+
+                def run_market(progress):
+                    progress("Fetching latest market prices & multiples…")
+                    res = market.refresh_all_market(cfg, tickers=tickers, refresh=True)
+                    screener_data.build_screener(cfg)
+                    return {"updated": len(res["companies"]), "errors": res["errors"]}
+
+                self.reply(spawn_background_task("market_refresh", run_market), 202)
+                return
+            if self.path == "/api/insiders/refresh":
+                tickers_raw = body.get("tickers")
+                tickers = [str(t).strip().upper() for t in tickers_raw] if tickers_raw else None
+
+                def run_insiders(progress):
+                    progress("Fetching & parsing SEC Form 4 XML filings…")
+                    res = insiders.export_all_insiders(cfg, tickers=tickers)
+                    screener_data.build_screener(cfg)
+                    return res
+
+                self.reply(spawn_background_task("insiders_refresh", run_insiders), 202)
+                return
+            if self.path == "/api/score/backfill":
+                tickers_raw = body.get("tickers")
+                tickers = [str(t).strip().upper() for t in tickers_raw] if tickers_raw else None
+                task = spawn_background_task(
+                    "backfill_scores",
+                    lambda progress: backfill_historical_scores(
+                        cfg, paths, tickers=tickers, progress=progress
+                    ),
+                )
+                self.reply(task, 202)
                 return
             if body.get("contact_email"):
                 save_sec_contact_email(str(body["contact_email"]))

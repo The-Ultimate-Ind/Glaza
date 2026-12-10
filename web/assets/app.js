@@ -1,5 +1,7 @@
 // Shared helpers for every Glaza page: data loading, formatting, page shell, tooltips.
 
+import { openSettingsModal } from "./settings.js";
+
 const DATA_DIR = "data/";
 
 export async function getJSON(path) {
@@ -7,8 +9,21 @@ export async function getJSON(path) {
   if (!res.ok) throw new Error(`Could not load ${path} (HTTP ${res.status})`);
   return res.json();
 }
+export async function getOptJSON(path) {
+  try {
+    const res = await fetch(DATA_DIR + path, { cache: "no-cache" });
+    return res.ok ? await res.json() : null;
+  } catch {
+    return null;
+  }
+}
 export const loadIndex = () => getJSON("index.json");
 export const loadCard = (ticker) => getJSON(`companies/${encodeURIComponent(ticker)}.json`);
+export const loadScreener = () => getOptJSON("screener.json");
+export const loadMarket = () => getOptJSON("market.json");
+export const loadQuarterly = (ticker) => getOptJSON(`quarterly/${encodeURIComponent(ticker)}.json`);
+export const loadInsiders = (ticker) => getOptJSON(`insiders/${encodeURIComponent(ticker)}.json`);
+export const loadDiff = (ticker) => getOptJSON(`diffs/${encodeURIComponent(ticker)}.json`);
 
 export function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, (c) =>
@@ -117,10 +132,15 @@ export function renderShell(active) {
 
   const nav = [
     ["index.html", "Companies", "home"],
+    ["screener.html", "Screener", "screener"],
     ["compare.html", "Compare", "compare"],
+    ["chat.html", "Research Chat", "chat"],
     ["measures.html", "Measures", "measures"],
     ["methodology.html", "Methodology", "methodology"],
   ];
+  const GEAR = `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="8" cy="8" r="2.2"/><path d="M8 1.5v1.4M8 13.1v1.4M1.5 8h1.4M13.1 8h1.4M3.4 3.4l1 1M11.6 11.6l1 1M12.6 3.4l-1 1M4.4 11.6l-1 1"/></svg>`;
   const header = document.createElement("header");
   header.className = "site-header";
   header.innerHTML = `<div class="container">
@@ -129,9 +149,18 @@ export function renderShell(active) {
       <nav class="nav" aria-label="Main">${nav.map(([href, label, id]) =>
         `<a href="${href}" ${id === active ? 'aria-current="page"' : ""}>${label}</a>`).join("")}
       </nav>
-      <button class="icon-btn" id="theme-toggle" type="button"></button>
+      <div class="header-tools">
+        <button class="icon-btn" id="settings-toggle" type="button" hidden title="Local API &amp; SEC settings" aria-label="API and SEC settings">${GEAR}</button>
+        <button class="icon-btn" id="theme-toggle" type="button"></button>
+      </div>
     </div>`;
   document.body.prepend(header);
+
+  const settingsBtn = header.querySelector("#settings-toggle");
+  settingsBtn?.addEventListener("click", () => openSettingsModal());
+  fetch("/api/status", { cache: "no-cache" }).then((r) => {
+    if (r.ok && settingsBtn) settingsBtn.hidden = false;
+  }).catch(() => {});
 
   const btn = header.querySelector("#theme-toggle");
   const paint = () => {

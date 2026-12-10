@@ -1,0 +1,2489 @@
+{
+  "ticker": "V",
+  "available": true,
+  "current_fiscal_year": 2026,
+  "previous_fiscal_year": 2025,
+  "generated_at": "2026-12-10T06:36:17+00:00",
+  "sections": {
+    "item_1a": {
+      "counts": {
+        "prev_paragraphs": 94,
+        "curr_paragraphs": 89,
+        "added": 54,
+        "removed": 59,
+        "modified": 22,
+        "unchanged": 13,
+        "churn_pct": 91.2
+      },
+      "added": [
+        {
+          "text": "In addition to the other information contained in this report, you should carefully consider the following material risk factors that could affect the Company’s business, financial condition, results of operations and/or stock price. The disclosures in this section reflect the Company’s current beliefs and opinions regarding factors that could materially and adversely affect the Company and its securities in the future. References to past events are provided by way of example only and are not intended to be a complete listing or a representation as to whether or not such factors have occurred in the past or their likelihood of occurring in the future."
+        },
+        {
+          "text": "The risks and uncertainties the Company faces are not limited to those described below. You should not consider any descriptions of these risk factors to be a complete set of all potential risks that could affect the Company. Additional risks and uncertainties not presently known to us or that we currently believe to be immaterial may also adversely affect the Company."
+        },
+        {
+          "text": "As a global payments technology company, we are subject to complex and evolving regulations governing our operations, including, but not limited to, authorization, clearing and settlement activities. Such regulations may increase in quantity, complexity and scope in response to, among other things, changes in the competitive landscape, emergence of new technologies and geopolitical developments. See Item 1—Government Regulation of this report for more information on the most significant areas of regulation affecting our business. These regulations, and their impact on us, our clients, and other third parties could limit our ability to enforce our payments system rules; require us to adopt new or modified rules; affect existing contractual arrangements; require us to maintain additional capital or financial resources; increase the complexity and cost of our operations or compliance; and adversely affect our financial condition."
+        },
+        {
+          "text": "We may also face differing rules and regulations across jurisdictions in areas such as interchange reimbursement rates, preferred routing, co-badging, domestic processing and localization requirements, currency conversion, point-of-sale transaction rules and practices, privacy, cybersecurity, resilience, data use and protection, licensing requirements and associated product technology. In addition, certain payment technologies and services (e.g., tokenization, push payments and cross-border money movement) and new capabilities in furtherance of our multi-year growth strategy may bring increased licensing, supervisory and compliance obligations. As a result, the Visa operating rules and our other contractual commitments may differ from country to country, state to state, or product to product. Complying with these regulations increases our costs and operational complexity, and reduces our revenue opportunities."
+        },
+        {
+          "text": "If widely varying regulations emerge worldwide, we may have difficulty rapidly adjusting our products, services, fees and other important aspects of our business to comply with regulatory requirements, including those related to anti-money laundering, anti-corruption, competition, money transfer services, privacy, cybersecurity, and trade and economic sanctions. Increasing fragmentation of regulatory requirements in these and other areas may further increase the complexity and cost of compliance and require us to make jurisdiction-specific changes to our products, services and business practices. We cannot guarantee that our practices will be deemed compliant by all applicable regulatory authorities. In the event our controls should fail or we are found to be out of compliance, we could be subject to monetary damages, civil and criminal penalties, litigation, investigations and proceedings and damage to our global brands and reputation."
+        },
+        {
+          "text": "Regulators worldwide are expanding their authority over the payments industry, including IRFs, MDRs, network fees, operating rules, and related practices. See Item 1—Government Regulation of this report for more information. Although we generally do not receive IRF revenue directly, IRFs are a key competitive factor that affects our overall payments volume and net revenue."
+        },
+        {
+          "text": "•U.S. Federal Reserve regulations cap U.S. debit IRFs for large issuers, and the Dodd-Frank Act restricts network exclusivity and preferred routing for debit and prepaid products. The Federal Reserve has recently"
+        },
+        {
+          "text": "taken actions to revisit its regulations that implement these aspects of the Dodd-Frank Act, including requiring issuers to ensure dual-network availability for ecommerce debit transactions and proposing further rate reductions with automatic biennial adjustments. Recent conflicting federal court decisions on the validity of Regulation II's interchange fee standard have created additional uncertainty and could result in a significantly lower interchange cap for debit transactions. Separately, Congress has reintroduced the Credit Card Competition Act (CCCA), legislation requiring, among other things, large issuers to offer routing choices for credit transactions. It remains unclear if the CCCA will gain sufficient traction to advance in the current Congress. States such as Illinois have enacted or are considering laws restricting how interchange is set and assessed and how payment transaction data may be used, potentially imposing significant compliance and operational costs, requiring significant changes to our systems and processes, and even potentially limiting the products and services we are able to offer in those states."
+        },
+        {
+          "text": "•EU’s Interchange Fee Regulation caps consumer credit and debit IRFs for transactions within the EEA. Member states may impose further reductions, and the European Commission (EC) may periodically reassess Interchange Fee Regulations, which could further lower caps or expand regulation to additional products, services and fees."
+        },
+        {
+          "text": "•Regulatory interest in cross-border interchange rates continues to grow and governments are using regulation to drive down MDR, which could negatively affect transaction economics. Our EC settlement in 2019, which was extended through 2029, limits certain cross-border IRFs within the EEA. Additional jurisdictions have adopted or proposed cross-border interchange caps or cross-border MDR regulations."
+        },
+        {
+          "text": "Certain regulators are reviewing or have passed requirements relating to network scheme and processing fees, including with respect to governance, reporting and transparency that could impose additional compliance burdens and competitive complexities where the requirements are not imposed evenly across all payment networks. For example, in 2024, the Greek Parliament limited acquirer fees for certain small ticket transactions in some seller categories for a period of three years. Separately, industry participants in multiple jurisdictions have sought regulatory or judicial intervention regarding our network rules, including restrictions on cross-border acquiring. Certain countries have enacted regulations permitting cross-border acquiring for ecommerce. Other countries require government pre-approval of network rule changes more broadly. Government regulation may also require us to permit competing networks to support our products, share intellectual property, meet onshore capital requirements, or accommodate other networks' branding on Visa-issued products."
+        },
+        {
+          "text": "In addition, regulatory developments in one jurisdiction or product category may be replicated elsewhere or extended to other products. Reduced IRFs may make our network less attractive to issuers and acquirers and may make other payment systems including closed-loop payment systems that connect directly with sellers and consumers more competitive. Issuers may respond by raising fees or reducing benefits to consumers, and acquirers may charge higher MDRs regardless of our IRFs, steering sellers and consumers toward alternative payment methods, all of which could harm our business and financial results."
+        },
+        {
+          "text": "Governments in numerous jurisdictions seek to strengthen domestic control over payments infrastructure and reduce reliance on international payment providers like Visa, through market access barriers, preferential domestic regulations, localization requirements and support for domestic systems. These measures impair the ability of international payments networks to compete and may prevent end-to-end transaction processing in certain markets."
+        },
+        {
+          "text": "•In China, UnionPay remains the predominant domestic processor and acceptance network for bank cards. The People’s Bank of China (PBOC) accepted our application to operate a Bank Card Clearing Institution (BCCI) in June 2020, and approved our Application to Prepare in October 2026, which permits us to begin formal preparations to establish a domestic BCCI. We must take additional steps, including obtaining further regulatory approval, before we can begin domestic bank card clearing operations. There can be no assurance that we will receive this approval, and its timing is uncertain. Co-badging and co-residency regulations limit our competitive position, and the PBOC is considering phasing out dual-branded cards as international licenses are issued. Even if we receive approval to begin operations, competition from UnionPay and alternative payment providers such as Alipay and WeChat Pay, which have rapidly expanded across ecommerce, offline and cross-border payments, poses significant challenges."
+        },
+        {
+          "text": "•Some regional blocs or countries have adopted or are considering restrictions on international and/or U.S. payment network participation in domestic and regional transaction processing, while some countries have mandated on-shore processing of domestic transactions or data localization. Failure to comply with localization mandates could impact our ability to do business in those markets."
+        }
+      ],
+      "removed": [
+        {
+          "text": "As a global payments technology company, we are subject to complex and evolving regulations that govern our operations. Such regulations may increase in quantity, complexity and scope in response to heightened geopolitical tensions. See Item 1—Government Regulation for more information on the most significant areas of regulation that affect our business. The impact of these regulations on us, our clients, and other third parties could limit our ability to enforce our payments system rules; require us to adopt new rules or change existing rules; affect our existing contractual arrangements; and increase our compliance costs. As discussed in more detail below, we may face differing rules and regulations in matters like interchange reimbursement rates, preferred routing, domestic processing and localization requirements, currency conversion, point-of-sale transaction rules and practices, privacy, data use and protection, licensing requirements and associated product technology. As a result, the Visa operating rules and our other contractual commitments may differ from country to country, state to state, or product to product. Complying with these and other regulations increases our costs and operational complexity, and reduces our revenue opportunities."
+        },
+        {
+          "text": "If widely varying regulations come into existence worldwide, we may have difficulty rapidly adjusting our products, services, fees and other important aspects of our business to comply with the regulations. Our compliance programs and policies are designed to support our compliance with a wide array of regulations and laws, such as regulations regarding anti-money laundering, anti-corruption, competition, money transfer services, privacy and sanctions, and we continually adjust our compliance programs as regulations evolve. However, we cannot guarantee that our practices will be deemed compliant by all applicable regulatory authorities. In the event our controls should fail or we are found to be out of compliance for other reasons, we could be subject to monetary damages, civil and criminal penalties, litigation, investigations and proceedings, and damage to our global brands and reputation."
+        },
+        {
+          "text": "Regulators around the world have been establishing or increasing their authority to regulate various aspects of the payments industry. See Item 1—Government Regulation for more information. In the U.S. and many other jurisdictions, we have historically set default IRFs. Even though we generally do not receive any revenue related to IRFs in a payment transaction (in the context of credit and debit transactions, those fees are paid by the acquirers to the issuers; the reverse is true for certain transactions like ATM transactions), IRFs are a factor on which we compete with other payments providers and are therefore an important determinant of the volume of transactions we process. Consequently, changes to these fees, whether voluntarily or by mandate, can substantially affect our overall payments volume and net revenue."
+        },
+        {
+          "text": "Interchange reimbursement fees, certain operating rules and related practices continue to be subject to increased government regulation globally, and regulatory authorities and central banks in a number of jurisdictions have reviewed or are reviewing these fees, rules and practices. For example:"
+        },
+        {
+          "text": "•Regulations adopted by the U.S. Federal Reserve cap the maximum U.S. debit interchange reimbursement rate received by large financial institutions at 21 cents plus 5 basis points per transaction, plus a possible fraud adjustment of 1 cent. Additionally, the Dodd-Frank Act limits issuers’ and payment networks’ ability to adopt network exclusivity and preferred routing in the debit and prepaid area, which also impacts our business. In response to seller requests, the Federal Reserve has recently taken actions to revisit its regulations that implement these aspects of the Dodd-Frank Act. For example, in October 2022, the Federal Reserve published a final rule effectively requiring issuers to ensure that at least two unaffiliated networks are available for routing ecommerce debit transactions by July 1, 2023. In October 2023, the Federal Reserve issued a proposal for comment that further lowers debit interchange rates, with a mechanism for automatic adjustment every two years. Finally, in August 2025, the District Court for the District of North Dakota ruled that the Federal Reserve exceeded its authority in implementing Regulation II, which sets debit card interchange fees. The court found the Federal Reserve improperly included various costs beyond what the Durbin Amendment allows, such as fraud losses, network fees and other fixed costs, when setting the debit interchange fee standard. As a result, the court vacated Regulation II’s debit interchange fee"
+        },
+        {
+          "text": "standard. Subsequently, however, the District Court in Kentucky ruled that the Federal Reserve acted within its discretion in setting the debit interchange cap. If the District Court of North Dakota’s decision is affirmed on appeal and ultimately prevails, it could potentially result in the Federal Reserve setting a significantly lower interchange cap for relevant debit transactions in the U.S. Separately, there continues to be interest in regulation of credit interchange fees and routing practices by members of Congress and state legislators. It is possible that the Credit Card Competition Act may be reintroduced in Congress or attempted to be offered as an amendment to unrelated legislation. Previous versions of the legislation were introduced in 2022 and 2023, and required among other things, that large issuing banks offer a choice of at least two unaffiliated networks over which electronic credit transactions may be processed. Finally, some states have passed or are considering passing laws that regulate how interchange can be set and assessed. For example, in May 2024, Illinois passed a law that restricts the assessment of interchange on the state tax and gratuity portions of a transaction, and restricts financial institutions and payment networks, among others, from using payment transaction data for any purpose other than facilitating or processing a transaction. While the Illinois law remains subject to legal challenge, if such laws are allowed to go into effect, they may also impose significant technical and compliance burdens on our business."
+        },
+        {
+          "text": "•In Europe, the EU’s IFR places an effective cap on consumer credit and consumer debit interchange fees for both domestic and cross-border transactions within the European Economic Area of 30 basis points and 20 basis points, respectively. EU member states have the ability to further reduce these interchange levels within their territories. The European Commission has announced its intention to conduct another impact assessment of the IFR, which could result in even lower caps on interchange rates and the expansion of regulation to other types of products, services and fees."
+        },
+        {
+          "text": "•Several countries in Latin America continue to explore regulatory measures against payments networks and have either adopted or are exploring interchange caps, including Argentina, Brazil, Chile and Costa Rica. In Asia Pacific, the Reserve Bank of Australia (RBA) which already regulates interchange, recently proposed reducing existing interchange caps on domestic credit and debit transactions and not allowing differential interchange treatment for consumer and commercial transactions. Similarly, in New Zealand, the Commerce Commission recently lowered existing caps on domestic credit transactions. Interchange is also regulated in certain countries in the Central and Eastern Europe, Middle East and Africa region, including the United Arab Emirates. Finally, many governments, including but not limited to governments in India, Costa Rica, and Turkey, are using regulation to further drive down MDR, which could negatively affect the economics of our transactions."
+        },
+        {
+          "text": "•While the focus of interchange and MDR regulation has primarily been on domestic rates, interest on cross-border rates has been growing. For example, we agreed to limit certain cross-border interchange rates in a settlement with the European Commission in 2019, which was extended through 2029. In 2020, Costa Rica became the first country to formally regulate cross-border interchange rates by regulation. In June 2022, the UK’s PSR initiated a market review focusing on post-Brexit increases in interchange rates for e-commerce transactions between the UK and Europe and is proposing to cap cross-border interchange on certain transactions in that geographic corridor. Most recently, in July 2025, New Zealand adopted interchange caps on cross-border transactions including commercial credit transactions. Australia has also proposed adopting caps for cross-border transactions. Cross-border MDR is also regulated in Costa Rica and Turkey."
+        },
+        {
+          "text": "•With increased lobbying by sellers and other industry participants, we are also beginning to see regulatory interest in network fees. For example, the UK’s PSR is conducting a market review into scheme and processing fees. In its interim report, the PSR indicated that it is reviewing possible remedies in the areas of governance, reporting and transparency, any of which, if adopted, could impose additional complexity and burdens on our business in the UK. Other regulators, for example, those in Australia, the EU, Chile and New Zealand have expressed an interest in network fees, including issues related to transparency. Finally, in 2024, the Greek Parliament limited acquirer fees for certain small ticket transactions in some seller categories for a period of three years."
+        },
+        {
+          "text": "•In addition, industry participants in some countries, including Argentina, Chile, Colombia, the Dominican Republic, Paraguay, Peru, South Africa and Turkey have sought intervention from competition regulators or filed claims relating to certain network rules, including Visa’s restrictions on cross-border acquiring. The Central Banks of Chile and the Dominican Republic recently enacted regulation that will permit cross-border acquiring for ecommerce transactions under certain conditions. Other countries, like Brazil, have adopted regulations that require us to seek government pre-approval for certain of our network rules, which could also impact the way we operate in those markets."
+        },
+        {
+          "text": "•Government regulations or pressure may also impact our rules and practices and require us to allow other payments networks to support Visa products or services, to have the other networks’ functionality or brand marks on our products, or to share our intellectual property with other networks. In addition, the EU’s requirement to separate scheme and processing adds costs and impacts the execution of our commercial, innovation and product strategies."
+        },
+        {
+          "text": "•We are also subject to central bank oversight in a growing number of countries, including Brazil, India, the UK and within the EU. In several jurisdictions, we have been designated as a “systemically important payment system.” Some countries with existing oversight frameworks are looking to further enhance their regulatory powers, while regulators in other jurisdictions are considering or adopting approaches based on these regulatory principles. For example, in October 2023, VisaNet was designated as a prominent payment system in Canada. These types of designations generally result in oversight of authorization, clearing and settlement activities, including policies, procedures and requirements related to governance, client and seller access to our payment systems, reporting, cybersecurity, processing infrastructure, capital and/or credit risk management. We could also be required to adopt policies and practices designed to mitigate settlement and liquidity risks, including increased requirements to maintain sufficient levels of capital and financial resources locally, as well as localized risk management or governance."
+        },
+        {
+          "text": "•As innovations in payment technology have enabled us to expand into new products and services, they have also expanded the potential scope of regulatory influence. For instance, new products and capabilities, including tokenization, push payments and cross-border money movement solutions could bring increased licensing or authorization requirements in the countries where the product or capability is offered. Furthermore, certain portions of our business are regulated as payment institutions or as money transmitters, subjecting us to various licensing, supervisory and other requirements. As we continue to expand our capabilities and offerings in furtherance of our multi-year growth strategy, we will need to obtain new types of licenses. These licenses could result in increased supervisory and compliance obligations that are distinct from the obligations we are subject to in our capacity as a payment card network."
+        },
+        {
+          "text": "Regulators around the world increasingly take note of each other’s approaches to regulating the payments industry. Consequently, development in one jurisdiction may influence regulatory approaches in another. The risks created by a new law, regulation or regulatory outcome in one jurisdiction have the potential to be replicated and to negatively affect our business in another jurisdiction or in other product offerings. For example, our settlement with the European Commission on cross-border interchange rates has drawn attention from some regulators in other parts of the world. Similarly, new regulations involving one product offering may prompt regulators to extend the regulations to other product offerings. For example, credit payments could become subject to similar regulation as debit payments (or vice versa). The RBA initially capped credit interchange, but subsequently capped debit interchange as well."
+        }
+      ],
+      "modified": [
+        {
+          "similarity": 0.474,
+          "before": "Increased scrutiny and regulation of the global payments industry, including with respect to interchange reimbursement fees, merchant discount rates, operating rules, risk management protocols and other related practices, could harm our business.",
+          "after": "Increased scrutiny and regulation of fees, operating rules and related practices of the global payments industry, could harm our business.",
+          "segments": [
+            [
+              "eq",
+              "Increased scrutiny and regulation of"
+            ],
+            [
+              "ins",
+              "fees, operating rules and related practices of"
+            ],
+            [
+              "eq",
+              "the global payments industry,"
+            ],
+            [
+              "del",
+              "including with respect to interchange reimbursement fees, merchant discount rates, operating rules, risk management protocols and other related practices,"
+            ],
+            [
+              "eq",
+              "could harm our business."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.483,
+          "before": "The security measures and procedures we, our financial institution and seller clients, other sellers and third-party service providers in the payments ecosystem have in place to protect sensitive consumer data and other information may not be implemented effectively, may differ in scope and complexity across different ecosystem participants, or may not be successful or sufficient to counter all data security breaches, cyber incidents and attacks or system failures. In some cases, the mitigation efforts may be dependent on third parties who may not follow the required contractual standards, who may not be able to timely patch vulnerabilities or fix security defects, or whose hardware, software or network services may be subject to error, defect, delay, outage or lack appropriate security measures to prevent breaches or data exfiltration incidents. Cyber incidents and attacks can have cascading impacts that unfold with increasing speed across our internal networks and systems and those of our partners and clients.",
+          "after": "The security measures and procedures we, our financial institution and seller clients, other sellers and third-party service providers in the payments ecosystem have in place to protect sensitive consumer data and other information may not be implemented effectively, may differ in scope and complexity across ecosystem participants, or may not be successful or sufficient to counter all data security breaches, cyber incidents and attacks or system failures. In some cases, the mitigation efforts may depend on third parties who may not adhere to required contractual standards, who may not be able to timely patch vulnerabilities or fix security defects, or whose hardware, software or network services may be subject to error, defect, delay, outage or lack appropriate security measures to prevent breaches or data exfiltration incidents. Any such transition may not be completed before relevant threats become operational, and our interconnectedness with third parties who may be slower to adopt such protections could further increase vulnerability to data compromises. Cyber incidents and attacks and other technology incidents can have cascading impacts that unfold with increasing speed across our internal networks and systems and those of our partners and clients.",
+          "segments": [
+            [
+              "eq",
+              "The security measures and procedures we, our financial institution and seller clients, other sellers and third-party service providers in the payments ecosystem have in place to protect sensitive consumer data and other information may not be implemented effectively, may differ in scope and complexity across"
+            ],
+            [
+              "del",
+              "different"
+            ],
+            [
+              "eq",
+              "ecosystem participants, or may not be successful or sufficient to counter all data security breaches, cyber incidents and attacks or system failures. In some cases, the mitigation efforts may"
+            ],
+            [
+              "del",
+              "be dependent"
+            ],
+            [
+              "ins",
+              "depend"
+            ],
+            [
+              "eq",
+              "on third parties who may not"
+            ],
+            [
+              "del",
+              "follow the"
+            ],
+            [
+              "ins",
+              "adhere to"
+            ],
+            [
+              "eq",
+              "required contractual standards, who may not be able to timely patch vulnerabilities or fix security defects, or whose hardware, software or network services may be subject to error, defect, delay, outage or lack appropriate security measures to prevent breaches or data exfiltration incidents."
+            ],
+            [
+              "ins",
+              "Any such transition may not be completed before relevant threats become operational, and our interconnectedness with third parties who may be slower to adopt such protections could further increase vulnerability to data compromises."
+            ],
+            [
+              "eq",
+              "Cyber incidents and attacks"
+            ],
+            [
+              "ins",
+              "and other technology incidents"
+            ],
+            [
+              "eq",
+              "can have cascading impacts that unfold with increasing speed across our internal networks and systems and those of our partners and clients."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.501,
+          "before": "Our cybersecurity and processing systems, as well as those of financial institutions, sellers and third-party service providers, have experienced and may continue to experience errors, interruptions, delays or damage from a number of causes including but not limited to, hardware, software and network failures, computer viruses, ransomware, malware or other destructive software, use of AI technologies by bad actors, internal design, manual or user errors, advanced or persistent cyber attacks, social engineering threats, such as phishing or deepfake schemes, including those using synthetic media, insider threats, terrorism, political tensions, war or other military conflicts, or civil unrest, security breaches of our physical premises, workplace violence or wrongdoing, catastrophic events, natural disasters, severe weather conditions and other effects from climate change. Because the tactics, techniques and procedures used to obtain unauthorized access, or to disable or degrade systems change frequently, have become increasingly more complex and sophisticated, and may be difficult to detect for periods of time, we may not anticipate these acts or respond adequately or timely. For example, cybercriminals have increasingly demonstrated advanced capabilities, such as use of zero-day vulnerabilities, and rapid integration of new technology such as GenAI are being used by threat actors to create sophisticated attacks that are increasingly automated, targeted and more difficult to defend against. Our own use and deployment of GenAI technologies could expand our cybersecurity attack surface, increasing exposure to breaches, fraud, unauthorized transactions and other vulnerabilities. In addition, third-party suppliers of hardware and infrastructure that operate our data centers and support employee productivity could be impacted by supply chain disruptions, such as manufacturing, shipping delays, and service disruption due to cyber attacks. An extended supply chain or service disruption could also impact processing or delivery of technology services. Moreover, due to the interconnectivity and complexity of information systems and their reliance on common systems, software and vendors, disruptions or degradations have had, and will likely continue to have, wide-reaching consequences, including the potential to disrupt the overall financial system and other key systems in the global economy. Such attacks and breaches have resulted and may continue to result in fraudulent activity and financial losses to Visa’s financial institution clients, sellers or third-party service providers.",
+          "after": "Our cybersecurity and processing systems, as well as those of financial institutions, sellers and third-party service providers, have experienced and may continue to experience errors, interruptions, delays or damage from a number of causes including but not limited to, hardware, software and network failures, updates and migrations to new technology and platforms, software and network releases or enhancements, computer viruses, ransomware, malware or other destructive software, use of emerging technologies by bad actors, internal design, manual or user errors, advanced or persistent cyber attacks, social engineering threats, such as phishing or deepfake schemes, including those using synthetic media, insider threats, terrorism, political tensions, war or other military conflicts, or civil unrest, security breaches of our physical premises, workplace violence or wrongdoing, catastrophic events, natural disasters, severe weather conditions and other effects from climate change. Because the tactics, techniques",
+          "segments": [
+            [
+              "eq",
+              "Our cybersecurity and processing systems, as well as those of financial institutions, sellers and third-party service providers, have experienced and may continue to experience errors, interruptions, delays or damage from a number of causes including but not limited to, hardware, software and network failures,"
+            ],
+            [
+              "ins",
+              "updates and migrations to new technology and platforms, software and network releases or enhancements,"
+            ],
+            [
+              "eq",
+              "computer viruses, ransomware, malware or other destructive software, use of"
+            ],
+            [
+              "del",
+              "AI"
+            ],
+            [
+              "ins",
+              "emerging"
+            ],
+            [
+              "eq",
+              "technologies by bad actors, internal design, manual or user errors, advanced or persistent cyber attacks, social engineering threats, such as phishing or deepfake schemes, including those using synthetic media, insider threats, terrorism, political tensions, war or other military conflicts, or civil unrest, security breaches of our physical premises, workplace violence or wrongdoing, catastrophic events, natural disasters, severe weather conditions and other effects from climate change. Because the tactics, techniques"
+            ],
+            [
+              "del",
+              "and procedures used to obtain unauthorized access, or to disable or degrade systems change frequently, have become increasingly more complex and sophisticated, and may be difficult to detect for periods of time, we may not anticipate these acts or respond adequately or timely. For example, cybercriminals have increasingly demonstrated advanced capabilities, such as use of zero-day vulnerabilities, and rapid integration of new technology such as GenAI are being used by threat actors to create sophisticated attacks that are increasingly automated, targeted and more difficult to defend against. Our own use and deployment of GenAI technologies could expand our cybersecurity attack surface, increasing exposure to breaches, fraud, unauthorized transactions and other vulnerabilities. In addition, third-party suppliers of hardware and infrastructure that operate our data centers and support employee productivity could be impacted by supply chain disruptions, such as manufacturing, shipping delays, and service disruption due to cyber attacks. An extended supply chain or service disruption could also impact processing or delivery of technology services. Moreover, due to the interconnectivity and complexity of information systems and their reliance on common systems, software and vendors, disruptions or degradations have had, and will likely continue to have, wide-reaching consequences, including the potential to disrupt the overall financial system and other key systems in the global economy. Such attacks and breaches have resulted and may continue to result in fraudulent activity and financial losses to Visa’s financial institution clients, sellers or third-party service providers."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.508,
+          "before": "We indemnify issuers and acquirers for settlement losses they may suffer due to the failure of another issuer or acquirer to honor its settlement obligations in accordance with the Visa operating rules. This indemnification creates settlement risk for us due to the timing difference between the date of a payment transaction and the date of subsequent settlement. Our indemnification exposure is generally limited to the amount of unsettled Visa card payment transactions at any point in time and any subsequent amounts that may fall due to adjustments for previously processed transactions. In addition, changes in the credit standing of our clients or concurrent settlement failures or insolvencies involving more than one of our largest clients, several of our smaller clients, significant sponsor banks through which non-financial institutions participate in the Visa network, or systemic operational",
+          "after": "We indemnify issuers and acquirers for settlement losses they may suffer due to the failure of another issuer or acquirer to honor its settlement obligations in accordance with the Visa operating rules. This indemnification creates settlement risk for us due to the difference in timing between the payment transaction date and subsequent",
+          "segments": [
+            [
+              "eq",
+              "We indemnify issuers and acquirers for settlement losses they may suffer due to the failure of another issuer or acquirer to honor its settlement obligations in accordance with the Visa operating rules. This indemnification creates settlement risk for us due to the"
+            ],
+            [
+              "ins",
+              "difference in"
+            ],
+            [
+              "eq",
+              "timing"
+            ],
+            [
+              "del",
+              "difference"
+            ],
+            [
+              "eq",
+              "between the"
+            ],
+            [
+              "del",
+              "date of a"
+            ],
+            [
+              "eq",
+              "payment transaction"
+            ],
+            [
+              "ins",
+              "date"
+            ],
+            [
+              "eq",
+              "and"
+            ],
+            [
+              "del",
+              "the date of"
+            ],
+            [
+              "eq",
+              "subsequent"
+            ],
+            [
+              "del",
+              "settlement. Our indemnification exposure is generally limited to the amount of unsettled Visa card payment transactions at any point in time and any subsequent amounts that may fall due to adjustments for previously processed transactions. In addition, changes in the credit standing of our clients or concurrent settlement failures or insolvencies involving more than one of our largest clients, several of our smaller clients, significant sponsor banks through which non-financial institutions participate in the Visa network, or systemic operational"
+            ]
+          ]
+        },
+        {
+          "similarity": 0.536,
+          "before": "More than half of our net revenue is earned outside the U.S. In addition, international cross-border transaction revenue represents a significant part of our net revenue and is an important part of our growth strategy. Our net revenue is dependent on the volume and number of payment transactions made by consumers, governments, and businesses whose spending patterns may be affected by economic, political, market, health and social events or conditions. Adverse macroeconomic conditions within the U.S. or internationally, including but not limited to recessions, inflation, rising interest rates, increase in tariff rates, high unemployment, currency fluctuations, actual or anticipated large-scale defaults or failures, rising energy prices, a slowdown or disruption of global trade, trade retaliation, government shutdowns, and reduced consumer, small business, government, and corporate spending, have a direct impact on international commerce. Our business depends on the smooth functioning of international financial systems and the free flow of commerce across borders. Any restrictions on the activities of multinational businesses, disruptions to global trade, or deterioration in international relations could materially and adversely affect our payments volume, transactions, client relationships, and net revenue. Any events or conditions that impair the functioning of the financial markets, tighten the credit market, or lead to a downgrade of our current credit rating could increase our future borrowing costs and impair our ability to access the capital and credit markets on favorable terms, which could affect our liquidity and capital resources, or significantly increase our cost of capital. Furthermore, in efforts to deal with adverse macroeconomic conditions, governments may introduce new or additional initiatives or requests to reduce or eliminate payment fees or other costs. In an overall soft global economy, such pricing measures could result in additional financial pressures on our business.",
+          "after": "More than half of our net revenue is earned outside the U.S., and international cross-border transaction revenue represents a significant part of our net revenue and growth strategy. Our net revenue is dependent on the volume and number of payment transactions made by consumers, governments and businesses whose spending patterns may be affected by economic, political, market, health and social events or conditions. Adverse macroeconomic conditions within the U.S. or internationally, including but not limited to recessions, inflation, rising interest rates, increased tariff rates, high unemployment, currency fluctuations, actual or anticipated large-scale defaults or failures, rising energy prices, slowdowns or disruptions in global trade, trade retaliation, government shutdowns, and reduced consumer, small business, government and corporate spending, have a direct impact on international commerce. Our business depends on the smooth functioning of international financial systems and the free flow of cross-border commerce. Restrictions on multinational business activities, disruptions to global trade or deterioration in international relations could materially and adversely affect our payments volume, transactions, client relationships and net revenue. Events or conditions that impair the functioning of the financial markets, tighten credit markets or lead to a downgrade of our credit rating could increase our borrowing costs and impair our ability to access the capital and credit markets on favorable terms, which could adversely affect our liquidity, capital resources or cost of capital. In addition, governments responding to adverse macroeconomic conditions may introduce initiatives or requirements to reduce or eliminate payment fees or other costs, which could create additional financial pressures on our business.",
+          "segments": [
+            [
+              "eq",
+              "More than half of our net revenue is earned outside the"
+            ],
+            [
+              "del",
+              "U.S. In addition,"
+            ],
+            [
+              "ins",
+              "U.S., and"
+            ],
+            [
+              "eq",
+              "international cross-border transaction revenue represents a significant part of our net revenue and"
+            ],
+            [
+              "del",
+              "is an important part of our"
+            ],
+            [
+              "eq",
+              "growth strategy. Our net revenue is dependent on the volume and number of payment transactions made by consumers,"
+            ],
+            [
+              "del",
+              "governments,"
+            ],
+            [
+              "ins",
+              "governments"
+            ],
+            [
+              "eq",
+              "and businesses whose spending patterns may be affected by economic, political, market, health and social events or conditions. Adverse macroeconomic conditions within the U.S. or internationally, including but not limited to recessions, inflation, rising interest rates,"
+            ],
+            [
+              "del",
+              "increase in"
+            ],
+            [
+              "ins",
+              "increased"
+            ],
+            [
+              "eq",
+              "tariff rates, high unemployment, currency fluctuations, actual or anticipated large-scale defaults or failures, rising energy prices,"
+            ],
+            [
+              "del",
+              "a slowdown"
+            ],
+            [
+              "ins",
+              "slowdowns"
+            ],
+            [
+              "eq",
+              "or"
+            ],
+            [
+              "del",
+              "disruption of"
+            ],
+            [
+              "ins",
+              "disruptions in"
+            ],
+            [
+              "eq",
+              "global trade, trade retaliation, government shutdowns, and reduced consumer, small business,"
+            ],
+            [
+              "del",
+              "government,"
+            ],
+            [
+              "ins",
+              "government"
+            ],
+            [
+              "eq",
+              "and corporate spending, have a direct impact on international commerce. Our business depends on the smooth functioning of international financial systems and the free flow of"
+            ],
+            [
+              "del",
+              "commerce across borders. Any restrictions"
+            ],
+            [
+              "ins",
+              "cross-border commerce. Restrictions"
+            ],
+            [
+              "eq",
+              "on"
+            ],
+            [
+              "del",
+              "the activities of"
+            ],
+            [
+              "eq",
+              "multinational"
+            ],
+            [
+              "del",
+              "businesses,"
+            ],
+            [
+              "ins",
+              "business activities,"
+            ],
+            [
+              "eq",
+              "disruptions to global"
+            ],
+            [
+              "del",
+              "trade,"
+            ],
+            [
+              "ins",
+              "trade"
+            ],
+            [
+              "eq",
+              "or deterioration in international relations could materially and adversely affect our payments volume, transactions, client"
+            ],
+            [
+              "del",
+              "relationships,"
+            ],
+            [
+              "ins",
+              "relationships"
+            ],
+            [
+              "eq",
+              "and net revenue."
+            ],
+            [
+              "del",
+              "Any events"
+            ],
+            [
+              "ins",
+              "Events"
+            ],
+            [
+              "eq",
+              "or conditions that impair the functioning of the financial markets, tighten"
+            ],
+            [
+              "del",
+              "the"
+            ],
+            [
+              "eq",
+              "credit"
+            ],
+            [
+              "del",
+              "market,"
+            ],
+            [
+              "ins",
+              "markets"
+            ],
+            [
+              "eq",
+              "or lead to a downgrade of our"
+            ],
+            [
+              "del",
+              "current"
+            ],
+            [
+              "eq",
+              "credit rating could increase our"
+            ],
+            [
+              "del",
+              "future"
+            ],
+            [
+              "eq",
+              "borrowing costs and impair our ability to access the capital and credit markets on favorable terms, which could"
+            ],
+            [
+              "ins",
+              "adversely"
+            ],
+            [
+              "eq",
+              "affect our"
+            ],
+            [
+              "del",
+              "liquidity and"
+            ],
+            [
+              "ins",
+              "liquidity,"
+            ],
+            [
+              "eq",
+              "capital"
+            ],
+            [
+              "del",
+              "resources,"
+            ],
+            [
+              "ins",
+              "resources"
+            ],
+            [
+              "eq",
+              "or"
+            ],
+            [
+              "del",
+              "significantly increase our"
+            ],
+            [
+              "eq",
+              "cost of capital."
+            ],
+            [
+              "del",
+              "Furthermore, in efforts"
+            ],
+            [
+              "ins",
+              "In addition, governments responding"
+            ],
+            [
+              "eq",
+              "to"
+            ],
+            [
+              "del",
+              "deal with"
+            ],
+            [
+              "eq",
+              "adverse macroeconomic"
+            ],
+            [
+              "del",
+              "conditions, governments"
+            ],
+            [
+              "ins",
+              "conditions"
+            ],
+            [
+              "eq",
+              "may introduce"
+            ],
+            [
+              "del",
+              "new or additional"
+            ],
+            [
+              "eq",
+              "initiatives or"
+            ],
+            [
+              "del",
+              "requests"
+            ],
+            [
+              "ins",
+              "requirements"
+            ],
+            [
+              "eq",
+              "to reduce or eliminate payment fees or other"
+            ],
+            [
+              "del",
+              "costs. In an overall soft global economy, such pricing measures"
+            ],
+            [
+              "ins",
+              "costs, which"
+            ],
+            [
+              "eq",
+              "could"
+            ],
+            [
+              "del",
+              "result in"
+            ],
+            [
+              "ins",
+              "create"
+            ],
+            [
+              "eq",
+              "additional financial pressures on our business."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.632,
+          "before": "•the economic, political, regulatory and compliance risks associated with our acquisitions, joint ventures or strategic investments, including when entering into a new business or operating in new regions or countries. For more information on regulatory risks, please see Item 1—Government Regulation and Item 1A—Regulatory Risks above;",
+          "after": "•economic, political, regulatory and compliance risks, including when entering into new businesses, regions or countries. See Item 1—Government Regulation and Item 1A—Regulatory Risks of this report for more information on regulatory risks;",
+          "segments": [
+            [
+              "del",
+              "•the economic,"
+            ],
+            [
+              "ins",
+              "•economic,"
+            ],
+            [
+              "eq",
+              "political, regulatory and compliance"
+            ],
+            [
+              "del",
+              "risks associated with our acquisitions, joint ventures or strategic investments,"
+            ],
+            [
+              "ins",
+              "risks,"
+            ],
+            [
+              "eq",
+              "including when entering into"
+            ],
+            [
+              "del",
+              "a"
+            ],
+            [
+              "eq",
+              "new"
+            ],
+            [
+              "del",
+              "business or operating in new"
+            ],
+            [
+              "ins",
+              "businesses,"
+            ],
+            [
+              "eq",
+              "regions or countries."
+            ],
+            [
+              "del",
+              "For more information on regulatory risks, please see"
+            ],
+            [
+              "ins",
+              "See"
+            ],
+            [
+              "eq",
+              "Item 1—Government Regulation and Item 1A—Regulatory Risks"
+            ],
+            [
+              "del",
+              "above;"
+            ],
+            [
+              "ins",
+              "of this report for more information on regulatory risks;"
+            ]
+          ]
+        },
+        {
+          "similarity": 0.647,
+          "before": "We rely in part on sellers and their relationships with our clients or their agents to maintain and expand the use and acceptance of Visa products. Certain sellers and seller-affiliated groups have been exerting their influence in the global payments system in certain jurisdictions, such as the U.S., Australia, Canada and Europe, to attempt to lower acceptance costs paid by sellers to acquirers or their agents to accept payment products or services, by lobbying for new legislation, seeking regulatory intervention, filing lawsuits and in some cases, surcharging or refusing to accept Visa products. If they are successful in their efforts, we may face increased compliance and litigation expenses, issuers may decrease their issuance of our products, and consumer usage of our products could be adversely impacted. For example, in the U.S., certain stakeholders have raised concerns regarding how payment security standards and rules may impact debit routing choice and the cost of payment card acceptance. U.S. seller-affiliated groups and processors have expressed concerns regarding the EMV certification process and the roles of industry bodies such as EMVCo and the Payment Card Industry Security Standards Council in the development of payment card standards. Moreover, many sellers have advocated for lower acceptance costs in the form of reduced interchange rates, which could result in some issuers eliminating or reducing their promotion or use of Visa’s products and services, eliminating or reducing cardholder benefits such as rewards programs, or charging account holders increased or new fees for using Visa-branded products, all of which could negatively impact Visa’s payments volume and related revenue. Finally, some sellers and processors have advocated for changes to industry practices and Visa acceptance requirements at the point of sale, including the ability for sellers to accept only certain types of Visa products, to mandate only PIN authenticated transactions, to differentiate or steer among Visa product types issued by different financial institutions, and to impose surcharges on consumers presenting Visa products as their form of payment. A number of the issues flagged in this risk factor are subject to pending litigation. For more information, please see Note 20—Legal Matters to our consolidated financial statements included in Item 8 of this report. If successful, these efforts could adversely impact consumers’ usage of our products and decrease our overall payments volume and net revenue, lead to regulatory enforcement and/or litigation that increases our compliance and litigation expenses, and ultimately harm our business.",
+          "after": "We rely in part on sellers and their relationships with our clients or their agents to maintain and expand the use and acceptance of Visa products. In certain jurisdictions, including the U.S., Australia, Canada and Europe, sellers and seller-affiliated groups have exerted significant influence in the global payments system to lower acceptance costs paid by sellers to acquirers or their agents to accept payment products or services by lobbying for new legislation, seeking regulatory intervention, filing lawsuits and in some cases, surcharging or refusing to accept Visa products. If these efforts succeed, we may face increased compliance and litigation expenses, issuers may decrease their issuance of our products, and consumer usage of our products could be adversely impacted. For example, in the U.S., certain stakeholders have raised concerns regarding how payment security standards and rules may impact debit routing choice and the cost of payment card acceptance. Seller-affiliated groups and processors have also expressed concerns regarding the Europay, Mastercard and Visa (EMV) certification process and the roles of industry bodies such as EMVCo and the Payment Card Industry Security Standards Council in developing payment card standards. Moreover, many sellers have advocated for lower acceptance costs in the form of reduced interchange rates, which could lead some issuers to eliminate or reduce their promotion or use of Visa’s products and services, eliminate or reduce cardholder benefits such as rewards programs, or impose increased or new fees on account holders, all of which could negatively impact our payments volume and related revenue. In addition, some sellers and processors have advocated for changes to industry practices and Visa acceptance requirements at the point of sale, including the ability for sellers to accept only certain types of Visa products, to mandate only PIN authenticated transactions, to differentiate or steer among Visa product types issued by different financial institutions, and to impose surcharges on consumers presenting Visa products as their form of payment. A number of the issues flagged in this risk factor are subject to pending litigation. For more information, please see Note 20—Legal Matters to our consolidated financial statements included in Item 8 of this report. If successful, these efforts could adversely impact consumer usage of our products, decrease our overall payments volume and net revenue, lead to regulatory enforcement and/or litigation that increases our compliance and litigation expenses, and ultimately harm our business.",
+          "segments": [
+            [
+              "eq",
+              "We rely in part on sellers and their relationships with our clients or their agents to maintain and expand the use and acceptance of Visa products."
+            ],
+            [
+              "del",
+              "Certain"
+            ],
+            [
+              "ins",
+              "In certain jurisdictions, including the U.S., Australia, Canada and Europe,"
+            ],
+            [
+              "eq",
+              "sellers and seller-affiliated groups have"
+            ],
+            [
+              "del",
+              "been exerting their"
+            ],
+            [
+              "ins",
+              "exerted significant"
+            ],
+            [
+              "eq",
+              "influence in the global payments system"
+            ],
+            [
+              "del",
+              "in certain jurisdictions, such as the U.S., Australia, Canada and Europe, to attempt"
+            ],
+            [
+              "eq",
+              "to lower acceptance costs paid by sellers to acquirers or their agents to accept payment products or"
+            ],
+            [
+              "del",
+              "services,"
+            ],
+            [
+              "ins",
+              "services"
+            ],
+            [
+              "eq",
+              "by lobbying for new legislation, seeking regulatory intervention, filing lawsuits and in some cases, surcharging or refusing to accept Visa products. If"
+            ],
+            [
+              "del",
+              "they are successful in their efforts,"
+            ],
+            [
+              "ins",
+              "these efforts succeed,"
+            ],
+            [
+              "eq",
+              "we may face increased compliance and litigation expenses, issuers may decrease their issuance of our products, and consumer usage of our products could be adversely impacted. For example, in the U.S., certain stakeholders have raised concerns regarding how payment security standards and rules may impact debit routing choice and the cost of payment card acceptance."
+            ],
+            [
+              "del",
+              "U.S. seller-affiliated"
+            ],
+            [
+              "ins",
+              "Seller-affiliated"
+            ],
+            [
+              "eq",
+              "groups and processors have"
+            ],
+            [
+              "ins",
+              "also"
+            ],
+            [
+              "eq",
+              "expressed concerns regarding the"
+            ],
+            [
+              "del",
+              "EMV"
+            ],
+            [
+              "ins",
+              "Europay, Mastercard and Visa (EMV)"
+            ],
+            [
+              "eq",
+              "certification process and the roles of industry bodies such as EMVCo and the Payment Card Industry Security Standards Council in"
+            ],
+            [
+              "del",
+              "the development of"
+            ],
+            [
+              "ins",
+              "developing"
+            ],
+            [
+              "eq",
+              "payment card standards. Moreover, many sellers have advocated for lower acceptance costs in the form of reduced interchange rates, which could"
+            ],
+            [
+              "del",
+              "result in"
+            ],
+            [
+              "ins",
+              "lead"
+            ],
+            [
+              "eq",
+              "some issuers"
+            ],
+            [
+              "del",
+              "eliminating"
+            ],
+            [
+              "ins",
+              "to eliminate"
+            ],
+            [
+              "eq",
+              "or"
+            ],
+            [
+              "del",
+              "reducing"
+            ],
+            [
+              "ins",
+              "reduce"
+            ],
+            [
+              "eq",
+              "their promotion or use of Visa’s products and services,"
+            ],
+            [
+              "del",
+              "eliminating"
+            ],
+            [
+              "ins",
+              "eliminate"
+            ],
+            [
+              "eq",
+              "or"
+            ],
+            [
+              "del",
+              "reducing"
+            ],
+            [
+              "ins",
+              "reduce"
+            ],
+            [
+              "eq",
+              "cardholder benefits such as rewards programs, or"
+            ],
+            [
+              "del",
+              "charging account holders"
+            ],
+            [
+              "ins",
+              "impose"
+            ],
+            [
+              "eq",
+              "increased or new fees"
+            ],
+            [
+              "del",
+              "for using Visa-branded products,"
+            ],
+            [
+              "ins",
+              "on account holders,"
+            ],
+            [
+              "eq",
+              "all of which could negatively impact"
+            ],
+            [
+              "del",
+              "Visa’s"
+            ],
+            [
+              "ins",
+              "our"
+            ],
+            [
+              "eq",
+              "payments volume and related revenue."
+            ],
+            [
+              "del",
+              "Finally,"
+            ],
+            [
+              "ins",
+              "In addition,"
+            ],
+            [
+              "eq",
+              "some sellers and processors have advocated for changes to industry practices and Visa acceptance requirements at the point of sale, including the ability for sellers to accept only certain types of Visa products, to mandate only PIN authenticated transactions, to differentiate or steer among Visa product types issued by different financial institutions, and to impose surcharges on consumers presenting Visa products as their form of payment. A number of the issues flagged in this risk factor are subject to pending litigation. For more information, please see Note 20—Legal Matters to our consolidated financial statements included in Item 8 of this report. If successful, these efforts could adversely impact"
+            ],
+            [
+              "del",
+              "consumers’"
+            ],
+            [
+              "ins",
+              "consumer"
+            ],
+            [
+              "eq",
+              "usage of our"
+            ],
+            [
+              "del",
+              "products and"
+            ],
+            [
+              "ins",
+              "products,"
+            ],
+            [
+              "eq",
+              "decrease our overall payments volume and net revenue, lead to regulatory enforcement and/or litigation that increases our compliance and litigation expenses, and ultimately harm our business."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.66,
+          "before": "Although their voting rights are limited, holders of our class B-1, B-2 and C common stock and, in certain specified circumstances, holders of our series A, B and C preferred stock, can vote on certain significant transactions. With respect to our class B-1, B-2 and C common stock, these transactions include a proposed consolidation or merger, a decision to exit our core payments business and any other vote required under Delaware law. With respect to our series A, B and C preferred stock, voting rights are limited to proposed consolidations or mergers in which holders of the series A, B and C preferred stock would receive shares of stock or other equity securities with preferences, rights and privileges that are not substantially identical to the preferences, rights and privileges of the applicable series of preferred stock; or, in the case of series B and C preferred stock, holders would receive securities, cash or other property that is different from what our class A common shareholders would receive. Because the holders of classes of capital stock other than class A common stock are our current and former financial institution clients, they may have interests that diverge from our class A common shareholders. As a result, the holders of these classes of capital stock may not have the same incentive to approve a corporate action that may be favorable to the holders of class A common stock, and their interests may otherwise conflict with interests of our class A common shareholders.",
+          "after": "Holders of our class B and C common stock and, in certain specified circumstances, holders of our series A, B and C preferred stock, can vote on certain significant transactions. With respect to our class B and C common stock, these transactions include a proposed consolidation or merger, a decision to exit our core payments business and any other vote required under Delaware law. With respect to our series A, B and C preferred stock, voting rights are limited to proposed consolidations or mergers in which holders of the series A, B and C preferred stock would receive shares of stock or other equity securities with preferences, rights and privileges that are not substantially identical to the preferences, rights and privileges of the applicable series of preferred stock; or, in the case of series B and C preferred stock, holders would receive securities, cash or other property that is different from what our class A common shareholders would receive. Because the holders of classes of capital stock other than class A",
+          "segments": [
+            [
+              "del",
+              "Although their voting rights are limited, holders"
+            ],
+            [
+              "ins",
+              "Holders"
+            ],
+            [
+              "eq",
+              "of our class"
+            ],
+            [
+              "del",
+              "B-1, B-2"
+            ],
+            [
+              "ins",
+              "B"
+            ],
+            [
+              "eq",
+              "and C common stock and, in certain specified circumstances, holders of our series A, B and C preferred stock, can vote on certain significant transactions. With respect to our class"
+            ],
+            [
+              "del",
+              "B-1, B-2"
+            ],
+            [
+              "ins",
+              "B"
+            ],
+            [
+              "eq",
+              "and C common stock, these transactions include a proposed consolidation or merger, a decision to exit our core payments business and any other vote required under Delaware law. With respect to our series A, B and C preferred stock, voting rights are limited to proposed consolidations or mergers in which holders of the series A, B and C preferred stock would receive shares of stock or other equity securities with preferences, rights and privileges that are not substantially identical to the preferences, rights and privileges of the applicable series of preferred stock; or, in the case of series B and C preferred stock, holders would receive securities, cash or other property that is different from what our class A common shareholders would receive. Because the holders of classes of capital stock other than class A"
+            ],
+            [
+              "del",
+              "common stock are our current and former financial institution clients, they may have interests that diverge from our class A common shareholders. As a result, the holders of these classes of capital stock may not have the same incentive to approve a corporate action that may be favorable to the holders of class A common stock, and their interests may otherwise conflict with interests of our class A common shareholders."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.667,
+          "before": "Our financial institution clients and sellers can reassess their commitments to us at any time or develop their own competitive services. While we have certain contractual protections, our clients, including some of our largest clients, generally have flexibility to issue non-Visa products. In certain circumstances, our financial institution clients may decide to terminate our contractual relationship on relatively short notice without paying significant early termination fees. Because a significant portion of our net revenue is concentrated among our largest clients, the loss of business from any one of these larger clients could harm our business, results of operations and financial condition. For more information, please see Note 14—Segment Information to our consolidated financial statements included in Item 8 of this report. It may also be difficult or costly for us to acquire or conduct business with financial institutions or sellers that have longstanding exclusive, or nearly exclusive, relationships with our competitors. These financial institutions or sellers may be more successful and may grow more quickly than our existing clients or sellers. If there is a consolidation or acquisition of one or more of our largest clients or co-brand partners by a financial institution client or seller with a strong relationship with one of our competitors, it could result in our business shifting to a competitor, which could put us at a competitive disadvantage and harm our business.",
+          "after": "Our financial institution clients and sellers can reassess their commitments to us at any time or develop their own competing products and services. While we have certain contractual protections, our clients, including some of our largest clients, generally have flexibility to issue non-Visa products. In certain circumstances, our financial institution clients may terminate our contractual relationship on relatively short notice without paying significant early termination fees. Because a significant portion of our net revenue is concentrated among our largest clients, the loss of business from any one of them could materially harm our business, results of operations and financial condition. For more information, please see Note 14—Segment Information to our consolidated financial statements",
+          "segments": [
+            [
+              "eq",
+              "Our financial institution clients and sellers can reassess their commitments to us at any time or develop their own"
+            ],
+            [
+              "del",
+              "competitive"
+            ],
+            [
+              "ins",
+              "competing products and"
+            ],
+            [
+              "eq",
+              "services. While we have certain contractual protections, our clients, including some of our largest clients, generally have flexibility to issue non-Visa products. In certain circumstances, our financial institution clients may"
+            ],
+            [
+              "del",
+              "decide to"
+            ],
+            [
+              "eq",
+              "terminate our contractual relationship on relatively short notice without paying significant early termination fees. Because a significant portion of our net revenue is concentrated among our largest clients, the loss of business from any one of"
+            ],
+            [
+              "del",
+              "these larger clients"
+            ],
+            [
+              "ins",
+              "them"
+            ],
+            [
+              "eq",
+              "could"
+            ],
+            [
+              "ins",
+              "materially"
+            ],
+            [
+              "eq",
+              "harm our business, results of operations and financial condition. For more information, please see Note 14—Segment Information to our consolidated financial statements"
+            ],
+            [
+              "del",
+              "included in Item 8 of this report. It may also be difficult or costly for us to acquire or conduct business with financial institutions or sellers that have longstanding exclusive, or nearly exclusive, relationships with our competitors. These financial institutions or sellers may be more successful and may grow more quickly than our existing clients or sellers. If there is a consolidation or acquisition of one or more of our largest clients or co-brand partners by a financial institution client or seller with a strong relationship with one of our competitors, it could result in our business shifting to a competitor, which could put us at a competitive disadvantage and harm our business."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.711,
+          "before": "The talents and efforts of our employees, particularly our key management, are vital to our success. The market for highly skilled workers and leaders in our industry, especially in fintech, technology, AI, cybersecurity and other specialized areas, is extremely competitive. Our management team has significant industry experience and would be difficult to replace. We may be unable to retain them or to attract, hire or retain other highly qualified employees, particularly if we do not offer employment terms that are competitive with the rest of the labor market. Ongoing changes in laws and policies regarding immigration, travel and work authorizations have made it more difficult for employees to work in, or transfer among, jurisdictions in which we have operations and could continue to impair our ability to attract, hire and retain qualified employees. Failure to attract, hire, develop, motivate and retain highly qualified employee talent, especially in light of changing worker expectations and talent marketplace variability; to adequately address potential increased scrutiny of our talent-related programs and initiatives; to develop and implement an adequate succession plan for the management team; or to maintain our strong corporate culture of fostering innovation and collaboration could impact our workforce development goals, impact our ability to achieve our business objectives, and adversely affect our business and our future success.",
+          "after": "The talents and efforts of our employees, particularly our key members of management, are vital to our success. The market for highly skilled workers and leaders in our industry, especially in fintech, technology, AI, cybersecurity and other specialized areas, is extremely competitive. Our management team has significant industry experience and would be difficult to replace. We may be unable to retain them or to attract, hire or retain other highly qualified employees, particularly if we do not offer employment terms that are competitive with the broader labor market. Ongoing changes in laws and policies regarding immigration, travel and work authorizations have made it more difficult for employees to work in, or transfer among, jurisdictions in which we operate and could continue to impair our ability to attract, hire and retain qualified talent.",
+          "segments": [
+            [
+              "eq",
+              "The talents and efforts of our employees, particularly our key"
+            ],
+            [
+              "ins",
+              "members of"
+            ],
+            [
+              "eq",
+              "management, are vital to our success. The market for highly skilled workers and leaders in our industry, especially in fintech, technology, AI, cybersecurity and other specialized areas, is extremely competitive. Our management team has significant industry experience and would be difficult to replace. We may be unable to retain them or to attract, hire or retain other highly qualified employees, particularly if we do not offer employment terms that are competitive with the"
+            ],
+            [
+              "del",
+              "rest of the"
+            ],
+            [
+              "ins",
+              "broader"
+            ],
+            [
+              "eq",
+              "labor market. Ongoing changes in laws and policies regarding immigration, travel and work authorizations have made it more difficult for employees to work in, or transfer among, jurisdictions in which we"
+            ],
+            [
+              "del",
+              "have operations"
+            ],
+            [
+              "ins",
+              "operate"
+            ],
+            [
+              "eq",
+              "and could continue to impair our ability to attract, hire and retain qualified"
+            ],
+            [
+              "del",
+              "employees. Failure to attract, hire, develop, motivate and retain highly qualified employee talent, especially in light of changing worker expectations and talent marketplace variability; to adequately address potential increased scrutiny of our talent-related programs and initiatives; to develop and implement an adequate succession plan for the management team; or to maintain our strong corporate culture of fostering innovation and collaboration could impact our workforce development goals, impact our ability to achieve our business objectives, and adversely affect our business and our future success."
+            ],
+            [
+              "ins",
+              "talent."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.731,
+          "before": "•failure to obtain the necessary government or other approvals at all, on a timely basis or without the imposition of burdensome conditions or restrictions;",
+          "after": "•failure to obtain the necessary government or other approvals at all, on a timely basis or without the imposition of burdensome conditions or restrictions, including as a result of increased scrutiny with respect to antitrust, national security and other considerations;",
+          "segments": [
+            [
+              "eq",
+              "•failure to obtain the necessary government or other approvals at all, on a timely basis or without the imposition of burdensome conditions or"
+            ],
+            [
+              "del",
+              "restrictions;"
+            ],
+            [
+              "ins",
+              "restrictions, including as a result of increased scrutiny with respect to antitrust, national security and other considerations;"
+            ]
+          ]
+        },
+        {
+          "similarity": 0.748,
+          "before": "We are subject to numerous litigation matters, investigations, claims, examinations, information gathering requests, subpoenas, government and regulatory proceedings asserted by civil litigants, governments and enforcement bodies investigating or alleging, among other things, violations of competition and antitrust law, consumer protection law, privacy law and intellectual property law (these are referred to as “actions” in this section). Details of the most significant actions we face are described more fully in Note 20—Legal Matters to our consolidated financial statements included in Item 8 of this report. These actions are inherently uncertain, expensive and disruptive to our operations. In the event we are found liable or reach a settlement in any action, particularly in a large class action lawsuit, such as one involving an antitrust claim entitling the plaintiff to treble damages in the U.S., or we incur liability arising from a government investigation, we may be required to pay significant awards or judgments, settlements, costs or fines. In addition, settlement terms, judgments, orders, pressures or events in or resulting from actions have impacted and may continue to impact our business by creating uncertainty for our business or by influencing or requiring us to modify, among other things, the default interchange reimbursement rates we set, the Visa operating rules or the way in which we enforce those rules, our fees or pricing, or the way we do business. These actions or their outcomes may also influence regulators, investigators, governments or civil litigants in the same or other jurisdictions, which may lead to additional actions against Visa. Finally, we are required",
+          "after": "We are subject to numerous litigation matters, investigations, claims, examinations, information gathering requests, subpoenas, government and regulatory proceedings asserted by civil litigants, as well as governments and enforcement bodies investigating or alleging, among other things, violations of competition and antitrust law, consumer protection law, privacy law and intellectual property law (these are referred to as “actions” in this section). Details of the most significant actions we face are described more fully in Note 20—Legal Matters to our consolidated financial statements included in Item 8 of this report. Regardless of the merit of particular claims, defending against litigation or responding to government investigations can be inherently uncertain, expensive and disruptive to our operations. In the event we are found liable or reach a settlement in any action, particularly in a large class action lawsuit, such as one involving an antitrust claim entitling the plaintiff to treble damages in the U.S., or we incur liability arising from a government investigation, we may be required to pay significant awards or judgments, settlements, costs or fines. In addition, settlement terms, judgments, orders, pressures or events in or resulting from actions have impacted and may continue to impact our business by creating uncertainty for our business or by influencing or requiring us to modify, among other things, the default IRFs we set, the Visa operating rules or the way in which we enforce those rules, our fees or pricing, or the way we do business. These actions or their outcomes may also influence regulators, investigators, governments or civil litigants in the same or other jurisdictions, which may lead to additional actions against Visa. Finally, we are required by some of our commercial",
+          "segments": [
+            [
+              "eq",
+              "We are subject to numerous litigation matters, investigations, claims, examinations, information gathering requests, subpoenas, government and regulatory proceedings asserted by civil litigants,"
+            ],
+            [
+              "ins",
+              "as well as"
+            ],
+            [
+              "eq",
+              "governments and enforcement bodies investigating or alleging, among other things, violations of competition and antitrust law, consumer protection law, privacy law and intellectual property law (these are referred to as “actions” in this section). Details of the most significant actions we face are described more fully in Note 20—Legal Matters to our consolidated financial statements included in Item 8 of this report."
+            ],
+            [
+              "del",
+              "These actions are"
+            ],
+            [
+              "ins",
+              "Regardless of the merit of particular claims, defending against litigation or responding to government investigations can be"
+            ],
+            [
+              "eq",
+              "inherently uncertain, expensive and disruptive to our operations. In the event we are found liable or reach a settlement in any action, particularly in a large class action lawsuit, such as one involving an antitrust claim entitling the plaintiff to treble damages in the U.S., or we incur liability arising from a government investigation, we may be required to pay significant awards or judgments, settlements, costs or fines. In addition, settlement terms, judgments, orders, pressures or events in or resulting from actions have impacted and may continue to impact our business by creating uncertainty for our business or by influencing or requiring us to modify, among other things, the default"
+            ],
+            [
+              "del",
+              "interchange reimbursement rates"
+            ],
+            [
+              "ins",
+              "IRFs"
+            ],
+            [
+              "eq",
+              "we set, the Visa operating rules or the way in which we enforce those rules, our fees or pricing, or the way we do business. These actions or their outcomes may also influence regulators, investigators, governments or civil litigants in the same or other jurisdictions, which may lead to additional actions against Visa. Finally, we are required"
+            ],
+            [
+              "ins",
+              "by some of our commercial"
+            ]
+          ]
+        },
+        {
+          "similarity": 0.759,
+          "before": "Furthermore, as a global financial services company, Visa is increasingly subject to complex, varied, and rapidly evolving cybersecurity regulations and cyber incident reporting requirements across numerous jurisdictions. For example, governments around the world have recently passed or are considering new critical infrastructure cybersecurity laws and regulations, some of which may apply to Visa. With the often short timeframes required for cyber incident reporting, there is a risk that Visa or its third-party service providers will fail to meet the reporting deadlines for any given incident. It may take considerable time for us to investigate and evaluate the full impact of cyber incidents, particularly for sophisticated attacks. These factors may inhibit our ability to provide prompt, full and reliable information about the cyber incident to our clients, partners and regulators, as well as to the public. In the event we are found to be out of compliance, we could be subject to monetary damages, civil and criminal penalties, litigation, investigations and proceedings, and damage to our reputation and brand.",
+          "after": "Furthermore, as a global financial services company, Visa is increasingly subject to complex, varied, and rapidly evolving cybersecurity regulations and cyber incident reporting requirements across numerous jurisdictions. For example, governments around the world have recently passed or are considering new critical infrastructure cybersecurity laws and regulations, some of which may apply to Visa. Any single incident may require parallel notifications to data protection authorities, cyber authorities and law enforcement, often with differing reporting thresholds, deadlines and formats. With the often short timeframes required for cyber incident reporting, there is a risk that Visa or its third-party service providers will fail to meet the reporting deadlines and requirements for any given incident. It may take considerable time for us to investigate and evaluate the full impact of cyber incidents, particularly for sophisticated attacks. These factors may inhibit our ability to provide prompt, full and reliable",
+          "segments": [
+            [
+              "eq",
+              "Furthermore, as a global financial services company, Visa is increasingly subject to complex, varied, and rapidly evolving cybersecurity regulations and cyber incident reporting requirements across numerous jurisdictions. For example, governments around the world have recently passed or are considering new critical infrastructure cybersecurity laws and regulations, some of which may apply to Visa."
+            ],
+            [
+              "ins",
+              "Any single incident may require parallel notifications to data protection authorities, cyber authorities and law enforcement, often with differing reporting thresholds, deadlines and formats."
+            ],
+            [
+              "eq",
+              "With the often short timeframes required for cyber incident reporting, there is a risk that Visa or its third-party service providers will fail to meet the reporting deadlines"
+            ],
+            [
+              "ins",
+              "and requirements"
+            ],
+            [
+              "eq",
+              "for any given incident. It may take considerable time for us to investigate and evaluate the full impact of cyber incidents, particularly for sophisticated attacks. These factors may inhibit our ability to provide prompt, full and reliable"
+            ],
+            [
+              "del",
+              "information about the cyber incident to our clients, partners and regulators, as well as to the public. In the event we are found to be out of compliance, we could be subject to monetary damages, civil and criminal penalties, litigation, investigations and proceedings, and damage to our reputation and brand."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.784,
+          "before": "Our brand is globally recognized and is a key asset of our business. We believe that our clients and their account holders associate our brand with acceptance, security, convenience, speed and reliability. Our success depends in large part on our ability to maintain the value of our brand and reputation of our products and services in the payments ecosystem, elevate the brand through new and existing products, services and partnerships, and uphold our corporate reputation. The popularity of products that we have developed in partnership with technology companies and financial institutions as well as government actions that mandate other networks to process Visa-branded card transactions may have the potential to cause brand disintermediation at the point of sale, in ecommerce and mobile channels, and decrease the presence of our brand. Our brand reputation may also be negatively impacted by a number of factors, including authorization, clearing and settlement service disruptions; data security breaches; compliance failures by Visa, including by our employees, agents, clients, partners or suppliers; failure to meet expectations of our clients, consumers or other stakeholders; negative perception of our industry, the industries of our clients, Visa-accepting sellers, or our clients’ customers and agents, including third-party payments providers; ill-perceived actions or affiliations by clients, partners or other third parties, such as sponsorship or co-brand partners; and fraudulent, or illegal activities using our payment products or services, and which we may not always be in a position to detect and/or prevent from occurring over our network. Our brand could also be negatively impacted when our products are used to facilitate payment for legal, but controversial, products and services, including adult content, firearms and gambling activities. Additionally, these risks could be exacerbated if our financial institution partners and/or sellers fail to maintain necessary controls to ensure the legality of these transactions, if any legal liability associated with such goods or services is extended to ancillary participants in the value chain like payments networks, or if our network and industry become entangled in political or social debates concerning such legal, but controversial, commerce. If we are unable to maintain our reputation, the value of our brand may be impaired, which could harm our relationships with clients, account holders, employees, prospective employees, governments and the public, as well as impact our business.",
+          "after": "Our brand is globally recognized and is a key asset of our business. We believe that our clients and their account holders associate our brand with acceptance, security, convenience, speed, reliability and trust. Our success depends in large part on our ability to maintain and enhance the value of our brand, uphold the reputation of our products and services in the payments ecosystem, and elevate our brand through new and existing products, services and partnerships. The popularity of products we have developed in partnership with technology companies and financial institutions as well as government actions that mandate other networks to process Visa-branded card transactions, may cause brand disintermediation at the point of sale, in ecommerce and mobile channels, and decrease the presence and visibility of our brand. Our brand and reputation may also be negatively impacted by a number of factors, including authorization, clearing and settlement service disruptions; data security breaches; compliance failures by Visa or by our employees, agents, clients, partners or suppliers; failure to meet expectations of our clients, consumers or other stakeholders; negative perception of our industry, the industries of our clients, Visa-accepting sellers, or our clients’ customers and agents, including third-party payments providers; ill-perceived actions or affiliations by clients, partners or other third parties, such as sponsorship or co-brand partners; and fraudulent, or illegal activities using our payment products or services, and which we may not always be in a position to detect and/or prevent from occurring over our network. Our brand could also be negatively impacted when our products are used to facilitate payment for legal, but controversial, products and services, including adult content, firearms and gambling activities. Negative developments in these or other high-risk merchant categories may, by association, harm our reputation or result in greater public, regulatory, or legislative scrutiny, as well as litigation. The actions we or our customers take related to these industries could be viewed negatively and result in retaliatory actions. Additionally, these risks could be exacerbated if our financial institution partners and/or sellers fail to maintain necessary controls to ensure the legality of these transactions, if any legal liability associated with such goods or services is extended to ancillary participants in the value chain like payments networks, or if our network and industry become entangled in political or social debates concerning such legally permissible, but controversial, commerce. If we are unable to maintain our reputation, the value of our brand may be impaired, which could harm our relationships with clients, sellers, account holders, employees, prospective employees, governments and the public, and materially affect our business.",
+          "segments": [
+            [
+              "eq",
+              "Our brand is globally recognized and is a key asset of our business. We believe that our clients and their account holders associate our brand with acceptance, security, convenience,"
+            ],
+            [
+              "del",
+              "speed"
+            ],
+            [
+              "ins",
+              "speed, reliability"
+            ],
+            [
+              "eq",
+              "and"
+            ],
+            [
+              "del",
+              "reliability."
+            ],
+            [
+              "ins",
+              "trust."
+            ],
+            [
+              "eq",
+              "Our success depends in large part on our ability to maintain"
+            ],
+            [
+              "ins",
+              "and enhance"
+            ],
+            [
+              "eq",
+              "the value of our"
+            ],
+            [
+              "del",
+              "brand and"
+            ],
+            [
+              "ins",
+              "brand, uphold the"
+            ],
+            [
+              "eq",
+              "reputation of our products and services in the payments ecosystem,"
+            ],
+            [
+              "ins",
+              "and"
+            ],
+            [
+              "eq",
+              "elevate"
+            ],
+            [
+              "del",
+              "the"
+            ],
+            [
+              "ins",
+              "our"
+            ],
+            [
+              "eq",
+              "brand through new and existing products, services and"
+            ],
+            [
+              "del",
+              "partnerships, and uphold our corporate reputation."
+            ],
+            [
+              "ins",
+              "partnerships."
+            ],
+            [
+              "eq",
+              "The popularity of products"
+            ],
+            [
+              "del",
+              "that"
+            ],
+            [
+              "eq",
+              "we have developed in partnership with technology companies and financial institutions as well as government actions that mandate other networks to process Visa-branded card"
+            ],
+            [
+              "del",
+              "transactions"
+            ],
+            [
+              "ins",
+              "transactions,"
+            ],
+            [
+              "eq",
+              "may"
+            ],
+            [
+              "del",
+              "have the potential to"
+            ],
+            [
+              "eq",
+              "cause brand disintermediation at the point of sale, in ecommerce and mobile channels, and decrease the presence"
+            ],
+            [
+              "ins",
+              "and visibility"
+            ],
+            [
+              "eq",
+              "of our brand. Our brand"
+            ],
+            [
+              "ins",
+              "and"
+            ],
+            [
+              "eq",
+              "reputation may also be negatively impacted by a number of factors, including authorization, clearing and settlement service disruptions; data security breaches; compliance failures by"
+            ],
+            [
+              "del",
+              "Visa, including"
+            ],
+            [
+              "ins",
+              "Visa or"
+            ],
+            [
+              "eq",
+              "by our employees, agents, clients, partners or suppliers; failure to meet expectations of our clients, consumers or other stakeholders; negative perception of our industry, the industries of our clients, Visa-accepting sellers, or our clients’ customers and agents, including third-party payments providers; ill-perceived actions or affiliations by clients, partners or other third parties, such as sponsorship or co-brand partners; and fraudulent, or illegal activities using our payment products or services, and which we may not always be in a position to detect and/or prevent from occurring over our network. Our brand could also be negatively impacted when our products are used to facilitate payment for legal, but controversial, products and services, including adult content, firearms and gambling activities."
+            ],
+            [
+              "ins",
+              "Negative developments in these or other high-risk merchant categories may, by association, harm our reputation or result in greater public, regulatory, or legislative scrutiny, as well as litigation. The actions we or our customers take related to these industries could be viewed negatively and result in retaliatory actions."
+            ],
+            [
+              "eq",
+              "Additionally, these risks could be exacerbated if our financial institution partners and/or sellers fail to maintain necessary controls to ensure the legality of these transactions, if any legal liability associated with such goods or services is extended to ancillary participants in the value chain like payments networks, or if our network and industry become entangled in political or social debates concerning such"
+            ],
+            [
+              "del",
+              "legal,"
+            ],
+            [
+              "ins",
+              "legally permissible,"
+            ],
+            [
+              "eq",
+              "but controversial, commerce. If we are unable to maintain our reputation, the value of our brand may be impaired, which could harm our relationships with clients,"
+            ],
+            [
+              "ins",
+              "sellers,"
+            ],
+            [
+              "eq",
+              "account holders, employees, prospective employees, governments and the public,"
+            ],
+            [
+              "del",
+              "as well as impact"
+            ],
+            [
+              "ins",
+              "and materially affect"
+            ],
+            [
+              "eq",
+              "our business."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.786,
+          "before": "In addition, we face intense competitive pressure on the prices we charge our financial institution clients. In certain regions, we are increasingly facing competition from RTP networks, other payment facilitators offering lower pricing, and government involvement in domestic and cross-border payments. In order to stay competitive, we may need to adjust our pricing or offer incentives to our clients to grow payments volume, enter new market segments, adapt to regulatory changes, and expand their use and acceptance of Visa products and services. These include up-front cash payments, fee discounts, rebates, credits, performance-based incentives, marketing and other support payments that impact our net revenue and profitability. In addition, we offer incentives to certain sellers and acquirers to encourage them to route transactions to Visa. Pressures on pricing, incentives, fee discounts and rebates could moderate our growth. If we are not able to implement cost containment and productivity initiatives in other areas of our business or grow our volume in other ways to offset or absorb the financial impact of these incentives, fee discounts and rebates, it may harm our net revenue and profits.",
+          "after": "We also face intense competitive pressure on the prices we charge our financial institution clients. In certain regions, we increasingly compete with RTP networks, other payment facilitators offering lower pricing, and government-sponsored domestic and cross-border payment initiatives. To remain competitive, we may need to adjust our pricing or offer incentives to our clients to maintain or grow payments volume, enter new market segments, adapt to regulatory changes, and expand their use and acceptance of Visa products and services. These include up-front cash payments, fee discounts, rebates, performance-based incentives, marketing and other support payments, all of which impact our net revenue and profitability. We may also offer incentives to certain sellers and acquirers to encourage them to route transactions to Visa. Continued pressures on pricing, incentives, fee discounts and rebates could moderate our growth. If we are unable to implement cost containment and productivity initiatives or grow volume in other areas to offset or absorb the financial impact of these incentives, it may adversely affect our net revenue and profits.",
+          "segments": [
+            [
+              "del",
+              "In addition, we"
+            ],
+            [
+              "ins",
+              "We also"
+            ],
+            [
+              "eq",
+              "face intense competitive pressure on the prices we charge our financial institution clients. In certain regions, we"
+            ],
+            [
+              "del",
+              "are"
+            ],
+            [
+              "eq",
+              "increasingly"
+            ],
+            [
+              "del",
+              "facing competition from"
+            ],
+            [
+              "ins",
+              "compete with"
+            ],
+            [
+              "eq",
+              "RTP networks, other payment facilitators offering lower pricing, and"
+            ],
+            [
+              "del",
+              "government involvement in"
+            ],
+            [
+              "ins",
+              "government-sponsored"
+            ],
+            [
+              "eq",
+              "domestic and cross-border"
+            ],
+            [
+              "del",
+              "payments. In order to stay"
+            ],
+            [
+              "ins",
+              "payment initiatives. To remain"
+            ],
+            [
+              "eq",
+              "competitive, we may need to adjust our pricing or offer incentives to our clients to"
+            ],
+            [
+              "ins",
+              "maintain or"
+            ],
+            [
+              "eq",
+              "grow payments volume, enter new market segments, adapt to regulatory changes, and expand their use and acceptance of Visa products and services. These include up-front cash payments, fee discounts, rebates,"
+            ],
+            [
+              "del",
+              "credits,"
+            ],
+            [
+              "eq",
+              "performance-based incentives, marketing and other support"
+            ],
+            [
+              "del",
+              "payments that"
+            ],
+            [
+              "ins",
+              "payments, all of which"
+            ],
+            [
+              "eq",
+              "impact our net revenue and profitability."
+            ],
+            [
+              "del",
+              "In addition, we"
+            ],
+            [
+              "ins",
+              "We may also"
+            ],
+            [
+              "eq",
+              "offer incentives to certain sellers and acquirers to encourage them to route transactions to Visa."
+            ],
+            [
+              "del",
+              "Pressures"
+            ],
+            [
+              "ins",
+              "Continued pressures"
+            ],
+            [
+              "eq",
+              "on pricing, incentives, fee discounts and rebates could moderate our growth. If we are"
+            ],
+            [
+              "del",
+              "not able"
+            ],
+            [
+              "ins",
+              "unable"
+            ],
+            [
+              "eq",
+              "to implement cost containment and productivity initiatives"
+            ],
+            [
+              "ins",
+              "or grow volume"
+            ],
+            [
+              "eq",
+              "in other areas"
+            ],
+            [
+              "del",
+              "of our business or grow our volume in other ways"
+            ],
+            [
+              "eq",
+              "to offset or absorb the financial impact of these incentives,"
+            ],
+            [
+              "del",
+              "fee discounts and rebates,"
+            ],
+            [
+              "eq",
+              "it may"
+            ],
+            [
+              "del",
+              "harm"
+            ],
+            [
+              "ins",
+              "adversely affect"
+            ],
+            [
+              "eq",
+              "our net revenue and profits."
+            ]
+          ]
+        }
+      ]
+    },
+    "item_7": {
+      "counts": {
+        "prev_paragraphs": 100,
+        "curr_paragraphs": 105,
+        "added": 26,
+        "removed": 21,
+        "modified": 30,
+        "unchanged": 49,
+        "churn_pct": 61.1
+      },
+      "added": [
+        {
+          "text": "(2)For further details and a reconciliation of the GAAP to non-GAAP financial measures presented, see tables in Non-GAAP Financial Measures below."
+        },
+        {
+          "text": "Operating expenses increased 11% over the prior year, primarily driven by higher personnel and marketing expenses. See Results of Operations—Operating Expenses below for further discussion. Exchange rate movements increased our operating expenses growth by approximately one percentage point."
+        },
+        {
+          "text": "Acquisitions. In August 2026, we entered into a definitive agreement to acquire BioCatch, a leading provider of behavioral-first, multi-signal fraud intelligence, for $2.4 billion in cash. This acquisition is subject to customary closing conditions, including applicable regulatory approvals."
+        },
+        {
+          "text": "Class B-1 and B-2 common stock exchange offer. In May 2026, we accepted 3 million shares of class B-1 common stock and 120 million shares of class B-2 common stock tendered in the exchange offer. In exchange for the shares of class B-1 and B-2 common stock that were retired, we issued 61 million shares of class B-3 common stock and 23 million shares of class C common stock. See Note 15—Stockholders’ Equity to our consolidated financial statements included in Item 8 of this report."
+        },
+        {
+          "text": "(1)Service revenue in a given quarter is primarily assessed based on nominal payments volume in the prior quarter. Therefore, service revenue reported for the twelve months ended September 30, 2026, 2025 and 2024, was based on nominal payments volume reported by our financial institution clients for the twelve months ended June 30, 2026, 2025 and 2024, respectively. On occasion, previously presented volume information may be updated. Prior period updates are not material."
+        },
+        {
+          "text": "Net revenue increased in fiscal 2026 over the prior year primarily due to the growth in nominal cross-border volume, processed transactions and nominal payments volume, partially offset by higher client incentives. Volume growth was driven primarily by continued resilience in consumer spending and ongoing expansion in digital commerce. Cross-border volume growth was supported by cross-border ecommerce and travel-related activity. Nominal payments volume growth of 10% was supported by broad-based growth across both credit and debit spending, with ecommerce continuing to grow faster than face-to-face spend. We expect that the ongoing shift toward digital commerce and electronic payments will continue; however, the extent to which these trends support volume increases will depend on a number of factors, including consumer spending levels and broader macroeconomic conditions."
+        },
+        {
+          "text": "•International transaction revenue increased in fiscal 2026 over the prior year primarily due to growth in nominal cross-border volume of 15%, excluding transactions within Europe, partially offset by lower volatility of a broad range of currencies and business mix."
+        },
+        {
+          "text": "For fiscal 2026, 2025, and 2024, revenue from value-added services was $14.2 billion, $10.9 billion and $8.8 billion, respectively. Value-added services revenue in fiscal 2026 increased 31% over the prior year, reflecting growth across all portfolios, with the largest contributions from Issuing Solutions and Advisory and Other Services."
+        },
+        {
+          "text": "Growth across the value-added services portfolios in fiscal 2026 over the prior year was primarily driven by increases in underlying business drivers, including client consulting and marketing engagements, processed transactions and number and mix of payment credentials; and pricing. Client consulting engagements increased approximately 30% over the prior year. Demand for marketing services increased over the prior year primarily due to sponsorship events, including the FIFA World Cup 2026TM and the Olympic and Paralympic Winter Games Milano Cortina 2026. Processed transactions increased 9% and payment credentials increased 6% over the prior year.(2)"
+        },
+        {
+          "text": "(2) Growth is calculated based on payment credentials as of June 30, 2026 and 2025 as reported by our financial institution clients."
+        },
+        {
+          "text": "•Personnel expenses increased in fiscal 2026 over the prior year primarily due to a higher number employees and compensation costs, including from acquisitions, and higher severance costs resulting from actions taken to drive operational efficiencies and reinvest in high-growth opportunities."
+        },
+        {
+          "text": "•Marketing expenses increased in fiscal 2026 over the prior year primarily due to higher spending for client marketing and various campaigns, both driven in part by the FIFA World Cup 2026TM and the Olympic and Paralympic Winter Games Milano Cortina 2026."
+        },
+        {
+          "text": "•Investment income (expense) and other decreased in fiscal 2026 over the prior year primarily due to lower interest income on our cash and investments, partially offset by gains on our equity investments."
+        },
+        {
+          "text": "•during fiscal 2026, a deferred tax benefit of $314 million due to a change in the U.S. taxation of certain foreign earnings; and"
+        },
+        {
+          "text": "•during fiscal 2026 and 2025, tax benefits of $284 million and $263 million, respectively, related to certain legal settlements."
+        }
+      ],
+      "removed": [
+        {
+          "text": "GAAP operating expenses increased 30% over the prior year, primarily driven by higher litigation provision and personnel expenses. See Results of Operations—Operating Expenses below for further discussion. Exchange rate movements did not have a material impact on operating expenses growth."
+        },
+        {
+          "text": "Acquisition. In December 2024, we acquired Featurespace Limited (Featurespace), a developer of real-time artificial intelligence payments protection technology that helps prevent and mitigate payments fraud and financial crime risks, for a purchase consideration of $946 million. See Note 2—Acquisitions to our consolidated financial statements included in Item 8 of this report."
+        },
+        {
+          "text": "Non-GAAP financial results. We use non-GAAP financial measures of our performance which exclude certain items which we believe are not representative of our continuing operations, as they may be non-recurring or have no cash impact, and may distort our longer-term operating trends. We consider non-GAAP measures useful to investors because they provide greater transparency into management’s view and assessment of our ongoing operating performance."
+        },
+        {
+          "text": "•Severance costs. During fiscal 2025, we recorded severance costs within personnel expense to realign our organizational structure and focus on areas that will drive higher long-term growth. This broad-based optimization effort has been excluded as it is not representative of our ongoing operations."
+        },
+        {
+          "text": "Total nominal payments volume(4) | $ | 6,788 | $ | 6,388 | $ | 6,045 | $ | 7,106 | $ | 6,600 | $ | 6,044 | $ | 13,894 | $ | 12,988 | $ | 12,088"
+        },
+        {
+          "text": "(1)Service revenue in a given quarter is primarily assessed based on nominal payments volume in the prior quarter. Therefore, service revenue reported for the twelve months ended September 30, 2025, 2024 and 2023, was based on nominal payments volume reported by our financial institution clients for the twelve months ended June 30, 2025, 2024 and 2023, respectively. On occasion, previously presented volume information may be updated. Prior period updates are not material."
+        },
+        {
+          "text": "Net revenue increased in fiscal 2025 over the prior year primarily due to the growth in processed transactions, nominal cross-border volume, and nominal payments volume, partially offset by higher client incentives."
+        },
+        {
+          "text": "•International transaction revenue increased in fiscal 2025 over the prior year primarily due to growth in nominal cross-border volume of 13%, excluding transactions within Europe, and higher volatility of a broad range of currencies, partially offset by business mix."
+        },
+        {
+          "text": "For fiscal 2025, 2024, and 2023, revenue from value-added services was $10.9 billion, $8.8 billion and $7.2 billion, respectively. Value-added services revenue in fiscal 2025 increased 24% over the prior year primarily due to growth in Issuing Solutions, Advisory and Other Services and Acceptance Solutions."
+        },
+        {
+          "text": "•Personnel expenses increased in fiscal 2025 over the prior year primarily due to a higher number of employees and compensation focused on areas that will drive higher long-term growth, including acquisitions. In addition, the increase in fiscal 2025 over the prior year was due to severance costs in the current year to realign our organizational structure."
+        },
+        {
+          "text": "•General and administrative expenses increased in fiscal 2025 over the prior year primarily due to higher usage of travel related card benefits, the absence of the release of the reserve on indirect taxes previously recognized in fiscal 2021 and higher indirect taxes, partially offset by a charitable contribution to the Visa Foundation in the prior year."
+        },
+        {
+          "text": "•Interest expense decreased in fiscal 2025 over the prior year primarily due to higher interest benefit related to taxes and lower losses from derivatives, partially offset by higher interest expense related to the issuance of debt in fiscal 2025."
+        },
+        {
+          "text": "The Organization for Economic Cooperation and Development (OECD) published administrative guidance around the implementation of a 15% global minimum tax (Pillar Two). Various OECD member countries have either enacted or are in the process of enacting Pillar Two legislation. While there was no material tax impact in fiscal 2025, we are monitoring developments and evaluating the potential impact of Pillar Two on future years."
+        },
+        {
+          "text": "In July 2025, U.S. tax legislation was enacted that includes, among other provisions, the allowance of accelerated tax deductions for qualified property and research expenditures, as well as changes in various international provisions. The changes are applicable to Visa with effective dates ranging from January 2025 through fiscal 2027. The legislation did not have a material tax impact in fiscal 2025, and we do not expect a material tax impact in future years, though we will continue to evaluate the provisions as additional guidance becomes available."
+        },
+        {
+          "text": "Cash, cash equivalents and investments. As of September 30, 2025, our cash and cash equivalents balance was $17.2 billion and our available-for-sale debt securities was $2.4 billion. Our investment portfolio is designed to invest cash in securities which enables us to meet our working capital and liquidity needs. Our investment portfolio consists of debt securities issued by the U.S. Treasury and U.S. government-sponsored agencies. $1.6 billion of the investments are classified as current and are available to meet short-term liquidity needs. The remaining non-current investments have stated maturities of more than one year from the balance sheet date; however, they are also generally available to meet short-term liquidity needs."
+        }
+      ],
+      "modified": [
+        {
+          "similarity": 0.469,
+          "before": "Factors that may impact the liquidity of our investment portfolio include, but are not limited to, changes to credit ratings of the securities, uncertainty related to regulatory developments, actions by central banks and other monetary authorities and the ongoing strength and quality of credit markets. We will continue to review our portfolio in light of evolving market and economic conditions. However, if current market conditions deteriorate, the liquidity of our investment portfolio may be impacted and we could determine that some of our investments are impaired, which could adversely impact our financial results. We have policies that limit the amount of credit exposure to any one financial institution or type of investment.",
+          "after": "Treasury and U.S. government-sponsored agencies. Our investment portfolio is designed to meet our working capital and liquidity needs. Factors that may impact the liquidity of our investment portfolio include, but are not limited to, changes to credit ratings of the securities, uncertainty related to regulatory developments, actions by central banks and other monetary authorities and the ongoing strength and quality of credit markets.",
+          "segments": [
+            [
+              "ins",
+              "Treasury and U.S. government-sponsored agencies. Our investment portfolio is designed to meet our working capital and liquidity needs."
+            ],
+            [
+              "eq",
+              "Factors that may impact the liquidity of our investment portfolio include, but are not limited to, changes to credit ratings of the securities, uncertainty related to regulatory developments, actions by central banks and other monetary authorities and the ongoing strength and quality of credit markets."
+            ],
+            [
+              "del",
+              "We will continue to review our portfolio in light of evolving market and economic conditions. However, if current market conditions deteriorate, the liquidity of our investment portfolio may be impacted and we could determine that some of our investments are impaired, which could adversely impact our financial results. We have policies that limit the amount of credit exposure to any one financial institution or type of investment."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.486,
+          "before": "Release of preferred stock. In August 2025, we released $1.4 billion of the as-converted value from our series B and C preferred stock and issued 40,080 shares of series A preferred stock in connection with the ninth anniversary of the Visa Europe acquisition. See Note 5—U.S. and Europe Retrospective Responsibility Plans and Note 15—Stockholders’ Equity to our consolidated financial statements included in Item 8 of this report.",
+          "after": "—U.S. and Europe Retrospective Responsibility Plans and Note 20—Legal Matters to our consolidated financial statements included in Item 8 of this report.",
+          "segments": [
+            [
+              "del",
+              "Release of preferred stock. In August 2025, we released $1.4 billion of the as-converted value from our series B and C preferred stock and issued 40,080 shares of series A preferred stock in connection with the ninth anniversary of the Visa Europe acquisition. See Note 5—U.S."
+            ],
+            [
+              "ins",
+              "—U.S."
+            ],
+            [
+              "eq",
+              "and Europe Retrospective Responsibility Plans and Note"
+            ],
+            [
+              "del",
+              "15—Stockholders’ Equity"
+            ],
+            [
+              "ins",
+              "20—Legal Matters"
+            ],
+            [
+              "eq",
+              "to our consolidated financial statements included in Item 8 of this report."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.521,
+          "before": "Critical estimates. The determination of our provision for income taxes and income tax assets and liabilities requires significant judgment, the use of estimates and the interpretation and application of accounting principles and tax laws.",
+          "after": "Critical estimates. The determination of our provision for income taxes and income tax assets and liabilities requires estimates with respect to the timing and amount of income, deductions and credits. Significant judgment is required in interpreting and applying complex tax laws and evaluating our tax positions.",
+          "segments": [
+            [
+              "eq",
+              "Critical estimates. The determination of our provision for income taxes and income tax assets and liabilities requires"
+            ],
+            [
+              "del",
+              "significant judgment,"
+            ],
+            [
+              "ins",
+              "estimates with respect to"
+            ],
+            [
+              "eq",
+              "the"
+            ],
+            [
+              "del",
+              "use"
+            ],
+            [
+              "ins",
+              "timing and amount"
+            ],
+            [
+              "eq",
+              "of"
+            ],
+            [
+              "del",
+              "estimates"
+            ],
+            [
+              "ins",
+              "income, deductions"
+            ],
+            [
+              "eq",
+              "and"
+            ],
+            [
+              "del",
+              "the interpretation"
+            ],
+            [
+              "ins",
+              "credits. Significant judgment is required in interpreting"
+            ],
+            [
+              "eq",
+              "and"
+            ],
+            [
+              "del",
+              "application of accounting principles"
+            ],
+            [
+              "ins",
+              "applying complex tax laws"
+            ],
+            [
+              "eq",
+              "and"
+            ],
+            [
+              "ins",
+              "evaluating our"
+            ],
+            [
+              "eq",
+              "tax"
+            ],
+            [
+              "del",
+              "laws."
+            ],
+            [
+              "ins",
+              "positions."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.559,
+          "before": "Continued resolution in the interchange multidistrict litigation will be considered by our board of directors with regards to successive exchange offers for class B common stock. Visa may, but is under no obligation to, conduct a successive exchange offer for class B common stock if (i) one year has passed since the initial exchange offer for the next preceding class of class B common stock; and (ii) if the estimated interchange reimbursement fees at issue in unresolved claims for damages in the U.S. covered litigation have been reduced by 50% or more since the consummation of the prior exchange offer (or in the case of the first successive exchange offer, since October 1, 2023), as determined by Visa. The estimated interchange reimbursement fees at issue in unresolved claims for damages in the U.S. covered litigation was approximately $49.6 billion as of October 1, 2023 and was approximately $39.4 billion(1) as of October 1, 2025.",
+          "after": "Visa may, but is under no obligation to, conduct a successive exchange offer if (i) one year has passed since the exchange offer completed in May 2026; and (ii) the estimated interchange reimbursement fees at issue in unresolved claims for damages in the U.S. covered litigation have been reduced by 50% or more since the consummation of the exchange offer in May 2026, as determined by Visa. The estimated interchange reimbursement fees at issue in unresolved claims for damages in the U.S. covered litigation was approximately $17.4 billion(1) as of May 11, 2026 and was approximately $15.9 billion(1) as of October 1, 2026.",
+          "segments": [
+            [
+              "del",
+              "Continued resolution in the interchange multidistrict litigation will be considered by our board of directors with regards to successive exchange offers for class B common stock."
+            ],
+            [
+              "eq",
+              "Visa may, but is under no obligation to, conduct a successive exchange offer"
+            ],
+            [
+              "del",
+              "for class B common stock"
+            ],
+            [
+              "eq",
+              "if (i) one year has passed since the"
+            ],
+            [
+              "del",
+              "initial"
+            ],
+            [
+              "eq",
+              "exchange offer"
+            ],
+            [
+              "del",
+              "for the next preceding class of class B common stock;"
+            ],
+            [
+              "ins",
+              "completed in May 2026;"
+            ],
+            [
+              "eq",
+              "and (ii)"
+            ],
+            [
+              "del",
+              "if"
+            ],
+            [
+              "eq",
+              "the estimated interchange reimbursement fees at issue in unresolved claims for damages in the U.S. covered litigation have been reduced by 50% or more since the consummation of the"
+            ],
+            [
+              "del",
+              "prior"
+            ],
+            [
+              "eq",
+              "exchange offer"
+            ],
+            [
+              "del",
+              "(or"
+            ],
+            [
+              "eq",
+              "in"
+            ],
+            [
+              "del",
+              "the case of the first successive exchange offer, since October 1, 2023),"
+            ],
+            [
+              "ins",
+              "May 2026,"
+            ],
+            [
+              "eq",
+              "as determined by Visa. The estimated interchange reimbursement fees at issue in unresolved claims for damages in the U.S. covered litigation was approximately"
+            ],
+            [
+              "del",
+              "$49.6 billion"
+            ],
+            [
+              "ins",
+              "$17.4 billion(1)"
+            ],
+            [
+              "eq",
+              "as of"
+            ],
+            [
+              "del",
+              "October 1, 2023"
+            ],
+            [
+              "ins",
+              "May 11, 2026"
+            ],
+            [
+              "eq",
+              "and was approximately"
+            ],
+            [
+              "del",
+              "$39.4"
+            ],
+            [
+              "ins",
+              "$15.9"
+            ],
+            [
+              "eq",
+              "billion(1) as of October 1,"
+            ],
+            [
+              "del",
+              "2025."
+            ],
+            [
+              "ins",
+              "2026."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.592,
+          "before": "Common stock repurchases. In April 2025, our board of directors authorized a $30.0 billion share repurchase program, providing multi-year flexibility. During fiscal 2025, we repurchased 54 million shares of our class A common stock in the open market for $18.2 billion. As of September 30, 2025, our share repurchase program had remaining authorized funds of $24.9 billion. See Note 15—Stockholders’ Equity to our consolidated financial statements included in Item 8 of this report.",
+          "after": "Common stock repurchases. In April 2026, our board of directors authorized an additional $20.0 billion share repurchase program, providing multi-year flexibility. During fiscal 2026, we repurchased 61 million shares of our class A common stock in the open market for $20.5 billion. As of September 30, 2026, our share repurchase programs had remaining authorized funds of $24.4 billion. See Note 15—Stockholders’ Equity to our consolidated financial statements included in Item 8 of this report.",
+          "segments": [
+            [
+              "eq",
+              "Common stock repurchases. In April"
+            ],
+            [
+              "del",
+              "2025,"
+            ],
+            [
+              "ins",
+              "2026,"
+            ],
+            [
+              "eq",
+              "our board of directors authorized"
+            ],
+            [
+              "del",
+              "a $30.0"
+            ],
+            [
+              "ins",
+              "an additional $20.0"
+            ],
+            [
+              "eq",
+              "billion share repurchase program, providing multi-year flexibility. During fiscal"
+            ],
+            [
+              "del",
+              "2025,"
+            ],
+            [
+              "ins",
+              "2026,"
+            ],
+            [
+              "eq",
+              "we repurchased"
+            ],
+            [
+              "del",
+              "54"
+            ],
+            [
+              "ins",
+              "61"
+            ],
+            [
+              "eq",
+              "million shares of our class A common stock in the open market for"
+            ],
+            [
+              "del",
+              "$18.2"
+            ],
+            [
+              "ins",
+              "$20.5"
+            ],
+            [
+              "eq",
+              "billion. As of September 30,"
+            ],
+            [
+              "del",
+              "2025,"
+            ],
+            [
+              "ins",
+              "2026,"
+            ],
+            [
+              "eq",
+              "our share repurchase"
+            ],
+            [
+              "del",
+              "program"
+            ],
+            [
+              "ins",
+              "programs"
+            ],
+            [
+              "eq",
+              "had remaining authorized funds of"
+            ],
+            [
+              "del",
+              "$24.9"
+            ],
+            [
+              "ins",
+              "$24.4"
+            ],
+            [
+              "eq",
+              "billion. See Note 15—Stockholders’ Equity to our consolidated financial statements included in Item 8 of this report."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.616,
+          "before": "Senior notes. In May 2025, we issued Euro-denominated fixed-rate senior notes in a public offering in an aggregate principal amount of €3.5 billion ($3.9 billion), with maturities ranging between 3 and 19 years. See Note 10—Debt to our consolidated financial statements included in Item 8 of this report.",
+          "after": "Senior notes. In February 2026, we issued fixed-rate senior notes in a public offering in an aggregate principal amount of $3.0 billion, with maturities ranging between 3 and 10 years. See Note 10—Debt to our consolidated financial statements included in Item 8 of this report.",
+          "segments": [
+            [
+              "eq",
+              "Senior notes. In"
+            ],
+            [
+              "del",
+              "May 2025,"
+            ],
+            [
+              "ins",
+              "February 2026,"
+            ],
+            [
+              "eq",
+              "we issued"
+            ],
+            [
+              "del",
+              "Euro-denominated"
+            ],
+            [
+              "eq",
+              "fixed-rate senior notes in a public offering in an aggregate principal amount of"
+            ],
+            [
+              "del",
+              "€3.5 billion ($3.9 billion),"
+            ],
+            [
+              "ins",
+              "$3.0 billion,"
+            ],
+            [
+              "eq",
+              "with maturities ranging between 3 and"
+            ],
+            [
+              "del",
+              "19"
+            ],
+            [
+              "ins",
+              "10"
+            ],
+            [
+              "eq",
+              "years. See Note 10—Debt to our consolidated financial statements included in Item 8 of this report."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.632,
+          "before": "Acquisition. In December 2024, we acquired Featurespace for a purchase consideration of $946 million. See Note 2—Acquisitions to our consolidated financial statements included in Item 8 of this report.",
+          "after": "In February 2026, we acquired Prisma Medios de Pago S.A.U. (Prisma) and Newpay S.A.U. (Newpay) in Argentina for a total purchase consideration of $1.5 billion in cash. See Note 2—Acquisitions to our consolidated financial statements included in Item 8 of this report.",
+          "segments": [
+            [
+              "del",
+              "Acquisition."
+            ],
+            [
+              "eq",
+              "In"
+            ],
+            [
+              "del",
+              "December 2024,"
+            ],
+            [
+              "ins",
+              "February 2026,"
+            ],
+            [
+              "eq",
+              "we acquired"
+            ],
+            [
+              "del",
+              "Featurespace"
+            ],
+            [
+              "ins",
+              "Prisma Medios de Pago S.A.U. (Prisma) and Newpay S.A.U. (Newpay) in Argentina"
+            ],
+            [
+              "eq",
+              "for a"
+            ],
+            [
+              "ins",
+              "total"
+            ],
+            [
+              "eq",
+              "purchase consideration of"
+            ],
+            [
+              "del",
+              "$946 million."
+            ],
+            [
+              "ins",
+              "$1.5 billion in cash."
+            ],
+            [
+              "eq",
+              "See Note 2—Acquisitions to our consolidated financial statements included in Item 8 of this report."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.633,
+          "before": "•Depreciation and amortization expenses increased in fiscal 2025 over the prior year primarily due to additional amortization and depreciation from our on-going investments and acquisitions.",
+          "after": "•General and administrative expenses increased in fiscal 2026 over the prior year primarily due to charitable contributions to the Visa Foundation in the current year.",
+          "segments": [
+            [
+              "del",
+              "•Depreciation"
+            ],
+            [
+              "ins",
+              "•General"
+            ],
+            [
+              "eq",
+              "and"
+            ],
+            [
+              "del",
+              "amortization"
+            ],
+            [
+              "ins",
+              "administrative"
+            ],
+            [
+              "eq",
+              "expenses increased in fiscal"
+            ],
+            [
+              "del",
+              "2025"
+            ],
+            [
+              "ins",
+              "2026"
+            ],
+            [
+              "eq",
+              "over the prior year primarily due to"
+            ],
+            [
+              "del",
+              "additional amortization and depreciation from our on-going investments and acquisitions."
+            ],
+            [
+              "ins",
+              "charitable contributions to the Visa Foundation in the current year."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.649,
+          "before": "Assumptions and judgment. Estimation of client incentives relies on forecasts of payments and transaction volume, card issuance and card conversion. Performance is estimated using client-reported information,",
+          "after": "Assumptions and judgment. Estimation of client incentives relies on forecasts of performance metrics such as payments volume, transaction count, card issuance and card conversion. Performance is estimated using client-reported information, transactional information accumulated from our systems, historical information, market and economic conditions and discussions with our clients.",
+          "segments": [
+            [
+              "eq",
+              "Assumptions and judgment. Estimation of client incentives relies on forecasts of"
+            ],
+            [
+              "ins",
+              "performance metrics such as"
+            ],
+            [
+              "eq",
+              "payments"
+            ],
+            [
+              "del",
+              "and"
+            ],
+            [
+              "ins",
+              "volume,"
+            ],
+            [
+              "eq",
+              "transaction"
+            ],
+            [
+              "del",
+              "volume,"
+            ],
+            [
+              "ins",
+              "count,"
+            ],
+            [
+              "eq",
+              "card issuance and card conversion. Performance is estimated using client-reported information,"
+            ],
+            [
+              "ins",
+              "transactional information accumulated from our systems, historical information, market and economic conditions and discussions with our clients."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.653,
+          "before": "Financing activities. Cash used in financing activities decreased in fiscal 2025 over the prior year primarily due to proceeds received from the issuance of senior notes, partially offset by higher share repurchases and higher dividends paid.",
+          "after": "Financing activities. Cash used in financing activities increased in fiscal 2026 over the prior year primarily due to the principal debt repayments upon maturity of senior notes, higher share repurchases and lower proceeds from the issuance of senior notes.",
+          "segments": [
+            [
+              "eq",
+              "Financing activities. Cash used in financing activities"
+            ],
+            [
+              "del",
+              "decreased"
+            ],
+            [
+              "ins",
+              "increased"
+            ],
+            [
+              "eq",
+              "in fiscal"
+            ],
+            [
+              "del",
+              "2025"
+            ],
+            [
+              "ins",
+              "2026"
+            ],
+            [
+              "eq",
+              "over the prior year primarily due to"
+            ],
+            [
+              "ins",
+              "the principal debt repayments upon maturity of senior notes, higher share repurchases and lower"
+            ],
+            [
+              "eq",
+              "proceeds"
+            ],
+            [
+              "del",
+              "received"
+            ],
+            [
+              "eq",
+              "from the issuance of senior"
+            ],
+            [
+              "del",
+              "notes, partially offset by higher share repurchases and higher dividends paid."
+            ],
+            [
+              "ins",
+              "notes."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.658,
+          "before": "•Litigation provision represents litigation expenses for accruals related to legal matters that are not covered by the U.S. retrospective responsibility plan or the Europe retrospective responsibility plan (uncovered legal matters) and additional accruals associated with the interchange multidistrict litigation which are covered by the U.S. retrospective responsibility plan (U.S. covered litigation). The accruals are an estimate based on management’s understanding of our litigation profile, the specifics of each case, advice of counsel to the extent appropriate and management’s best estimate of incurred loss.",
+          "after": "•Litigation provision represents litigation expenses for accruals associated with the interchange multidistrict litigation which are covered by the U.S. retrospective responsibility plan (U.S. covered litigation) and accruals related to legal matters that are not covered by the U.S. retrospective responsibility plan or the Europe retrospective responsibility plan (uncovered legal matters). The accruals are an estimate based on management’s understanding of our litigation profile, the specifics of each case, advice of counsel to the extent appropriate and management’s best estimate of incurred loss.",
+          "segments": [
+            [
+              "eq",
+              "•Litigation provision represents litigation expenses for"
+            ],
+            [
+              "ins",
+              "accruals associated with the interchange multidistrict litigation which are covered by the U.S. retrospective responsibility plan (U.S. covered litigation) and"
+            ],
+            [
+              "eq",
+              "accruals related to legal matters that are not covered by the U.S. retrospective responsibility plan or the Europe retrospective responsibility plan (uncovered legal"
+            ],
+            [
+              "del",
+              "matters) and additional accruals associated with the interchange multidistrict litigation which are covered by the U.S. retrospective responsibility plan (U.S. covered litigation)."
+            ],
+            [
+              "ins",
+              "matters)."
+            ],
+            [
+              "eq",
+              "The accruals are an estimate based on management’s understanding of our litigation profile, the specifics of each case, advice of counsel to the extent appropriate and management’s best estimate of incurred loss."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.664,
+          "before": "•Investment income (expense) and other decreased in fiscal 2025 over the prior year primarily due to lower interest income on our cash and investments.",
+          "after": "•Interest expense increased in fiscal 2026 over the prior year primarily due to an interest benefit related to taxes in the prior year.",
+          "segments": [
+            [
+              "del",
+              "•Investment income (expense) and other decreased"
+            ],
+            [
+              "ins",
+              "•Interest expense increased"
+            ],
+            [
+              "eq",
+              "in fiscal"
+            ],
+            [
+              "del",
+              "2025"
+            ],
+            [
+              "ins",
+              "2026"
+            ],
+            [
+              "eq",
+              "over the prior year primarily due to"
+            ],
+            [
+              "del",
+              "lower"
+            ],
+            [
+              "ins",
+              "an"
+            ],
+            [
+              "eq",
+              "interest"
+            ],
+            [
+              "del",
+              "income on our cash and investments."
+            ],
+            [
+              "ins",
+              "benefit related to taxes in the prior year."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.681,
+          "before": "Our net revenue is impacted by the overall strengthening or weakening of the U.S. dollar as payments volume and related revenue denominated in local currencies are converted to U.S. dollars. In fiscal 2025, exchange rate movements did not have a material impact on net revenue growth.",
+          "after": "Our net revenue is impacted by the overall strengthening or weakening of the U.S. dollar as payments volume and related revenue denominated in local currencies are converted to U.S. dollars. In fiscal 2026, exchange rate movements increased our net revenue growth by approximately one percentage point. Foreign exchange rate movements and volatility have contributed to periodic variability in our results, and may continue to do so in the future.",
+          "segments": [
+            [
+              "eq",
+              "Our net revenue is impacted by the overall strengthening or weakening of the U.S. dollar as payments volume and related revenue denominated in local currencies are converted to U.S. dollars. In fiscal"
+            ],
+            [
+              "del",
+              "2025,"
+            ],
+            [
+              "ins",
+              "2026,"
+            ],
+            [
+              "eq",
+              "exchange rate movements"
+            ],
+            [
+              "del",
+              "did not have a material impact on"
+            ],
+            [
+              "ins",
+              "increased our"
+            ],
+            [
+              "eq",
+              "net revenue"
+            ],
+            [
+              "del",
+              "growth."
+            ],
+            [
+              "ins",
+              "growth by approximately one percentage point. Foreign exchange rate movements and volatility have contributed to periodic variability in our results, and may continue to do so in the future."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.684,
+          "before": "U.S. covered litigation will be payable. As these funds are restricted for the sole purpose of making payments related to the U.S. covered litigation matters, we do not rely on them for other operational needs. See Note 5—U.S. and Europe Retrospective Responsibility Plans and Note 20—Legal Matters to our consolidated financial statements included in Item 8 of this report.",
+          "after": "U.S. Litigation escrow account. Pursuant to the terms of the U.S. retrospective responsibility plan, which was created to insulate Visa and our class A common shareholders from financial liability for certain litigation cases, we maintain a U.S. litigation escrow account from which monetary liabilities from settlements of, or judgments in, the U.S. covered litigation will be payable. As these funds are restricted for the sole purpose of making payments related to the U.S. covered litigation matters, we do not rely on them for other operational needs. See Note 5—U.S. and Europe Retrospective Responsibility Plans and Note 20—Legal Matters to our consolidated financial statements included in Item 8 of this report.",
+          "segments": [
+            [
+              "ins",
+              "U.S. Litigation escrow account. Pursuant to the terms of the U.S. retrospective responsibility plan, which was created to insulate Visa and our class A common shareholders from financial liability for certain litigation cases, we maintain a U.S. litigation escrow account from which monetary liabilities from settlements of, or judgments in, the"
+            ],
+            [
+              "eq",
+              "U.S. covered litigation will be payable. As these funds are restricted for the sole purpose of making payments related to the U.S. covered litigation matters, we do not rely on them for other operational needs. See Note 5—U.S. and Europe Retrospective Responsibility Plans and Note 20—Legal Matters to our consolidated financial statements included in Item 8 of this report."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.737,
+          "before": "Total nominal volume(4)(6) | $ | 7,387 | $ | 6,991 | $ | 6,654 | $ | 8,996 | $ | 8,499 | $ | 7,893 | $ | 16,383 | $ | 15,490 | $ | 14,547",
+          "after": "Total nominal volume(4)(6) | $ | 7,941 | $ | 7,386 | $ | 6,991 | $ | 9,979 | $ | 9,003 | $ | 8,503 | $ | 17,920 | $ | 16,389 | $ | 15,494",
+          "segments": [
+            [
+              "eq",
+              "Total nominal volume(4)(6) | $ |"
+            ],
+            [
+              "del",
+              "7,387"
+            ],
+            [
+              "ins",
+              "7,941 | $ | 7,386"
+            ],
+            [
+              "eq",
+              "| $ | 6,991 | $ |"
+            ],
+            [
+              "del",
+              "6,654"
+            ],
+            [
+              "ins",
+              "9,979"
+            ],
+            [
+              "eq",
+              "| $ |"
+            ],
+            [
+              "del",
+              "8,996"
+            ],
+            [
+              "ins",
+              "9,003"
+            ],
+            [
+              "eq",
+              "| $ |"
+            ],
+            [
+              "del",
+              "8,499"
+            ],
+            [
+              "ins",
+              "8,503"
+            ],
+            [
+              "eq",
+              "| $ |"
+            ],
+            [
+              "del",
+              "7,893"
+            ],
+            [
+              "ins",
+              "17,920"
+            ],
+            [
+              "eq",
+              "| $ |"
+            ],
+            [
+              "del",
+              "16,383"
+            ],
+            [
+              "ins",
+              "16,389"
+            ],
+            [
+              "eq",
+              "| $ |"
+            ],
+            [
+              "del",
+              "15,490 | $ | 14,547"
+            ],
+            [
+              "ins",
+              "15,494"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

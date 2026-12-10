@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glaza · Research Chat</title>
+  <meta name="description" content="Ask questions across all 25 SEC 10-K filings with character-verified quote citations.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='24' height='24' rx='6' fill='url(%23g)'/%3E%3Cpath d='M4 12s3-5 8-5 8 5 8 5-3 5-8 5-8-5-8-5z' fill='none' stroke='white' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='12' r='2.3' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <main class="container">
+    <div class="page-head">
+      <span class="eyebrow">AI Analyst Q&amp;A</span>
+      <h1>Ask the 10-K filings</h1>
+      <p class="lead">Query fundamentals, valuation multiples, and verbatim 10-K text across the entire 25-company universe. Every citation is verified deterministically against the filing.</p>
+    </div>
+
+    <div id="chat-live-banner" hidden style="margin-bottom:16px"></div>
+
+    <div class="chat-layout">
+      <aside class="card card-pad" style="display:grid;gap:12px">
+        <div>
+          <h3>Scope companies</h3>
+          <p class="small muted">Pick up to 5 tickers, or leave empty to auto-match from your question.</p>
+        </div>
+        <div class="chips" id="chat-ticker-picker"></div>
+      </aside>
+      <section class="card card-pad" id="chat-page-mount">
+        <div class="skeleton">Loading research assistant…</div>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="assets/chat.js"></script>
+</body>
+</html>

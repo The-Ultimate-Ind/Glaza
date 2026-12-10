@@ -17,7 +17,7 @@ from urllib.parse import urlparse
 
 import requests
 
-from .config import AiSettings, LlmSettings
+from .config import AiSettings, Config, LlmSettings
 from .jobs import Paths, list_jobs, now, read_json, submit, write_json
 from .prompting import response_schema
 
@@ -71,6 +71,8 @@ def check_budget(
     base_url: str = "",
 ) -> None:
     if runner == "openai_compatible" and is_local_endpoint(base_url) and needed == 0:
+        return
+    if runner == "gemini_api" and ai.allow_free_tier_gemini:
         return
     already = spent(paths)
     if already + needed > ai.max_api_usd or (ai.max_api_usd <= 0 and needed > 0):
@@ -201,7 +203,8 @@ def run_gemini_job(
     meta = data.get("usageMetadata") or {}
     in_tok = int(meta.get("promptTokenCount") or 0)
     out_tok = int(meta.get("candidatesTokenCount") or 0)
-    usd = cost(in_tok, out_tok, ai, batch=False)
+    free_tier = bool(ai.allow_free_tier_gemini and ai.max_api_usd <= 0)
+    usd = 0.0 if free_tier else cost(in_tok, out_tok, ai, batch=False)
     record(
         paths,
         {
@@ -209,6 +212,7 @@ def run_gemini_job(
             "runner": "gemini_api",
             "model": ai.api_model,
             "usd": usd,
+            "free_tier": free_tier,
             "batch": False,
             "at": now(),
             "input_tokens": in_tok,
@@ -301,3 +305,171 @@ def run_direct(
         else:
             reports.append(run_openai_job(job, ai, llm, paths, session=session))
     return reports
+
+
+def _call_gemini_structured(
+    system: str,
+    user: str,
+    schema: dict[str, Any],
+    cfg: Config,
+    paths: Paths,
+    session: requests.Session | None = None,
+    job_tag: str = "chat",
+) -> tuple[dict[str, Any], dict[str, Any]]:
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        raise RuntimeError("GEMINI_API_KEY is not configured. Add it in local Settings or .env.")
+    est_usd = cost(len(system + user) / CHARS_PER_TOKEN, 1800, cfg.ai, batch=False)
+    if cfg.ai.allow_free_tier_gemini and cfg.ai.max_api_usd <= 0:
+        est_usd = 0.0
+    check_budget(est_usd, cfg.ai, paths, runner="gemini_api", base_url="")
+    sess = session or requests.Session()
+    url = f"{GEMINI_API_BASE}/models/{cfg.ai.api_model}:generateContent?key={key}"
+    payload = {
+        "systemInstruction": {"parts": [{"text": system}]},
+        "contents": [{"role": "user", "parts": [{"text": user}]}],
+        "generationConfig": {
+            "temperature": 0.1,
+            "maxOutputTokens": min(cfg.ai.api_max_tokens, 8192),
+            "responseMimeType": "application/json",
+            "responseSchema": to_gemini_schema(schema),
+        },
+    }
+    data = _post_with_retry(sess, url, payload, {"Content-Type": "application/json"})
+    cand = (data.get("candidates") or [{}])[0]
+    parts = (cand.get("content") or {}).get("parts") or []
+    text = "".join(p.get("text", "") for p in parts)
+    meta = data.get("usageMetadata") or {}
+    in_tok = int(meta.get("promptTokenCount") or 0)
+    out_tok = int(meta.get("candidatesTokenCount") or 0)
+    free_tier = bool(cfg.ai.allow_free_tier_gemini and cfg.ai.max_api_usd <= 0)
+    usd = 0.0 if free_tier else cost(in_tok, out_tok, cfg.ai, batch=False)
+    record(
+        paths,
+        {
+            "job_id": job_tag,
+            "runner": "gemini_api",
+            "model": cfg.ai.api_model,
+            "usd": usd,
+            "free_tier": free_tier,
+            "batch": False,
+            "at": now(),
+            "input_tokens": in_tok,
+            "output_tokens": out_tok,
+        },
+    )
+    return json.loads(text), {
+        "provider": "gemini_api",
+        "model": cfg.ai.api_model,
+        "input_tokens": in_tok,
+        "output_tokens": out_tok,
+        "usd": usd,
+        "free_tier": free_tier,
+    }
+
+
+def _call_openai_structured(
+    system: str,
+    user: str,
+    schema: dict[str, Any],
+    cfg: Config,
+    paths: Paths,
+    session: requests.Session | None = None,
+    job_tag: str = "chat",
+) -> tuple[dict[str, Any], dict[str, Any]]:
+    base = cfg.llm.openai_base_url.rstrip("/")
+    local = is_local_endpoint(base)
+    key = os.environ.get("OPENAI_API_KEY") or ""
+    if not key and not local:
+        raise RuntimeError("OPENAI_API_KEY is not configured. Add it in local Settings or .env.")
+    est_usd = (
+        0.0
+        if local
+        else cost(len(system + user) / CHARS_PER_TOKEN, 1800, cfg.ai, batch=False)
+    )
+    check_budget(est_usd, cfg.ai, paths, runner="openai_compatible", base_url=base)
+    sess = session or requests.Session()
+    headers = {"Content-Type": "application/json"}
+    if key:
+        headers["Authorization"] = f"Bearer {key}"
+    model = cfg.llm.openai_model or cfg.ai.api_model
+    payload = {
+        "model": model,
+        "temperature": 0.1,
+        "max_tokens": min(cfg.ai.api_max_tokens, 8192),
+        "messages": [
+            {"role": "system", "content": system},
+            {"role": "user", "content": user},
+        ],
+        "response_format": {
+            "type": "json_schema",
+            "json_schema": {"name": "glaza_response", "strict": True, "schema": schema},
+        },
+    }
+    data = _post_with_retry(sess, f"{base}/chat/completions", payload, headers)
+    choice = (data.get("choices") or [{}])[0]
+    text = (choice.get("message") or {}).get("content") or ""
+    usage_raw = data.get("usage") or {}
+    in_tok = int(usage_raw.get("prompt_tokens") or 0)
+    out_tok = int(usage_raw.get("completion_tokens") or 0)
+    usd = 0.0 if local else cost(in_tok, out_tok, cfg.ai, batch=False)
+    model_used = data.get("model") or model
+    record(
+        paths,
+        {
+            "job_id": job_tag,
+            "runner": "openai_compatible",
+            "model": model_used,
+            "usd": usd,
+            "free_tier": False,
+            "batch": False,
+            "at": now(),
+            "input_tokens": in_tok,
+            "output_tokens": out_tok,
+        },
+    )
+    return json.loads(text), {
+        "provider": "openai_compatible",
+        "model": model_used,
+        "input_tokens": in_tok,
+        "output_tokens": out_tok,
+        "usd": usd,
+        "free_tier": False,
+    }
+
+
+def complete_structured(
+    system: str,
+    user: str,
+    schema: dict[str, Any],
+    cfg: Config,
+    paths: Paths,
+    provider: str = "auto",
+    session: requests.Session | None = None,
+    job_tag: str = "chat",
+) -> tuple[dict[str, Any], dict[str, Any]]:
+    """Run a structured JSON completion with Gemini primary and optional OpenAI fallback."""
+    if provider in {"gemini", "gemini_api"}:
+        candidates = ["gemini_api"]
+    elif provider in {"openai", "openai_compatible"}:
+        candidates = ["openai_compatible"]
+    else:
+        primary = "openai_compatible" if cfg.llm.runner == "openai_compatible" else "gemini_api"
+        candidates = [primary]
+        fb = cfg.llm.fallback_runner
+        if fb in {"gemini_api", "openai_compatible"} and fb not in candidates:
+            candidates.append(fb)
+        elif not os.environ.get("GEMINI_API_KEY") and os.environ.get("OPENAI_API_KEY"):
+            candidates = ["openai_compatible"]
+
+    errors: list[str] = []
+    for cand in candidates:
+        try:
+            if cand == "gemini_api":
+                return _call_gemini_structured(system, user, schema, cfg, paths, session, job_tag)
+            return _call_openai_structured(system, user, schema, cfg, paths, session, job_tag)
+        except Exception as exc:
+            errors.append(f"{cand}: {exc}")
+            if len(candidates) == 1:
+                raise
+    raise RuntimeError(" ; ".join(errors))

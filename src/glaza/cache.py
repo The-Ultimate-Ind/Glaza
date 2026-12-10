@@ -15,14 +15,14 @@ from typing import Any
 
 import pandas as pd
 
-from . import llm_runner
+from . import llm_runner, market, quarterly, risk_diff, screener_data
 from .companies import annual_filings
 from .config import ROOT, Config, load_config, load_tag_map, save_universe_tickers
 from .export import export_all
 from .fetch import SecClient
 from .filings import store_filing, stored_filings
 from .financials import facts_to_frame, fallback_fiscal_year, fiscal_year_labels
-from .jobs import Paths, plan, sections_for
+from .jobs import Paths, list_jobs, plan, sections_for
 from .output import build_output, write_web_measures, write_web_summary
 from .pipeline import extract_all
 from .universe import resolve_universe
@@ -174,7 +174,7 @@ def add_ticker(
     gemini_ready = (
         fresh_cfg.llm.runner == "gemini_api"
         and bool(os.environ.get("GEMINI_API_KEY"))
-        and fresh_cfg.ai.max_api_usd > 0
+        and (fresh_cfg.ai.max_api_usd > 0 or fresh_cfg.ai.allow_free_tier_gemini)
     )
     openai_ready = fresh_cfg.llm.runner == "openai_compatible" and (
         llm_runner.is_local_endpoint(fresh_cfg.llm.openai_base_url)
@@ -190,6 +190,15 @@ def add_ticker(
 
     build_output(ticker, paths, output_dir=out_dir, web_dir=web_ana)
     write_web_measures(web_ana)
+    if output_dir is None and web_analysis_dir is None:
+        try:
+            emit(f"Updating quarterly, YoY diff & market data for {ticker}…")
+            quarterly.export_all_quarterly(fresh_cfg, tickers=[ticker])
+            risk_diff.export_all_diffs(fresh_cfg, paths, tickers=[ticker])
+            market.refresh_all_market(fresh_cfg, tickers=[ticker])
+            screener_data.build_screener(fresh_cfg)
+        except Exception:
+            pass
 
     return {
         "ticker": ticker,
@@ -332,4 +341,53 @@ def queue_ticker_for_scoring(
         "filings_downloaded": downloaded,
         "filings_reused_from_cache": reused,
         "plan": queued,
+    }
+
+
+def backfill_historical_scores(
+    cfg: Config,
+    paths: Paths,
+    tickers: list[str] | None = None,
+    progress: Callable[[str], None] | None = None,
+) -> dict[str, Any]:
+    """Queue and optionally score all remaining historical 10-K years."""
+    emit = progress or (lambda _msg: None)
+    targets = [t.upper() for t in (tickers or cfg.universe.tickers)]
+    emit(f"Queuing unscored historical 10-Ks for {len(targets)} companies…")
+    queued = plan(targets, cfg.ai, paths)
+    waiting = [j for j in list_jobs(paths) if j.get("ticker") in set(targets)]
+
+    gemini_ready = (
+        cfg.llm.runner == "gemini_api"
+        and bool(os.environ.get("GEMINI_API_KEY"))
+        and (cfg.ai.max_api_usd > 0 or cfg.ai.allow_free_tier_gemini)
+    )
+    openai_ready = cfg.llm.runner == "openai_compatible" and (
+        llm_runner.is_local_endpoint(cfg.llm.openai_base_url)
+        or (bool(os.environ.get("OPENAI_API_KEY")) and cfg.ai.max_api_usd > 0)
+    )
+    scored_jobs = 0
+    errors: list[str] = []
+    mode = "queued"
+    if (gemini_ready or openai_ready) and waiting:
+        mode = "api"
+        for idx, job in enumerate(waiting, 1):
+            emit(f"Scoring {job['ticker']} FY{job['fiscal_year']} ({idx}/{len(waiting)})…")
+            try:
+                llm_runner.run_direct(cfg.ai, paths, 1, llm=cfg.llm)
+                build_output(job["ticker"], paths)
+                scored_jobs += 1
+            except Exception as exc:
+                errors.append(f"{job['job_id']}: {exc}")
+                break
+        write_web_measures()
+        screener_data.build_screener(cfg)
+
+    return {
+        "mode": mode,
+        "tickers": targets,
+        "jobs_created": queued.get("jobs_created", 0),
+        "jobs_waiting": len(list_jobs(paths)),
+        "scored_jobs": scored_jobs,
+        "errors": errors,
     }

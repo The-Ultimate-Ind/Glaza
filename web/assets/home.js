@@ -4,7 +4,7 @@ import {
   bindTips, displayName, esc, fmtDate, fmtMoney, fmtPct, loadIndex, renderShell, showError,
   statementLabel, tipAttr,
 } from "./app.js";
-import { loadMeasures, loadSummary } from "./analysis.js";
+import { aiDeltaPill, loadMeasures, loadSummary } from "./analysis.js";
 
 renderShell("home");
 
@@ -55,11 +55,13 @@ function statTiles(idx) {
 function scorePills(c) {
   const { avg, scored, on } = aiStats(c);
   if (avg == null) return `<span class="badge">Not scored yet</span>`;
-  const got = summary[c.ticker]?.measures || {};
+  const rec = summary[c.ticker] || {};
+  const got = rec.measures || {};
   const label = avg.toFixed(1);
   const rows = scored.map((m) => ({ key: m.name, value: `${got[m.id][1]} / 10` }));
+  const deltaBadge = rec.prior_composite != null ? ` ${aiDeltaPill(avg, rec.prior_composite)}` : "";
   return `<span class="badge emerald" ${tipAttr({ title: `AI average ${label}/10 (10 = most favorable)`, rows })}>
-    ${label}/10 · ${scored.length}/${on.length}</span>`;
+    ${label}/10 · ${scored.length}/${on.length}</span>${deltaBadge}`;
 }
 
 function cell(c, col) {

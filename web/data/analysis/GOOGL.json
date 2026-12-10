@@ -1144,7 +1144,823 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-10T06:47:16+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 8,
+            "summary": "Alphabet discloses a 20-year experienced cybersecurity VP, Audit and Compliance Committee oversight, dedicated Internal Audit control testing, vendor incident tracking, and an explicit statement of no material impact from prior threats or incidents. It scores 8 rather than 9-10 because no external framework or fixed Board reporting cadence is named.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "These teams comprise professionals with deep cybersecurity expertise across multiple industries and are led by our Vice President of Privacy, Safety, and Security Engineering, who has 20 years of experience",
+                "char_start": 785,
+                "char_end": 991,
+                "context": {
+                  "before": "ITEM 1C. CYBERSECURITY",
+                  "paragraph": "We maintain a comprehensive process for identifying, assessing, and managing material risks from cybersecurity threats as part of our broader risk management system and processes. For example, some risks include our software supply chain and other third-party dependencies, vulnerabilities in our products and services, theft of our intellectual property, and attempts to compromise our infrastructure. We obtain input, as appropriate, for our cybersecurity risk management program on the security industry and threat trends from multiple external experts and internal threat intelligence teams. Teams of dedicated privacy, safety, and security professionals oversee cybersecurity risk management and mitigation, incident prevention, detection, and remediation. These teams comprise professionals with deep cybersecurity expertise across multiple industries and are led by our Vice President of Privacy, Safety, and Security Engineering, who has 20 years of experience, including roles in technology infrastructure for two other large public companies. Our executive leadership team, along with input from the above teams, are responsible for our overall enterprise risk management system and processes and regularly consider cybersecurity risks in the context of other material risks to the company.",
+                  "after": "As part of our cybersecurity risk management system, our incident management teams track and log privacy and security incidents across Alphabet, our vendors, and other third-party service providers to remediate and resolve any such incidents. Significant incidents are reviewed regularly by a cross-functional working group to determine whether further escalation is appropriate. Any incident assessed as potentially being or potentially becoming material is promptly escalated for further assessment, and then reported to designated members of our senior management. We consult with outside counsel as appropriate, including on materiality analysis and disclosure matters, and our senior",
+                  "quote_start_in_paragraph": 762,
+                  "quote_end_in_paragraph": 968
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "Internal Audit maintains a dedicated cybersecurity auditing team that independently tests our cybersecurity controls.",
+                "char_start": 2773,
+                "char_end": 2890,
+                "context": {
+                  "before": "management makes the final materiality determinations and disclosure and other compliance decisions. Our management apprises Alphabet’s independent public accounting firm of matters and any relevant developments.",
+                  "paragraph": "The Audit and Compliance Committee has oversight responsibility for risks and incidents relating to cybersecurity threats, including compliance with disclosure requirements, cooperation with law enforcement, and related effects on financial and other risks, and it reports any findings and recommendations, as appropriate, to the full Board for consideration. Senior management regularly discusses cyber risks and trends and, should they arise, any material incidents with the Audit and Compliance Committee. Internal Audit maintains a dedicated cybersecurity auditing team that independently tests our cybersecurity controls.",
+                  "after": "Our business strategy, results of operations and financial condition have not been materially affected by risks from cybersecurity threats, including as a result of previously identified cybersecurity incidents, but we cannot provide assurance that they will not be materially affected in the future by such risks or any future material incidents. For more information on our cybersecurity related risks, see Item 1A Risk Factors of this Annual Report on Form 10-K.",
+                  "quote_start_in_paragraph": 509,
+                  "quote_end_in_paragraph": 626
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "Our business strategy, results of operations and financial condition have not been materially affected by risks from cybersecurity threats, including as a result of previously identified cybersecurity incidents",
+                "char_start": 2891,
+                "char_end": 3101,
+                "context": {
+                  "before": "The Audit and Compliance Committee has oversight responsibility for risks and incidents relating to cybersecurity threats, including compliance with disclosure requirements, cooperation with law enforcement, and related effects on financial and other risks, and it reports any findings and recommendations, as appropriate, to the full Board for consideration. Senior management regularly discusses cyber risks and trends and, should they arise, any material incidents with the Audit and Compliance Committee. Internal Audit maintains a dedicated cybersecurity auditing team that independently tests our cybersecurity controls.",
+                  "paragraph": "Our business strategy, results of operations and financial condition have not been materially affected by risks from cybersecurity threats, including as a result of previously identified cybersecurity incidents, but we cannot provide assurance that they will not be materially affected in the future by such risks or any future material incidents. For more information on our cybersecurity related risks, see Item 1A Risk Factors of this Annual Report on Form 10-K.",
+                  "after": "",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 210
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 8,
+            "summary": "Alphabet discloses dated 2030 environmental targets (net-zero emissions, 50% Scope 1-3 reduction vs. 2019, and 24/7 carbon-free energy) alongside Supplier Code of Conduct reviews, labor-rights policies, and sustainability-linked credit facilities. It scores 8 rather than 9-10 because quantitative progress metrics are not reported in the 10-K.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "In 2021, we set an ambitious goal to reach net-zero emissions across all of our operations and value chain by 2030.",
+                "char_start": 22082,
+                "char_end": 22197,
+                "context": {
+                  "before": "Through our products, we have an aspiration to help individuals, cities, and other partners collectively reduce one gigaton of their carbon equivalent emissions annually by 2030.",
+                  "paragraph": "In 2021, we set an ambitious goal to reach net-zero emissions across all of our operations and value chain by 2030. To make progress toward this effort, we aim to reduce 50% of our combined Scope 1, Scope 2 (market-based), and Scope 3 absolute emissions (compared to our 2019 base year) by 2030, and we plan to invest in nature-based and technology-based carbon removal solutions to neutralize our remaining emissions.",
+                  "after": "Our primary approach to reducing our Scope 2 emissions is through the procurement of carbon-free energy (CFE). In 2020, we set a goal to run on 24/7 CFE every hour of every day on every grid where we operate by 2030. In 2023, we began implementing our carbon removals strategy, and we have begun establishing impactful partnerships and have started contracting for carbon removal credits.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 115
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "we aim to reduce 50% of our combined Scope 1, Scope 2 (market-based), and Scope 3 absolute emissions (compared to our 2019 base year) by 2030",
+                "char_start": 22235,
+                "char_end": 22376,
+                "context": {
+                  "before": "Through our products, we have an aspiration to help individuals, cities, and other partners collectively reduce one gigaton of their carbon equivalent emissions annually by 2030.",
+                  "paragraph": "In 2021, we set an ambitious goal to reach net-zero emissions across all of our operations and value chain by 2030. To make progress toward this effort, we aim to reduce 50% of our combined Scope 1, Scope 2 (market-based), and Scope 3 absolute emissions (compared to our 2019 base year) by 2030, and we plan to invest in nature-based and technology-based carbon removal solutions to neutralize our remaining emissions.",
+                  "after": "Our primary approach to reducing our Scope 2 emissions is through the procurement of carbon-free energy (CFE). In 2020, we set a goal to run on 24/7 CFE every hour of every day on every grid where we operate by 2030. In 2023, we began implementing our carbon removals strategy, and we have begun establishing impactful partnerships and have started contracting for carbon removal credits.",
+                  "quote_start_in_paragraph": 153,
+                  "quote_end_in_paragraph": 294
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We choose our partners and staffing agencies carefully, and review their compliance with Google’s Supplier Code of Conduct.",
+                "char_start": 25838,
+                "char_end": 25961,
+                "context": {
+                  "before": "As of December 31, 2024, Alphabet had 183,323 employees. We have work councils and statutory employee representation obligations in certain countries, and we are committed to supporting protected labor rights, maintaining an open culture, and listening to all employees. Supporting healthy and open dialogue is central to how we work, and we communicate information about the company through multiple internal channels to our employees.",
+                  "paragraph": "When appropriate we partner with outside companies on a contractual basis to provide a specialized service or to temporarily cover a short-term need. The employees of our suppliers and staffing partners — vendors and temporary staff, respectively — and independent contractors who are self-employed, make up our extended workforce. We choose our partners and staffing agencies carefully, and review their compliance with Google’s Supplier Code of Conduct.",
+                  "after": "Government Regulation",
+                  "quote_start_in_paragraph": 332,
+                  "quote_end_in_paragraph": 455
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 6,
+            "summary": "Alphabet discloses physical risks to data centers and supply chains from climate-driven extreme weather and wildfire power shutoffs, plus uncertainty around AI's environmental impact and meeting 2030 goals. Multi-year renewable energy procurement provides partial mitigation, fitting 5-6 rather than 3-4 or 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "the effects of climate change (such as sea level rise, drought, flooding, heat waves, wildfires and resultant air quality effects and power shutdowns associated with wildfire prevention, and increased storm severity)",
+                "char_start": 18759,
+                "char_end": 18975,
+                "context": {
+                  "before": "Table of Contents | Alphabet Inc.",
+                  "paragraph": "We have experienced and/or may in the future experience supply shortages, price increases, quality issues, and/or longer lead times that could negatively affect our operations, driven by raw material and/or component availability, manufacturing capacity, labor shortages, industry allocations, logistics capacity, inflation, foreign currency exchange rates, tariffs, sanctions and export controls, trade disputes and barriers, forced labor concerns, sustainability sourcing requirements, geopolitical tensions, armed conflicts, natural disasters or pandemics, the effects of climate change (such as sea level rise, drought, flooding, heat waves, wildfires and resultant air quality effects and power shutdowns associated with wildfire prevention, and increased storm severity), power and transmission availability, and significant changes in the financial or business condition of our suppliers. Some of the components we use in our technical infrastructure and our devices are available from only one or limited sources, and we may not be able to find replacement vendors on favorable terms in the event of a supply chain disruption. A significant supply interruption that affects us or our vendors could delay critical data center upgrades or expansions and delay consumer product availability.",
+                  "after": "We may enter into long-term contracts for materials and products that commit us to significant terms and conditions. We may face costs for materials and products that are not consumed due to market demand, technological change, changed consumer preferences, quality, product recalls, and warranty issues. For instance, because certain of our hardware supply contracts have volume-based pricing or minimum purchase requirements, if the volume of sales of our devices decreases or does not reach projected targets, we could face increased materials and manufacturing costs or other financial liabilities that could make our products more costly per unit to manufacture and harm our financial condition and operating results. Furthermore, certain of our competitors may negotiate more favorable contractual terms based on volume and other commitments that may provide them with competitive advantages and may affect our supply. For example, industry supply capacity for AI accelerators, including Graphics Processing Units, or GPUs, as well as our custom-built TPUs, is highly competitive and rapidly evolving. If we are unable to negotiate favorable contractual terms or our competitors claim the supp…",
+                  "quote_start_in_paragraph": 560,
+                  "quote_end_in_paragraph": 776
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Our approach will continue to evolve and will require us to navigate significant uncertainty, including the uncertainty around the future environmental impact of AI, which is complex and difficult to predict.",
+                "char_start": 23195,
+                "char_end": 23403,
+                "context": {
+                  "before": "Our primary approach to reducing our Scope 2 emissions is through the procurement of carbon-free energy (CFE). In 2020, we set a goal to run on 24/7 CFE every hour of every day on every grid where we operate by 2030. In 2023, we began implementing our carbon removals strategy, and we have begun establishing impactful partnerships and have started contracting for carbon removal credits.",
+                  "paragraph": "Achieving net-zero emissions and 24/7 CFE by 2030 are extremely ambitious goals. We also know that our path to net-zero emissions will not be easy or linear. Some of our plans may take years to deliver results, particularly where they involve building new large-scale infrastructure with long lead times. Our approach will continue to evolve and will require us to navigate significant uncertainty, including the uncertainty around the future environmental impact of AI, which is complex and difficult to predict. In addition, solutions for some key global challenges do not currently exist, and will depend heavily on the development and improvement of new technologies by us and by the energy sector. As our business and industry continue to evolve, we expect our total GHG emissions to rise before dropping toward our absolute emissions reduction target.",
+                  "after": "For additional information about risks and uncertainties applicable to our work on sustainability and efficiency, see Item 1A Risk Factors of this Annual Report on Form 10-K.",
+                  "quote_start_in_paragraph": 305,
+                  "quote_end_in_paragraph": 513
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We cannot guarantee that our goals and initiatives will be fully realized on the timelines we expect or at all, and projects that are completed as planned may not achieve the results we anticipate.",
+                "char_start": 53663,
+                "char_end": 53860,
+                "context": {
+                  "before": "implementation of AI in our offerings and internal systems) could subject us to regulatory action and legal liability, including under specific legislation regulating AI, as well as new applications of existing data protection, cybersecurity, privacy, intellectual property, and other laws.",
+                  "paragraph": "Further, we are subject to evolving laws, regulations, policies, and international accords relating to matters beyond our core products and services, including environmental sustainability, climate change, human capital, and employment matters. In response, we have implemented robust programs, adopted reporting frameworks and principles, and announced a number of complex and ambitious goals and initiatives that may require considerable investments. We cannot guarantee that our goals and initiatives will be fully realized on the timelines we expect or at all, and projects that are completed as planned may not achieve the results we anticipate.",
+                  "after": "We are and may continue to be subject to claims, lawsuits, regulatory and government inquiries and investigations, enforcement actions, consent orders, and other forms of regulatory scrutiny and legal liability, including competition matters, that could harm our business, reputation, financial condition, and operating results.",
+                  "quote_start_in_paragraph": 453,
+                  "quote_end_in_paragraph": 650
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 7,
+            "summary": "Management highlights $23.1 billion in Search revenue growth, $4.4 billion in Google Cloud operating income growth, $125.3 billion in operating cash flow, and $69.4 billion in buybacks and dividends. It scores 7 rather than 9-10 because MD&A explicitly notes slower long-term online growth and ongoing margin pressure from newer ad formats and TAC.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Google Search & other revenues increased $23.1 billion from 2023 to 2024.",
+                "char_start": 23408,
+                "char_end": 23481,
+                "context": {
+                  "before": "Google Search & other",
+                  "paragraph": "Google Search & other revenues increased $23.1 billion from 2023 to 2024. The overall growth was driven by interrelated factors including increases in search queries resulting from growth in user adoption and usage on mobile devices; growth in advertiser spending; and improvements we have made in ad formats and delivery.",
+                  "after": "YouTube ads",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 73
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Google Cloud operating income increased $4.4 billion from 2023 to 2024. The increase in operating income was primarily driven by an increase in revenues",
+                "char_start": 35251,
+                "char_end": 35403,
+                "context": {
+                  "before": "Google Cloud",
+                  "paragraph": "Google Cloud operating income increased $4.4 billion from 2023 to 2024. The increase in operating income was primarily driven by an increase in revenues, partially offset by increases in usage costs for technical infrastructure as well as employee compensation expenses, largely driven by headcount growth.",
+                  "after": "Other Bets",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 152
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We expect these trends to continue to affect our revenues and put pressure on our margins.",
+                "char_start": 3449,
+                "char_end": 3539,
+                "context": {
+                  "before": "We expect TAC paid to our distribution partners and Google Network partners to increase as our revenues grow and TAC as a percentage of our advertising revenues (\"TAC rate\") to be affected by changes in device mix; geographic mix; partner agreement terms; partner mix; the percentage of queries channeled through paid access points; product mix; the relative revenue growth rates of advertising revenues from different channels; and revenue share terms.",
+                  "paragraph": "We expect these trends to continue to affect our revenues and put pressure on our margins.",
+                  "after": "•As online advertising evolves, we continue to expand our product offerings, which may affect our monetization.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 90
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 8,
+            "summary": "Alphabet clearly frames its AI-first full-stack strategy across data centers, custom chips, fiber, Gemini models, Search, Cloud, and Other Bets, backed by over $150 billion in five-year R&D and $52.5 billion in 2024 capex. It scores 8 rather than 9-10 because financial targets are not quantified.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We aim to build the most advanced, safe, and responsible AI through a full stack of robust AI-optimized infrastructure, including data centers, chips, and a global fiber network",
+                "char_start": 4108,
+                "char_end": 4285,
+                "context": {
+                  "before": "Deliver the Most Advanced, Safe, and Responsible AI",
+                  "paragraph": "We aim to build the most advanced, safe, and responsible AI through a full stack of robust AI-optimized infrastructure, including data centers, chips, and a global fiber network; world class research teams; and a broad global reach through products and platforms that touch billions of people and customers around the world.",
+                  "after": "We are driving efficiencies in our data centers, while making significant hardware and model improvements. For example, since we started serving AI Overviews to our users, we have significantly lowered machine costs and latency through hardware, engineering, and technical breakthroughs. Our AI-optimized infrastructure allows us to use, and offer our customers, a range of AI accelerator options, including our own custom-built Tensor Processing Units (TPUs).",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 177
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "have invested more than $150 billion in research and development in the last five years in support of these efforts.",
+                "char_start": 2139,
+                "char_end": 2255,
+                "context": {
+                  "before": "The Internet is one of the world’s most powerful equalizers; it propels ideas, people, and businesses large and small. Our mission to organize the world’s information and make it universally accessible and useful is as relevant today as it was when we were founded in 1998. Since then, we have evolved from a company that helps people find answers to a company that also helps people get things done.",
+                  "paragraph": "We are focused on building an even more helpful Google for everyone, and we aspire to give everyone the tools they need to increase their knowledge, health, happiness, and success. Google Search helps people find information and make sense of the world in more natural and intuitive ways, with trillions of searches on Google every year. YouTube provides people with entertainment, information, and opportunities to learn something new and helps support the creator economy through the YouTube Partner Program. Google Cloud helps customers solve today’s business challenges, improve productivity, reduce costs, and unlock new growth engines. We are continually innovating and building new products and features to help our users, partners, customers, and communities and have invested more than $150 billion in research and development in the last five years in support of these efforts.",
+                  "after": "4.",
+                  "quote_start_in_paragraph": 771,
+                  "quote_end_in_paragraph": 887
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "During the years ended December 31, 2023 and 2024, we spent $32.3 billion and $52.5 billion on capital expenditures, respectively. We expect to increase, relative to 2024, our investment in our technical infrastructure",
+                "char_start": 44220,
+                "char_end": 44438,
+                "context": {
+                  "before": "Assets not yet in service are those that are not ready for our intended use, including assets in the process of construction or assembly, and consists primarily of technical infrastructure. The time frame from date of purchase to placement in service of these assets may extend from months to years. For example, our data center construction projects are generally multi-year projects with multiple phases, where we acquire land and buildings, construct buildings, and secure and install servers and network equipment.",
+                  "paragraph": "During the years ended December 31, 2023 and 2024, we spent $32.3 billion and $52.5 billion on capital expenditures, respectively. We expect to increase, relative to 2024, our investment in our technical infrastructure, including servers, network equipment, and data centers, to support the growth of our business and our long-term initiatives, in particular in support of AI products and services. Depreciation of our property and equipment commences when the deployment of such assets are completed and are ready for our intended use. For the years ended December 31, 2023 and 2024, our depreciation on property and equipment was $11.9 billion and $15.3 billion, respectively.",
+                  "after": "Leases",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 218
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 8,
+            "summary": "Alphabet cites durable advantages in trillions of annual searches, platforms reaching billions of users, full-stack AI infrastructure, and global reach. It scores 8 rather than 9-10 because Item 1A emphasizes intense AI and cloud competition, ad-blocking risks, and trademark genericization risks.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Google Search helps people find information and make sense of the world in more natural and intuitive ways, with trillions of searches on Google every year.",
+                "char_start": 1549,
+                "char_end": 1705,
+                "context": {
+                  "before": "The Internet is one of the world’s most powerful equalizers; it propels ideas, people, and businesses large and small. Our mission to organize the world’s information and make it universally accessible and useful is as relevant today as it was when we were founded in 1998. Since then, we have evolved from a company that helps people find answers to a company that also helps people get things done.",
+                  "paragraph": "We are focused on building an even more helpful Google for everyone, and we aspire to give everyone the tools they need to increase their knowledge, health, happiness, and success. Google Search helps people find information and make sense of the world in more natural and intuitive ways, with trillions of searches on Google every year. YouTube provides people with entertainment, information, and opportunities to learn something new and helps support the creator economy through the YouTube Partner Program. Google Cloud helps customers solve today’s business challenges, improve productivity, reduce costs, and unlock new growth engines. We are continually innovating and building new products and features to help our users, partners, customers, and communities and have invested more than $150 billion in research and development in the last five years in support of these efforts.",
+                  "after": "4.",
+                  "quote_start_in_paragraph": 181,
+                  "quote_end_in_paragraph": 337
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "full stack of robust AI-optimized infrastructure, including data centers, chips, and a global fiber network; world class research teams; and a broad global reach through products and platforms that touch billions of people",
+                "char_start": 4178,
+                "char_end": 4400,
+                "context": {
+                  "before": "Deliver the Most Advanced, Safe, and Responsible AI",
+                  "paragraph": "We aim to build the most advanced, safe, and responsible AI through a full stack of robust AI-optimized infrastructure, including data centers, chips, and a global fiber network; world class research teams; and a broad global reach through products and platforms that touch billions of people and customers around the world.",
+                  "after": "We are driving efficiencies in our data centers, while making significant hardware and model improvements. For example, since we started serving AI Overviews to our users, we have significantly lowered machine costs and latency through hardware, engineering, and technical breakthroughs. Our AI-optimized infrastructure allows us to use, and offer our customers, a range of AI accelerator options, including our own custom-built Tensor Processing Units (TPUs).",
+                  "quote_start_in_paragraph": 70,
+                  "quote_end_in_paragraph": 292
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Our current and potential domestic and international competitors range from large and established companies to emerging start-ups.",
+                "char_start": 3405,
+                "char_end": 3535,
+                "context": {
+                  "before": "Our business environment is rapidly evolving and intensely competitive. Our businesses face changing technologies, shifting user needs, and frequent introductions of rival products and services. To compete successfully, we must accurately anticipate technology developments and deliver innovative, relevant and useful products, services, and technologies in a timely manner. As our businesses evolve, the competitive pressure to innovate will encompass a wider range of products and services. We must continue to invest significant resources in technical infrastructure and R&D, including through acquisitions, in order to enhance our technology, products, and services.",
+                  "paragraph": "We have many competitors in different industries. Our current and potential domestic and international competitors range from large and established companies to emerging start-ups. Some competitors have longer operating histories and well-established relationships in various sectors. They can use their experience and resources in ways that could affect our competitive position, including by making acquisitions and entering into other strategic arrangements; continuing to invest heavily in technical infrastructure, R&D, and in talent; initiating intellectual property and competition claims (whether or not meritorious); and continuing to compete for users, advertisers, customers, and content providers. Further, discrepancies in enforcement of existing laws may enable our lesser known competitors to aggressively interpret those laws without commensurate scrutiny, thereby affording them competitive advantages. Our competitors may also be able to innovate and provide products and services faster or more cost effectively than we can or may foresee the need for products and services before we do.",
+                  "after": "We are expanding our investment in AI across the entire company. This includes generative AI and continuing to integrate AI capabilities into our products and services. AI technology and services are highly competitive, rapidly evolving, and require significant investment, including technical infrastructure, development and operational costs, to meet the changing needs and expectations of our existing users and attract new users. Our ability to deploy certain AI technologies critical for our products and services and for our business strategy may depend on the availability and pricing of third-party equipment and other technical infrastructure operations costs, including network capacity, energy, and equipment costs. Additionally, other companies may develop AI products and technologies that are similar or superior to our technologies or more cost-effective to develop and/or deploy. Other companies may also have (or in the future may obtain) patents or other proprietary rights that would prevent, limit, or interfere with our ability to make, use, or sell our own AI products and services.",
+                  "quote_start_in_paragraph": 50,
+                  "quote_end_in_paragraph": 180
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 9,
+            "summary": "Alphabet serves billions of users alongside diverse global advertisers, startups, enterprises, and public-sector clients with no single-customer concentration disclosed. It scores 9 rather than 10 because revenue depends significantly on advertising demand and distribution partners.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "a broad global reach through products and platforms that touch billions of people and customers around the world.",
+                "char_start": 4319,
+                "char_end": 4432,
+                "context": {
+                  "before": "Deliver the Most Advanced, Safe, and Responsible AI",
+                  "paragraph": "We aim to build the most advanced, safe, and responsible AI through a full stack of robust AI-optimized infrastructure, including data centers, chips, and a global fiber network; world class research teams; and a broad global reach through products and platforms that touch billions of people and customers around the world.",
+                  "after": "We are driving efficiencies in our data centers, while making significant hardware and model improvements. For example, since we started serving AI Overviews to our users, we have significantly lowered machine costs and latency through hardware, engineering, and technical breakthroughs. Our AI-optimized infrastructure allows us to use, and offer our customers, a range of AI accelerator options, including our own custom-built Tensor Processing Units (TPUs).",
+                  "quote_start_in_paragraph": 211,
+                  "quote_end_in_paragraph": 324
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Globally, businesses from startups to large enterprises, and the public sector are thinking about how to drive transformation.",
+                "char_start": 5706,
+                "char_end": 5832,
+                "context": {
+                  "before": "Enable Organizations and Developers to Innovate on Google Cloud",
+                  "paragraph": "AI is a major technology shift for enterprises. Globally, businesses from startups to large enterprises, and the public sector are thinking about how to drive transformation. That is why we are focused on making it easy and scalable for others to innovate, and grow, with AI. That means providing advanced computing infrastructure and expanding access to Google’s latest AI models. Our Vertex AI platform gives developers the ability to train, tune, augment, test, and deploy applications using Gemini, Imagen, Veo, and other generative AI models. Gemini for Google Cloud provides pre-packaged AI agents that can assist developers to write, document, test, and operate software as well as assist cybersecurity teams to analyze, detect, protect, and respond to threats.",
+                  "after": "Improve Knowledge, Learning, Creativity, and Productivity",
+                  "quote_start_in_paragraph": 48,
+                  "quote_end_in_paragraph": 174
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We generate a significant portion of our revenues from advertising. Reduced spending by advertisers, a loss of partners, or new and existing technologies that block ads online",
+                "char_start": 338,
+                "char_end": 513,
+                "context": {
+                  "before": "Risks Specific to our Company",
+                  "paragraph": "We generate a significant portion of our revenues from advertising. Reduced spending by advertisers, a loss of partners, or new and existing technologies that block ads online and/or affect our ability to personalize ads could harm our business.",
+                  "after": "We generated more than 75% of total revenues from online advertising in 2024. Many of our advertisers, companies that distribute our products and services, digital publishers, and content providers can terminate their contracts with us at any time. These partners may not continue to do business with us if we do not create more value (such as increased numbers of users or customers, new sales leads, increased brand awareness, or more effective",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 175
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 4,
+            "summary": "Alphabet relies on contract manufacturers for servers and devices, uses single- or limited-source components in technical infrastructure and hardware, and faces intense competition for GPU and TPU supply capacity. These limited-source bottlenecks fit 3-4 rather than 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Some of the components we use in our technical infrastructure and our devices are available from only one or limited sources, and we may not be able to find replacement vendors on favorable terms",
+                "char_start": 19095,
+                "char_end": 19290,
+                "context": {
+                  "before": "Table of Contents | Alphabet Inc.",
+                  "paragraph": "We have experienced and/or may in the future experience supply shortages, price increases, quality issues, and/or longer lead times that could negatively affect our operations, driven by raw material and/or component availability, manufacturing capacity, labor shortages, industry allocations, logistics capacity, inflation, foreign currency exchange rates, tariffs, sanctions and export controls, trade disputes and barriers, forced labor concerns, sustainability sourcing requirements, geopolitical tensions, armed conflicts, natural disasters or pandemics, the effects of climate change (such as sea level rise, drought, flooding, heat waves, wildfires and resultant air quality effects and power shutdowns associated with wildfire prevention, and increased storm severity), power and transmission availability, and significant changes in the financial or business condition of our suppliers. Some of the components we use in our technical infrastructure and our devices are available from only one or limited sources, and we may not be able to find replacement vendors on favorable terms in the event of a supply chain disruption. A significant supply interruption that affects us or our vendors could delay critical data center upgrades or expansions and delay consumer product availability.",
+                  "after": "We may enter into long-term contracts for materials and products that commit us to significant terms and conditions. We may face costs for materials and products that are not consumed due to market demand, technological change, changed consumer preferences, quality, product recalls, and warranty issues. For instance, because certain of our hardware supply contracts have volume-based pricing or minimum purchase requirements, if the volume of sales of our devices decreases or does not reach projected targets, we could face increased materials and manufacturing costs or other financial liabilities that could make our products more costly per unit to manufacture and harm our financial condition and operating results. Furthermore, certain of our competitors may negotiate more favorable contractual terms based on volume and other commitments that may provide them with competitive advantages and may affect our supply. For example, industry supply capacity for AI accelerators, including Graphics Processing Units, or GPUs, as well as our custom-built TPUs, is highly competitive and rapidly evolving. If we are unable to negotiate favorable contractual terms or our competitors claim the supp…",
+                  "quote_start_in_paragraph": 896,
+                  "quote_end_in_paragraph": 1091
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "industry supply capacity for AI accelerators, including Graphics Processing Units, or GPUs, as well as our custom-built TPUs, is highly competitive and rapidly evolving.",
+                "char_start": 20434,
+                "char_end": 20603,
+                "context": {
+                  "before": "…y issues, and/or longer lead times that could negatively affect our operations, driven by raw material and/or component availability, manufacturing capacity, labor shortages, industry allocations, logistics capacity, inflation, foreign currency exchange rates, tariffs, sanctions and export controls, trade disputes and barriers, forced labor concerns, sustainability sourcing requirements, geopolitical tensions, armed conflicts, natural disasters or pandemics, the effects of climate change (such as sea level rise, drought, flooding, heat waves, wildfires and resultant air quality effects and power shutdowns associated with wildfire prevention, and increased storm severity), power and transmission availability, and significant changes in the financial or business condition of our suppliers. Some of the components we use in our technical infrastructure and our devices are available from only one or limited sources, and we may not be able to find replacement vendors on favorable terms in the event of a supply chain disruption. A significant supply interruption that affects us or our vendors could delay critical data center upgrades or expansions and delay consumer product availability.",
+                  "paragraph": "We may enter into long-term contracts for materials and products that commit us to significant terms and conditions. We may face costs for materials and products that are not consumed due to market demand, technological change, changed consumer preferences, quality, product recalls, and warranty issues. For instance, because certain of our hardware supply contracts have volume-based pricing or minimum purchase requirements, if the volume of sales of our devices decreases or does not reach projected targets, we could face increased materials and manufacturing costs or other financial liabilities that could make our products more costly per unit to manufacture and harm our financial condition and operating results. Furthermore, certain of our competitors may negotiate more favorable contractual terms based on volume and other commitments that may provide them with competitive advantages and may affect our supply. For example, industry supply capacity for AI accelerators, including Graphics Processing Units, or GPUs, as well as our custom-built TPUs, is highly competitive and rapidly evolving. If we are unable to negotiate favorable contractual terms or our competitors claim the supply or capacity first, we may face supply constraints.",
+                  "after": "Our devices have had, and in the future may have, quality issues resulting from design, manufacturing, or operations. Sometimes, these issues may be caused by components we purchase from other manufacturers or suppliers. If the quality of our products and services does not meet expectations or our products or services are defective or require a recall, it could harm our business, reputation, financial condition, and operating results.",
+                  "quote_start_in_paragraph": 938,
+                  "quote_end_in_paragraph": 1107
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We primarily utilize contract manufacturers for the assembly of our servers used in our technical infrastructure and devices we sell.",
+                "char_start": 47348,
+                "char_end": 47481,
+                "context": {
+                  "before": "Table of Contents | Alphabet Inc.",
+                  "paragraph": "We primarily utilize contract manufacturers for the assembly of our servers used in our technical infrastructure and devices we sell. We have agreements where we may purchase components directly from suppliers and then supply these components to contract manufacturers for use in the assembly of the servers and devices. Certain of these arrangements result in a portion of the cash received from and paid to the contract manufacturers to be presented as financing activities in the Consolidated Statements of Cash Flows included in Item 8 of this Annual Report on Form 10-K.",
+                  "after": "Share Repurchase Program",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 133
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 2,
+            "summary": "Alphabet faces multiple DOJ and State AG antitrust lawsuits targeting Search, ad tech (including an Eastern District of Virginia trial awaiting decision and a March 2025 Texas trial), and Android/Play Store, plus EU DMA rules and EC fines. The filing explicitly warns remedies could force business-model alterations including divestiture, fitting 0-2.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "The U.S. Department of Justice (DOJ), various U.S. states, and other plaintiffs have filed, and may continue to file in the future, several antitrust lawsuits about various aspects of our business",
+                "char_start": 54601,
+                "char_end": 54797,
+                "context": {
+                  "before": "We are subject to claims, lawsuits, regulatory and government inquiries and investigations, other proceedings, and orders involving competition, intellectual property, data privacy and security, tax and related compliance, labor and employment, commercial disputes, content generated by our users, goods and services offered by advertisers or publishers using our platforms, personal injury, and other matters.",
+                  "paragraph": "The U.S. Department of Justice (DOJ), various U.S. states, and other plaintiffs have filed, and may continue to file in the future, several antitrust lawsuits about various aspects of our business, including our advertising technologies and practices, the operation and distribution of Google Search, and the operation and distribution of the Android operating system and Play Store.",
+                  "after": "For example, the DOJ and a number of state Attorneys General filed a lawsuit alleging that Google violated antitrust laws relating to Search and Search advertising, and in August 2024, the U.S. District Court for the District of Columbia ruled that Google violated such antitrust laws. The Court is holding a separate proceeding to determine remedies, which could include alterations to our products and services and our business models and operations, including structural remedies, and/or our distribution arrangements, among other changes. While we plan to appeal, there can be no assurance that our appeal will succeed, or that we will be able to change or decrease the severity of any remedies that may be ordered, and any or all of these potential remedies could harm our business, reputation, financial condition, and operating results.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 196
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "In January 2023, the DOJ and several Attorneys General sued in the Eastern District of Virginia alleging similar antitrust violations relating to Google’s advertising technology. Trial in the DOJ matter concluded in September 2024",
+                "char_start": 56793,
+                "char_end": 57023,
+                "context": {
+                  "before": "Also, in December 2023, a California jury delivered a verdict in Epic Games v. Google finding that Google violated antitrust laws relating to Google Play's business. The presiding judge issued a remedies decision in October 2024 that ordered a variety of alterations to our business models and operations and contractual agreements for Android and Google Play. We are appealing the verdict, but if we are unsuccessful, we could face significant expenses to implement the remedies, and such costs and alterations could harm our business, reputation, financial condition, and operating results.",
+                  "paragraph": "Furthermore, in December 2020, several State Attorneys General, led by the Texas Attorney General, filed an antitrust lawsuit in the U.S. District Court for the Eastern District of Texas alleging that Google violated antitrust and other laws relating to its advertising technology. This case is set for trial in March 2025, and we could face significant civil penalties. In January 2023, the DOJ and several Attorneys General sued in the Eastern District of Virginia alleging similar antitrust violations relating to Google’s advertising technology. Trial in the DOJ matter concluded in September 2024 with a decision expected in early 2025. If we are unsuccessful, we could face an order on remedies that could harm our business, reputation, financial condition, and operating results.",
+                  "after": "In addition to these regulatory proceedings, private individual and collective actions that overlap with claims pursued by regulators are pending in the U.S. and in several other jurisdictions. Adverse results in these or similar future lawsuits may include awards of monetary damages and remedies that could harm our business, reputation, financial condition, and operating results.",
+                  "quote_start_in_paragraph": 371,
+                  "quote_end_in_paragraph": 601
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "may in the future result in substantial fines and penalties, injunctive relief, ongoing monitoring and auditing obligations, changes to our products and services, alterations to our business models and operations, including divestiture",
+                "char_start": 59052,
+                "char_end": 59287,
+                "context": {
+                  "before": "defamation, negligence, breaches of contract, patent, copyright and trademark infringement, unfair competition, unlawful activity, torts, privacy rights violations, fraud, or other legal theories based on the nature and content of information available on or via our services, the design and effect of our products and services, or due to our involvement in hosting, transmitting, marketing, branding, or providing access to content created by third parties.",
+                  "paragraph": "Various laws, regulations, investigations, enforcement lawsuits, and regulatory actions have involved in the past, and may in the future result in substantial fines and penalties, injunctive relief, ongoing monitoring and auditing obligations, changes to our products and services, alterations to our business models and operations, including divestiture, and collateral related civil litigation or other adverse consequences. Any of these legal proceedings could also result in legal costs, diversion of management resources, and negative publicity, all of which could harm our business, reputation, financial condition, and operating results.",
+                  "after": "Estimating liabilities for our pending proceedings is a complex, fact-specific, and speculative process that requires significant judgment, and the amounts we are ultimately liable for may be less than or exceed our estimates. The resolution of one or more such proceedings has resulted in, and may in the future result in, additional substantial fines, penalties, injunctions, and other sanctions that could harm our business, reputation, financial condition, and operating results.",
+                  "quote_start_in_paragraph": 119,
+                  "quote_end_in_paragraph": 354
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 10,
+            "summary": "Innovation is central to Alphabet's AI-first identity, backed by over $150 billion in five-year R&D, a $3.9 billion rise in 2024 R&D to 15% of revenues, $52.5 billion in capex, and launches spanning Gemini 2.0, Vertex AI, Project Astra/Mariner, and Waymo. This squarely meets 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We are continually innovating and building new products and features to help our users, partners, customers, and communities and have invested more than $150 billion in research and development in the last five years",
+                "char_start": 2010,
+                "char_end": 2226,
+                "context": {
+                  "before": "The Internet is one of the world’s most powerful equalizers; it propels ideas, people, and businesses large and small. Our mission to organize the world’s information and make it universally accessible and useful is as relevant today as it was when we were founded in 1998. Since then, we have evolved from a company that helps people find answers to a company that also helps people get things done.",
+                  "paragraph": "We are focused on building an even more helpful Google for everyone, and we aspire to give everyone the tools they need to increase their knowledge, health, happiness, and success. Google Search helps people find information and make sense of the world in more natural and intuitive ways, with trillions of searches on Google every year. YouTube provides people with entertainment, information, and opportunities to learn something new and helps support the creator economy through the YouTube Partner Program. Google Cloud helps customers solve today’s business challenges, improve productivity, reduce costs, and unlock new growth engines. We are continually innovating and building new products and features to help our users, partners, customers, and communities and have invested more than $150 billion in research and development in the last five years in support of these efforts.",
+                  "after": "4.",
+                  "quote_start_in_paragraph": 642,
+                  "quote_end_in_paragraph": 858
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We are using Gemini 2.0 in new research prototypes, including Project Astra, which explores the future capabilities of a universal AI assistant and Project Mariner",
+                "char_start": 5125,
+                "char_end": 5288,
+                "context": {
+                  "before": "We are driving efficiencies in our data centers, while making significant hardware and model improvements. For example, since we started serving AI Overviews to our users, we have significantly lowered machine costs and latency through hardware, engineering, and technical breakthroughs. Our AI-optimized infrastructure allows us to use, and offer our customers, a range of AI accelerator options, including our own custom-built Tensor Processing Units (TPUs).",
+                  "paragraph": "Our teams across Alphabet leverage Gemini, as well as other AI models we have previously developed and announced, to deliver the best product and service experiences for our users, advertisers, partners, customers, and developers. We are using Gemini 2.0 in new research prototypes, including Project Astra, which explores the future capabilities of a universal AI assistant and Project Mariner, an early prototype capable of taking actions in Chrome as an experimental extension.",
+                  "after": "We believe our approach to AI must be both bold and responsible. That means developing AI in a way that maximizes the positive benefits to society while addressing its potential challenges, guided by our AI Principles.",
+                  "quote_start_in_paragraph": 231,
+                  "quote_end_in_paragraph": 394
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "R&D expenses increased $3.9 billion from 2023 to 2024, primarily driven by increases in employee compensation expenses of $1.5 billion, depreciation expense of $1.4 billion, and third-party services fees of $698 million",
+                "char_start": 31979,
+                "char_end": 32198,
+                "context": {
+                  "before": "Research and development expenses as a percentage of revenues | 15 | % | 14 | %",
+                  "paragraph": "R&D expenses increased $3.9 billion from 2023 to 2024, primarily driven by increases in employee compensation expenses of $1.5 billion, depreciation expense of $1.4 billion, and third-party services fees of $698 million, partially offset by a reduction in charges related to our office space optimization efforts of $640 million. The increase in employee compensation expenses was primarily driven by a $1.3 billion increase in SBC expenses, which includes the reduction in valuation-based compensation liabilities related to certain Other Bets recognized in the prior year comparable period, partially offset by a $537 million decrease in severance and related charges.",
+                  "after": "Sales and Marketing",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 219
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 10,
+            "summary": "Alphabet generated $125.3 billion in operating cash flow, holds $95.7 billion in cash and short-term marketable securities, repurchased $62.0 billion in shares, initiated $7.4 billion in cash dividends, and expects liquidity to cover needs for the foreseeable future. This matches 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "As of December 31, 2024, we had $95.7 billion in cash, cash equivalents, and short-term marketable securities.",
+                "char_start": 39147,
+                "char_end": 39257,
+                "context": {
+                  "before": "Cash, Cash Equivalents, and Marketable Securities",
+                  "paragraph": "As of December 31, 2024, we had $95.7 billion in cash, cash equivalents, and short-term marketable securities. Cash equivalents and marketable securities are comprised of time deposits, money market funds, highly liquid government bonds, corporate debt securities, mortgage-backed and asset-backed securities, and marketable equity securities.",
+                  "after": "Sources, Uses of Cash and Related Trends",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 110
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Operating cash flow was $125.3 billion for the year ended December 31, 2024.",
+                "char_start": 22511,
+                "char_end": 22587,
+                "context": {
+                  "before": "•Employee severance and related charges for the year ended December 31, 2024 were $1.0 billion, a decrease of $1.1 billion as compared to the year ended December 31, 2023. Office space charges, including accelerated rent and accelerated depreciation, for the year ended December 31, 2024 were $796 million, a decrease of $1.3 billion as compared to the year ended December 31, 2023. Substantially all of these charges were included in Alphabet-level activities.",
+                  "paragraph": "•Operating cash flow was $125.3 billion for the year ended December 31, 2024.",
+                  "after": "•Capital expenditures, which primarily reflected investments in technical infrastructure, were $52.5 billion for the year ended December 31, 2024.",
+                  "quote_start_in_paragraph": 1,
+                  "quote_end_in_paragraph": 77
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Repurchases of Class A and Class C shares were $11.9 billion and $50.2 billion, respectively, totaling $62.0 billion for the year ended December 31, 2024.",
+                "char_start": 21748,
+                "char_end": 21902,
+                "context": {
+                  "before": "•Dividend payments to stockholders of Class A, Class B, and Class C shares, which were first paid in June 2024, were $3.5 billion, $519 million, and $3.3 billion, respectively, totaling $7.4 billion for the year ended December 31, 2024. For additional information, see Note 11 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K.",
+                  "paragraph": "•Repurchases of Class A and Class C shares were $11.9 billion and $50.2 billion, respectively, totaling $62.0 billion for the year ended December 31, 2024. For additional information, see Note 11 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K.",
+                  "after": "•Employee severance and related charges for the year ended December 31, 2024 were $1.0 billion, a decrease of $1.1 billion as compared to the year ended December 31, 2023. Office space charges, including accelerated rent and accelerated depreciation, for the year ended December 31, 2024 were $796 million, a decrease of $1.3 billion as compared to the year ended December 31, 2023. Substantially all of these charges were included in Alphabet-level activities.",
+                  "quote_start_in_paragraph": 1,
+                  "quote_end_in_paragraph": 155
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 9,
+            "summary": "Alphabet carries only $11.9 billion in senior unsecured notes and $2.3 billion in commercial paper alongside $10.0 billion in undrawn revolving credit facilities, minimal relative to $95.7 billion in cash and $125.3 billion in operating cash flow. It scores 9 rather than 10 because credit ratings and Note 6 maturity schedules are not detailed in the excerpt.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "As of December 31, 2024, we had senior unsecured notes outstanding with a total carrying value of $11.9 billion with short-term and long-term future interest payments of $197 million and $3.4 billion, respectively.",
+                "char_start": 46550,
+                "char_end": 46764,
+                "context": {
+                  "before": "We have a short-term debt financing program of up to $10.0 billion through the issuance of commercial paper. Net proceeds from this program are used for general corporate purposes. As of December 31, 2024, we had $2.3 billion of short-term commercial paper outstanding.",
+                  "paragraph": "As of December 31, 2024, we had senior unsecured notes outstanding with a total carrying value of $11.9 billion with short-term and long-term future interest payments of $197 million and $3.4 billion, respectively.",
+                  "after": "As of December 31, 2024, we had $10.0 billion of revolving credit facilities, $4.0 billion expiring in April 2025 and $6.0 billion expiring in April 2028. The interest rates for all credit facilities are determined based on a formula using certain market rates, as well as our progress toward the achievement of certain sustainability goals. No amounts have been borrowed under the credit facilities. For additional information, see Note 6 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 214
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "As of December 31, 2024, we had $2.3 billion of short-term commercial paper outstanding.",
+                "char_start": 46461,
+                "char_end": 46549,
+                "context": {
+                  "before": "Financing",
+                  "paragraph": "We have a short-term debt financing program of up to $10.0 billion through the issuance of commercial paper. Net proceeds from this program are used for general corporate purposes. As of December 31, 2024, we had $2.3 billion of short-term commercial paper outstanding.",
+                  "after": "As of December 31, 2024, we had senior unsecured notes outstanding with a total carrying value of $11.9 billion with short-term and long-term future interest payments of $197 million and $3.4 billion, respectively.",
+                  "quote_start_in_paragraph": 181,
+                  "quote_end_in_paragraph": 269
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "No amounts have been borrowed under the credit facilities.",
+                "char_start": 47107,
+                "char_end": 47165,
+                "context": {
+                  "before": "As of December 31, 2024, we had senior unsecured notes outstanding with a total carrying value of $11.9 billion with short-term and long-term future interest payments of $197 million and $3.4 billion, respectively.",
+                  "paragraph": "As of December 31, 2024, we had $10.0 billion of revolving credit facilities, $4.0 billion expiring in April 2025 and $6.0 billion expiring in April 2028. The interest rates for all credit facilities are determined based on a formula using certain market rates, as well as our progress toward the achievement of certain sustainability goals. No amounts have been borrowed under the credit facilities. For additional information, see Note 6 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K.",
+                  "after": "42.",
+                  "quote_start_in_paragraph": 342,
+                  "quote_end_in_paragraph": 400
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 5,
+            "summary": "Alphabet derives roughly 51% of revenue internationally and faces broad sanctions, export controls, Middle East and Ukraine conflict risks, and currency fluctuations not fully offset by hedging. Broad geographic diversification without acute reliance on a single restricted manufacturing hub fits 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "International revenues accounted for approximately 51% of our consolidated revenues in 2024.",
+                "char_start": 24497,
+                "char_end": 24589,
+                "context": {
+                  "before": "Table of Contents | Alphabet Inc.",
+                  "paragraph": "Our international operations are significant to our revenues and net income, and we plan to continue to grow internationally. International revenues accounted for approximately 51% of our consolidated revenues in 2024. In addition to risks described elsewhere in this section, our international operations expose us to other risks, including the following:",
+                  "after": "•restrictions on foreign ownership and investments, and stringent foreign exchange controls that might prevent us from repatriating cash earned in countries outside the U.S.;",
+                  "quote_start_in_paragraph": 126,
+                  "quote_end_in_paragraph": 218
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "sanctions, import and export controls, other market access barriers, political unrest, geopolitical tensions, changes in regimes, or armed conflict (such as ongoing conflicts in the Middle East and Ukraine)",
+                "char_start": 24904,
+                "char_end": 25110,
+                "context": {
+                  "before": "•restrictions on foreign ownership and investments, and stringent foreign exchange controls that might prevent us from repatriating cash earned in countries outside the U.S.;",
+                  "paragraph": "•sanctions, import and export controls, other market access barriers, political unrest, geopolitical tensions, changes in regimes, or armed conflict (such as ongoing conflicts in the Middle East and Ukraine), any of which may affect our business continuity, increase our operating costs, limit demand for our products and services, limit our ability to source components or final products, or prevent or impede us from operating in certain jurisdictions, complying with local laws, or offering products or services;",
+                  "after": "•longer payment cycles in some countries, increased credit risk, and higher levels of payment fraud;",
+                  "quote_start_in_paragraph": 1,
+                  "quote_end_in_paragraph": 207
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "While we have a foreign exchange risk management program designed to reduce our exposure to these fluctuations, this program does not fully offset their effect on our revenues and earnings.",
+                "char_start": 5234,
+                "char_end": 5423,
+                "context": {
+                  "before": "revenues from emerging markets. We expect that our results will continue to be affected by our performance in these markets, particularly as low-cost mobile devices become more available. This trend could affect our revenues as developing markets initially monetize at a lower rate than more mature markets.",
+                  "paragraph": "International revenues represent a significant portion of our revenues and are subject to fluctuations in foreign currency exchange rates relative to the U.S. dollar. While we have a foreign exchange risk management program designed to reduce our exposure to these fluctuations, this program does not fully offset their effect on our revenues and earnings.",
+                  "after": "•The revenues that we derive beyond advertising are increasing and may adversely affect our margins.",
+                  "quote_start_in_paragraph": 167,
+                  "quote_end_in_paragraph": 356
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 6,
+            "summary": "Alphabet employs 183,323 people and discloses competitive pay, manager training/coaching, benefits, and work-council labor-rights support. It scores 6 rather than 7-8 because Item 1A emphasizes intense talent poaching, immigration constraints, and hybrid-work cultural risks without reporting quantitative retention or engagement metrics.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "As of December 31, 2024, Alphabet had 183,323 employees.",
+                "char_start": 25069,
+                "char_end": 25125,
+                "context": {
+                  "before": "Our people are critical for our continued success, so we work hard to create an environment where employees can have fulfilling careers, and be happy, healthy, and perform at a high level. We offer industry-leading benefits and programs to take care of the diverse needs of our employees and their families, including opportunities for career growth and development, resources to support their financial health, and access to excellent healthcare choices. Our competitive compensation programs help us to attract and retain key talent, and we will continue to invest in recruiting talented people to technical and non-technical roles, and rewarding them well. We provide a variety of high quality training and support to managers to build and strengthen their capabilities-–ranging from courses for new managers, to learning resources that help them provide feedback and manage performance, to coaching and individual support.",
+                  "paragraph": "As of December 31, 2024, Alphabet had 183,323 employees. We have work councils and statutory employee representation obligations in certain countries, and we are committed to supporting protected labor rights, maintaining an open culture, and listening to all employees. Supporting healthy and open dialogue is central to how we work, and we communicate information about the company through multiple internal channels to our employees.",
+                  "after": "When appropriate we partner with outside companies on a contractual basis to provide a specialized service or to temporarily cover a short-term need. The employees of our suppliers and staffing partners — vendors and temporary staff, respectively — and independent contractors who are self-employed, make up our extended workforce. We choose our partners and staffing agencies carefully, and review their compliance with Google’s Supplier Code of Conduct.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 56
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Our competitive compensation programs help us to attract and retain key talent, and we will continue to invest in recruiting talented people to technical and non-technical roles, and rewarding them well.",
+                "char_start": 24598,
+                "char_end": 24801,
+                "context": {
+                  "before": "We are a company of curious, talented, and passionate people. We embrace collaboration and creativity, and encourage the iteration of ideas to address complex challenges in technology and society.",
+                  "paragraph": "Our people are critical for our continued success, so we work hard to create an environment where employees can have fulfilling careers, and be happy, healthy, and perform at a high level. We offer industry-leading benefits and programs to take care of the diverse needs of our employees and their families, including opportunities for career growth and development, resources to support their financial health, and access to excellent healthcare choices. Our competitive compensation programs help us to attract and retain key talent, and we will continue to invest in recruiting talented people to technical and non-technical roles, and rewarding them well. We provide a variety of high quality training and support to managers to build and strengthen their capabilities-–ranging from courses for new managers, to learning resources that help them provide feedback and manage performance, to coaching and individual support.",
+                  "after": "As of December 31, 2024, Alphabet had 183,323 employees. We have work councils and statutory employee representation obligations in certain countries, and we are committed to supporting protected labor rights, maintaining an open culture, and listening to all employees. Supporting healthy and open dialogue is central to how we work, and we communicate information about the company through multiple internal channels to our employees.",
+                  "quote_start_in_paragraph": 456,
+                  "quote_end_in_paragraph": 659
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Competition in our industry for qualified employees is intense, and certain of our competitors have directly targeted, and may continue to target, our employees.",
+                "char_start": 82156,
+                "char_end": 82317,
+                "context": {
+                  "before": "Our performance and future success depends in large part upon the continued service of key technical leads as well as members of our senior management team. For instance, Sundar Pichai is critical to the overall management of Alphabet and its subsidiaries and plays an important role in the development of our technology, maintaining our culture, and setting our strategic direction.",
+                  "paragraph": "Our ability to compete effectively and our future success depend on our continuing to identify, hire, develop, motivate, and retain highly skilled personnel for all areas of our organization. Competition in our industry for qualified employees is intense, and certain of our competitors have directly targeted, and may continue to target, our employees. In addition, our compensation arrangements, such as our equity award programs, may not always be successful in attracting new employees and retaining and motivating our existing employees. Immigration policy and regulatory changes may also affect our ability to hire, mobilize, or retain some of our global talent. All of our executive officers and key employees are at-will employees, and we do not maintain any key-person life insurance policies.",
+                  "after": "In addition, we believe that our corporate culture fosters innovation, creativity, and teamwork. As our organization grows and evolves, we may need to adapt our corporate culture and work environments to ever-changing circumstances, such as during times of a natural disaster or pandemic, and these changes could affect our ability to compete effectively or have an adverse effect on our corporate culture. Under our hybrid work models, we may experience increased costs and/or disruption, in addition to potential effects on our ability to operate effectively and maintain our corporate culture.",
+                  "quote_start_in_paragraph": 192,
+                  "quote_end_in_paragraph": 353
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 6,
+            "summary": "Management concluded disclosure controls and ICFR (COSO 2013) were effective as of December 31, 2024 with an ICFR audit by Ernst & Young LLP and no material Q4 changes. However, concentrated stock ownership limiting stockholder influence and anti-takeover provisions, plus an unpopulated Item 10 excerpt, place it at 6 in 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "Based on this evaluation, management concluded that our internal control over financial reporting was effective as of December 31, 2024.",
+                "char_start": 1870,
+                "char_end": 2006,
+                "context": {
+                  "before": "Management’s Report on Internal Control over Financial Reporting",
+                  "paragraph": "Our management is responsible for establishing and maintaining adequate internal control over financial reporting, as defined in Rule 13a-15(f) of the Exchange Act. Our management conducted an evaluation of the effectiveness of our internal control over financial reporting based on the framework in Internal Control—Integrated Framework issued by the Committee of Sponsoring Organizations of the Treadway Commission (2013 framework). Based on this evaluation, management concluded that our internal control over financial reporting was effective as of December 31, 2024. Management reviewed the results of its assessment with our Audit and Compliance Committee. The effectiveness of our internal control over financial reporting as of December 31, 2024 has been audited by Ernst & Young LLP, an independent registered public accounting firm, as stated in its report which is included in Item 8 of this Annual Report on Form 10-K.",
+                  "after": "Limitations on Effectiveness of Controls and Procedures",
+                  "quote_start_in_paragraph": 435,
+                  "quote_end_in_paragraph": 571
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "The effectiveness of our internal control over financial reporting as of December 31, 2024 has been audited by Ernst & Young LLP, an independent registered public accounting firm",
+                "char_start": 2098,
+                "char_end": 2276,
+                "context": {
+                  "before": "Management’s Report on Internal Control over Financial Reporting",
+                  "paragraph": "Our management is responsible for establishing and maintaining adequate internal control over financial reporting, as defined in Rule 13a-15(f) of the Exchange Act. Our management conducted an evaluation of the effectiveness of our internal control over financial reporting based on the framework in Internal Control—Integrated Framework issued by the Committee of Sponsoring Organizations of the Treadway Commission (2013 framework). Based on this evaluation, management concluded that our internal control over financial reporting was effective as of December 31, 2024. Management reviewed the results of its assessment with our Audit and Compliance Committee. The effectiveness of our internal control over financial reporting as of December 31, 2024 has been audited by Ernst & Young LLP, an independent registered public accounting firm, as stated in its report which is included in Item 8 of this Annual Report on Form 10-K.",
+                  "after": "Limitations on Effectiveness of Controls and Procedures",
+                  "quote_start_in_paragraph": 663,
+                  "quote_end_in_paragraph": 841
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "The concentration of our stock ownership limits our stockholders’ ability to influence corporate matters.",
+                "char_start": 72512,
+                "char_end": 72617,
+                "context": {
+                  "before": "… acquire any specific number of shares. In April 2024, we announced the approval of our cash dividend program and began paying regular cash dividends to our Class A, Class B, and Class C stockholders. Any and all future cash dividends are subject to declaration by our Board of Directors in its sole discretion, and in accordance with the requirements of any applicable laws, rules, and regulations, including the Delaware General Corporation Law. Our cash dividend program does not require, and our Board of Directors may decide not to declare, a cash dividend each quarter, and does not obligate our Board of Directors to declare a dividend at any specific dollar amount per share. Any such decision by our Board of Directors may depend on a variety of factors that it may deem relevant, including but not limited to our earnings, liquidity, financial condition, other capital deployment opportunities, level of indebtedness, and general market conditions. Our share repurchases or dividends could affect our share trading prices, increase their volatility, reduce our cash reserves and may be suspended or terminated at any time, which may result in a decrease in the trading prices of our stock.",
+                  "paragraph": "The concentration of our stock ownership limits our stockholders’ ability to influence corporate matters.",
+                  "after": "Our Class B stock has 10 votes per share, our Class A stock has one vote per share, and our Class C stock has no voting rights. As of December 31, 2024, Larry Page and Sergey Brin beneficially owned approximately 87.4% of our outstanding Class B stock, which represented approximately 52.1% of the voting power of our outstanding common stock. Through their stock ownership, Larry and Sergey have significant influence over all matters requiring stockholder approval, including the election of directors and significant corporate transactions, such as a merger or other sale of our company or our assets, for the foreseeable future. In addition, because our Class C stock carries no voting rights (except as required by applicable law), the issuance of the Class C stock, including in future stock-based acquisition transactions and to fund employee equity incentive programs, could continue Larry and Sergey’s current relative voting power and their ability to elect all of our directors and to determine the outcome of most matters submitted to a vote of our stockholders. The share repurchases made pursuant to our repurchase program may also affect Larry and Sergey’s relative voting power. This…",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 105
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:16+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2023,

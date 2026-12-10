@@ -196,17 +196,33 @@ def build_output(
     return doc
 
 
+def _filing_composite(filing: dict[str, Any] | None) -> float | None:
+    ms = ((filing or {}).get("ai_analysis") or {}).get("measures") or []
+    vals = [m["score"] for m in ms if m.get("status") == "scored" and m.get("score") is not None]
+    return round(sum(vals) / len(vals), 2) if vals else None
+
+
 def write_web_summary(output_dir: Path = OUTPUT, web_dir: Path = WEB_ANALYSIS) -> None:
-    """Latest fiscal year per company: {ticker: {fiscal_year, measures: {id: [status, score]}}}."""
+    """Latest fiscal year per company plus 2Y composite delta when prior year is scored."""
     out = {}
     if output_dir.exists():
         for path in sorted(output_dir.glob("*.json")):
             data = read_json(path)
-            if not data.get("filings"):
+            filings = data.get("filings") or []
+            if not filings:
                 continue
-            latest = data["filings"][0]
+            scored = [f for f in filings if _filing_composite(f) is not None]
+            latest = scored[0] if scored else filings[0]
+            prior = scored[1] if len(scored) > 1 else None
+            comp = _filing_composite(latest)
+            p_comp = _filing_composite(prior)
+            delta = round(comp - p_comp, 2) if (comp is not None and p_comp is not None) else None
             out[path.stem] = {
                 "fiscal_year": latest["fiscal_year"],
+                "composite": comp,
+                "prior_fiscal_year": prior["fiscal_year"] if prior else None,
+                "prior_composite": p_comp,
+                "composite_delta": delta,
                 "measures": {
                     m["measure_id"]: [m["status"], m["score"]]
                     for m in (latest["ai_analysis"] or {}).get("measures", [])

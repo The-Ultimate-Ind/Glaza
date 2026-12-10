@@ -1353,7 +1353,810 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-10T06:47:10+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 9,
+            "summary": "Broadcom discloses NIST CSF and ISO 27001 alignment, annual tabletop exercises, third-party assessments, and at least quarterly Audit Committee and Board reporting by an experienced CIO and CISO. An explicit no-material-impact statement is provided, with only non-material past incidents and M&A legacy complexity preventing a 10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "Our program includes processes for identifying, assessing and managing material risks from cybersecurity threats that are guided by the National Institute of Standards & Technology’s Cyber Security Framework",
+                "char_start": 205,
+                "char_end": 412,
+                "context": {
+                  "before": "Risk Management and Strategy",
+                  "paragraph": "Our cybersecurity risk management program is intended to protect the confidentiality, integrity and availability of our critical systems and information. Our program includes processes for identifying, assessing and managing material risks from cybersecurity threats that are guided by the National Institute of Standards & Technology’s Cyber Security Framework, the ISO 27001 international standard for information security and other applicable industry benchmarks.",
+                  "after": "Our cybersecurity risk management program is integrated into our overall enterprise risk management system and processes, and includes:",
+                  "quote_start_in_paragraph": 154,
+                  "quote_end_in_paragraph": 361
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "Our CISO, who reports to the CIO, has approximately 30 years of cybersecurity experience assessing and managing cybersecurity programs.",
+                "char_start": 4021,
+                "char_end": 4156,
+                "context": {
+                  "before": "Our management, including our Chief Information Officer (“CIO”), in consultation with our Chief Information Security Officer (“CISO”), reviews with the Audit Committee at least quarterly our cybersecurity security policies, practices and protective measures, threat intelligence, cybersecurity incidents and related risks. At least quarterly, our CIO also provides the Audit Committee with an update on our enterprise security program that includes procedures and policies for testing vulnerabilities, responding to cybersecurity threats, and training and evaluating our employees. The Audit Committee and management also update our Board of Directors at least quarterly on our cybersecurity performance and risk profile and the effectiveness of our cybersecurity processes.",
+                  "paragraph": "Our management, including our CIO and CISO, are responsible for assessing and managing material risks from cybersecurity threats. Our CIO oversees our Global Technology Organization that has primary responsibility for our overall cybersecurity risk management program. Our CIO, who reports to our Chief Executive Officer, has over 20 years of experience managing global IT operations, including strategy, applications, infrastructure, information security, support and execution. Our CISO, who reports to the CIO, has approximately 30 years of cybersecurity experience assessing and managing cybersecurity programs.",
+                  "after": "Our management is informed about and monitors the prevention, detection, mitigation, and remediation of cybersecurity risks and incidents through various means, which may include, among other things, threat intelligence and other information obtained from governmental, public or private sources, including external consultants engaged by us, and alerts and reports produced by security tools deployed in our IT environment.",
+                  "quote_start_in_paragraph": 480,
+                  "quote_end_in_paragraph": 615
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "we are not aware of any risks from cybersecurity threats, including as a result of any previous cybersecurity incidents, that have materially affected or are reasonably likely to materially affect us",
+                "char_start": 1850,
+                "char_end": 2049,
+                "context": {
+                  "before": "When appropriate, we utilize independent, external service providers to assess, test or otherwise assist with certain aspects of our cybersecurity risk management program and related processes, including for penetration testing, threat monitoring and incident response. We also employ a vendor risk assessment process to mitigate risks presented by certain third-party service providers, and we require such providers to manage their cybersecurity risks in conformance to industry standards, notify us of relevant cybersecurity events and satisfy additional contractual requirements.",
+                  "paragraph": "As of the date of this Annual Report on Form 10-K, we are not aware of any risks from cybersecurity threats, including as a result of any previous cybersecurity incidents, that have materially affected or are reasonably likely to materially affect us, including our business strategy, results of operations, or financial condition. See Item 1A. Risk Factors, “Cyber security threats or other security breaches, or any other impairment of the confidentiality, integrity or availability of our IT systems, or those of one or more of our corporate infrastructure vendors, could have a material adverse effect on our business” in this Annual Report on Form 10-K for additional information about our cybersecurity-related risks.",
+                  "after": "Cybersecurity Governance",
+                  "quote_start_in_paragraph": 51,
+                  "quote_end_in_paragraph": 250
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:10+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 3,
+            "summary": "The filing mainly discusses ESG as a regulatory, customer procurement, and reputational compliance risk in Item 1A while citing legal compliance and employee attrition tracking in Item 1. It lacks concrete sustainability targets or detailed ESG programs in the 10-K itself, fitting below the 5-6 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Environmental, social and governance (“ESG”) matters may adversely affect our relationships with customers and investors and increase compliance costs.",
+                "char_start": 71459,
+                "char_end": 71610,
+                "context": {
+                  "before": "…chnical standards applying to certain categories of our customers, such as those in the financial services or public sector, have exacerbated this trend. The cost of complying with and implementing these privacy-related and data governance measures could increase depending on any additional burdensome security, business processes, or business record or data localization requirements. Concerns about government interference, sovereignty and expanding privacy, cybersecurity and data governance legislation could adversely affect our customers and our products and services, particularly in cloud computing, AI and our own data management practices. The theft, loss or misuse of personal data collected, used, stored or transferred by us to run our business could result in significantly increased business and security costs or costs related to defending legal claims. Any inadvertent failure or perceived failure by us to comply with privacy, data governance or cybersecurity obligations may result in governmental enforcement actions, litigation, substantial fines and damages, and could cause our customers to lose trust in us, which could have an adverse effect on our reputation and business.",
+                  "paragraph": "Environmental, social and governance (“ESG”) matters may adversely affect our relationships with customers and investors and increase compliance costs.",
+                  "after": "There is an increasing focus from lawmakers, regulators, investors, customers, employees and other stakeholders concerning ESG matters, including environment, climate, water, diversity and inclusion, human rights and governance transparency. A number of our customers have adopted, or may adopt, procurement policies that include ESG provisions or requirements that their suppliers should comply with, or they may seek to include such provisions or requirements in their procurement terms and conditions. An increasing number of investors are also requiring companies to disclose ESG-related policies, practices and metrics. In addition, various jurisdictions have adopted, or are developing, complex and lengthy ESG-related laws or regulations that may be difficult to comply with and will increase our direct compliance costs, as well as indirect costs passed on to us from our customers and suppliers. Further, there is an increasing number of state-level anti-ESG initiatives in the United States that may conflict with other regulatory requirements or our various stakeholders’ expectations. If we fail to materially comply with or meet the evolving legal and regulatory requirements or expecta…",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 151
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We believe that our properties and operations at our facilities comply in all material respects with applicable environmental laws and worker health and safety laws.",
+                "char_start": 53293,
+                "char_end": 53458,
+                "context": {
+                  "before": "We are subject to numerous regulations and laws in the United States and abroad involving matters central to our business. Many of these laws and regulations are evolving and their applicability and scope, as interpreted by the courts, remain uncertain.",
+                  "paragraph": "We are subject to regulation by the U.S. Occupational Safety and Health Administration and similar health and safety laws in other jurisdictions. We believe that our properties and operations at our facilities comply in all material respects with applicable environmental laws and worker health and safety laws. However, the risk of environmental liabilities cannot be completely eliminated and there can be no assurance that the application of environmental, health and safety laws to our business will not require us to incur significant expenditures.",
+                  "after": "In addition, our business is subject to various import/export regulations, such as the U.S. Export Administration Regulations, and applicable executive orders, and rules of industrial standards bodies, like the International Organization for Standardization, as well as regulation by other agencies, such as the U.S. Federal Trade Commission (“FTC”). These laws,",
+                  "quote_start_in_paragraph": 146,
+                  "quote_end_in_paragraph": 311
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:10+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 6,
+            "summary": "Facilities and contract manufacturers are concentrated in California and the Pacific Rim with severe weather, water shortage, and climate regulation exposure, though no material disruption has occurred to date. The exposure is real but ordinary and partly mitigated, placing it above 3-4.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Many of our facilities, and those of our CMs and suppliers, are concentrated in the same geographic regions of California and the Pacific Rim, which have above average seismic activity and severe weather activity",
+                "char_start": 40892,
+                "char_end": 41104,
+                "context": {
+                  "before": "A prolonged disruption of our or our suppliers’ manufacturing facilities, research and development facilities, warehouses or other significant operations could have a material adverse effect on our business, financial condition and results of operations.",
+                  "paragraph": "Although we operate a primarily outsourced manufacturing business model, we also rely on our own manufacturing facilities, in particular in Fort Collins, Colorado, Singapore, and Breinigsville, Pennsylvania. Our Fort Collins and Breinigsville facilities are the sole sources for the FBAR components used in many of our wireless devices and for the InP-based wafers used in our fibre optics products, respectively. Many of our facilities, and those of our CMs and suppliers, are concentrated in the same geographic regions of California and the Pacific Rim, which have above average seismic activity and severe weather activity, and increases the risk of natural disasters impacting multiple suppliers. In addition, a significant majority of our research and development personnel are located in the Czech Republic, India, Israel, and the U.S., and our primary warehouse is in Malaysia.",
+                  "after": "A prolonged disruption at or shut-down of one or more of our manufacturing facilities or warehouses or those of our CMs or suppliers, due to natural- or man-made disasters or other events outside of our control, such as climate change, water shortages, political unrest, military conflicts, geopolitical turmoil, trade tensions, government orders, labor shortages, medical epidemics, economic instability, equipment failure or for any other reason, would limit our capacity to meet customer demands and delay new product development until a replacement facility and equipment, if necessary, were found. To date, such events have not had a material adverse effect on our business. However, such an event could disrupt our operations, forgo revenue opportunities, potentially lose market share, result in us being unable to timely satisfy customer demand, expose us to claims by our customers, result in significant expense to repair or replace our affected facilities, and, in some",
+                  "quote_start_in_paragraph": 414,
+                  "quote_end_in_paragraph": 626
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "due to natural- or man-made disasters or other events outside of our control, such as climate change, water shortages",
+                "char_start": 41498,
+                "char_end": 41615,
+                "context": {
+                  "before": "Although we operate a primarily outsourced manufacturing business model, we also rely on our own manufacturing facilities, in particular in Fort Collins, Colorado, Singapore, and Breinigsville, Pennsylvania. Our Fort Collins and Breinigsville facilities are the sole sources for the FBAR components used in many of our wireless devices and for the InP-based wafers used in our fibre optics products, respectively. Many of our facilities, and those of our CMs and suppliers, are concentrated in the same geographic regions of California and the Pacific Rim, which have above average seismic activity and severe weather activity, and increases the risk of natural disasters impacting multiple suppliers. In addition, a significant majority of our research and development personnel are located in the Czech Republic, India, Israel, and the U.S., and our primary warehouse is in Malaysia.",
+                  "paragraph": "A prolonged disruption at or shut-down of one or more of our manufacturing facilities or warehouses or those of our CMs or suppliers, due to natural- or man-made disasters or other events outside of our control, such as climate change, water shortages, political unrest, military conflicts, geopolitical turmoil, trade tensions, government orders, labor shortages, medical epidemics, economic instability, equipment failure or for any other reason, would limit our capacity to meet customer demands and delay new product development until a replacement facility and equipment, if necessary, were found. To date, such events have not had a material adverse effect on our business. However, such an event could disrupt our operations, forgo revenue opportunities, potentially lose market share, result in us being unable to timely satisfy customer demand, expose us to claims by our customers, result in significant expense to repair or replace our affected facilities, and, in some",
+                  "after": "instances, could significantly curtail our research and development efforts in a particular product area or target market, any of which could materially and adversely affect our business. This disruption could also prevent our customers from resuming their own manufacturing following such an event, they may cancel or scale back their orders from us and this may in turn adversely affect our results of operations. Such events could also result in increased fixed costs relative to the revenue we generate and adversely affect our results of operations.",
+                  "quote_start_in_paragraph": 134,
+                  "quote_end_in_paragraph": 251
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "To date, such events have not had a material adverse effect on our business.",
+                "char_start": 41967,
+                "char_end": 42043,
+                "context": {
+                  "before": "Although we operate a primarily outsourced manufacturing business model, we also rely on our own manufacturing facilities, in particular in Fort Collins, Colorado, Singapore, and Breinigsville, Pennsylvania. Our Fort Collins and Breinigsville facilities are the sole sources for the FBAR components used in many of our wireless devices and for the InP-based wafers used in our fibre optics products, respectively. Many of our facilities, and those of our CMs and suppliers, are concentrated in the same geographic regions of California and the Pacific Rim, which have above average seismic activity and severe weather activity, and increases the risk of natural disasters impacting multiple suppliers. In addition, a significant majority of our research and development personnel are located in the Czech Republic, India, Israel, and the U.S., and our primary warehouse is in Malaysia.",
+                  "paragraph": "A prolonged disruption at or shut-down of one or more of our manufacturing facilities or warehouses or those of our CMs or suppliers, due to natural- or man-made disasters or other events outside of our control, such as climate change, water shortages, political unrest, military conflicts, geopolitical turmoil, trade tensions, government orders, labor shortages, medical epidemics, economic instability, equipment failure or for any other reason, would limit our capacity to meet customer demands and delay new product development until a replacement facility and equipment, if necessary, were found. To date, such events have not had a material adverse effect on our business. However, such an event could disrupt our operations, forgo revenue opportunities, potentially lose market share, result in us being unable to timely satisfy customer demand, expose us to claims by our customers, result in significant expense to repair or replace our affected facilities, and, in some",
+                  "after": "instances, could significantly curtail our research and development efforts in a particular product area or target market, any of which could materially and adversely affect our business. This disruption could also prevent our customers from resuming their own manufacturing following such an event, they may cancel or scale back their orders from us and this may in turn adversely affect our results of operations. Such events could also result in increased fixed costs relative to the revenue we generate and adversely affect our results of operations.",
+                  "quote_start_in_paragraph": 603,
+                  "quote_end_in_paragraph": 679
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:10+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 7,
+            "summary": "Management highlights a robust business model, strong AI networking demand, VMware revenue contributions, and higher operating cash flows. Tone stays constructive rather than purely enthusiastic (9-10) because softness in broadband and server storage and non-cash net income headwinds are acknowledged.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "This strategy results in a robust business model designed to drive diversified and sustainable operating and financial results.",
+                "char_start": 4149,
+                "char_end": 4276,
+                "context": {
+                  "before": "Our fiscal year 2024 was a 53-week fiscal year compared to our fiscal year 2023, which was a 52-week fiscal year. The additional week in the first quarter of fiscal year 2024 resulted in higher net revenue, gross margin dollars, research and development expense, and selling general and administrative expense for fiscal year 2024, compared to the corresponding prior year fiscal period.",
+                  "paragraph": "Our strategy is focused on technology leadership and category-leading semiconductor and infrastructure software solutions delivering a comprehensive suite of innovative infrastructure technology products to the world’s leading business and government customers. We seek to achieve this through strategic acquisitions of businesses and technologies, as well as extensive internal research and development, to ensure our products retain their technology market leadership. This strategy results in a robust business model designed to drive diversified and sustainable operating and financial results.",
+                  "after": "The demand for our products has been affected in the past, and is likely to continue to be affected in the future, by various factors, including the following:",
+                  "quote_start_in_paragraph": 471,
+                  "quote_end_in_paragraph": 598
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Net revenue from our semiconductor solutions segment increased due to strong product demand for our networking products, primarily AI networking products, partially offset by lower demand for our broadband and server storage products.",
+                "char_start": 32406,
+                "char_end": 32640,
+                "context": {
+                  "before": "Total net revenue | 100 | % | 100 | %",
+                  "paragraph": "Net revenue from our semiconductor solutions segment increased due to strong product demand for our networking products, primarily AI networking products, partially offset by lower demand for our broadband and server storage products. Net revenue from our infrastructure software segment increased primarily due to contributions from VMware.",
+                  "after": "Gross Margin",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 234
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Net revenue from our infrastructure software segment increased primarily due to contributions from VMware.",
+                "char_start": 32641,
+                "char_end": 32747,
+                "context": {
+                  "before": "Total net revenue | 100 | % | 100 | %",
+                  "paragraph": "Net revenue from our semiconductor solutions segment increased due to strong product demand for our networking products, primarily AI networking products, partially offset by lower demand for our broadband and server storage products. Net revenue from our infrastructure software segment increased primarily due to contributions from VMware.",
+                  "after": "Gross Margin",
+                  "quote_start_in_paragraph": 235,
+                  "quote_end_in_paragraph": 341
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:10+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 8,
+            "summary": "Broadcom clearly defines its focus on category-leading semiconductors and infrastructure software via internal R&D and disciplined M&A, evidenced by the VMware integration, EUC divestiture, and subscription transition. It stops short of 9-10 because multi-year quantitative milestones are not specified.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Our strategy is focused on technology leadership and category-leading semiconductor and infrastructure software solutions delivering a comprehensive suite of innovative infrastructure technology products to the world’s leading business and government customers.",
+                "char_start": 3781,
+                "char_end": 4042,
+                "context": {
+                  "before": "Business Strategy",
+                  "paragraph": "Our strategy is focused on technology leadership and category-leading semiconductor and infrastructure software solutions delivering a comprehensive suite of innovative infrastructure technology products to the world’s leading business and government customers. We seek to achieve this through strategic acquisitions of businesses and technologies, as well as extensive internal research and development, to ensure our products retain their technology market leadership. This strategy results in a robust business model designed to drive diversified and sustainable operating and financial results.",
+                  "after": "Products and Markets",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 261
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We seek to achieve this through strategic acquisitions of businesses and technologies, as well as extensive internal research and development, to ensure our products retain their technology market leadership.",
+                "char_start": 4043,
+                "char_end": 4251,
+                "context": {
+                  "before": "Business Strategy",
+                  "paragraph": "Our strategy is focused on technology leadership and category-leading semiconductor and infrastructure software solutions delivering a comprehensive suite of innovative infrastructure technology products to the world’s leading business and government customers. We seek to achieve this through strategic acquisitions of businesses and technologies, as well as extensive internal research and development, to ensure our products retain their technology market leadership. This strategy results in a robust business model designed to drive diversified and sustainable operating and financial results.",
+                  "after": "Products and Markets",
+                  "quote_start_in_paragraph": 262,
+                  "quote_end_in_paragraph": 470
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "On July 1, 2024, we sold VMware’s end-user computing (“EUC”) business to KKR & Co. Inc. for cash consideration of $3.5 billion, after working capital adjustments.",
+                "char_start": 6984,
+                "char_end": 7146,
+                "context": {
+                  "before": "We funded the cash portion of the VMware Merger with the net proceeds from the issuance of the 2023 Term Loans, as defined and discussed in Note 10. “Borrowings” included in Part II, Item 8 of this Annual Report on Form 10-K, as well as cash on hand. We assumed $8,250 million of VMware’s outstanding senior unsecured notes.",
+                  "paragraph": "On July 1, 2024, we sold VMware’s end-user computing (“EUC”) business to KKR & Co. Inc. for cash consideration of $3.5 billion, after working capital adjustments.",
+                  "after": "Acquisition of Seagate’s SoC Operations",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 162
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:10+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 8,
+            "summary": "Broadcom cites global scale, deep customer collaboration, proprietary FBAR filter share, and 20,870 patents as durable advantages. Intense competition, consolidation, customer insourcing, and aggressive pricing prevent a 9-10 rating.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We combine global scale, engineering depth, broad product portfolio diversity, superior execution and operational focus to deliver category-leading semiconductor and infrastructure software solutions.",
+                "char_start": 745,
+                "char_end": 945,
+                "context": {
+                  "before": "Overview",
+                  "paragraph": "We are a global technology leader that designs, develops and supplies a broad range of semiconductor and infrastructure software solutions. Our over 60-year history of innovation dates back to our diverse origins from AT&T/Bell Labs, Lucent and Hewlett-Packard Company, and evolved with LSI Corporation, Broadcom Corporation, Brocade Communications Systems LLC, CA, Inc., Symantec Enterprise Security, and VMware, Inc. (“VMware”). Over the years, we have assembled a large team of semiconductor and software design engineers around the world. We maintain design, product and software development engineering resources at locations in the U.S., Asia, Europe and Israel, providing us with engineering expertise worldwide. We combine global scale, engineering depth, broad product portfolio diversity, superior execution and operational focus to deliver category-leading semiconductor and infrastructure software solutions.",
+                  "after": "We develop semiconductor devices with a focus on complex digital and mixed signal complementary metal oxide semiconductor (“CMOS”) based devices and analog III-V based products. We offer thousands of products that are used in end products such as enterprise and data center networking, including artificial intelligence (“AI”) networking and connectivity, home connectivity, set-top boxes (“STB”), broadband access, telecommunication equipment, smartphones and base stations, data center servers and storage systems, factory automation, power generation and alternative energy systems, and electronic displays. We differentiate ourselves through our high-performance design and integration capabilities and focus on developing semiconductor products for target markets where we believe we can earn attractive margins.",
+                  "quote_start_in_paragraph": 720,
+                  "quote_end_in_paragraph": 920
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "FBAR technology has a significant market share within the cellular handset market.",
+                "char_start": 10826,
+                "char_end": 10908,
+                "context": {
+                  "before": "Mobile Device Connectivity Solutions. We provide a broad variety of RF semiconductor devices, wireless connectivity solutions, custom touch controllers and inductive charging solutions for the wireless market.",
+                  "paragraph": "•RF Semiconductor Devices: Our RF semiconductor devices selectively filter, as well as amplify and route, RF signals. Filters enable modern wireless communication systems to support a large number of subscribers simultaneously by ensuring that the multiple transmissions and receptions of voice and data streams do not interfere with each other. We were among the first to deliver commercial film bulk acoustic resonator (“FBAR”) filters that offer technological advantages over competing filter technologies, to allow mobile handsets to function more efficiently in today's congested RF spectrum. FBAR technology has a significant market share within the cellular handset market. Our RF products include multi-chip module front-end modules that integrate transmit/receive switching and filtering functions for multiple frequency bands, filter modules and discrete filters, all using our proprietary FBAR technology.",
+                  "after": "Our expertise in FBAR technology, amplifier design, and module integration enables us to offer industry-leading performance in cellular RF transceiver applications.",
+                  "quote_start_in_paragraph": 598,
+                  "quote_end_in_paragraph": 680
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "The industries in which we operate are highly competitive and characterized by rapid technological changes, evolving industry standards, changes in customer requirements, often aggressive pricing practices and, in some cases, new delivery methods.",
+                "char_start": 60164,
+                "char_end": 60411,
+                "context": {
+                  "before": "Competition in our industries could prevent us from growing our revenue.",
+                  "paragraph": "The industries in which we operate are highly competitive and characterized by rapid technological changes, evolving industry standards, changes in customer requirements, often aggressive pricing practices and, in some cases, new delivery methods. We expect competition in these industries to continue to increase as existing competitors improve or expand their product offerings or as new competitors enter our markets. In addition, the trend toward consolidation is changing the competitive landscape. We expect this trend to continue, which may result in combined competitors having greater resources than us.",
+                  "after": "Some of our competitors have longer operating histories, greater name recognition or presence in key markets, a larger installed customer base, larger technical staff, a more comprehensive IP portfolio or better patent protection, more established relationships with vendors or suppliers, or greater manufacturing, distribution, financial, research and development, technical and marketing resources than us. We face competition from companies that receive financial and other support from their home country government, customers who develop competing products, public cloud providers, numerous smaller companies that specialize in specific aspects of the highly fragmented software industry, open source authors who provide software and IP for free, and competitors who offer their products through try-and-buy or freemium models.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 247
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:10+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 3,
+            "summary": "Aggregate sales to the top five end customers reached approximately 40% of FY2024 net revenue and a single distributor accounted for 28%, both up from FY2023. Management warns that losing any top-five end customer could be material, placing risk squarely in the high-concentration 3-4 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Direct sales to one customer, which is a distributor, accounted for 28% and 21% of our net revenue for fiscal years 2024 and 2023, respectively.",
+                "char_start": 29740,
+                "char_end": 29884,
+                "context": {
+                  "before": "Net Revenue",
+                  "paragraph": "A relatively small number of customers account for a significant portion of our net revenue. Direct sales to one customer, which is a distributor, accounted for 28% and 21% of our net revenue for fiscal years 2024 and 2023, respectively.",
+                  "after": "We believe aggregate sales to our top five end customers, through all channels, accounted for approximately 40% and 35% of our net revenue for fiscal years 2024 and 2023, respectively. We expect to continue to experience significant customer concentration in future periods. The loss of, or significant decrease in demand from, any of our top five end customers could have a material adverse effect on our business, results of operations and financial condition.",
+                  "quote_start_in_paragraph": 93,
+                  "quote_end_in_paragraph": 237
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We believe aggregate sales to our top five end customers, through all channels, accounted for approximately 40% and 35% of our net revenue for fiscal years 2024 and 2023, respectively.",
+                "char_start": 39306,
+                "char_end": 39490,
+                "context": {
+                  "before": "Customers, Sales and Distribution",
+                  "paragraph": "We sell our products through our direct sales force and a select network of distributors and channel partners globally. Distributors and OEMs, or their contract manufacturers, typically account for the substantial majority of our semiconductor sales. A relatively small number of customers account for a significant portion of our net revenue. Sales to distributors accounted for 48% and 57% of our net revenue for fiscal years 2024 and 2023, respectively. We believe aggregate sales to our top five end customers, through all channels, accounted for approximately 40% and 35% of our net revenue for fiscal years 2024 and 2023, respectively. We expect to continue to experience significant customer concentration in future periods. The loss of, or significant decrease in demand from, any of our top five end customers could have a material adverse effect on our business, results of operations and financial condition.",
+                  "after": "Many of our semiconductor customers design products in North America or Europe that are then manufactured in Asia. To serve customers around the world, we have strategically developed relationships with large global electronic component distributors, complemented by a number of regional distributors with customer relationships based on their respective product ranges. We also sell our products to a wide variety of OEMs or their contract manufacturers. We have established strong relationships with leading OEM customers across multiple target markets. Our direct sales force focuses on supporting our large OEM customers, and has specialized product and service knowledge that enables us to sell specific offerings at key levels throughout a customer’s organization. Certain customers require us to contract with them directly and with specified intermediaries, such as contract manufacturers. Many of our major customer relationships have been in place for many years and are often the result of years of collaborative product development. This has enabled us to build our extensive IP portfolio and develop critical expertise regarding our customers’ requirements, including substantial system…",
+                  "quote_start_in_paragraph": 457,
+                  "quote_end_in_paragraph": 641
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The loss of, or significant decrease in demand from, any of our top five end customers could have a material adverse effect on our business, results of operations and financial condition.",
+                "char_start": 39581,
+                "char_end": 39768,
+                "context": {
+                  "before": "Customers, Sales and Distribution",
+                  "paragraph": "We sell our products through our direct sales force and a select network of distributors and channel partners globally. Distributors and OEMs, or their contract manufacturers, typically account for the substantial majority of our semiconductor sales. A relatively small number of customers account for a significant portion of our net revenue. Sales to distributors accounted for 48% and 57% of our net revenue for fiscal years 2024 and 2023, respectively. We believe aggregate sales to our top five end customers, through all channels, accounted for approximately 40% and 35% of our net revenue for fiscal years 2024 and 2023, respectively. We expect to continue to experience significant customer concentration in future periods. The loss of, or significant decrease in demand from, any of our top five end customers could have a material adverse effect on our business, results of operations and financial condition.",
+                  "after": "Many of our semiconductor customers design products in North America or Europe that are then manufactured in Asia. To serve customers around the world, we have strategically developed relationships with large global electronic component distributors, complemented by a number of regional distributors with customer relationships based on their respective product ranges. We also sell our products to a wide variety of OEMs or their contract manufacturers. We have established strong relationships with leading OEM customers across multiple target markets. Our direct sales force focuses on supporting our large OEM customers, and has specialized product and service knowledge that enables us to sell specific offerings at key levels throughout a customer’s organization. Certain customers require us to contract with them directly and with specified intermediaries, such as contract manufacturers. Many of our major customer relationships have been in place for many years and are often the result of years of collaborative product development. This has enabled us to build our extensive IP portfolio and develop critical expertise regarding our customers’ requirements, including substantial system…",
+                  "quote_start_in_paragraph": 732,
+                  "quote_end_in_paragraph": 919
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:10+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 3,
+            "summary": "Two-thirds of manufacturing materials came from five suppliers (some single-source), manufacturing relies on purchase orders without long-term capacity commitments, and internal Fort Collins and Breinigsville fabs are sole sources for FBAR and InP wafers. Heavy Pacific Rim and TSMC exposure keeps risk elevated.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "During fiscal year 2024, we purchased approximately two-thirds of our manufacturing materials from five materials suppliers, some of which are single source suppliers.",
+                "char_start": 39284,
+                "char_end": 39451,
+                "context": {
+                  "before": "We purchase a significant amount of the materials, including components, used in our products from a limited number of suppliers.",
+                  "paragraph": "Our manufacturing processes and those of our CMs rely on many materials, including silicon, GaAs and InP wafers, copper lead frames, precious and rare earth metals, mold compound, ceramic packages and various chemicals and gases. During fiscal year 2024, we purchased approximately two-thirds of our manufacturing materials from five materials suppliers, some of which are single source suppliers. The lead time needed to identify and qualify a new supplier is typically lengthy and there is often no readily available alternative source. We do not generally have long-term contracts with our materials suppliers and substantially all of our purchases are on a purchase order basis. Suppliers may extend lead times, limit supplies, place products on allocation or increase prices, any of which could disrupt supply or increase demand in the industry. Additionally, the supply of these materials may be negatively impacted by increased trade tensions between the U.S. and its trading partners, particularly China. Any such supply constraints could result in loss of revenue opportunities and adversely impact our business, financial condition and results of operations.",
+                  "after": "A prolonged disruption of our or our suppliers’ manufacturing facilities, research and development facilities, warehouses or other significant operations could have a material adverse effect on our business, financial condition and results of operations.",
+                  "quote_start_in_paragraph": 230,
+                  "quote_end_in_paragraph": 397
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We do not generally have long-term capacity commitments with our CMs and substantially all of our manufacturing services are on a purchase order basis with no minimum quantities.",
+                "char_start": 37455,
+                "char_end": 37633,
+                "context": {
+                  "before": "We operate a primarily outsourced manufacturing business model that principally utilizes CMs, such as third-party wafer foundries. Our semiconductor products require wafer manufacturers with state-of-the-art fabrication equipment and techniques, and most of our products are designed to be manufactured in a specific process, typically at one particular fab or foundry, either our own or with a particular CM. Qualifying and establishing reliable production at acceptable yields with a new CM, if at all, is a lengthy and often expensive process.",
+                  "paragraph": "We depend on our CMs to allocate sufficient manufacturing capacity to meet our needs, to produce products of acceptable quality at acceptable yields, and to deliver those products to us on a timely basis. We do not generally have long-term capacity commitments with our CMs and substantially all of our manufacturing services are on a purchase order basis with no minimum quantities. Further, our CMs may fail to timely develop or successfully implement new, advanced manufacturing processes, including transitions to smaller geometry process technologies. From time to time, our CMs may also cease to, or become unable to, manufacture a component for us.",
+                  "after": "TSMC, one of our CMs, manufactured approximately 95% of the wafers manufactured by our CMs during fiscal year 2024. We believe our wafer requirements represent a meaningful portion of TSMC’s total production capacity. However, TSMC also fabricates wafers for other companies, including some of our competitors, and could choose or be required to prioritize capacity for other customers or reduce or eliminate deliveries to us on short notice. In addition, TSMC has, and may in the future, raise their prices to us.",
+                  "quote_start_in_paragraph": 205,
+                  "quote_end_in_paragraph": 383
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Our Fort Collins and Breinigsville facilities are the sole sources for the FBAR components used in many of our wireless devices and for the InP-based wafers used in our fibre optics products, respectively.",
+                "char_start": 40686,
+                "char_end": 40891,
+                "context": {
+                  "before": "A prolonged disruption of our or our suppliers’ manufacturing facilities, research and development facilities, warehouses or other significant operations could have a material adverse effect on our business, financial condition and results of operations.",
+                  "paragraph": "Although we operate a primarily outsourced manufacturing business model, we also rely on our own manufacturing facilities, in particular in Fort Collins, Colorado, Singapore, and Breinigsville, Pennsylvania. Our Fort Collins and Breinigsville facilities are the sole sources for the FBAR components used in many of our wireless devices and for the InP-based wafers used in our fibre optics products, respectively. Many of our facilities, and those of our CMs and suppliers, are concentrated in the same geographic regions of California and the Pacific Rim, which have above average seismic activity and severe weather activity, and increases the risk of natural disasters impacting multiple suppliers. In addition, a significant majority of our research and development personnel are located in the Czech Republic, India, Israel, and the U.S., and our primary warehouse is in Malaysia.",
+                  "after": "A prolonged disruption at or shut-down of one or more of our manufacturing facilities or warehouses or those of our CMs or suppliers, due to natural- or man-made disasters or other events outside of our control, such as climate change, water shortages, political unrest, military conflicts, geopolitical turmoil, trade tensions, government orders, labor shortages, medical epidemics, economic instability, equipment failure or for any other reason, would limit our capacity to meet customer demands and delay new product development until a replacement facility and equipment, if necessary, were found. To date, such events have not had a material adverse effect on our business. However, such an event could disrupt our operations, forgo revenue opportunities, potentially lose market share, result in us being unable to timely satisfy customer demand, expose us to claims by our customers, result in significant expense to repair or replace our affected facilities, and, in some",
+                  "quote_start_in_paragraph": 208,
+                  "quote_end_in_paragraph": 413
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:10+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "Broadcom faces an ongoing Korean Fair Trade Commission investigation, frequent IP and acquisition-related litigation, export controls, and expanding privacy and global minimum tax rules. These represent heavy but manageable regulatory and legal exposures without an existential business-model threat.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "such as the ongoing investigation by the Korean Fair Trade Commission into certain of our contracting and business practices, which have previously and may in the future evolve into legal or other administrative proceedings.",
+                "char_start": 10335,
+                "char_end": 10559,
+                "context": {
+                  "before": "…time. We may be required to incur significant expense to comply with, or to remedy violations of, these regulations. In addition, if our customers fail to comply with these regulations, we may be required to suspend sales to these customers, which could damage our reputation and negatively impact our results of operations. The U.S. government may continue to add companies to its restricted entity list and/or technologies to its list of prohibited exports to specific countries, which have had and may in the future have an adverse effect on our revenue and our ability to sell our products. These restrictive governmental actions and any similar measures that may be imposed on U.S. companies by other governments, especially in light of ongoing trade tensions with China, will likely limit or prevent us from doing business with certain of our customers or suppliers and harm our ability to compete effectively or otherwise negatively affect our ability to sell our products. Furthermore, government authorities may take retaliatory actions, impose conditions for the supply of products or require the license or other transfer of IP, which could have a material adverse effect on our business.",
+                  "paragraph": "Our products and operations are also subject to regulation by U.S. and non-U.S. regulatory agencies, such as the U.S. Federal Trade Commission. We have previously been, and may in the future be, involved or required to participate in regulatory investigations or inquiries, such as the ongoing investigation by the Korean Fair Trade Commission into certain of our contracting and business practices, which have previously and may in the future evolve into legal or other administrative proceedings. Growing public concern over concentration of economic power in corporations is leading to increased anti-competition legislation, regulation, administrative rule making and enforcement activity. Involvement in regulatory investigations or inquiries can be costly, lengthy, complex and time consuming, diverting the attention and energies of our management and technical personnel. If any pending or future governmental investigations result in an unfavorable resolution, we could be required to cease the manufacture and sale of the subject products or technology, pay fines or disgorge profits or other payments, and/or cease certain conduct and/or modify our contracting or business practices, which could have a material adverse effect on our business, financial condition and results of operations.",
+                  "after": "Global political and economic conditions and other factors related to our international operations could adversely affect our business, financial condition and results of operations.",
+                  "quote_start_in_paragraph": 274,
+                  "quote_end_in_paragraph": 498
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We are often involved in legal proceedings, including cases involving our IP rights and those of others, commercial matters, acquisition-related lawsuits, securities class action lawsuits, employee-related claims and other actions.",
+                "char_start": 45316,
+                "char_end": 45547,
+                "context": {
+                  "before": "We may be involved in legal proceedings, including IP, securities litigation, and employee-related claims, which could, among other things, divert efforts of management and result in significant expense and loss of our IP rights.",
+                  "paragraph": "We are often involved in legal proceedings, including cases involving our IP rights and those of others, commercial matters, acquisition-related lawsuits, securities class action lawsuits, employee-related claims and other actions. Litigation or settlement of such actions, regardless of their merit, have been, and can continue to be, costly, lengthy, complex and time consuming, diverting the attention and energies of our management and technical personnel.",
+                  "after": "The industries in which we operate are characterized by companies holding large numbers of patents, copyrights, trademarks and trade secrets and vigorously pursuing, protecting and enforcing IP rights, including actions by patent-holding companies that do not make or sell products. From time to time, third parties assert against us and our customers and distributors their IP rights to technologies that are important to our business. We may be required to indemnify our customers or purchasers for third-party IP infringement claims, including costs to defend those claims, and payment of damages in the case of adverse rulings. However, our CMs and suppliers may or may not be required to indemnify us should we or our customers be subject to such third-party claims. Claims of this sort could also harm our relationships with our customers and might deter future customers from doing business with us. If any pending or future proceedings result in an adverse outcome, we could be required to:",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 231
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Privacy legislation and other data protection regulations, enforcement and policy activity in this area are expanding rapidly in many jurisdictions and creating a complex regulatory compliance environment.",
+                "char_start": 69998,
+                "char_end": 70203,
+                "context": {
+                  "before": "We collect, use, store, or otherwise process personal information, which subjects us to privacy and data security laws and contractual commitments, and our actual or perceived failure to comply with such laws and commitments could harm our business.",
+                  "paragraph": "We collect, use and store (collectively referred to as “process” in this paragraph) a high volume, variety and velocity of certain personal information in connection with the operation of our business. This creates various levels of privacy risks across different parts of our business, depending on the type of personal information, the jurisdiction in question and the purpose of their processing. The personal information we process is subject to an increasing number of federal, state, local, and foreign laws and regulations regarding privacy and data security, as well as contractual commitments. Privacy legislation and other data protection regulations, enforcement and policy activity in this area are expanding rapidly in many jurisdictions and creating a complex regulatory compliance environment. Sectoral legislation, certification requirements and technical standards applying to certain categories of our customers, such as those in the financial services or public sector, have exacerbated this trend. The cost of complying with and implementing these privacy-related and data governance measures could increase depending on any additional burdensome security, business processes, or business record or data localization requirements. Concerns about government interference, sovereignty and expanding privacy, cybersecurity and data governance legislation could adversely affect our customers and our products and services, particularly in cloud computing, AI and our own data management practices. The theft, loss or misuse of personal data collected, used, stored or transferred by us to run our business could result in significantly increased business and security costs or costs related to defending legal claims. Any inadvertent failure or perceived failure by us to comply with privacy, data governance or cybersecurity obligations may result in governmental enforcement actions, litigation, substantial fines and damages, and could cause our customers to lose trust in us, which could have an adverse effect on our reputation and business.",
+                  "after": "Environmental, social and governance (“ESG”) matters may adversely affect our relationships with customers and investors and increase compliance costs.",
+                  "quote_start_in_paragraph": 603,
+                  "quote_end_in_paragraph": 808
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:10+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 9,
+            "summary": "R&D is central to Broadcom's business, with 55% of its 37,000 employees in R&D, 20,870 patents, and a 77% FY2024 increase in R&D spending. Specific product results in AI networking and Private AI support 9 rather than 10 given acquisition-driven spending growth.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "As of November 3, 2024, we had approximately 37,000 employees worldwide, with approximately 55% in research and development roles.",
+                "char_start": 52599,
+                "char_end": 52729,
+                "context": {
+                  "before": "We measure our employees’ engagement by our voluntary attrition rate and employee feedback. Our global voluntary attrition rates in fiscal year 2024 were approximately 2.9% (excluding employees who joined Broadcom as a result of the VMware Merger) and approximately 6.2% (including employees who joined Broadcom as a result of the VMware Merger), which are both below the technology industry benchmark (AON, 2024 Salary Increase and Turnover Study — Second Edition, September 2024).",
+                  "paragraph": "We also track the portion of our workforce in research and development roles. As of November 3, 2024, we had approximately 37,000 employees worldwide, with approximately 55% in research and development roles. By geography, approximately 48% of our employees are located in North America, 36% in Asia, and 16% in Europe, the Middle East and Africa.",
+                  "after": "Governmental Regulation",
+                  "quote_start_in_paragraph": 78,
+                  "quote_end_in_paragraph": 208
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "As of November 3, 2024, we had 20,870 U.S. and other patents and 2,650 U.S. and other pending patent applications.",
+                "char_start": 48736,
+                "char_end": 48850,
+                "context": {
+                  "before": "Our success depends in part upon our ability to protect our IP. To accomplish this, we rely on a combination of IP rights, including patents, copyrights, trademarks, service marks, trade secrets and similar IP, as well as customary contractual protections with our customers, suppliers, employees and consultants, and through security measures to protect our trade secrets. We believe our current product expertise, key engineering talent and IP portfolio provide us with a strong platform from which to develop application specific products in key target markets.",
+                  "paragraph": "As of November 3, 2024, we had 20,870 U.S. and other patents and 2,650 U.S. and other pending patent applications. The expiration dates of our patents range from 2024 to 2043, with a small number of patents expiring in the near future, none of which are expected to be material to our IP portfolio. We are not substantially dependent on any single patent or group of related patents.",
+                  "after": "We focus our patent application program to a greater extent on those inventions and improvements that we believe are likely to be incorporated into our products, as contrasted with more basic research. However, we do not know how many of our pending patent applications will result in the issuance of patents or the extent to which the examination process could require us to narrow our claims.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 114
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Research and development expense increased $4,057 million, or 77%, in fiscal year 2024, compared to the prior fiscal year.",
+                "char_start": 33503,
+                "char_end": 33625,
+                "context": {
+                  "before": "Research and Development Expense",
+                  "paragraph": "Research and development expense increased $4,057 million, or 77%, in fiscal year 2024, compared to the prior fiscal year. The increase was primarily due to higher compensation, including higher stock-based compensation, as a result of an increase in headcount from the VMware Merger. The increase in stock-based compensation expense was also due to annual employee equity awards granted at higher grant-date fair values.",
+                  "after": "Selling, General and Administrative Expense",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 122
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:10+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 8,
+            "summary": "Liquidity is strong with $9,348 million in cash, $7.5 billion in revolving credit capacity, higher operating cash flow, $7,176 million in buybacks, and increased dividends. Large debt service and M&A capital needs keep it in the 7-8 band rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Our primary sources of liquidity as of November 3, 2024 consisted of: (i) $9,348 million in cash and cash equivalents, (ii) cash we expect to generate from operations",
+                "char_start": 39425,
+                "char_end": 39591,
+                "context": {
+                  "before": "The following section discusses our principal liquidity and capital resources as well as our primary liquidity requirements and uses of cash. Our cash and cash equivalents are maintained in highly liquid investments with remaining maturities of 90 days or less at the time of purchase. We believe our cash equivalents are liquid and accessible.",
+                  "paragraph": "Our primary sources of liquidity as of November 3, 2024 consisted of: (i) $9,348 million in cash and cash equivalents, (ii) cash we expect to generate from operations and (iii) available capacity under our $7.5 billion unsecured revolving credit facility. In addition, we may also generate cash from the sale of assets and debt or equity financings from time to time.",
+                  "after": "Our short-term and long-term liquidity requirements primarily arise from: (i) business acquisitions and investments we may make from time to time, (ii) working capital requirements, (iii) research and development and capital expenditure needs, (iv) cash dividend payments (if and when declared by our Board of Directors), (v) interest and principal payments related to our $69,847 million of outstanding indebtedness, and (vi) payment of income taxes. Our ability to fund these requirements will depend, in part, on our future cash flows, which are determined by our future operating performance and, therefore, subject to prevailing global macroeconomic conditions and financial, business and other factors, some of which are beyond our control. We expect capital expenditures to be higher in the fiscal year ending November 2, 2025 as compared to fiscal year 2024. Our debt and liquidity needs increased in fiscal year 2024 as a result of completing the VMware Merger. We funded the cash portion of the consideration with net proceeds from the issuance of $30,390 million in term loans (the “2023 Term Loans”), as well as cash on hand. We also assumed $8,250 million of VMware’s outstanding senior…",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 166
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The $1,877 million increase in cash provided by operations during fiscal year 2024 compared to fiscal year 2023 was primarily due to contributions from VMware.",
+                "char_start": 46600,
+                "char_end": 46759,
+                "context": {
+                  "before": "Operating Activities",
+                  "paragraph": "Cash flows from operating activities consisted of net income adjusted for certain non-cash and other items and changes in assets and liabilities. The $1,877 million increase in cash provided by operations during fiscal year 2024 compared to fiscal year 2023 was primarily due to contributions from VMware. The $8,187 million decrease in net income was largely driven by $13,058 million higher non-cash adjustments including amortization of intangible assets, stock-based compensation, and deferred taxes and other non-cash taxes related to the VMware Merger.",
+                  "after": "Investing Activities",
+                  "quote_start_in_paragraph": 146,
+                  "quote_end_in_paragraph": 305
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "During fiscal years 2024 and 2023, we repurchased and retired approximately 67 million and 91 million shares of our common stock for $7,176 million and $5,824 million, respectively.",
+                "char_start": 45416,
+                "char_end": 45597,
+                "context": {
+                  "before": "Dividends to common stockholders | $ | 9,814 | $ | 7,645",
+                  "paragraph": "In December 2021, our Board of Directors authorized a stock repurchase program to repurchase up to $10 billion of our common stock from time to time through December 31, 2022, which was subsequently extended to December 31, 2023. In May 2022, our Board of Directors authorized another stock repurchase program to repurchase up to an additional $10 billion of our common stock from time to time through December 31, 2023. During fiscal years 2024 and 2023, we repurchased and retired approximately 67 million and 91 million shares of our common stock for $7,176 million and $5,824 million, respectively. All $20 billion of the authorized amount under these stock repurchase programs was utilized prior to expiration on December 31, 2023.",
+                  "after": "During fiscal years 2024 and 2023, we paid approximately $5,216 million and $1,861 million, respectively, in employee withholding taxes due upon the vesting of net settled equity awards. We withheld approximately 38 million and 26 million shares of common stock from employees in connection with such net share settlements during fiscal years 2024 and 2023, respectively.",
+                  "quote_start_in_paragraph": 421,
+                  "quote_end_in_paragraph": 602
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:10+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "Aggregate indebtedness rose to $69,847 million following the VMware Merger, with $13.6 billion in floating-rate 2023 Term Loans and sensitivity to rating downgrades. Substantial FY2024 term-loan repayments of $16,795 million and predominantly fixed-rate notes keep the load manageable.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "As of November 3, 2024, the aggregate indebtedness was $69,847 million.",
+                "char_start": 81251,
+                "char_end": 81322,
+                "context": {
+                  "before": "Our substantial indebtedness could adversely affect our financial health and our ability to execute our business strategy.",
+                  "paragraph": "As of November 3, 2024, the aggregate indebtedness was $69,847 million. Our substantial indebtedness and the instruments governing our indebtedness could have important consequences including:",
+                  "after": "•increasing our vulnerability to adverse general economic and industry conditions;",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 71
+                }
+              },
+              {
+                "section_id": "item_7a",
+                "quote": "As of November 3, 2024, we had $13.6 billion of outstanding 2023 Term Loans, which are subject to floating interest rates.",
+                "char_start": 1455,
+                "char_end": 1577,
+                "context": {
+                  "before": "Changes in interest rates affect the fair value of our outstanding fixed rate senior notes. As of November 3, 2024 and October 29, 2023, we had $56.3 billion and $40.8 billion in principal amount of fixed rate senior notes outstanding, and the estimated aggregate fair value of these senior notes was $51.4 billion and $33.2 billion, respectively. As of November 3, 2024 and October 29, 2023, a hypothetical 50 basis point increase or decrease in market interest rates would change the fair value of our fixed rate senior notes by approximately $1.7 billion and $1.4 billion, respectively. However, this hypothetical change in interest rates would not impact the interest expense on our fixed rate senior notes outstanding. To hedge variability of cash flows due to changes in the benchmark interest rate of anticipated future debt issuances, we have entered, and in the future may enter, into treasury rate lock contracts.",
+                  "paragraph": "As of November 3, 2024, we had $13.6 billion of outstanding 2023 Term Loans, which are subject to floating interest rates. A hypothetical 100 basis point change in the interest rate would increase or decrease the interest expense on the 2023 Term Loans for the next 12 months by approximately $137 million. The carrying value of the 2023 Term Loans approximates their fair value as the underlying interest rates are tied to the Secured Overnight Financing Rate. We had no floating rate debt outstanding as of October 29, 2023.",
+                  "after": "",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 122
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "During fiscal year 2024, we made repayments of $16,795 million on our 2023 Term Loans.",
+                "char_start": 41010,
+                "char_end": 41096,
+                "context": {
+                  "before": "Our primary sources of liquidity as of November 3, 2024 consisted of: (i) $9,348 million in cash and cash equivalents, (ii) cash we expect to generate from operations and (iii) available capacity under our $7.5 billion unsecured revolving credit facility. In addition, we may also generate cash from the sale of assets and debt or equity financings from time to time.",
+                  "paragraph": "Our short-term and long-term liquidity requirements primarily arise from: (i) business acquisitions and investments we may make from time to time, (ii) working capital requirements, (iii) research and development and capital expenditure needs, (iv) cash dividend payments (if and when declared by our Board of Directors), (v) interest and principal payments related to our $69,847 million of outstanding indebtedness, and (vi) payment of income taxes. Our ability to fund these requirements will depend, in part, on our future cash flows, which are determined by our future operating performance and, therefore, subject to prevailing global macroeconomic conditions and financial, business and other factors, some of which are beyond our control. We expect capital expenditures to be higher in the fiscal year ending November 2, 2025 as compared to fiscal year 2024. Our debt and liquidity needs increased in fiscal year 2024 as a result of completing the VMware Merger. We funded the cash portion of the consideration with net proceeds from the issuance of $30,390 million in term loans (the “2023 Term Loans”), as well as cash on hand. We also assumed $8,250 million of VMware’s outstanding senior unsecured notes. During fiscal year 2024, we made repayments of $16,795 million on our 2023 Term Loans.",
+                  "after": "We believe that our cash and cash equivalents on hand, cash flows from operations and our revolving credit facility will provide sufficient liquidity to operate our business and fund our current and assumed obligations for at least the next 12 months. For additional information regarding our cash requirement from contractual obligations, indebtedness and lease obligations, see Note 14. “Commitments and Contingencies”, Note 10. “Borrowings” and Note 6. “Leases” in Part II, Item 8 of this Annual Report on Form 10-K.",
+                  "quote_start_in_paragraph": 1217,
+                  "quote_end_in_paragraph": 1303
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:10+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 4,
+            "summary": "Broadcom is heavily exposed to international manufacturing and sales, explicitly highlighting U.S.-China trade restrictions and tariffs, China-Taiwan geopolitical tensions affecting Pacific Rim supply, and R&D operations in Israel. This targeted exposure fits the 3-4 band rather than 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "An escalation of trade tensions between the U.S. and China has resulted in trade restrictions, increased protectionism and increased tariffs that harm our ability to participate in Chinese markets",
+                "char_start": 7215,
+                "char_end": 7411,
+                "context": {
+                  "before": "Adverse global economic conditions could have a negative effect on our business, results of operations and financial condition and liquidity.",
+                  "paragraph": "A general slowdown in the global economy or in a particular region or industry, other unfavorable changes in economic conditions, such as inflation, higher interest rates, tightening of the credit markets, recession or slowing growth, or an increase in trade tensions with U.S. trading partners could negatively impact our business, financial condition and liquidity. Adverse global economic conditions have from time to time caused or exacerbated significant slowdowns in the industries and markets in which we operate, which have adversely affected our business and results of operations. Macroeconomic weakness and uncertainty also make it more difficult for us to accurately forecast operating results, and may make it more difficult to raise or refinance debt. An escalation of trade tensions between the U.S. and China has resulted in trade restrictions, increased protectionism and increased tariffs that harm our ability to participate in Chinese markets or compete effectively with Chinese companies. Sustained uncertainty about, or worsening of, current global economic conditions and further escalation of trade tensions between the U.S. and its trading partners, especially China, and the decoupling of the U.S. and China economies, could result in a global economic slowdown and long-term changes to global trade. Such events may also (i) cause our customers and consumers to reduce, delay or forgo technology spending, (ii) result in customers sourcing products from other suppliers not subject to such restrictions or tariffs, (iii) lead to the insolvency or consolidation of key suppliers and customers, and (iv) intensify pricing pressures. Any or all of these factors could negatively affect demand for our products and our business, financial condition and results of operations.",
+                  "after": "Our business is subject to various governmental regulations. Compliance with these regulations may cause us to incur significant expense and failure to maintain compliance with applicable regulations could adversely affect our business.",
+                  "quote_start_in_paragraph": 766,
+                  "quote_end_in_paragraph": 962
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "A majority of our products are produced, sourced and sold internationally and our international revenue represents a significant percentage of our overall revenue.",
+                "char_start": 11546,
+                "char_end": 11709,
+                "context": {
+                  "before": "Global political and economic conditions and other factors related to our international operations could adversely affect our business, financial condition and results of operations.",
+                  "paragraph": "A majority of our products are produced, sourced and sold internationally and our international revenue represents a significant percentage of our overall revenue. Multiple factors relating to our international operations and to particular countries in which we operate could have a material adverse effect on our business, financial condition and results of operations. These factors include:",
+                  "after": "•changes in political, regulatory, legal or economic conditions, geopolitical turmoil (including China-Taiwan relations), including terrorism, war or political or military coups, state-sponsored or politically motivated cyber-attacks, or civil disturbances or political instability (foreign and domestic);",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 163
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "changes in political, regulatory, legal or economic conditions, geopolitical turmoil (including China-Taiwan relations), including terrorism, war or political or military coups",
+                "char_start": 11941,
+                "char_end": 12117,
+                "context": {
+                  "before": "A majority of our products are produced, sourced and sold internationally and our international revenue represents a significant percentage of our overall revenue. Multiple factors relating to our international operations and to particular countries in which we operate could have a material adverse effect on our business, financial condition and results of operations. These factors include:",
+                  "paragraph": "•changes in political, regulatory, legal or economic conditions, geopolitical turmoil (including China-Taiwan relations), including terrorism, war or political or military coups, state-sponsored or politically motivated cyber-attacks, or civil disturbances or political instability (foreign and domestic);",
+                  "after": "•restrictive governmental actions, such as restrictions on the transfer or repatriation of funds and foreign investments, data privacy regulations, climate change regulations and trade protection measures, including increasing protectionism, import/export restrictions (including with regards to advanced technologies), import/export duties and quotas, trade sanctions and customs duties and tariffs, all of which have increased and may further increase;",
+                  "quote_start_in_paragraph": 1,
+                  "quote_end_in_paragraph": 177
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:10+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 6,
+            "summary": "Low global voluntary attrition of 2.9% (6.2% including VMware) below industry benchmarks demonstrates strong retention. However, intense competition for AI and cybersecurity engineers and heavy reliance on CEO Hock Tan without written employment contracts or key-person insurance cap the score at 6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Our global voluntary attrition rates in fiscal year 2024 were approximately 2.9% (excluding employees who joined Broadcom as a result of the VMware Merger)",
+                "char_start": 52130,
+                "char_end": 52285,
+                "context": {
+                  "before": "Our continued success depends on our ability to attract, motivate and retain our workforce in a highly competitive labor market. Specifically, as the source of our technological and product innovations, our engineering and technical personnel are a critical asset.",
+                  "paragraph": "We measure our employees’ engagement by our voluntary attrition rate and employee feedback. Our global voluntary attrition rates in fiscal year 2024 were approximately 2.9% (excluding employees who joined Broadcom as a result of the VMware Merger) and approximately 6.2% (including employees who joined Broadcom as a result of the VMware Merger), which are both below the technology industry benchmark (AON, 2024 Salary Increase and Turnover Study — Second Edition, September 2024).",
+                  "after": "We also track the portion of our workforce in research and development roles. As of November 3, 2024, we had approximately 37,000 employees worldwide, with approximately 55% in research and development roles. By geography, approximately 48% of our employees are located in North America, 36% in Asia, and 16% in Europe, the Middle East and Africa.",
+                  "quote_start_in_paragraph": 92,
+                  "quote_end_in_paragraph": 247
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Our success depends, in large part, on the continued contributions of our senior management team, in particular the services of Hock E. Tan, our President and Chief Executive Officer.",
+                "char_start": 20425,
+                "char_end": 20608,
+                "context": {
+                  "before": "Our business would be adversely affected by the departure of existing members of our senior management team.",
+                  "paragraph": "Our success depends, in large part, on the continued contributions of our senior management team, in particular the services of Hock E. Tan, our President and Chief Executive Officer. Effective succession planning is also important for our long-term success. Failure to ensure effective transfers of knowledge and smooth transitions involving senior management could hinder our strategic planning and execution. None of our senior management is bound by written employment contracts. In addition, we do not currently maintain key person life insurance covering our senior management. The loss of any of our senior management could harm our ability to implement our business strategy and respond to the rapidly changing market conditions in which we operate.",
+                  "after": "If we are unable to attract and retain qualified personnel, especially our engineering and technical personnel, we may not be able to execute our business strategy effectively.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 183
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "None of our senior management is bound by written employment contracts. In addition, we do not currently maintain key person life insurance covering our senior management.",
+                "char_start": 20837,
+                "char_end": 21008,
+                "context": {
+                  "before": "Our business would be adversely affected by the departure of existing members of our senior management team.",
+                  "paragraph": "Our success depends, in large part, on the continued contributions of our senior management team, in particular the services of Hock E. Tan, our President and Chief Executive Officer. Effective succession planning is also important for our long-term success. Failure to ensure effective transfers of knowledge and smooth transitions involving senior management could hinder our strategic planning and execution. None of our senior management is bound by written employment contracts. In addition, we do not currently maintain key person life insurance covering our senior management. The loss of any of our senior management could harm our ability to implement our business strategy and respond to the rapidly changing market conditions in which we operate.",
+                  "after": "If we are unable to attract and retain qualified personnel, especially our engineering and technical personnel, we may not be able to execute our business strategy effectively.",
+                  "quote_start_in_paragraph": 412,
+                  "quote_end_in_paragraph": 583
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:10+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 8,
+            "summary": "Disclosure controls and internal control over financial reporting under COSO 2013 were concluded effective as of November 3, 2024 with PwC audit attestation and no Q4 changes. Incorporation of Item 10 governance details by reference and acquired-business control risks prevent a 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "our CEO and CFO concluded that, as of such date, our disclosure controls and procedures were effective at the reasonable assurance level.",
+                "char_start": 1513,
+                "char_end": 1650,
+                "context": {
+                  "before": "Evaluation of Disclosure Controls and Procedures",
+                  "paragraph": "Our management, with the participation of our Chief Executive Officer (“CEO”) and Chief Financial Officer (“CFO”), evaluated the effectiveness of our disclosure controls and procedures as of November 3, 2024. The term “disclosure controls and procedures,” as defined in Rules 13a-15(e) and 15d-15(e) under the Exchange Act, means controls and other procedures of a company that are designed to ensure that information required to be disclosed by a company in the reports that it files or submits under the Exchange Act is recorded, processed, summarized and reported within the time periods specified in the SEC’s rules and forms. Disclosure controls and procedures include, without limitation, controls and procedures designed to ensure that information required to be disclosed by a company in the reports that it files or submits under the Exchange Act is accumulated and communicated to our management, including its principal executive and principal financial officers, as appropriate to allow timely decisions regarding required disclosure. Management recognizes that any controls and procedures, no matter how well designed and operated, can provide only reasonable assurance of achieving their objectives and management necessarily applies its judgment in evaluating the cost-benefit relationship of possible controls and procedures. Based on the evaluation of our disclosure controls and procedures as of November 3, 2024, our CEO and CFO concluded that, as of such date, our disclosure controls and procedures were effective at the reasonable assurance level.",
+                  "after": "Management’s Report on Internal Control Over Financial Reporting",
+                  "quote_start_in_paragraph": 1432,
+                  "quote_end_in_paragraph": 1569
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "Based on this assessment, our management concluded that, as of November 3, 2024, our internal control over financial reporting is effective based on those criteria.",
+                "char_start": 3636,
+                "char_end": 3800,
+                "context": {
+                  "before": "Because of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Projections of any evaluation of effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate.",
+                  "paragraph": "Our management assessed the effectiveness of our internal control over financial reporting as of November 3, 2024. In making this assessment, our management used the criteria set forth by the Committee of Sponsoring Organizations of the Treadway Commission in Internal Control-Integrated Framework (2013). Based on this assessment, our management concluded that, as of November 3, 2024, our internal control over financial reporting is effective based on those criteria.",
+                  "after": "The effectiveness of our internal control over financial reporting as of November 3, 2024 has been audited by PricewaterhouseCoopers LLP, an independent registered public accounting firm, as stated in their report which is included in Part II, Item 8. of this Annual Report on Form 10-K.",
+                  "quote_start_in_paragraph": 306,
+                  "quote_end_in_paragraph": 470
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "The effectiveness of our internal control over financial reporting as of November 3, 2024 has been audited by PricewaterhouseCoopers LLP, an independent registered public accounting firm",
+                "char_start": 3801,
+                "char_end": 3987,
+                "context": {
+                  "before": "Our management assessed the effectiveness of our internal control over financial reporting as of November 3, 2024. In making this assessment, our management used the criteria set forth by the Committee of Sponsoring Organizations of the Treadway Commission in Internal Control-Integrated Framework (2013). Based on this assessment, our management concluded that, as of November 3, 2024, our internal control over financial reporting is effective based on those criteria.",
+                  "paragraph": "The effectiveness of our internal control over financial reporting as of November 3, 2024 has been audited by PricewaterhouseCoopers LLP, an independent registered public accounting firm, as stated in their report which is included in Part II, Item 8. of this Annual Report on Form 10-K.",
+                  "after": "Changes in Internal Control over Financial Reporting",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 186
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:10+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2023,

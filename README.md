@@ -9,10 +9,11 @@
 Glaza is an Antigravity-native SEC Form 10-K analysis platform built on one design rule:
 **deterministic code for numbers, AI only for unstructured text with deterministic quote verification.**
 
-- **V1 Quantitative Engine:** Fetches SEC EDGAR `submissions` & `companyfacts` XBRL APIs, filters full-year periods (350–380 days), resolves restatements, computes 24 financial concepts + 10 ratios, flags banks/insurers (`not_meaningful`), and exports Parquet, DuckDB (`analyst.duckdb`), and JSON Schema–validated cards.
-- **V2 Qualitative Scoring:** Downloads raw 10-K HTML untouched, parses Item sections (`1`, `1A`, `1C`, `2`, `3`, `7`, `7A`, `9A`, `10`), and scores 15 qualitative measures on a unified `0–10` scale (`10 = most favorable / lowest risk`). Every score requires 1–3 verbatim quotes (`<= 40` words) verified character-for-character against the filing with exact `char_start`/`char_end` spans and paragraph context.
-- **Zero-Cost Antigravity + Pluggable LLM Runners:** Runs via Antigravity Skills & `/schedule` automations at `$0` API cost (`antigravity_scheduled`), Google Gemini REST API (`gemini_api`, defaulting to `gemini-2.5-flash`), or any OpenAI-compatible endpoint including local Ollama (`openai_compatible`) — protected by a hard USD budget cap (`ai.max_api_usd`).
-- **Static + Local Dashboard:** Zero-dependency HTML/CSS/JS dashboard (`web/`) that deploys directly to GitHub Pages and upgrades with live local API features (Add Ticker modal, Custom Measure Lab, Expand Full 10-K Section, EDGAR update check) when run via `glaza serve`.
+- **V1 Quantitative & 10-Q Quarterly Engine:** Fetches SEC EDGAR `submissions` & `companyfacts` XBRL APIs, extracts 5 annual years + 8 standalone 10-Q quarters (resolving restatements and YTD cash flow differencing), computes 24 concepts + ratios, flags banks/insurers (`not_meaningful`), and exports Parquet, DuckDB (`analyst.duckdb`), and Schema-validated JSON cards.
+- **V2 Multi-Year Qualitative Scoring & YoY 10-K Risk Diffs:** Parses raw 10-K HTML into Item sections (`1`–`10`), scores 15 qualitative measures on a unified `0–10` scale (`10 = most favorable / lowest risk`) across multiple fiscal years with verbatim quote verification, and computes deterministic word-level YoY diffs across Item 1A Risk Factors and Item 7 MD&A.
+- **Market Valuation, Screener & Form 4 Insiders:** Enriches XBRL fundamentals with live `yfinance` prices, 1Y weekly history, market cap, P/E, EV/EBITDA, and Glaza FCF yield (`screener.html` + scatter plot), plus SEC EDGAR Form 4 open-market insider buy/sell tracking.
+- **Verified "Ask the 10-K" Research Chat:** Full-page `chat.html` plus slide-over Q&A drawers on Company and Compare views pairing XBRL metrics with character-verified 10-K citations.
+- **Zero-Cost Antigravity + Free-Tier Gemini & OpenAI Fallback:** Runs via Antigravity Skills (`$0`), Google AI Studio Free Tier (`GEMINI_API_KEY`, default `gemini-2.5-flash`), OpenAI (`OPENAI_API_KEY`, optional fallback), or local Ollama — managed via a local **Settings** modal saving keys strictly to git-ignored `.env` (`0600`) and `config.local.yaml` with a hard USD budget cap.
 
 ## Architecture
 
@@ -105,7 +106,12 @@ Glaza ships with native Antigravity workspace customizations in `.agents/skills/
 | `glaza cache` | Inspect cached submissions, XBRL JSON, 10-K HTMLs, and disk usage |
 | `glaza fetch` / `extract` / `export` | Run V1 SEC download, DuckDB/Parquet extraction, and JSON export |
 | `glaza download` / `parse` | Download raw 10-Ks and parse Item sections (incremental SHA-256 skip) |
-| `glaza score <cmd>` | `plan`, `status`, `next`, `show`, `submit`, `build`, `report`, `estimate`, `run-api` |
+| `glaza score <cmd>` | `plan`, `status`, `next`, `show`, `submit`, `build`, `report`, `estimate`, `run-api`, `backfill` |
+| `glaza market` | Fetch & cache `yfinance` prices, 1Y weekly history & valuation multiples |
+| `glaza quarterly` | Export 8-quarter 10-Q XBRL financial trends per company |
+| `glaza diff` | Compute deterministic YoY Item 1A Risk Factors & Item 7 MD&A diffs |
+| `glaza insiders` | Parse SEC Form 4 insider buying/selling XML filings |
+| `glaza screener-build` | Build unified `web/data/screener.json` across all engines |
 | `glaza update [--dry-run]` | Poll EDGAR for new 10-Ks and 10-K/A amendments |
 | `glaza report <TICKER>` | Export Markdown dossier (`--format md`) or CSV financials (`--format csv`) |
 | `glaza query "<SQL>"` | Run read-only SQL queries against `data/processed/analyst.duckdb` |

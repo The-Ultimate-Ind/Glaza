@@ -1353,7 +1353,823 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-10T06:47:13+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 8,
+            "summary": "Cisco discloses strong cybersecurity governance (Chief Security and Trust Officer with >25 years experience, Audit Committee reporting at least 4x yearly, CSDL, Talos threat intelligence, third-party audits, vendor program, and no material impact to date). Past successful nation-state IT attacks and solution vulnerability exploits noted in Item 1A keep it at 8 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "The Audit Committee receives regular reports on cybersecurity risks, priorities, and focus areas from our Chief Security and Trust Officer at least four times a year",
+                "char_start": 4177,
+                "char_end": 4342,
+                "context": {
+                  "before": "The Chief Security and Trust Officer provides regular reports on the status of cybersecurity risks, priorities, and focus areas to our executive leadership team. In addition, information on cybersecurity risks is further integrated into our broader enterprise risk management program through our internal audit function, which incorporates such information in regular audits of our cybersecurity and data protection controls and processes.",
+                  "paragraph": "Our Board of Directors oversees risks related to cybersecurity threats to our business directly and through its Audit Committee. The Audit Committee receives regular reports on cybersecurity risks, priorities, and focus areas from our Chief Security and Trust Officer at least four times a year and receives a live presentation at least twice a year. Our Board of Directors also regularly receives updates from the Audit Committee on its oversight activities and, on occasion, receives updates directly from our Chief Security and Trust Officer. Additionally, the Chief Security and Trust Officer provides more frequent updates to the Board of Directors and Audit Committee if necessary due to a cybersecurity threat, incident, or other development.",
+                  "after": "As of the date of this Annual Report on Form 10-K, we do not believe our business, operating results, or financial condition have been materially affected by cybersecurity risks, including as a result of previously identified cybersecurity incidents. For more information on our cybersecurity related risks, see “Item 1A. Risk Factors” of this Annual Report on Form 10-K.",
+                  "quote_start_in_paragraph": 129,
+                  "quote_end_in_paragraph": 294
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "we do not believe our business, operating results, or financial condition have been materially affected by cybersecurity risks, including as a result of previously identified cybersecurity incidents.",
+                "char_start": 4849,
+                "char_end": 5048,
+                "context": {
+                  "before": "Our Board of Directors oversees risks related to cybersecurity threats to our business directly and through its Audit Committee. The Audit Committee receives regular reports on cybersecurity risks, priorities, and focus areas from our Chief Security and Trust Officer at least four times a year and receives a live presentation at least twice a year. Our Board of Directors also regularly receives updates from the Audit Committee on its oversight activities and, on occasion, receives updates directly from our Chief Security and Trust Officer. Additionally, the Chief Security and Trust Officer provides more frequent updates to the Board of Directors and Audit Committee if necessary due to a cybersecurity threat, incident, or other development.",
+                  "paragraph": "As of the date of this Annual Report on Form 10-K, we do not believe our business, operating results, or financial condition have been materially affected by cybersecurity risks, including as a result of previously identified cybersecurity incidents. For more information on our cybersecurity related risks, see “Item 1A. Risk Factors” of this Annual Report on Form 10-K.",
+                  "after": "",
+                  "quote_start_in_paragraph": 51,
+                  "quote_end_in_paragraph": 250
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Additionally, nation-state actors or their agents have in the past successfully attacked our IT environment and have also exploited vulnerabilities in our solutions to carry out attacks",
+                "char_start": 78071,
+                "char_end": 78256,
+                "context": {
+                  "before": "We experience cyber attacks and other attempts to gain unauthorized access on a regular basis to (i) our products and services (together, our “solutions”) and (ii) the servers, data centers, networks, systems, and cloud-based services operated or enabled by us, or by third parties upon which we rely, on or through which our and third-party data are stored, processed, or can be",
+                  "paragraph": "accessed (collectively, our “IT environment”). We anticipate continuing to be increasingly subject to such attempts as cyber attacks become more sophisticated and difficult to predict and protect against. Furthermore, the emergence and maturation of AI capabilities has led to new and/or more effective methods of cyber attacks. Despite our active implementation of security and other measures, our solutions and IT environment have been, and continue to be, vulnerable to cyber attacks, incidents, data breaches, malware, inadvertent error, disruptions, failures, physical security breaches, tampering or other theft or misuse, including by employees, contingent workers, and malicious actors. Additionally, nation-state actors or their agents have in the past successfully attacked our IT environment and have also exploited vulnerabilities in our solutions to carry out attacks, and we anticipate that these attacks and the exploitation of vulnerabilities in our solutions will continue and may intensify during periods of diplomatic or armed conflict or other geopolitical tensions. Further, a cyber attack, vulnerability exploitation, or other incident could go undetected and persist in our environments, or those of our customers or third-party providers upon which we rely, for extended periods. Cyber-related events have caused, and in the future could result in, compromise to, or the disruption of access to, the operation of our solutions and IT environment or those of our customers or third-party providers upon which we rely, or result in confidential information stored on our systems or our customers’ or other third-party systems being improperly accessed, processed, disclosed now (or in the future), or being lost or stolen. Efforts to limit the ability of malicious actors to disrupt the operations of the Internet or undermine our security efforts are costly to implement and may not be successful. Breaches of security in our IT environment, our customers’ or third-party providers’ networks, or in third-party products we use, regardless of whether the breach is attributable to a vulnerability in our solutions, a failure by us to timely mitigate or apply a security fix for products we use that are found vulnerable, or a failure to maintain the digital security infrastructure or security tools that protect the integrity of our solutions and IT environment, could, in each case, result in claims of legal and/or regulatory action against us, damage our reputation or otherwise materially harm our business. The occurrence of a cyber attack, data breach or other incident could subject us to direct or indirect liability to our customers, data subjects, suppliers, business partners, employees, and others, give rise to legal and/or regulatory action, could damage our reputation or could otherwise negatively impact our business, any of which could materially harm our business, operating results, and financial condition.",
+                  "after": "Vulnerabilities and critical security defects, prioritization decisions regarding remedying vulnerabilities or security defects, failure of third-party providers to remedy vulnerabilities or security defects, or customers not deploying security updates in a timely manner or deciding not to upgrade our solutions to those with security updates or security enhancements applied could result in claims of liability against us, damage our reputation, or otherwise materially harm our business.",
+                  "quote_start_in_paragraph": 695,
+                  "quote_end_in_paragraph": 880
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 7,
+            "summary": "Cisco discloses a 2040 net-zero greenhouse gas goal across all scopes, customer energy-efficiency hardware designs, and concrete workforce engagement metrics (~2 million Team Space Check-Ins across ~65,700 employees) alongside well-being programs. Lack of reported quantitative emissions progress or governance targets in Items 1/7 keeps it at 7 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "in September 2021, we announced our goal to achieve net zero across all scopes of greenhouse gas emissions by 2040",
+                "char_start": 69463,
+                "char_end": 69577,
+                "context": {
+                  "before": "Our reputation and/or business could be negatively impacted by matters relating to environmental, social, and governance and/or our reporting of such matters.",
+                  "paragraph": "We are subject to evolving and sometimes conflicting, laws, regulations, policies, and investor and other stakeholder expectations concerning environmental, social, and governance matters, such as environmental sustainability and climate change, both in the United States and internationally. Any initiatives, goals, or commitments we disclose in this regard involve risks and uncertainties and could be difficult to achieve and costly to implement. For example, in September 2021, we announced our goal to achieve net zero across all scopes of greenhouse gas emissions by 2040, the achievement of which relies, in large part, on the accuracy of our estimates and assumptions around the enhanced power efficiency of our products, the adoption of renewable energy at customer and supplier sites, and the adoption of certain of our products and services by our customers. We could fail to achieve, or be perceived to fail to achieve, our 2040 net zero goal or other initiatives, goals, or commitments. In addition, in a climate where there are changing and increasingly divergent views on where our focus should be on these matters, our initiatives, goals, or commitments, or any revisions to them, are often criticized and the accuracy, adequacy, or completeness of such disclosures challenged. Our actual or perceived failure to achieve our initiatives, goals, or commitments, or otherwise successfully manage investor or other stakeholder expectations on these matters, could negatively impact our reputation or otherwise harm our business.",
+                  "after": "Risks Related to Intellectual Property",
+                  "quote_start_in_paragraph": 463,
+                  "quote_end_in_paragraph": 577
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "allowing our customers to reduce operational footprints, lower carbon emissions, and transition to more efficient network architectures.",
+                "char_start": 12309,
+                "char_end": 12445,
+                "context": {
+                  "before": "Our data center switching offerings, led by the Nexus 9000 series, provide the foundation for mission critical data centers with high availability, scalability, and security across traditional data centers and private and public cloud data centers. We continue to add greater visibility and analytics across our networks and applications, enabling us to deliver better experiences for our customers. During fiscal 2025, we introduced the Cisco N9300 Series Smart Switches with a new class of intelligent networking silicon alongside embedded Data Processing Units (DPUs), representing our new vision for AI data center designs. Complex data processing tasks can be offloaded to the DPUs on the switch to improve both network architecture and the security posture. Cisco Hypershield, our cloud-native and AI-powered approach to highly distributed security for AI-scale data centers that is built into the fabric of the network, is the first service offering available embedded on these new switches. This helps to narrow the gap between security and networking layers by converging them into a single solution.",
+                  "paragraph": "The Internet Infrastructure portion of this portfolio includes AI Infrastructure solutions for service provider customers, including our webscale customers. We are focused on transforming connectivity to the Internet and the cloud environment by efficiently meeting the growing demand for low-latency and higher speeds. Our routed optical networking systems and our pluggable optic solutions allow us to transform the economics of building and operating networks for our service provider customers. Our Cisco 8000 series routers, which are based on Cisco Silicon One, provide broad capacity in high-density designs, allowing our customers to reduce operational footprints, lower carbon emissions, and transition to more efficient network architectures.",
+                  "after": "We also have enterprise routing solutions which interconnect public and private wireline and mobile networks, delivering highly secure and reliable connectivity to campus, data center and branch networks. These offerings are designed to meet the scale, reliability, and security needs of customers of any size.",
+                  "quote_start_in_paragraph": 616,
+                  "quote_end_in_paragraph": 752
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "As an example, there were approximately 2 million Team Space Check-Ins by our employees in fiscal 2025, reflecting approximately 65,700 employees",
+                "char_start": 41938,
+                "char_end": 42083,
+                "context": {
+                  "before": "Employee Engagement",
+                  "paragraph": "We believe that strong communication is key in our Conscious Culture. These communications include the Cisco Beat, which are regular all-hands meetings, and Cisco Check-Ins, which are ad-hoc meetings for important conversations, and weekly team leader check-ins, which we refer to as a “Team Space Check-In.” In fiscal 2025, we have seen a high level of employee engagement. As an example, there were approximately 2 million Team Space Check-Ins by our employees in fiscal 2025, reflecting approximately 65,700 employees (excludes certain of the employees who joined Cisco during fiscal 2024 through the Splunk acquisition) submitting Team Space Check-Ins. Employees also participate in our global Engagement Pulse Survey and the Real Deal Survey. These surveys allow our employees to provide confidential feedback on our culture, company strategy and trust in their direct leaders.",
+                  "after": "Information about our Executive Officers",
+                  "quote_start_in_paragraph": 375,
+                  "quote_end_in_paragraph": 520
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 6,
+            "summary": "Cisco notes seismic exposure at its Silicon Valley headquarters, flood-prone facilities, supply-chain disaster risk, and evolving climate/ESG reporting and net-zero compliance risks, while reporting no material natural-disaster event to date. Supply-chain physical exposure and regulatory transition obligations fit 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Our corporate headquarters, including certain of our research and development operations are located in the Silicon Valley area of Northern California, a region known for seismic activity.",
+                "char_start": 65261,
+                "char_end": 65449,
+                "context": {
+                  "before": "Our business and operations are especially subject to the risks of earthquakes, floods, and other natural catastrophic events (including as a result of global climate change).",
+                  "paragraph": "Our corporate headquarters, including certain of our research and development operations are located in the Silicon Valley area of Northern California, a region known for seismic activity. Additionally, a certain number of our facilities are located near rivers that have experienced flooding in the past. Also certain of our customers, suppliers and logistics centers are located in regions that have been or may be affected by earthquake, tsunami and flooding or other weather-related activity which in the past has disrupted, and in the future could disrupt, the flow of supply chain components and delivery of products. In addition, global climate change may result in significant natural disasters occurring more frequently and/or with greater intensity, such as drought, wildfires, storms, sea-level rise, changing precipitation, and flooding. We have not to date experienced a material event as a result of these kinds of natural disasters; however, the occurrence of any such event in the future could materially harm our business, operating results, and financial condition.",
+                  "after": "Terrorism, war, and other events may harm our business, operating results and financial condition.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 188
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "global climate change may result in significant natural disasters occurring more frequently and/or with greater intensity, such as drought, wildfires, storms, sea-level rise, changing precipitation, and flooding.",
+                "char_start": 65898,
+                "char_end": 66110,
+                "context": {
+                  "before": "Our business and operations are especially subject to the risks of earthquakes, floods, and other natural catastrophic events (including as a result of global climate change).",
+                  "paragraph": "Our corporate headquarters, including certain of our research and development operations are located in the Silicon Valley area of Northern California, a region known for seismic activity. Additionally, a certain number of our facilities are located near rivers that have experienced flooding in the past. Also certain of our customers, suppliers and logistics centers are located in regions that have been or may be affected by earthquake, tsunami and flooding or other weather-related activity which in the past has disrupted, and in the future could disrupt, the flow of supply chain components and delivery of products. In addition, global climate change may result in significant natural disasters occurring more frequently and/or with greater intensity, such as drought, wildfires, storms, sea-level rise, changing precipitation, and flooding. We have not to date experienced a material event as a result of these kinds of natural disasters; however, the occurrence of any such event in the future could materially harm our business, operating results, and financial condition.",
+                  "after": "Terrorism, war, and other events may harm our business, operating results and financial condition.",
+                  "quote_start_in_paragraph": 637,
+                  "quote_end_in_paragraph": 849
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We have not to date experienced a material event as a result of these kinds of natural disasters; however, the occurrence of any such event in the future could materially harm our business",
+                "char_start": 66111,
+                "char_end": 66299,
+                "context": {
+                  "before": "Our business and operations are especially subject to the risks of earthquakes, floods, and other natural catastrophic events (including as a result of global climate change).",
+                  "paragraph": "Our corporate headquarters, including certain of our research and development operations are located in the Silicon Valley area of Northern California, a region known for seismic activity. Additionally, a certain number of our facilities are located near rivers that have experienced flooding in the past. Also certain of our customers, suppliers and logistics centers are located in regions that have been or may be affected by earthquake, tsunami and flooding or other weather-related activity which in the past has disrupted, and in the future could disrupt, the flow of supply chain components and delivery of products. In addition, global climate change may result in significant natural disasters occurring more frequently and/or with greater intensity, such as drought, wildfires, storms, sea-level rise, changing precipitation, and flooding. We have not to date experienced a material event as a result of these kinds of natural disasters; however, the occurrence of any such event in the future could materially harm our business, operating results, and financial condition.",
+                  "after": "Terrorism, war, and other events may harm our business, operating results and financial condition.",
+                  "quote_start_in_paragraph": 850,
+                  "quote_end_in_paragraph": 1038
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 8,
+            "summary": "MD&A highlights strong FY2025 revenue growth across all geographies (+5% overall, +8% Q4), surging Security (+59%) and Observability (+26%) aided by Splunk, AI infrastructure momentum, and strategic progress. Candid acknowledgment of tariff complexity, Networking softness (-3%), and a supplier legal settlement charge keeps it below 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "In fiscal 2025, we delivered strong revenue growth across all geographies and solid margins as we saw a positive demand environment.",
+                "char_start": 4106,
+                "char_end": 4238,
+                "context": {
+                  "before": "Fiscal 2025 Compared with Fiscal 2024",
+                  "paragraph": "In fiscal 2025, we delivered strong revenue growth across all geographies and solid margins as we saw a positive demand environment. Total revenue increased by 5% compared with fiscal 2024. Our results for fiscal 2025 include a full year of Splunk's results compared to approximately four months for fiscal 2024. Within total revenue, product revenue increased by 6% and services revenue increased by 3%. In fiscal 2025, total software revenue was $22.3 billion, an increase of 21%, driven by the contribution of Splunk. Total subscription revenue increased 15%, driven by the contribution of Splunk.",
+                  "after": "Total gross margin increased by 0.2 percentage points. Product gross margin increased by 0.2 percentage points, driven by benefits from Splunk and productivity improvements, partially offset by negative impacts from pricing, a charge as a result of a legal dispute with a supplier, and the amortization of purchased intangible assets primarily related to Splunk. As a percentage of revenue, research and development, sales and marketing, and general and administrative expenses, collectively, increased by 1.8 percentage points. Operating income as a percentage of revenue decreased by 1.8 percentage points primarily due to increases in amortization of purchased intangible assets and share-based compensation expense in fiscal 2025, and a charge in the fourth quarter of fiscal 2025 as a result of a legal dispute with a supplier. Diluted earnings per share was flat compared with fiscal 2024.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 132
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We continue to operate in a highly competitive environment, and one that is complex especially with respect to tariffs and trade policy.",
+                "char_start": 6406,
+                "char_end": 6542,
+                "context": {
+                  "before": "In terms of our geographic segments, revenue from the Americas increased by $1.7 billion, EMEA revenue increased by $0.7 billion and revenue in our APJC segment increased by $0.5 billion. From a customer market perspective, product revenue growth was led by the enterprise market and the service provider and cloud market. The revenue increase in our service provider and cloud market was driven by AI infrastructure revenue from webscale customers. From a product category perspective, the product revenue increased 6% year over year, driven by a growth in revenue in Security of 59%, Observability of 26%, and Collaboration of 1%, partially offset by a decline in Networking of 3%. The product revenue growth in Security and Observability were each driven in large part by the contribution of Splunk.",
+                  "paragraph": "We continue to operate in a highly competitive environment, and one that is complex especially with respect to tariffs and trade policy. We plan to continue to invest in key priority areas with the objective of driving profitable growth over the long term. We remain focused on delivering innovation across our technologies to assist our customers in executing on their digital transformations and on accelerating innovation across our portfolio. We believe that we are making progress on our strategic priorities.",
+                  "after": "CISCO SYSTEMS, INC.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 136
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We believe that we are making progress on our strategic priorities.",
+                "char_start": 6853,
+                "char_end": 6920,
+                "context": {
+                  "before": "In terms of our geographic segments, revenue from the Americas increased by $1.7 billion, EMEA revenue increased by $0.7 billion and revenue in our APJC segment increased by $0.5 billion. From a customer market perspective, product revenue growth was led by the enterprise market and the service provider and cloud market. The revenue increase in our service provider and cloud market was driven by AI infrastructure revenue from webscale customers. From a product category perspective, the product revenue increased 6% year over year, driven by a growth in revenue in Security of 59%, Observability of 26%, and Collaboration of 1%, partially offset by a decline in Networking of 3%. The product revenue growth in Security and Observability were each driven in large part by the contribution of Splunk.",
+                  "paragraph": "We continue to operate in a highly competitive environment, and one that is complex especially with respect to tariffs and trade policy. We plan to continue to invest in key priority areas with the objective of driving profitable growth over the long term. We remain focused on delivering innovation across our technologies to assist our customers in executing on their digital transformations and on accelerating innovation across our portfolio. We believe that we are making progress on our strategic priorities.",
+                  "after": "CISCO SYSTEMS, INC.",
+                  "quote_start_in_paragraph": 447,
+                  "quote_end_in_paragraph": 514
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 8,
+            "summary": "Cisco clearly frames its 'One Cisco' strategy around three outcomes (AI-ready data centers, future-proofed workplaces, digital resilience), backed by Silicon One/Splunk investments, $9.3 billion R&D, and a >=50% annual free-cash-flow capital return target. Absence of multi-year numerical revenue or margin targets prevents 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Our strategy is to securely connect everything to make those desired outcomes possible.",
+                "char_start": 2530,
+                "char_end": 2617,
+                "context": {
+                  "before": "Strategy and Priorities",
+                  "paragraph": "In today's digital-first world, businesses and organizations globally are deploying technology to pursue their strategic objectives, from accelerating growth to enhancing operational efficiency and fostering innovation. Our strategy is to securely connect everything to make those desired outcomes possible.",
+                  "after": "Our customers have three key priorities in this dynamic environment: i) to build modern infrastructure; ii) to protect against the cyber threats of today and tomorrow; and iii) to harness the power of AI and data. Cisco is at the forefront of this evolution, developing innovative solutions that leverage advanced AI to deliver more valuable outcomes for our customers.",
+                  "quote_start_in_paragraph": 220,
+                  "quote_end_in_paragraph": 307
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "One Cisco, which provides three key outcomes to our customers: i) AI-ready data centers, ii) future-proofed workplaces, and iii) digital resilience.",
+                "char_start": 5223,
+                "char_end": 5371,
+                "context": {
+                  "before": "We can help give customers visibility across the network, security solutions, applications and their own business data. With this breadth and scale of data, we can help deliver differentiated insights and context to customers, leading them to more informed proactive decisions and better business results.",
+                  "paragraph": "These three customer priorities drive our innovation and technology, making them our priorities as well. To help deliver on them, we are bringing together the power of our portfolio, which we refer to as One Cisco, which provides three key outcomes to our customers: i) AI-ready data centers, ii) future-proofed workplaces, and iii) digital resilience.",
+                  "after": "AI-Ready Data Centers",
+                  "quote_start_in_paragraph": 204,
+                  "quote_end_in_paragraph": 352
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "As part of our capital allocation strategy, we target to return a minimum of 50% of our free cash flow annually to our stockholders through cash dividends and repurchases of common stock.",
+                "char_start": 51231,
+                "char_end": 51418,
+                "context": {
+                  "before": "Securities Lending We periodically engage in securities lending activities with certain of our available-for-sale debt investments. These transactions are accounted for as a secured lending of the securities, and the securities are typically loaned only on an overnight basis. We require collateral equal to at least 102% of the fair market value of the loaned security and that the collateral be in the form of cash or liquid, high-quality assets. We engage in these secured lending transactions only with highly creditworthy counterparties, and the associated portfolio custodian has agreed to indemnify us against collateral losses. We did not experience any losses in connection with the secured lending of securities during the periods presented. As of July 26, 2025 and July 27, 2024, we had no outstanding securities lending transactions.",
+                  "paragraph": "Free Cash Flow and Capital Allocation As part of our capital allocation strategy, we target to return a minimum of 50% of our free cash flow annually to our stockholders through cash dividends and repurchases of common stock.",
+                  "after": "We define free cash flow as net cash provided by operating activities less cash used to acquire property and equipment. The following table reconciles our net cash provided by operating activities to free cash flow (in millions):",
+                  "quote_start_in_paragraph": 38,
+                  "quote_end_in_paragraph": 225
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 7,
+            "summary": "Cisco leverages an integrated end-to-end portfolio, proprietary Cisco Silicon One architecture, post-quantum security features, and deep enterprise/webscale relationships, though management flags low entry barriers in segments, data center convergence, coopetition with partners, and reliance on employee skill over patents. Intense competitive dynamics keep it in 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "They are built on Cisco Silicon One (which is our single, unified, and scalable networking silicon architecture) and are equipped with quantum-resistant security and post-quantum cryptography to protect against future threats.",
+                "char_start": 10224,
+                "char_end": 10450,
+                "context": {
+                  "before": "Our networking business is built on a foundation of industry-leading technologies, including switching, routing, wireless, and servers, offered through a comprehensive suite of both hardware and software solutions. This portfolio, which features software licenses and software-as-a-service (SaaS) offerings, empowers customers to build, automate, modernize, and transform their network infrastructure to meet the demands of a rapidly evolving digital landscape. A central pillar of our networking strategy is the seamless convergence of our on-premise solutions with our cloud-managed offerings. By integrating these capabilities across our networking portfolio, we aim to deliver continuous value to our customers through enhanced flexibility, scalability, and operational efficiency. This unified approach positions us to address the diverse needs of businesses as they transition to hybrid and cloud-first environments.",
+                  "paragraph": "Our switching portfolio encompasses campus switching as well as data center switching offerings. Our campus switching offerings provide the foundation for converged data, voice, video, and Internet of Things (IoT) services. These switches offer enhanced security and reliability and are designed to scale efficiently as our customers grow. Within campus switching, our Catalyst 9000 family of switches includes hardware with embedded software, along with a software subscription referred to as Cisco DNA. Cisco DNA provides automation, analytics and security features which can be centrally monitored, managed, and configured. Also, within campus switching we have a range of Meraki cloud-managed switches for customers who prefer ease of management in lean-IT environments. Our switching portfolio now also includes the newly launched Cisco Smart Switches — Cisco 9350 and Cisco 9610— which represent the next generation of enterprise networking. These switches are AI-ready with advanced telemetry and assurance capabilities. They are built on Cisco Silicon One (which is our single, unified, and scalable networking silicon architecture) and are equipped with quantum-resistant security and post-quantum cryptography to protect against future threats. They also offer flexibility for one hardware to be managed via either the Cisco Catalyst Center or Meraki Dashboard user interface.",
+                  "after": "Our data center switching offerings, led by the Nexus 9000 series, provide the foundation for mission critical data centers with high availability, scalability, and security across traditional data centers and private and public cloud data centers. We continue to add greater visibility and analytics across our networks and applications, enabling us to deliver better experiences for our customers. During fiscal 2025, we introduced the Cisco N9300 Series Smart Switches with a new class of intelligent networking silicon alongside embedded Data Processing Units (DPUs), representing our new vision for AI data center designs. Complex data processing tasks can be offloaded to the DPUs on the switch to improve both network architecture and the security posture. Cisco Hypershield, our cloud-native and AI-powered approach to highly distributed security for AI-scale data centers that is built into the fabric of the network, is the first service offering available embedded on these new switches. This helps to narrow the gap between security and networking layers by converging them into a single solution.",
+                  "quote_start_in_paragraph": 1028,
+                  "quote_end_in_paragraph": 1254
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Barriers to entry are relatively low, and new ventures to create products that do or could compete with our products are regularly formed.",
+                "char_start": 27403,
+                "char_end": 27541,
+                "context": {
+                  "before": "… factors represent a competitive threat to us. We compete with numerous vendors in each product category. The overall number of our competitors providing niche product solutions may increase. Also, the identity and composition of competitors may change as we increase our activity in newer product areas, and in key priority areas. For example, as products related to network programmability, such as software defined networking (SDN) products, have become more prevalent, we have faced increased competition from companies that develop networking products based on commoditized hardware, referred to as “white box” hardware, to the extent customers decide to purchase those product offerings instead of ours. In addition, the growth in demand for technology delivered as a service enables new competitors to enter the market. As we continue to expand globally, we may see new competition in different geographic regions. In particular, we have experienced price-focused competition from competitors in Asia, especially from China, and we anticipate this will continue. For information regarding our competitors, see the section entitled “Competition” contained in “Item 1. Business” of this report.",
+                  "paragraph": "Some of our competitors compete across many of our product lines, while others are primarily focused in a specific product area. Barriers to entry are relatively low, and new ventures to create products that do or could compete with our products are regularly formed. In addition, some of our competitors may have greater resources, including technical and engineering resources, than we do. As we expand into new markets, we will face competition not only from our existing competitors but also from other competitors, including existing companies with strong technological, marketing, and sales positions in those markets. We also sometimes face competition from resellers and distributors of our products. Companies with which we have strategic alliances in some areas may be competitors in other areas, and this trend may increase. For example, the enterprise data center is undergoing a fundamental transformation arising from the convergence of technologies, including computing, networking, storage, and software, that previously were segregated. Due to several factors, including the availability of highly scalable and general purpose microprocessors, application specific integrated circuits offering advanced services, standards based protocols, cloud computing and virtualization, the convergence of technologies within the enterprise data center is spanning multiple, previously independent, technology segments. Also, some of our current and potential competitors for enterprise data center business have made acquisitions, or announced new strategic alliances, designed to position them to provide end-to-end technology solutions for the enterprise data center. As a result of all of these developments, we face greater",
+                  "after": "competition in the development and sale of enterprise data center technologies, including competition from entities that are among our long-term strategic alliance partners. Companies that are strategic alliance partners in some areas of our business may acquire or form alliances with our competitors, thereby reducing their business with us.",
+                  "quote_start_in_paragraph": 129,
+                  "quote_end_in_paragraph": 267
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "the rapidly changing technology in the networking industry and uncertainties in the legal process make our future success dependent primarily on the innovative skills, technological expertise, and management abilities of our employees",
+                "char_start": 34070,
+                "char_end": 34304,
+                "context": {
+                  "before": "Patents, Intellectual Property, and Licensing",
+                  "paragraph": "We seek to establish and maintain our proprietary rights in our technology and products through the use of patents, copyrights, trademarks, and trade secret laws. We have a program to file applications for and obtain patents, copyrights, and trademarks in the United States and in selected foreign countries where we believe filing for such protection is appropriate. We also seek to maintain our trade secrets and confidential information by nondisclosure policies and through the use of appropriate confidentiality agreements. We have obtained a substantial number of patents and trademarks in the United States and in other countries. There can be no assurance, however, that the rights obtained can be successfully enforced against infringing products in every jurisdiction. Although we believe the protection afforded by our patents, copyrights, trademarks, and trade secrets has value, the rapidly changing technology in the networking industry and uncertainties in the legal process make our future success dependent primarily on the innovative skills, technological expertise, and management abilities of our employees rather than on the protection afforded by patent, copyright, trademark, and trade secret laws.",
+                  "after": "Many of our products are designed to include software or other intellectual property licensed from third parties. While it may be necessary in the future to seek or renew licenses relating to various aspects of our products, we believe, based upon past experience and standard industry practice, that such licenses generally could be obtained on commercially reasonable terms. Nonetheless, there can be no assurance that the necessary licenses would be available on acceptable terms, if at all. Our inability to obtain certain licenses or other rights or to obtain such licenses or rights on favorable terms, or the need to engage in litigation regarding these matters, could materially harm our business, operating results, and financial condition. Moreover, inclusion in our products of software or other intellectual property licensed from third parties on a nonexclusive basis can limit our ability to protect our proprietary rights in our products.",
+                  "quote_start_in_paragraph": 892,
+                  "quote_end_in_paragraph": 1126
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 7,
+            "summary": "Cisco serves a broad global customer base across enterprise, public sector, and service provider/cloud markets with no >10% single customer disclosed, though sales rely heavily on indirect channel partners and bespoke service provider/cloud hardware can exhibit concentration risk. Limited consolidated concentration fits 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Our customer base is not limited to any specific industry, geography, or market segment. Our customers primarily operate in the following markets: enterprise, public sector and service provider and cloud.",
+                "char_start": 17971,
+                "char_end": 18175,
+                "context": {
+                  "before": "Customers and Markets",
+                  "paragraph": "Many factors influence the IT, collaboration, and networking requirements of our customers. These include the size of the organization, number and types of technology systems, geographic location, and business applications deployed throughout the customer’s network. Our customer base is not limited to any specific industry, geography, or market segment. Our customers primarily operate in the following markets: enterprise, public sector and service provider and cloud.",
+                  "after": "Enterprise",
+                  "quote_start_in_paragraph": 267,
+                  "quote_end_in_paragraph": 471
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "A substantial portion of our products and services is sold indirectly through channel partners, and the remainder is sold through direct sales.",
+                "char_start": 20742,
+                "char_end": 20885,
+                "context": {
+                  "before": "Sales Overview",
+                  "paragraph": "As of the end of fiscal 2025, our worldwide sales and marketing functions consisted of approximately 25,600 employees, including managers, sales representatives, and technical support personnel. We sell our products and services both directly and indirectly through a variety of channels with support from our sales workforce. A substantial portion of our products and services is sold indirectly through channel partners, and the remainder is sold through direct sales. Channel partners include systems integrators, service providers, other third-party resellers, and distributors.",
+                  "after": "Systems integrators and service providers typically sell directly to end users and often provide system installation, technical support, professional services, and other support services in addition to network equipment sales. Systems integrators also typically integrate our products into an overall solution. Some service providers are also systems integrators.",
+                  "quote_start_in_paragraph": 327,
+                  "quote_end_in_paragraph": 470
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Products in the service provider and cloud market could also face a high degree of customer concentration, with bespoke product designs and features that would be difficult to sell to alternate customers",
+                "char_start": 21002,
+                "char_end": 21205,
+                "context": {
+                  "before": "Sales to the service provider and cloud market are especially volatile, and weakness in orders from this industry may harm our operating results and financial condition.",
+                  "paragraph": "Sales to the service provider and cloud market have been characterized by large and sporadic purchases, especially relating to our router sales and sales of certain other Networking and Collaboration products, in addition to longer sales cycles. Although service provider and cloud product orders increased during fiscal 2025, service provider and cloud market product orders decreased in fiscal 2024, and at various times in the past we have experienced significant weakness in product orders from the service provider and cloud market. Product orders from the service provider and cloud market could decline in the future and, as has been the case in the past, such weakness could persist over extended periods of time given fluctuating market conditions. Products in the service provider and cloud market could also face a high degree of customer concentration, with bespoke product designs and features that would be difficult to sell to alternate customers should the primary customer reduce its product orders with Cisco. Sales activity in this industry depends upon the stage of completion of expanding network infrastructures; the availability of funding; and the extent to which service provider and cloud customers are affected by regulatory, economic, and business conditions in the country of operations. Weakness in orders from this industry, including as a result of any slowdown in capital expenditures by service providers (which may be more prevalent during a global economic downturn, or periods of economic, political or regulatory uncertainty), could materially harm our business, operating results, and financial condition. Such slowdowns may continue or recur in future periods. Orders from this industry could decline for many reasons other than the competitiveness of our products and services within their respective markets. For example, in the past, many of our service provider and cloud customers have been negatively impacted by slowdowns in the general economy, by overcapacity, by changes in the service provider and cloud market, by regulatory developments, and by constraints on capital availability, resulting in business failures and substantial reductions in spending and expansion plans. These conditions have negatively impacted our business and operating results in the past, and could materially harm our business and operating",
+                  "after": "results in any future period. Finally, service provider and cloud customers typically have longer implementation cycles; require a broader range of services, including design services; demand that vendors take on a larger share of risks; often require acceptance provisions, which can lead to a delay in revenue recognition; and expect financing from vendors. All these factors can add further risk to business conducted with service providers.",
+                  "quote_start_in_paragraph": 758,
+                  "quote_end_in_paragraph": 961
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 4,
+            "summary": "Cisco outsources most manufacturing, relies on single- or limited-source components, expanded noncancelable inventory purchase commitments by 47% to $7.6 billion (increasing excess/obsolescence exposure), and incurred a Q4 charge settling a supplier purchase-obligation dispute. Elevated commitment and single-source risks fit 3-4.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "we do not own or operate the bulk of our manufacturing facilities and that we are reliant on our extended supply chain",
+                "char_start": 10216,
+                "char_end": 10334,
+                "context": {
+                  "before": "Supply chain issues, including financial problems of contract manufacturers or component suppliers, or a shortage of adequate component supply or manufacturing capacity that increase our costs or cause a delay in our ability to fulfill orders, could have an adverse impact on our business and operating results, and our failure to estimate customer demand properly may result in excess or obsolete component supply, which could negatively impact our gross margins.",
+                  "paragraph": "The fact that we do not own or operate the bulk of our manufacturing facilities and that we are reliant on our extended supply chain could have an adverse impact on the supply of our products and on our business and operating results. Financial problems of either contract manufacturers or component suppliers, reservation of manufacturing capacity at our contract manufacturers by other companies, and industry consolidation occurring within one or more component supplier markets, such as the semiconductor market, in each case, could either limit supply or increase costs.",
+                  "after": "A reduction or interruption in supply, including disruptions on our global supply chain, caused in part by public health emergencies, geopolitical tensions (including as a result of China-Taiwan relations, increasing tariffs or any other trade tensions) or a significant natural disaster (including as a result of climate change); a significant increase in the price of one or more components (including as a result of inflation); a failure to adequately authorize procurement of inventory by our contract manufacturers; a failure by suppliers to deliver on our contracts; a failure to appropriately cancel, reschedule, or adjust our requirements based on our business needs; or a decrease in demand for our products could materially harm our business, operating results, and financial condition and could materially damage customer relationships. Furthermore, as a result of binding price or purchase commitments with suppliers, we may be obligated to purchase components at prices that are higher than those available in the current market. In the event that we become committed to purchase components at prices in excess of the current market price when the components are actually used, our gros…",
+                  "quote_start_in_paragraph": 14,
+                  "quote_end_in_paragraph": 132
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "certain components are presently available only from a single source or limited sources",
+                "char_start": 14124,
+                "char_end": 14211,
+                "context": {
+                  "before": "…re experience a shortage of certain component parts as a result of our own manufacturing issues, manufacturing issues at our suppliers or contract manufacturers, capacity problems experienced by our suppliers or contract manufacturers including capacity or cost problems resulting from industry consolidation, or strong demand for those parts. Growth in the economy is likely to create greater pressures on us and our suppliers to accurately project component demand and to establish optimal component levels and manufacturing capacity, especially for labor-intensive components, components for which we purchase a substantial portion of the supply, or the re-ramping of manufacturing capacity for highly complex products. During periods of shortages or delays the price of components may increase, or the components may not be available at all, and we may also encounter shortages if we do not accurately anticipate our needs. We may not be able to secure enough components at reasonable prices or of acceptable quality to build new products in a timely manner in the quantities or configurations needed. Accordingly, our revenue and gross margins could suffer until other sources can be developed.",
+                  "paragraph": "Although in many cases we use standard parts and components for our products, certain components are presently available only from a single source or limited sources, and a global economic downturn and related market uncertainty could negatively impact the availability of components from one or more of these sources, especially during times when there are supplier constraints based on labor and other actions taken during economic downturns. We may not be able to diversify sources in a timely manner, which could harm our ability to deliver products to customers and seriously impact present and future sales.",
+                  "after": "We believe that we may be faced with the following challenges in the future: new markets in which we participate may grow quickly, which may make it difficult to quickly obtain significant component capacity; as we acquire companies and new technologies, we may be dependent on unfamiliar supply chains or relatively small supply partners; and we face competition for certain components that are supply-constrained from existing competitors and companies in other markets.",
+                  "quote_start_in_paragraph": 78,
+                  "quote_end_in_paragraph": 165
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "These actions and additional purchase commitments have in turn significantly increased our supply chain exposure, which has resulted in negative impacts to our product gross margin in recent periods",
+                "char_start": 37246,
+                "char_end": 37444,
+                "context": {
+                  "before": "Supply Chain Impacts and Risks",
+                  "paragraph": "In past periods, we took multiple actions in order to mitigate component shortages and address significant supply constraints, which resulted in the need to secure long-term supply and increased our inventory supply chain balances compared to historical levels. In fiscal 2025, we entered into additional purchase commitments with contract manufacturers and suppliers related to manufacturing Cisco Silicon One and other products to meet demand from webscale and other customers. We expect to continue entering into these additional purchase commitments in fiscal 2026. These actions and additional purchase commitments have in turn significantly increased our supply chain exposure, which has resulted in negative impacts to our product gross margin in recent periods and may result in further negative impacts in future periods. In addition, on August 26, 2025, we settled a legal dispute with a supplier relating to purchase obligations arising under long-term supply arrangements, which resulted in a charge to product cost of sales, which is described in Note 21 to the Consolidated Financial Statements. The remaining and new supply chain exposures include potential material excess and obsolete or other charges if product demand significantly decreases for a sustained duration, we are unable to generate demand for certain products planned for development, or we are otherwise unable to mitigate these supply chain exposures. Additionally, while we are exposed to new and proposed tariffs and other trade policies, the extent of such exposure is uncertain but could be significant if the exposure remains and we are unable to mitigate it.",
+                  "after": "Services Gross Margin",
+                  "quote_start_in_paragraph": 570,
+                  "quote_end_in_paragraph": 768
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "Cisco faces extensive global regulation across privacy (GDPR/CCPA), AI, export controls, sanctions, and national security, increasing patent assertion frequency, and an August 2025 supplier purchase-obligation settlement, alongside a favorable $720 million U.S. Tax Court benefit. Broad regulatory obligations and active disputes fit 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "A failure, or alleged failure, by us to comply with regulations or laws could materially harm our business, operating results, or financial condition.",
+                "char_start": 37293,
+                "char_end": 37443,
+                "context": {
+                  "before": "We are subject to numerous regulations and laws in the United States and abroad that involve matters central to our business. Many of these regulations and laws are evolving and their applicability and scope, as interpreted by courts and regulators, remain uncertain. These regulations and laws involve a variety of matters including privacy, data protection and personal information, cybersecurity, operational resilience, AI, tax, trade, encryption technology, environmental sustainability (including climate change), human rights, product certification, and national security.",
+                  "paragraph": "A failure, or alleged failure, by us to comply with regulations or laws could materially harm our business, operating results, or financial condition. For additional information about government regulation and laws applicable to our business, see “Item 1A. Risk Factors,” including the risk factor entitled “Our business, operating results and financial condition could be materially harmed by evolving regulatory uncertainty or obligations applicable to our products and services” and Note 14 to the Consolidated Financial Statements, subsection (f) “Legal Proceedings.”",
+                  "after": "Talent and Culture",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 150
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "on August 26, 2025, we settled a legal dispute with a supplier relating to purchase obligations arising under long-term supply arrangements, which resulted in a charge to product cost of sales",
+                "char_start": 60679,
+                "char_end": 60871,
+                "context": {
+                  "before": "Adverse resolution of claims, litigation or governmental investigations may harm our operating results or financial condition.",
+                  "paragraph": "We are a party to a variety of claims, litigation and governmental investigations in the normal course of our business. Claims, litigation and governmental investigations may arise from a wide variety of business practices and initiatives, including major new product releases, significant business transactions, warranty or product claims, employment practices, and regulation. Any claim, litigation or governmental investigation can be costly, lengthy, and disruptive to normal business operations. For example, on August 26, 2025, we settled a legal dispute with a supplier relating to purchase obligations arising under long-term supply arrangements, which resulted in a charge to product cost of sales, which is described in Note 21 to the Consolidated Financial Statements. Moreover, the results of complex legal proceedings are difficult to predict, and management's view of these matters may change in the future. An unfavorable resolution of claims, litigation or governmental investigations could materially harm our business, operating results, or financial condition. For additional information regarding certain of the matters in which we are involved, see Note 14 to the Consolidated Financial Statements, subsection (f) “Legal Proceedings.”",
+                  "after": "Our operating results may be negatively impacted and damage to our reputation may occur due to the production and sale of counterfeit versions of our products.",
+                  "quote_start_in_paragraph": 514,
+                  "quote_end_in_paragraph": 706
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "In particular, economic sanctions and changes to export and import control requirements have impacted and may continue to impact our ability to sell and support our products and services in certain jurisdictions.",
+                "char_start": 86079,
+                "char_end": 86291,
+                "context": {
+                  "before": "Our business, operating results, and financial condition could be materially harmed by evolving regulatory uncertainty or obligations applicable to our products and services.",
+                  "paragraph": "Changes in regulatory requirements applicable to the industries and sectors in which we operate, in the United States and in other countries, could materially affect the sales and use of our products and services. In particular, economic sanctions and changes to export and import control requirements have impacted and may continue to impact our ability to sell and support our products and services in certain jurisdictions. In addition, changes in telecommunications regulations could impact our service provider customers’ purchase of our products and services, and they could also impact sales of our own regulated offerings. Government and other customers' procurement policies, priorities, regulations, technology initiatives and/or other obligations often give rise to evolving privacy, cybersecurity, operational resilience, data governance, or other requirements; the failure or delay in meeting and maintaining compliance with such requirements could negatively impact our business, including by limiting our ability to sell products and services, directly or indirectly, to public sector, critical infrastructure, and other customers. Additional areas of uncertainty that could impact sales of our products and services include laws, regulations, or customer procurement requirements related to encryption technology, data, AI, privacy, cybersecurity, operational resilience, environmental sustainability (including climate change), human rights, product certification, product and digital accessibility, country of origin, and national security and other security controls applicable to our offerings and supply chain. Changes in regulatory requirements or our actual or perceived failure to comply (or to enable our customers to comply when using our offerings) with applicable laws, regulations, or other obligations could materially harm our business, operating results, and financial condition.",
+                  "after": "Risks Related to Ownership of Our Stock",
+                  "quote_start_in_paragraph": 214,
+                  "quote_end_in_paragraph": 426
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 9,
+            "summary": "Innovation is central to Cisco, with FY2025 R&D spending surging 16% to $9.3 billion, broad AI integration across its portfolio, new Cisco Silicon One Smart Switches with post-quantum cryptography, and 21% software revenue growth. Minor impairment charges ($40 million) on acquired IPR&D keep it at 9.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We are incorporating artificial intelligence (AI) into our product portfolios across networking, security, collaboration and observability as well as integrating our products more tightly together.",
+                "char_start": 146,
+                "char_end": 343,
+                "context": {
+                  "before": "General",
+                  "paragraph": "Cisco designs and sells a broad range of technologies that help to power, secure, and draw insights from the Internet. We are incorporating artificial intelligence (AI) into our product portfolios across networking, security, collaboration and observability as well as integrating our products more tightly together. We are simplifying how our technology is delivered, managed and optimized and helping customers maximize the business value of their technology investments.",
+                  "after": "We conduct our business globally and manage our business by geography. Our business is organized into the following three geographic segments: Americas; Europe, Middle East, and Africa (EMEA); and Asia Pacific, Japan, and China (APJC).",
+                  "quote_start_in_paragraph": 119,
+                  "quote_end_in_paragraph": 316
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Our switching portfolio now also includes the newly launched Cisco Smart Switches — Cisco 9350 and Cisco 9610— which represent the next generation of enterprise networking.",
+                "char_start": 9971,
+                "char_end": 10143,
+                "context": {
+                  "before": "Our networking business is built on a foundation of industry-leading technologies, including switching, routing, wireless, and servers, offered through a comprehensive suite of both hardware and software solutions. This portfolio, which features software licenses and software-as-a-service (SaaS) offerings, empowers customers to build, automate, modernize, and transform their network infrastructure to meet the demands of a rapidly evolving digital landscape. A central pillar of our networking strategy is the seamless convergence of our on-premise solutions with our cloud-managed offerings. By integrating these capabilities across our networking portfolio, we aim to deliver continuous value to our customers through enhanced flexibility, scalability, and operational efficiency. This unified approach positions us to address the diverse needs of businesses as they transition to hybrid and cloud-first environments.",
+                  "paragraph": "Our switching portfolio encompasses campus switching as well as data center switching offerings. Our campus switching offerings provide the foundation for converged data, voice, video, and Internet of Things (IoT) services. These switches offer enhanced security and reliability and are designed to scale efficiently as our customers grow. Within campus switching, our Catalyst 9000 family of switches includes hardware with embedded software, along with a software subscription referred to as Cisco DNA. Cisco DNA provides automation, analytics and security features which can be centrally monitored, managed, and configured. Also, within campus switching we have a range of Meraki cloud-managed switches for customers who prefer ease of management in lean-IT environments. Our switching portfolio now also includes the newly launched Cisco Smart Switches — Cisco 9350 and Cisco 9610— which represent the next generation of enterprise networking. These switches are AI-ready with advanced telemetry and assurance capabilities. They are built on Cisco Silicon One (which is our single, unified, and scalable networking silicon architecture) and are equipped with quantum-resistant security and post-quantum cryptography to protect against future threats. They also offer flexibility for one hardware to be managed via either the Cisco Catalyst Center or Meraki Dashboard user interface.",
+                  "after": "Our data center switching offerings, led by the Nexus 9000 series, provide the foundation for mission critical data centers with high availability, scalability, and security across traditional data centers and private and public cloud data centers. We continue to add greater visibility and analytics across our networks and applications, enabling us to deliver better experiences for our customers. During fiscal 2025, we introduced the Cisco N9300 Series Smart Switches with a new class of intelligent networking silicon alongside embedded Data Processing Units (DPUs), representing our new vision for AI data center designs. Complex data processing tasks can be offloaded to the DPUs on the switch to improve both network architecture and the security posture. Cisco Hypershield, our cloud-native and AI-powered approach to highly distributed security for AI-scale data centers that is built into the fabric of the network, is the first service offering available embedded on these new switches. This helps to narrow the gap between security and networking layers by converging them into a single solution.",
+                  "quote_start_in_paragraph": 775,
+                  "quote_end_in_paragraph": 947
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We remain focused on delivering innovation across our technologies to assist our customers in executing on their digital transformations and on accelerating innovation across our portfolio.",
+                "char_start": 6663,
+                "char_end": 6852,
+                "context": {
+                  "before": "In terms of our geographic segments, revenue from the Americas increased by $1.7 billion, EMEA revenue increased by $0.7 billion and revenue in our APJC segment increased by $0.5 billion. From a customer market perspective, product revenue growth was led by the enterprise market and the service provider and cloud market. The revenue increase in our service provider and cloud market was driven by AI infrastructure revenue from webscale customers. From a product category perspective, the product revenue increased 6% year over year, driven by a growth in revenue in Security of 59%, Observability of 26%, and Collaboration of 1%, partially offset by a decline in Networking of 3%. The product revenue growth in Security and Observability were each driven in large part by the contribution of Splunk.",
+                  "paragraph": "We continue to operate in a highly competitive environment, and one that is complex especially with respect to tariffs and trade policy. We plan to continue to invest in key priority areas with the objective of driving profitable growth over the long term. We remain focused on delivering innovation across our technologies to assist our customers in executing on their digital transformations and on accelerating innovation across our portfolio. We believe that we are making progress on our strategic priorities.",
+                  "after": "CISCO SYSTEMS, INC.",
+                  "quote_start_in_paragraph": 257,
+                  "quote_end_in_paragraph": 446
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 9,
+            "summary": "Cisco holds $16.1 billion in cash and investments, generated $14.2 billion in operating cash flow, paid down $2.8 billion net debt, and returned $12.4 billion via dividends ($6.4 billion) and buybacks ($6.0 billion) with $14.2 billion repurchase authorization remaining. Slight cash draw for capital returns and debt paydown keeps it at 9.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "cash returned to stockholders in the form of cash dividends of $6.4 billion and repurchases of common stock of $6.0 billion, net repayments of debt and short-term borrowing of $2.8 billion",
+                "char_start": 49140,
+                "char_end": 49328,
+                "context": {
+                  "before": "Total | $ | 16,110 | $ | 17,854 | $ | (1,744)",
+                  "paragraph": "The net decrease in cash and cash equivalents and investments from fiscal 2024 to fiscal 2025 was primarily driven by cash returned to stockholders in the form of cash dividends of $6.4 billion and repurchases of common stock of $6.0 billion, net repayments of debt and short-term borrowing of $2.8 billion, and capital expenditures of $0.9 billion. These uses of cash were partially offset by net cash provided by operating activities of $14.2 billion. The net cash provided by operating activities during fiscal 2025 benefited from lower tax payments.",
+                  "after": "We maintain an investment portfolio of various holdings, types, and maturities. We classify our investments as short-term investments based on their nature and their availability for use in current operations. We believe the overall credit quality of our portfolio is strong, with our cash equivalents and our available-for-sale debt investment portfolio consisting primarily of high quality investment-grade securities. We believe that our strong cash and cash equivalents and investments position allows us to use our cash resources for strategic investments to gain access to new technologies, for acquisitions, for customer financing activities, for working capital needs, and for the repurchase of shares of common stock and payment of dividends as discussed below.",
+                  "quote_start_in_paragraph": 118,
+                  "quote_end_in_paragraph": 306
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "These uses of cash were partially offset by net cash provided by operating activities of $14.2 billion.",
+                "char_start": 49372,
+                "char_end": 49475,
+                "context": {
+                  "before": "Total | $ | 16,110 | $ | 17,854 | $ | (1,744)",
+                  "paragraph": "The net decrease in cash and cash equivalents and investments from fiscal 2024 to fiscal 2025 was primarily driven by cash returned to stockholders in the form of cash dividends of $6.4 billion and repurchases of common stock of $6.0 billion, net repayments of debt and short-term borrowing of $2.8 billion, and capital expenditures of $0.9 billion. These uses of cash were partially offset by net cash provided by operating activities of $14.2 billion. The net cash provided by operating activities during fiscal 2025 benefited from lower tax payments.",
+                  "after": "We maintain an investment portfolio of various holdings, types, and maturities. We classify our investments as short-term investments based on their nature and their availability for use in current operations. We believe the overall credit quality of our portfolio is strong, with our cash equivalents and our available-for-sale debt investment portfolio consisting primarily of high quality investment-grade securities. We believe that our strong cash and cash equivalents and investments position allows us to use our cash resources for strategic investments to gain access to new technologies, for acquisitions, for customer financing activities, for working capital needs, and for the repurchase of shares of common stock and payment of dividends as discussed below.",
+                  "quote_start_in_paragraph": 350,
+                  "quote_end_in_paragraph": 453
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "we believe our cash and cash equivalents, investments, cash generated from operations, and ability to access capital markets and committed credit lines will satisfy, through at least the next 12 months, our liquidity requirements",
+                "char_start": 71664,
+                "char_end": 71893,
+                "context": {
+                  "before": "Liquidity and Capital Resource Requirements",
+                  "paragraph": "Based on past performance and current expectations, we believe our cash and cash equivalents, investments, cash generated from operations, and ability to access capital markets and committed credit lines will satisfy, through at least the next 12 months, our liquidity requirements, both in total and domestically, including the following: working capital needs (including inventory and other supply related payments), capital expenditures, investment requirements, stock repurchases, cash dividends, contractual obligations, commitments, principal and interest payments on debt, pending acquisitions, future customer financings, and other liquidity requirements associated with our operations. There are no other transactions, arrangements, or relationships with unconsolidated entities or other persons that are reasonably likely to materially affect the liquidity and the availability of, as well as our requirements for, capital resources.",
+                  "after": "",
+                  "quote_start_in_paragraph": 52,
+                  "quote_end_in_paragraph": 281
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 8,
+            "summary": "Cisco holds $24.8 billion in fixed-rate senior unsecured notes spread across 2026-2064, slashed commercial paper to $3.5 billion (from $10.9 billion), maintains an undrawn $5.0 billion revolver, and complies with all covenants including a 3.0x minimum interest coverage ratio. Sizable gross debt prevents 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "In February 2025, we issued senior notes for an aggregate principal amount of $5.0 billion.",
+                "char_start": 63501,
+                "char_end": 63592,
+                "context": {
+                  "before": "Total | $ | 24,750 | $ | 20,250",
+                  "paragraph": "In February 2025, we issued senior notes for an aggregate principal amount of $5.0 billion.",
+                  "after": "Interest is payable semiannually on each class of the senior fixed-rate notes, each of which is redeemable by us at any time, subject to a make-whole premium. We were in compliance with all debt covenants as of July 26, 2025.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 91
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We had $3.5 billion and $10.9 billion in commercial paper notes outstanding as of July 26, 2025, and July 27, 2024, respectively.",
+                "char_start": 64066,
+                "char_end": 64195,
+                "context": {
+                  "before": "Interest is payable semiannually on each class of the senior fixed-rate notes, each of which is redeemable by us at any time, subject to a make-whole premium. We were in compliance with all debt covenants as of July 26, 2025.",
+                  "paragraph": "Commercial Paper We have a short-term debt financing program in which up to $15.0 billion is available through the issuance of commercial paper notes. We use the proceeds from the issuance of commercial paper notes for general corporate purposes. We had $3.5 billion and $10.9 billion in commercial paper notes outstanding as of July 26, 2025, and July 27, 2024, respectively.",
+                  "after": "Credit Facility On February 2, 2024, we entered into an amended and restated 5-year $5.0 billion unsecured revolving credit agreement. The interest rate for the credit agreement is determined based on a formula using certain market rates. The credit agreement requires that we comply with certain covenants, including that we maintain an interest coverage ratio (defined in the agreement as the ratio of consolidated EBITDA to consolidated interest expense) of not less than 3.0 to 1.0. As of July 26, 2025, we were in compliance with all associated covenants and we had not borrowed any funds under our credit agreement.",
+                  "quote_start_in_paragraph": 247,
+                  "quote_end_in_paragraph": 376
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "As of July 26, 2025, we were in compliance with all associated covenants and we had not borrowed any funds under our credit agreement.",
+                "char_start": 64683,
+                "char_end": 64817,
+                "context": {
+                  "before": "Commercial Paper We have a short-term debt financing program in which up to $15.0 billion is available through the issuance of commercial paper notes. We use the proceeds from the issuance of commercial paper notes for general corporate purposes. We had $3.5 billion and $10.9 billion in commercial paper notes outstanding as of July 26, 2025, and July 27, 2024, respectively.",
+                  "paragraph": "Credit Facility On February 2, 2024, we entered into an amended and restated 5-year $5.0 billion unsecured revolving credit agreement. The interest rate for the credit agreement is determined based on a formula using certain market rates. The credit agreement requires that we comply with certain covenants, including that we maintain an interest coverage ratio (defined in the agreement as the ratio of consolidated EBITDA to consolidated interest expense) of not less than 3.0 to 1.0. As of July 26, 2025, we were in compliance with all associated covenants and we had not borrowed any funds under our credit agreement.",
+                  "after": "CISCO SYSTEMS, INC.",
+                  "quote_start_in_paragraph": 487,
+                  "quote_end_in_paragraph": 621
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 5,
+            "summary": "Cisco grew revenue across Americas, EMEA, and APJC in FY2025, yet explicitly highlights complex tariff/trade-policy exposure, China-Taiwan supply-chain and procurement risks, China economic headwinds, Russia-Ukraine/Middle East conflicts, and nation-state cyber threats. Material China-Taiwan and tariff sensitivities keep it at 5 rather than 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "result of the on-going Russia and Ukraine war, Middle East conflicts and wars, and China-Taiwan relations), and other disruptions may continue to put pressure on global economic conditions.",
+                "char_start": 4460,
+                "char_end": 4649,
+                "context": {
+                  "before": "The global macroeconomic environment can be challenging and uncertain. For example, the impact of uncertainty regarding global central bank monetary policy, the instability in the geopolitical environment in many parts of the world (including as a",
+                  "paragraph": "result of the on-going Russia and Ukraine war, Middle East conflicts and wars, and China-Taiwan relations), and other disruptions may continue to put pressure on global economic conditions. If global economic and market conditions were to deteriorate, we may experience material harm to our business, operating results, and financial condition.",
+                  "after": "Our operating results in one or more segments may also be affected by uncertain or changing economic conditions particularly germane to that segment or to particular customer markets within that segment. In addition, previous reports of certain intelligence gathering methods of the U.S. government could affect customers’ perception of the products of IT companies which design and manufacture products in the United States.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 189
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "geopolitical tensions (including China-Taiwan relations); political or social unrest; economic instability or weakness or natural disasters in a specific country or region, including economic challenges in China and global economic ramifications of Chinese economic difficulties",
+                "char_start": 53691,
+                "char_end": 53969,
+                "context": {
+                  "before": "We conduct significant sales and customer support operations in countries around the world. As such, our growth depends in part on our increasing sales into emerging countries. We also depend on non-U.S. operations of our contract manufacturers,",
+                  "paragraph": "component suppliers and distribution partners. Our business in emerging countries in the aggregate experienced a decline in orders in certain prior periods. We continue to assess the sustainability of any improvements in our business in these countries and there can be no assurance that our investments in these countries will be successful. Our future results could be negatively impacted by a variety of political, economic or other factors relating to our operations inside and outside the United States, any or all of which could materially harm our operating results and financial condition, including the following: impacts from global central bank monetary policy; issues related to the political relationship between the United States and other countries that can affect regulatory matters, affect the willingness of customers in those countries to purchase products from companies headquartered in the United States or affect our ability to procure components if a government body were to deny us access to those components; government-related disruptions or shutdowns; the challenging and inconsistent global macroeconomic environment; foreign currency exchange rates; geopolitical tensions (including China-Taiwan relations); political or social unrest; economic instability or weakness or natural disasters in a specific country or region, including economic challenges in China and global economic ramifications of Chinese economic difficulties; environmental protection regulations (including new laws and regulations related to climate change); trade protection measures, such as tariffs; other legal and regulatory requirements, some of which may affect our ability to import our products to, export our products from, or sell our products in various countries or affect our ability to procure components; political considerations that affect service provider and government spending patterns; health or similar issues, including pandemics or epidemics; difficulties in staffing and managing international operations; and adverse tax consequences, including imposition of withholding or other taxes on our global operations.",
+                  "after": "We are exposed to the credit risk of some of our customers and to credit exposures in weakened markets, which could result in material losses.",
+                  "quote_start_in_paragraph": 1180,
+                  "quote_end_in_paragraph": 1458
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "In terms of our geographic segments, revenue from the Americas increased by $1.7 billion, EMEA revenue increased by $0.7 billion and revenue in our APJC segment increased by $0.5 billion.",
+                "char_start": 5603,
+                "char_end": 5790,
+                "context": {
+                  "before": "Total gross margin increased by 0.2 percentage points. Product gross margin increased by 0.2 percentage points, driven by benefits from Splunk and productivity improvements, partially offset by negative impacts from pricing, a charge as a result of a legal dispute with a supplier, and the amortization of purchased intangible assets primarily related to Splunk. As a percentage of revenue, research and development, sales and marketing, and general and administrative expenses, collectively, increased by 1.8 percentage points. Operating income as a percentage of revenue decreased by 1.8 percentage points primarily due to increases in amortization of purchased intangible assets and share-based compensation expense in fiscal 2025, and a charge in the fourth quarter of fiscal 2025 as a result of a legal dispute with a supplier. Diluted earnings per share was flat compared with fiscal 2024.",
+                  "paragraph": "In terms of our geographic segments, revenue from the Americas increased by $1.7 billion, EMEA revenue increased by $0.7 billion and revenue in our APJC segment increased by $0.5 billion. From a customer market perspective, product revenue growth was led by the enterprise market and the service provider and cloud market. The revenue increase in our service provider and cloud market was driven by AI infrastructure revenue from webscale customers. From a product category perspective, the product revenue increased 6% year over year, driven by a growth in revenue in Security of 59%, Observability of 26%, and Collaboration of 1%, partially offset by a decline in Networking of 3%. The product revenue growth in Security and Observability were each driven in large part by the contribution of Splunk.",
+                  "after": "We continue to operate in a highly competitive environment, and one that is complex especially with respect to tariffs and trade policy. We plan to continue to invest in key priority areas with the objective of driving profitable growth over the long term. We remain focused on delivering innovation across our technologies to assist our customers in executing on their digital transformations and on accelerating innovation across our portfolio. We believe that we are making progress on our strategic priorities.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 187
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 7,
+            "summary": "Cisco reports ~86,200 employees, comprehensive well-being and AI-skilling programs, employee surveys, and high FY2025 engagement (~2 million Team Space Check-Ins across ~65,700 staff), offset by restructuring charges and fierce engineering/sales talent competition. Workforce reductions and talent competition prevent 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "As of July 26, 2025, we had approximately 86,200 employees and they are categorized as follows:",
+                "char_start": 38873,
+                "char_end": 38968,
+                "context": {
+                  "before": "Cisco is currently ranked #3 on the Fortune 100 Best Companies to Work For® 2025 in the United States. Fortune and Great Place to Work have published their United States rankings since 1998, and Cisco has been recognized on every annual list. In fiscal 2025, Cisco was recognized as a top three workplace in 14 countries by Great Place to Work, including #1 wins in Australia, Brazil, Canada, Costa Rica, Ireland, Peru, and Singapore.",
+                  "paragraph": "As of July 26, 2025, we had approximately 86,200 employees and they are categorized as follows:",
+                  "after": "Compensation and Benefits",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 95
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "As an example, there were approximately 2 million Team Space Check-Ins by our employees in fiscal 2025, reflecting approximately 65,700 employees",
+                "char_start": 41938,
+                "char_end": 42083,
+                "context": {
+                  "before": "Employee Engagement",
+                  "paragraph": "We believe that strong communication is key in our Conscious Culture. These communications include the Cisco Beat, which are regular all-hands meetings, and Cisco Check-Ins, which are ad-hoc meetings for important conversations, and weekly team leader check-ins, which we refer to as a “Team Space Check-In.” In fiscal 2025, we have seen a high level of employee engagement. As an example, there were approximately 2 million Team Space Check-Ins by our employees in fiscal 2025, reflecting approximately 65,700 employees (excludes certain of the employees who joined Cisco during fiscal 2024 through the Splunk acquisition) submitting Team Space Check-Ins. Employees also participate in our global Engagement Pulse Survey and the Real Deal Survey. These surveys allow our employees to provide confidential feedback on our culture, company strategy and trust in their direct leaders.",
+                  "after": "Information about our Executive Officers",
+                  "quote_start_in_paragraph": 375,
+                  "quote_end_in_paragraph": 520
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "the inability to retain and attract qualified personnel in the future; or delays in hiring required personnel, particularly in engineering and sales fields, could make it difficult to meet key objectives",
+                "char_start": 59524,
+                "char_end": 59727,
+                "context": {
+                  "before": "Our success has always depended in large part on our ability to attract and retain highly skilled technical, managerial, sales, and marketing personnel. Competition for such personnel is intense, especially in the Silicon Valley area of Northern California and",
+                  "paragraph": "other major United States locations. Stock incentive plans are designed to reward employees for their long-term contributions and provide incentives for them to remain with us. Volatility or lack of positive performance in our stock price or equity incentive awards, or changes to our overall compensation program, including our stock incentive program, resulting from the management of share dilution and share-based compensation expense or otherwise, may also negatively impact our ability to retain key employees. As a result of one or more of these factors, we may increase our hiring in geographic areas outside the United States, which could subject us to additional geopolitical and exchange rate risk. The loss of services of any of our key personnel; the inability to retain and attract qualified personnel in the future; or delays in hiring required personnel, particularly in engineering and sales fields, could make it difficult to meet key objectives, such as timely and effective product introductions. In addition, companies in our industry whose employees accept positions with competitors frequently claim that competitors have engaged in improper hiring practices. We have received these claims in the past and may receive additional claims in the future.",
+                  "after": "Adverse resolution of claims, litigation or governmental investigations may harm our operating results or financial condition.",
+                  "quote_start_in_paragraph": 760,
+                  "quote_end_in_paragraph": 963
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 8,
+            "summary": "Cisco's CEO and CFO concluded disclosure controls and procedures were effective, management and independent auditor ICFR reports are referenced with no material Q4 changes, and a Financial Officer Code of Ethics is in place. Summarized Item 10 disclosures keep it at 8 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "our principal executive officer and principal financial officer have concluded that our disclosure controls and procedures",
+                "char_start": 266,
+                "char_end": 388,
+                "context": {
+                  "before": "Evaluation of Disclosure Controls and Procedures",
+                  "paragraph": "Based on our management’s evaluation (with the participation of our principal executive officer and principal financial officer), as of the end of the period covered by this report, our principal executive officer and principal financial officer have concluded that our disclosure controls and procedures (as defined in Rules 13a-15(e) and 15d-15(e) under the Securities Exchange Act of 1934, as amended (the “Exchange Act”)), are effective to ensure that information required to be disclosed by us in reports that we file or submit under the Exchange Act is recorded, processed, summarized and reported within the time periods specified in Securities and Exchange Commission rules and forms and is accumulated and communicated to our management, including our principal executive officer and principal financial officer, as appropriate to allow timely decisions regarding required disclosure.",
+                  "after": "Internal Control over Financial Reporting",
+                  "quote_start_in_paragraph": 182,
+                  "quote_end_in_paragraph": 304
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "There was no change in our internal control over financial reporting during our fourth quarter of fiscal 2025 that has materially affected",
+                "char_start": 1362,
+                "char_end": 1500,
+                "context": {
+                  "before": "Management’s report on our internal control over financial reporting and the report of our independent registered public accounting firm on our internal control over financial reporting are set forth, respectively, on page 55 under the caption “Management’s Report on Internal Control Over Financial Reporting” and on page 53 of this report.",
+                  "paragraph": "There was no change in our internal control over financial reporting during our fourth quarter of fiscal 2025 that has materially affected, or is reasonably likely to materially affect, our internal control over financial reporting.",
+                  "after": "",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 138
+                }
+              },
+              {
+                "section_id": "item_10",
+                "quote": "We have adopted a code of ethics that applies to our principal executive officer and all members of our finance department, including the principal financial officer and principal accounting officer.",
+                "char_start": 66,
+                "char_end": 265,
+                "context": {
+                  "before": "Item 10. | Directors, Executive Officers and Corporate Governance",
+                  "paragraph": "We have adopted a code of ethics that applies to our principal executive officer and all members of our finance department, including the principal financial officer and principal accounting officer. This code of ethics can be found at the “Financial Officer Code of Ethics” link in the Corporate Governance section of Cisco’s Investor Relations website at investor.cisco.com. We intend to satisfy any disclosure requirement regarding an amendment to, or waiver from, a provision of this code of ethics by posting such information on that website or in a report on Form 8-K.",
+                  "after": "Insider Trading Arrangements and Policies",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 199
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:13+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2024,

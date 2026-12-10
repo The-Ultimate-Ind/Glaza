@@ -1,0 +1,1831 @@
+{
+  "ticker": "BRK-B",
+  "available": true,
+  "current_fiscal_year": 2025,
+  "previous_fiscal_year": 2024,
+  "generated_at": "2026-12-10T06:36:13+00:00",
+  "sections": {
+    "item_1a": {
+      "counts": {
+        "prev_paragraphs": 29,
+        "curr_paragraphs": 30,
+        "added": 5,
+        "removed": 4,
+        "modified": 2,
+        "unchanged": 23,
+        "churn_pct": 32.4
+      },
+      "added": [
+        {
+          "text": "We rely on technology in virtually all aspects of our business. Like those of many large businesses, certain of our information systems have been subject to cyber threats, including computer viruses, malicious codes, unauthorized access, phishing efforts, denial-of-service attacks and other cyber-attacks. We expect continued exposure to such attacks in the future and attacks have become more sophisticated and frequent. A significant disruption or failure of our technology systems could result in service interruptions, safety failures, security events, regulatory compliance failures, an inability to protect information and assets against unauthorized users and other operational difficulties. Cyber-attacks perpetrated against our systems could result in loss of assets and critical information and expose us to remediation costs and reputation damage."
+        },
+        {
+          "text": "In May 2025, Berkshire’s Board of Directors appointed Mr. Gregory E. Abel to succeed Mr. Warren E. Buffett as Chief Executive Officer effective January 1, 2026. Major capital allocation and investment decisions are the responsibility of Mr. Abel. Mr. Ajit Jain is Vice Chairman of Berkshire’s insurance operations. Mr. Adam Johnson is President of Berkshire’s Consumer Products, Service and Retailing operations. Mr. Jain and Mr. Johnson each report directly to Mr. Abel."
+        },
+        {
+          "text": "If for any reason the services of our key personnel were to become unavailable, there could be a material adverse effect on our operations. The Board continually monitors this risk. We believe that the Board’s succession plans, together with the outstanding managers running our numerous highly diversified operating units, helps to mitigate this risk."
+        },
+        {
+          "text": "Data privacy and artificial intelligence laws and regulations have been enacted or are under development in various jurisdictions in the U.S. and throughout the world. These regulations address numerous aspects related to the security of personal information that is stored in our information systems, networks and facilities and the use of artificial intelligence tools. Failure to comply with these increased laws and regulations could result in reputation damage and significant economic penalties."
+        },
+        {
+          "text": "The U.S. freight transportation infrastructure is integrated. BNSF’s operations may be negatively affected by service disruptions of other entities, such as ports, passenger trains, and other railroads, which interchange with BNSF Railway. A prolonged service disruption at any of these entities could have adverse consequences on BNSF. Significant consolidation or integration involving participants within the freight transportation industry, including mergers among major rail carriers, may lead to operational disruptions across the rail network and broader supply chain, which could negatively impact BNSF’s operating results, financial condition and liquidity."
+        }
+      ],
+      "removed": [
+        {
+          "text": "We rely on technology in virtually all aspects of our business. Like those of many large businesses, certain of our information systems have been subject to computer viruses, malicious codes, unauthorized access, phishing efforts, denial-of-service attacks and other cyber-attacks. We expect to be subject to similar attacks in the future as such attacks become more sophisticated and frequent. A significant disruption or failure of our technology systems could result in service interruptions, safety failures, security events, regulatory compliance failures, an inability to protect information and assets against unauthorized users and other operational difficulties. Attacks perpetrated against our systems could result in loss of assets and critical information and expose us to remediation costs and reputational damage."
+        },
+        {
+          "text": "Major investment decisions and all major capital allocation decisions are made by Warren E. Buffett, Chairman of the Board of Directors and Chief Executive Officer, age 94. Mr. Gregory Abel is Vice Chairman of Berkshire’s non-insurance operations and Mr. Ajit Jain is Vice Chairman of Berkshire’s insurance operations. Mr. Abel and Mr. Jain each report directly to Mr. Buffett."
+        },
+        {
+          "text": "If for any reason the services of our key personnel, particularly Mr. Buffett, were to become unavailable, there could be a material adverse effect on our operations. Should a replacement for Mr. Buffett be needed currently, Berkshire’s Board of Directors has agreed that Mr. Abel should replace Mr. Buffett. The Board continually monitors this risk and could alter its current view regarding a replacement for Mr. Buffett in the future. We believe that the Board’s succession plan, together with the outstanding managers running our numerous and highly diversified operating units, helps to mitigate this risk."
+        },
+        {
+          "text": "Data privacy regulations have recently been enacted in various jurisdictions in the U.S. and throughout the world. These regulations address numerous aspects related to the security of personal information that is stored in our information systems, networks and facilities. Failure to comply with these regulations could result in reputational damage and significant economic penalties."
+        }
+      ],
+      "modified": [
+        {
+          "similarity": 0.559,
+          "before": "BNSF derives significant amounts of revenue from the transportation of energy-related commodities, particularly coal. To the extent that changes in government policies limit or restrict the usage of coal as a fuel source in generating electricity or alternate fuels, such as natural gas, or otherwise displace coal as an energy source, revenues and earnings could be adversely affected. As a common carrier, BNSF is also required to transport toxic inhalation hazard chemicals and other hazardous materials. A release of hazardous materials could expose BNSF to significant claims, losses, penalties and environmental remediation obligations. Changes in the regulation of the rail industry could negatively impact BNSF’s ability to determine prices for rail services and to make capital improvements to its rail network, resulting in an adverse effect on our results of operations, financial condition and/or liquidity.",
+          "after": "BNSF derives significant revenues from the transportation of energy-related commodities, including coal. Changes in government policies that limit, restrict or displace coal as a fuel source in generating electricity, or limit or restrict other commodities that BNSF transports, could adversely affect revenues and earnings. As a common carrier, BNSF is also required to transport toxic inhalation hazard chemicals and other hazardous materials. The release of hazardous materials could expose BNSF to significant claims, losses, penalties and environmental remediation obligations. Changes in the regulation of the rail industry could negatively impact BNSF’s ability to determine prices for rail services and to make capital improvements to its rail network, resulting in an adverse effect on our results of operations, financial condition and/or liquidity.",
+          "segments": [
+            [
+              "eq",
+              "BNSF derives significant"
+            ],
+            [
+              "del",
+              "amounts of revenue"
+            ],
+            [
+              "ins",
+              "revenues"
+            ],
+            [
+              "eq",
+              "from the transportation of energy-related commodities,"
+            ],
+            [
+              "del",
+              "particularly"
+            ],
+            [
+              "ins",
+              "including"
+            ],
+            [
+              "eq",
+              "coal."
+            ],
+            [
+              "del",
+              "To the extent that changes"
+            ],
+            [
+              "ins",
+              "Changes"
+            ],
+            [
+              "eq",
+              "in government policies"
+            ],
+            [
+              "del",
+              "limit"
+            ],
+            [
+              "ins",
+              "that limit, restrict"
+            ],
+            [
+              "eq",
+              "or"
+            ],
+            [
+              "del",
+              "restrict the usage of"
+            ],
+            [
+              "ins",
+              "displace"
+            ],
+            [
+              "eq",
+              "coal as a fuel source in generating"
+            ],
+            [
+              "del",
+              "electricity"
+            ],
+            [
+              "ins",
+              "electricity,"
+            ],
+            [
+              "eq",
+              "or"
+            ],
+            [
+              "del",
+              "alternate fuels, such as natural gas,"
+            ],
+            [
+              "ins",
+              "limit"
+            ],
+            [
+              "eq",
+              "or"
+            ],
+            [
+              "del",
+              "otherwise displace coal as an energy source,"
+            ],
+            [
+              "ins",
+              "restrict other commodities that BNSF transports, could adversely affect"
+            ],
+            [
+              "eq",
+              "revenues and"
+            ],
+            [
+              "del",
+              "earnings could be adversely affected."
+            ],
+            [
+              "ins",
+              "earnings."
+            ],
+            [
+              "eq",
+              "As a common carrier, BNSF is also required to transport toxic inhalation hazard chemicals and other hazardous materials."
+            ],
+            [
+              "del",
+              "A"
+            ],
+            [
+              "ins",
+              "The"
+            ],
+            [
+              "eq",
+              "release of hazardous materials could expose BNSF to significant claims, losses, penalties and environmental remediation obligations. Changes in the regulation of the rail industry could negatively impact BNSF’s ability to determine prices for rail services and to make capital improvements to its rail network, resulting in an adverse effect on our results of operations, financial condition and/or liquidity."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.87,
+          "before": "Our railroad business requires significant ongoing capital investment to improve and maintain its railroad network so that transportation services can be safely and reliably provided to customers on a timely basis. Our utilities and energy businesses also require significant amounts of capital to construct, operate and maintain generation, transmission and distribution systems to meet their customers’ needs and reliability criteria. System assets may need to be operational for long periods of time to justify the financial investment. The operational or financial failure of capital projects may not be recoverable through rates that are charged to customers. Further, a significant portion of costs of capital improvements may be funded through debt issued by BNSF and BHE and their subsidiaries. Disruptions in debt capital markets that restrict access to funding when needed could adversely affect the results of operations, liquidity and/or capital resources of these businesses.",
+          "after": "BNSF requires significant ongoing capital investment to improve and maintain its railroad network so that transportation services can be safely and reliably provided to customers on a timely basis. BHE also requires significant capital to construct, operate and maintain generation, transmission and distribution systems to meet their customers’ needs and reliability criteria. System assets need to be operational for long periods of time to justify the financial investment. The operational or financial failure of capital projects may not be recoverable through rates that are charged to customers. Further, a significant portion of costs of capital improvements may be funded through debt. Restricted access to debt capital markets by BNSF or BHE could adversely affect the results of operations, liquidity and/or capital resources of these businesses.",
+          "segments": [
+            [
+              "del",
+              "Our railroad business"
+            ],
+            [
+              "ins",
+              "BNSF"
+            ],
+            [
+              "eq",
+              "requires significant ongoing capital investment to improve and maintain its railroad network so that transportation services can be safely and reliably provided to customers on a timely basis."
+            ],
+            [
+              "del",
+              "Our utilities and energy businesses"
+            ],
+            [
+              "ins",
+              "BHE"
+            ],
+            [
+              "eq",
+              "also"
+            ],
+            [
+              "del",
+              "require"
+            ],
+            [
+              "ins",
+              "requires"
+            ],
+            [
+              "eq",
+              "significant"
+            ],
+            [
+              "del",
+              "amounts of"
+            ],
+            [
+              "eq",
+              "capital to construct, operate and maintain generation, transmission and distribution systems to meet their customers’ needs and reliability criteria. System assets"
+            ],
+            [
+              "del",
+              "may"
+            ],
+            [
+              "eq",
+              "need to be operational for long periods of time to justify the financial investment. The operational or financial failure of capital projects may not be recoverable through rates that are charged to customers. Further, a significant portion of costs of capital improvements may be funded through"
+            ],
+            [
+              "del",
+              "debt issued by BNSF and BHE and their subsidiaries. Disruptions in"
+            ],
+            [
+              "ins",
+              "debt. Restricted access to"
+            ],
+            [
+              "eq",
+              "debt capital markets"
+            ],
+            [
+              "del",
+              "that restrict access to funding when needed"
+            ],
+            [
+              "ins",
+              "by BNSF or BHE"
+            ],
+            [
+              "eq",
+              "could adversely affect the results of operations, liquidity and/or capital resources of these businesses."
+            ]
+          ]
+        }
+      ]
+    },
+    "item_7": {
+      "counts": {
+        "prev_paragraphs": 198,
+        "curr_paragraphs": 199,
+        "added": 84,
+        "removed": 83,
+        "modified": 38,
+        "unchanged": 77,
+        "churn_pct": 72.7
+      },
+      "added": [
+        {
+          "text": "Our periodic operating results may be affected in future periods by the impacts of ongoing macroeconomic and geopolitical conflicts and events, including tensions from developing international trade policies and tariffs, as well as changes in industry or company-specific factors or events. Considerable uncertainty remains as to the ultimate outcome of these events. We are currently unable to reliably predict the ultimate impact on our businesses, whether through changes in the availability of products, supply chain costs and efficiency, and customer demand for our products and services. It is reasonably possible there could be adverse consequences on our operating businesses, as well as on our investments in equity securities, which could significantly affect our future results."
+        },
+        {
+          "text": "Insurance underwriting generated after-tax earnings of $7.3 billion in 2025, $9.0 billion in 2024 and $5.4 billion in 2023. The comparative earnings decline in 2025 reflected lower earnings from each of our underwriting groups. Overall underwriting results over the past three years were exceptional compared to results over longer periods. However, earnings may decline in the future from the ongoing impacts of competition within the industry and rising claim cost trends. After-tax losses from significant catastrophe events were approximately $850 million in 2025, $1.2 billion in 2024 and $725 million in 2023."
+        },
+        {
+          "text": "After-tax earnings from insurance investment income declined $1.2 billion (8.5%) in 2025 versus 2024, reflecting lower interest income, attributable to lower interest rates, and dividend income. Insurance investment income increased $4.1 billion in 2024 compared to 2023, driven by higher interest income from short-term investments. Insurance investment income in 2025 was impacted by the effects of large capital distributions to Berkshire at the end of 2024. The income earned on investments (primarily U.S. Treasury Bills) held by Berkshire is included in “other” earnings in the preceding table."
+        },
+        {
+          "text": "After-tax earnings of BNSF increased 8.8% in 2025 and declined 1.1% in 2024, compared to the corresponding prior year. The increase in 2025 was primarily attributable to lower operating expenses, attributable to improved operating efficiencies, lower litigation accruals, the effect of a charge in 2024 from a labor agreement and a lower effective income tax rate. Earnings in 2024 benefited from higher unit volume, improvements in employee productivity and lower other operating costs, and were negatively impacted by charges in 2024 related to a labor agreement in the fourth quarter and litigation accruals."
+        },
+        {
+          "text": "After-tax earnings of BHE increased $249 million (6.7%) in 2025 compared to 2024 and $1.4 billion in 2024 compared to 2023. The earnings increase in 2025 reflected lower wildfire loss accruals at PacifiCorp, reduced earnings attributable to noncontrolling interests and the impact of real estate brokerage business litigation accruals in 2024, partially offset by lower earnings from the natural gas pipelines and other energy businesses. The increase in 2024 was primarily due to lower wildfire loss accruals and lower earnings attributable to noncontrolling interests, partially offset by real estate brokerage business litigation accruals."
+        },
+        {
+          "text": "Earnings from our manufacturing, service and retailing businesses increased 4.4% in 2025 compared to 2024 and decreased 2.2% in 2024 compared to 2023. Results among our numerous operations in 2025 were mixed, with overall earnings increases in our manufacturing and services businesses and lower earnings from the retailing businesses. The earnings decline in 2024 reflected lower earnings from our service and retailing businesses, partially offset by an overall increase from our manufacturing businesses."
+        },
+        {
+          "text": "We recorded other-than-temporary impairment losses in 2025 on our investments in The Kraft Heinz Company (“Kraft Heinz”) and Occidental Petroleum Corporation (“Occidental”) common stock, which are accounted for under the equity method. See Note 5 to the accompanying Consolidated Financial Statements."
+        },
+        {
+          "text": "After-tax other earnings include investment income not allocated to operating businesses, earnings from equity method investments (excluding the previously mentioned other-than-temporary impairment losses recognized on equity method investments), foreign currency exchange rate gains and losses related to Berkshire and BHFC non-U.S. Dollar denominated debt and goodwill impairment losses. After-tax other earnings in 2025 declined $1.3 billion compared to 2024, reflecting after-tax foreign currency exchange rate losses in 2025 of $642 million compared to after-tax gains in 2024 of $1.15 billion, reduced earnings from equity method investments and increased goodwill impairment losses, partially offset by increased investment income."
+        },
+        {
+          "text": "Premiums written increased $2.3 billion (5.3%) in 2025 compared to 2024, primarily attributable to an increase in policies-in-force over the past year. Premiums earned in 2025 increased $2.2 billion (5.3%) compared to 2024."
+        },
+        {
+          "text": "Losses and LAE increased $1.8 billion (6.0%) in 2025 compared to 2024. GEICO’s loss ratio (losses and LAE to premiums earned) was 72.3% in 2025 and 71.8% in 2024. The loss ratio increase in 2025 reflected the impact of higher average claims severities, partially offset by an increase in average earned premiums per policy, lower catastrophe losses and a comparative increase in favorable development of prior accident years’ claims estimates. Losses and LAE incurred in 2024 from Hurricanes Helene and Milton were approximately $360 million."
+        },
+        {
+          "text": "Private passenger auto claims frequencies declined in 2025 versus 2024 for property damage and collision coverages (one to three percent range), while bodily injury coverage frequency increased (four to six percent range). Average claims severities increased in 2025 for property damage and collision coverages (two to four percent range) and increased for bodily injury coverages (twelve to fourteen percent range) compared to 2024. Losses and loss adjustment expenses included reductions in the ultimate loss estimates for prior accident years’ claims of $957 million in 2025 compared to $550 million in 2024."
+        },
+        {
+          "text": "Underwriting expenses increased 7.7% in 2024 compared to 2023. GEICO’s expense ratio was 9.7% in 2024, unchanged from 2023, as improved operating efficiencies and increased operating leverage were offset by increased advertising expenses."
+        },
+        {
+          "text": "BH Primary consists of numerous separately managed businesses that provide a wide variety of primarily commercial insurance solutions, including healthcare professional liability, workers’ compensation, automobile, general liability, property and specialty coverages. BH Primary’s insurers include Berkshire Hathaway Specialty Insurance Group (“BHSI”), RSUI, CapSpecialty, Berkshire Hathaway Homestate Group (“BHHC”), MedPro, GUARD Insurance Companies (“GUARD”), NICO Primary Group (“NICO Primary”), Berkshire Hathaway Direct (“BH Direct”) and U.S. Liability Insurance companies (“USLI”)."
+        },
+        {
+          "text": "Premiums written were slightly lower in 2025 compared to 2024. Premiums written increased in 2025 at MedPro (9.0%) (primarily from student health business), BHHC (7.4%) and NICO Primary (13.0%) (primarily commercial automobile business), BH Direct (15.8%) and USLI (4.9%). These increases were substantially offset by declines in written premiums at GUARD (32.6%) and RSUI (8.7%). GUARD’s decline was due to significant volume reductions across numerous product categories, including personal lines, business owners’ and workers’ compensation business, from initiatives to exit unprofitable lines and tightened underwriting standards. The decline at RSUI was primarily due to reduced property volumes."
+        },
+        {
+          "text": "Losses and LAE declined $147 million (1.2%) in 2025 compared to 2024, and the loss ratio declined 0.7 percentage points compared to 2024. Prior accident years’ ultimate loss estimates increased by approximately $190 million in 2025 compared to reductions of $52 million in 2024. Claim costs for liability coverages continue to be negatively impacted by unfavorable social inflation trends, including the impacts of jury awards and litigation costs. Losses incurred from significant catastrophe events were approximately $305 million in 2025 and $350 million in 2024."
+        }
+      ],
+      "removed": [
+        {
+          "text": "Our periodic operating results may be affected in future periods due to impacts of ongoing macroeconomic and geopolitical events, as well as changes in industry or company-specific factors or events. We cannot reliably predict the future economic effects of these factors or events on our businesses."
+        },
+        {
+          "text": "Insurance underwriting generated after-tax earnings of $9.0 billion in 2024 and $5.4 billion in 2023 and losses of $30 million in 2022. Earnings in 2024 and 2023 benefited from significantly improved operating results at GEICO, which generated a significant loss in 2022. Underwriting results in 2024 also included estimated claims from Hurricanes Helene and Milton ($1.2 billion after-tax) and accruals in connection with a bankruptcy settlement agreement related to a non-insurance affiliate. Underwriting results in 2023 and 2022 included after-tax losses from significant catastrophe events of approximately $725 million and $2.4 billion, respectively. After-tax earnings from insurance investment income increased $4.1 billion in 2024 and $3.1 billion in 2023 compared to corresponding prior years, driven by higher interest income from short-term investments."
+        },
+        {
+          "text": "After-tax earnings of BNSF declined 1.1% in 2024 compared to 2023 and 14.4% in 2023 compared to 2022. Earnings in 2024 benefited from higher unit volume, improvements in employee productivity and lower other operating costs, and were negatively impacted by charges related to a labor agreement in the fourth quarter of 2024 and litigation charges related to an ongoing legal case. The decrease in 2023 was primarily attributable to lower overall freight volumes and higher non-fuel operating costs, partially offset by lower fuel costs."
+        },
+        {
+          "text": "After-tax earnings of our utilities and energy business increased $1.4 billion in 2024 compared to 2023 and declined $1.6 billion in 2023 compared to 2022. The earnings increase in 2024 reflected lower estimated wildfire loss accruals at PacifiCorp and higher earnings from natural gas pipelines, primarily due to reductions in earnings attributable to noncontrolling interests, and other energy businesses. The earnings decline in 2023 reflected increased estimated wildfire loss accruals, as well as lower earnings from other energy and real estate brokerage businesses compared to 2022."
+        },
+        {
+          "text": "Earnings from our manufacturing, service and retailing businesses decreased 2.2% in 2024 compared to 2023 and increased 6.8% in 2023 compared to 2022. The earnings decline in 2024 reflected lower earnings from our service and retailing businesses, partially offset by earnings increases at several of our manufacturing businesses. The earnings increase in 2023 reflected increases at certain industrial products manufacturers and service businesses, the full year impact of Alleghany’s non-insurance businesses acquired in 2022 and earnings from Pilot Travel Centers for the eleven months ending December 31, 2023, partially offset by lower earnings at several of our other manufacturing businesses and at certain of our service and retailing businesses."
+        },
+        {
+          "text": "Other earnings included after-tax foreign currency exchange rate gains of $1.1 billion in 2024, $211 million in 2023 and $1.3 billion in 2022 related to the non-U.S. Dollar denominated debt issued by Berkshire and Berkshire Hathaway Finance Corporation (“BHFC”)."
+        },
+        {
+          "text": "GEICO’s pre-tax underwriting earnings increase in 2024 compared to 2023 reflected higher average premiums per auto policy, lower claims frequencies and improved operating efficiencies. These effects were partially offset by less favorable development of prior accident years’ claims estimates, increases in average claims severities and losses from catastrophe events."
+        },
+        {
+          "text": "GEICO’s pre-tax underwriting earnings increase in 2023 reflected higher average premiums per auto policy, lower claims frequencies, more favorable development of prior accident years’ claims estimates and lower advertising costs. However, average claims severities increased in 2023 due to higher auto repair parts prices, labor costs and medical inflation. GEICO sought rate increases in numerous states in 2022 and 2023 in response to accelerating claims costs."
+        },
+        {
+          "text": "Premiums written increased $730 million (1.9%) in 2023 compared to 2022, reflecting higher average premiums per auto policy (16.8%) due to rate increases, partially offset by a 9.8% decrease in policies-in-force. Premiums earned increased $280 million (0.7%) in 2023 compared to 2022. Reductions in advertising expenditures in 2022 and 2023 contributed to reductions of policies-in-force."
+        },
+        {
+          "text": "Losses and loss adjustment expenses decreased $4.5 billion (12.4%) in 2023. GEICO’s loss ratio declined 12.1 percentage points compared to 2022, reflecting the impact of higher average premiums per auto policy, lower property damage and collision claims frequencies and increased favorable development of prior accident years’ claims estimates, partially offset by increases in average claims severities across all significant coverages. Average claim severities increased for property damage (fourteen to sixteen percent range), collision (four to six percent range) and bodily injury (five to seven percent range). Losses and loss adjustment expenses included reductions in the ultimate loss estimates for prior accident years’ claims of $1.5 billion in 2023 and $653 million in 2022."
+        },
+        {
+          "text": "BH Primary consists of several independently managed businesses that provide a variety of primarily commercial insurance solutions, including healthcare professional liability, workers’ compensation, automobile, general liability, property and specialty coverages for small, medium and large clients. BH Primary’s insurers include Berkshire Hathaway Specialty Insurance (“BHSI”), RSUI Group Inc. and CapSpecialty, Inc. (“RSUI and CapSpecialty,” acquired in October 2022), Berkshire Hathaway Homestate companies (“BHHC”), MedPro Group, GUARD Insurance group of companies (“GUARD”), National Indemnity Company (“NICO Primary”), Berkshire Hathaway Direct (“BH Direct”) and U.S. Liability Insurance companies (“USLI”)."
+        },
+        {
+          "text": "Premiums written increased $3.5 billion (24.1%) in 2023 compared to 2022. The increase was primarily due to the acquisition of RSUI and CapSpecialty ($2.1 billion), as well as comparative increases from BHSI and BH Direct, and, to a lesser extent, the other businesses. Losses and loss adjustment expenses increased $1.3 billion (13.5%) in 2023 compared to 2022, attributable to the acquisition of RSUI and CapSpecialty and changes in business mix, partially offset by a decline in significant catastrophe losses of approximately $600 million. Net reductions in estimated ultimate liabilities for prior years’ loss events were $537 million in 2023 and $428 million in 2022."
+        },
+        {
+          "text": "Underwriting expenses increased $1.1 billion (30.8%) in 2023 compared to 2022. The increase was primarily attributable to the increases in premiums earned and changes in business mix, including the full year effects in 2023 of the acquisition of RSUI and CapSpecialty."
+        },
+        {
+          "text": "The Berkshire Hathaway Reinsurance Group offers excess-of-loss and quota-share reinsurance coverages on property and casualty risks to insurers and reinsurers worldwide through several subsidiaries, led by National Indemnity Company (“NICO”), General Reinsurance Corporation, General Reinsurance AG and Transatlantic Reinsurance Company (“TransRe Group,” acquired in October 2022). We also write life and health reinsurance coverages through General Re Life Corporation, General Reinsurance AG and Berkshire Hathaway Life Insurance Company of Nebraska (“BHLN”). A summary of BHRG’s pre-tax underwriting results follows (in millions)."
+        },
+        {
+          "text": "Premiums written in 2023 increased 31.8% over 2022, reflecting the impact of the TransRe Group acquisition ($4.3 billion), net increases in new property business and higher rates. Losses and loss adjustment expenses increased $2.1 billion in 2023 versus 2022. The increase in 2023 reflected the TransRe Group acquisition ($2.6 billion), as well as a comparative reduction in losses from significant catastrophe events of $1.1 billion. Estimated ultimate liabilities for prior accident years were reduced $1.4 billion in 2023 and $1.6 billion in 2022."
+        }
+      ],
+      "modified": [
+        {
+          "similarity": 0.456,
+          "before": "Losses and loss adjustment expenses increased $1.4 billion (12.8%) and the loss ratio increased 2.1 percentage points in 2024 compared to 2023. Losses incurred included reductions of estimated ultimate losses for prior accident years’ claims of $52 million in 2024 and $537 million in 2023. The comparative decline reflected a significant increase in loss estimates at GUARD and lower reductions in estimated losses across several of our other businesses that write medical professional liability and commercial liability coverages, partially offset by increased reductions of property loss estimates. During 2024, due to deteriorating loss experience, management at GUARD performed a comprehensive review of claims and significantly increased estimated ultimate claim liabilities. The reduction of favorable development of prior years’ liability claims estimates across our other businesses was attributable to unfavorable social inflation trends, including the impacts of jury awards and litigation costs. Losses incurred from significant catastrophe events were approximately $350 million in 2024 and were minimal in 2023.",
+          "after": "Losses and LAE increased $1.4 billion (12.8%) and the loss ratio increased 2.1 percentage points in 2024 compared to 2023. Losses incurred included reductions of prior accident years’ claims estimates of $52 million in 2024 and $537 million in 2023. The decline in favorable development was attributable to increases in estimates for casualty coverages. Losses incurred from significant catastrophe events were approximately $350 million in 2024 and were minimal in 2023.",
+          "segments": [
+            [
+              "eq",
+              "Losses and"
+            ],
+            [
+              "del",
+              "loss adjustment expenses"
+            ],
+            [
+              "ins",
+              "LAE"
+            ],
+            [
+              "eq",
+              "increased $1.4 billion (12.8%) and the loss ratio increased 2.1 percentage points in 2024 compared to 2023. Losses incurred included reductions of"
+            ],
+            [
+              "del",
+              "estimated ultimate losses for"
+            ],
+            [
+              "eq",
+              "prior accident years’ claims"
+            ],
+            [
+              "ins",
+              "estimates"
+            ],
+            [
+              "eq",
+              "of $52 million in 2024 and $537 million in 2023. The"
+            ],
+            [
+              "del",
+              "comparative"
+            ],
+            [
+              "eq",
+              "decline"
+            ],
+            [
+              "del",
+              "reflected a significant increase"
+            ],
+            [
+              "eq",
+              "in"
+            ],
+            [
+              "del",
+              "loss estimates at GUARD and lower reductions in estimated losses across several of our other businesses that write medical professional liability and commercial liability coverages, partially offset by increased reductions of property loss estimates. During 2024, due to deteriorating loss experience, management at GUARD performed a comprehensive review of claims and significantly increased estimated ultimate claim liabilities. The reduction of"
+            ],
+            [
+              "eq",
+              "favorable development"
+            ],
+            [
+              "del",
+              "of prior years’ liability claims estimates across our other businesses"
+            ],
+            [
+              "eq",
+              "was attributable to"
+            ],
+            [
+              "del",
+              "unfavorable social inflation trends, including the impacts of jury awards and litigation costs."
+            ],
+            [
+              "ins",
+              "increases in estimates for casualty coverages."
+            ],
+            [
+              "eq",
+              "Losses incurred from significant catastrophe events were approximately $350 million in 2024 and were minimal in 2023."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.466,
+          "before": "IMC’s revenues were approximately $3.9 billion in 2024, a decrease of 2.2% compared to 2023. The decline reflected lower organic sales attributable to sluggish customer demand across all major regions, and unfavorable foreign currency translation from a stronger U.S. Dollar, partially offset by the impact of business acquisitions and higher investment income. The decline in organic sales was attributable to weaker general economic conditions and ongoing geopolitical conflicts. IMC’s pre-tax earnings declined 7.8% in 2024 compared to 2023, primarily attributable to lower sales and gross margin rates and increased selling, general and administrative expenses, partially offset by higher investment and other income. IMC operates globally and a large portion of its products are manufactured in Israel. IMC’s operations in Israel have not been significantly impacted by the conflicts in the region.",
+          "after": "IMC’s revenues were approximately $3.9 billion in 2024, a decrease of 2.2% compared to 2023, attributable to lower organic sales across all major regions and unfavorable foreign currency translation from a stronger U.S. Dollar, partially offset by the impact of business acquisitions and higher investment income. IMC’s pre-tax earnings declined 7.8% in 2024 compared to 2023, primarily attributable to lower sales and gross margin rates and increased selling, general and administrative expenses, partially offset by higher investment and other income.",
+          "segments": [
+            [
+              "eq",
+              "IMC’s revenues were approximately $3.9 billion in 2024, a decrease of 2.2% compared to"
+            ],
+            [
+              "del",
+              "2023. The decline reflected"
+            ],
+            [
+              "ins",
+              "2023, attributable to"
+            ],
+            [
+              "eq",
+              "lower organic sales"
+            ],
+            [
+              "del",
+              "attributable to sluggish customer demand"
+            ],
+            [
+              "eq",
+              "across all major"
+            ],
+            [
+              "del",
+              "regions,"
+            ],
+            [
+              "ins",
+              "regions"
+            ],
+            [
+              "eq",
+              "and unfavorable foreign currency translation from a stronger U.S. Dollar, partially offset by the impact of business acquisitions and higher investment income."
+            ],
+            [
+              "del",
+              "The decline in organic sales was attributable to weaker general economic conditions and ongoing geopolitical conflicts."
+            ],
+            [
+              "eq",
+              "IMC’s pre-tax earnings declined 7.8% in 2024 compared to 2023, primarily attributable to lower sales and gross margin rates and increased selling, general and administrative expenses, partially offset by higher investment and other income."
+            ],
+            [
+              "del",
+              "IMC operates globally and a large portion of its products are manufactured in Israel. IMC’s operations in Israel have not been significantly impacted by the conflicts in the region."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.476,
+          "before": "Underwriting expenses increased $429 million (7.4%) and the expense ratio increased 1.5 percentage points in 2024 compared to 2023. In 2024, NICO recorded a pre-tax charge in underwriting expenses of $490 million in connection with a settlement agreement reached concerning certain non-insurance affiliates that filed voluntary petitions under Chapter 11 of the bankruptcy code in the United States Bankruptcy Court for the District of New Jersey in 2023. See Note 27 to the accompanying Consolidated Financial Statements. Underwriting expenses also included pre-tax foreign currency exchange gains from the remeasurement of certain non-U.S. Dollar denominated liabilities of $121 million in 2024 and losses of $189 million in 2023. Before these items, underwriting expenses increased $249 million (4.5%) in 2024 compared to 2023.",
+          "after": "Underwriting expenses decreased $615 million (9.9%) in 2025 compared to 2024, primarily due to the impact of lower premiums earned. Underwriting expenses also included foreign currency exchange losses from the remeasurement of certain non-functional currency denominated liabilities of $217 million in 2025 and gains of $121 million in 2024. Additionally, underwriting expenses included a $490 million charge in 2024 in connection with a settlement agreement reached concerning certain non-insurance affiliates that filed voluntary petitions under Chapter 11 of the bankruptcy code in the United States Bankruptcy Court for the District of New Jersey in 2023. See Note 27 to the accompanying Consolidated Financial Statements.",
+          "segments": [
+            [
+              "eq",
+              "Underwriting expenses"
+            ],
+            [
+              "del",
+              "increased $429"
+            ],
+            [
+              "ins",
+              "decreased $615"
+            ],
+            [
+              "eq",
+              "million"
+            ],
+            [
+              "del",
+              "(7.4%)"
+            ],
+            [
+              "ins",
+              "(9.9%) in 2025 compared to 2024, primarily due to the impact of lower premiums earned. Underwriting expenses also included foreign currency exchange losses from the remeasurement of certain non-functional currency denominated liabilities of $217 million in 2025"
+            ],
+            [
+              "eq",
+              "and"
+            ],
+            [
+              "del",
+              "the expense ratio increased 1.5 percentage points"
+            ],
+            [
+              "ins",
+              "gains of $121 million in 2024. Additionally, underwriting expenses included a $490 million charge"
+            ],
+            [
+              "eq",
+              "in 2024"
+            ],
+            [
+              "del",
+              "compared to 2023. In 2024, NICO recorded a pre-tax charge in underwriting expenses of $490 million"
+            ],
+            [
+              "eq",
+              "in connection with a settlement agreement reached concerning certain non-insurance affiliates that filed voluntary petitions under Chapter 11 of the bankruptcy code in the United States Bankruptcy Court for the District of New Jersey in 2023. See Note 27 to the accompanying Consolidated Financial Statements."
+            ],
+            [
+              "del",
+              "Underwriting expenses also included pre-tax foreign currency exchange gains from the remeasurement of certain non-U.S. Dollar denominated liabilities of $121 million in 2024 and losses of $189 million in 2023. Before these items, underwriting expenses increased $249 million (4.5%) in 2024 compared to 2023."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.481,
+          "before": "Clayton Homes’ pre-tax earnings declined $115 million (5.6%) in 2024 compared to 2023, attributable to lower earnings from financial services (4.4%) and manufacturing activities (9.4%). The decline in financial services earnings reflected increased losses from homeowner property insurance claims, increased expected loan loss provisions due to higher loan originations, higher interest expense on borrowings from Berkshire finance affiliates. Interest expense increased $203 million (38%) in 2024 versus 2023, as borrowings from affiliates increased $6.6 billion in 2024 to $24.3 billion at December 31, 2024. The corresponding interest income on such borrowings is included in the “Other” earnings section on page K-54. The decline in manufacturing earnings was largely attributable to lower gross margin rates due to the increased cost of building homes to the Department of Energy’s Zero Energy Ready Home Program requirements (such incremental costs are partially offset by income tax credits).",
+          "after": "Clayton Homes’ pre-tax earnings declined $115 million (5.6%) in 2024 compared to 2023, attributable to lower earnings from financial services (4.4%) and manufacturing activities (9.4%). The financial services earnings decline reflected increased losses from homeowner property insurance claims, increased expected loan loss provisions due to higher loan originations and an increase in interest expense of $203 million due to an increase in borrowings from Berkshire finance affiliates. Borrowings from affiliates were $24.3 billion at December 31, 2024, an increase of $6.6 billion from December 31, 2023. The decline in manufacturing earnings was largely attributable to lower gross margin rates due to the increased cost of building homes to the Zero Energy Ready Home Program requirements, which was partially offset by income tax credits.",
+          "segments": [
+            [
+              "eq",
+              "Clayton Homes’ pre-tax earnings declined $115 million (5.6%) in 2024 compared to 2023, attributable to lower earnings from financial services (4.4%) and manufacturing activities (9.4%). The"
+            ],
+            [
+              "del",
+              "decline in"
+            ],
+            [
+              "eq",
+              "financial services earnings"
+            ],
+            [
+              "ins",
+              "decline"
+            ],
+            [
+              "eq",
+              "reflected increased losses from homeowner property insurance claims, increased expected loan loss provisions due to higher loan"
+            ],
+            [
+              "del",
+              "originations, higher"
+            ],
+            [
+              "ins",
+              "originations and an increase in"
+            ],
+            [
+              "eq",
+              "interest expense"
+            ],
+            [
+              "del",
+              "on"
+            ],
+            [
+              "ins",
+              "of $203 million due to an increase in"
+            ],
+            [
+              "eq",
+              "borrowings from Berkshire finance affiliates."
+            ],
+            [
+              "del",
+              "Interest expense increased $203 million (38%) in 2024 versus 2023, as borrowings"
+            ],
+            [
+              "ins",
+              "Borrowings"
+            ],
+            [
+              "eq",
+              "from affiliates"
+            ],
+            [
+              "del",
+              "increased $6.6 billion in 2024 to"
+            ],
+            [
+              "ins",
+              "were"
+            ],
+            [
+              "eq",
+              "$24.3 billion at December 31,"
+            ],
+            [
+              "del",
+              "2024. The corresponding interest income on such borrowings is included in the “Other” earnings section on page K-54."
+            ],
+            [
+              "ins",
+              "2024, an increase of $6.6 billion from December 31, 2023."
+            ],
+            [
+              "eq",
+              "The decline in manufacturing earnings was largely attributable to lower gross margin rates due to the increased cost of building homes to the"
+            ],
+            [
+              "del",
+              "Department of Energy’s"
+            ],
+            [
+              "eq",
+              "Zero Energy Ready Home Program"
+            ],
+            [
+              "del",
+              "requirements (such incremental costs are"
+            ],
+            [
+              "ins",
+              "requirements, which was"
+            ],
+            [
+              "eq",
+              "partially offset by income tax"
+            ],
+            [
+              "del",
+              "credits)."
+            ],
+            [
+              "ins",
+              "credits."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.493,
+          "before": "Investment gains (losses) predominantly derive from our investments in equity securities and include significant unrealized gains and losses from changes in market prices and foreign currency exchange rates applicable to certain of our investments. We believe that investment gains and losses, whether realized from dispositions or unrealized from changes in market prices, are generally meaningless in understanding our reported periodic results or evaluating the economic performance of our operating businesses. These gains and losses have caused and will continue to cause significant volatility in our periodic earnings. Investment gains in 2023 also included an after-tax non-cash remeasurement gain of approximately $2.4 billion related to our previously held 38.6% interest in Pilot through the application of the acquisition accounting method.",
+          "after": "Investment gains (losses) can include significant unrealized gains and losses from changes in market prices of our investments in equity securities and in foreign currency exchange rates applicable to certain of our investments. We believe that investment gains and losses, whether realized from dispositions or unrealized from changes in market prices and exchange rates, are generally meaningless in understanding our reported periodic results or evaluating our periodic economic performance. These gains and losses have caused and will continue to cause significant volatility in our periodic earnings. Investment gains in 2023 also included an after-tax non-cash remeasurement gain of approximately $2.4 billion related to our previously held 38.6% interest in Pilot through the application of the acquisition accounting method.",
+          "segments": [
+            [
+              "eq",
+              "Investment gains (losses)"
+            ],
+            [
+              "del",
+              "predominantly derive from our investments in equity securities and"
+            ],
+            [
+              "ins",
+              "can"
+            ],
+            [
+              "eq",
+              "include significant unrealized gains and losses from changes in market prices"
+            ],
+            [
+              "ins",
+              "of our investments in equity securities"
+            ],
+            [
+              "eq",
+              "and"
+            ],
+            [
+              "ins",
+              "in"
+            ],
+            [
+              "eq",
+              "foreign currency exchange rates applicable to certain of our investments. We believe that investment gains and losses, whether realized from dispositions or unrealized from changes in market"
+            ],
+            [
+              "del",
+              "prices,"
+            ],
+            [
+              "ins",
+              "prices and exchange rates,"
+            ],
+            [
+              "eq",
+              "are generally meaningless in understanding our reported periodic results or evaluating"
+            ],
+            [
+              "del",
+              "the"
+            ],
+            [
+              "ins",
+              "our periodic"
+            ],
+            [
+              "eq",
+              "economic"
+            ],
+            [
+              "del",
+              "performance of our operating businesses."
+            ],
+            [
+              "ins",
+              "performance."
+            ],
+            [
+              "eq",
+              "These gains and losses have caused and will continue to cause significant volatility in our periodic earnings. Investment gains in 2023 also included an after-tax non-cash remeasurement gain of approximately $2.4 billion related to our previously held 38.6% interest in Pilot through the application of the acquisition accounting method."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.496,
+          "before": "Clayton Homes’ revenues increased 8.5% in 2024 to $12.4 billion compared to 2023. Revenues from home sales increased $565 million (6.4%) in 2024, reflecting higher new home unit sales of 11.5%, partially offset by changes in sales mix and lower average selling prices. Also, financial services revenues increased 15.5% in 2024 compared to 2023, primarily due to increased interest income from higher average loan balances. Loan balances, net of allowances for credit losses, were approximately $27.2 billion as of December 31, 2024, an increase of 14.0% since December 31, 2023. Loan portfolio balances are largely funded by borrowings from Berkshire finance affiliates.",
+          "after": "Clayton Homes’ revenues increased 4.3% to $12.9 billion in 2025 compared to 2024. Revenues from home sales increased $152 million (1.6%) in 2025 versus 2024. New home unit sales for the year declined slightly in 2025 from 2024, although unit sales in the fourth quarter of 2025 declined 5.9% versus the same period in 2024. Financial services revenues increased 12.5% in 2025 compared to 2024, primarily due to increased interest income from higher average loan balances and average interest rates. Loan balances, net of allowances for credit losses, were approximately $29.5 billion as of December 31, 2025, an increase of 8.6% since December 31, 2024. Loan portfolios are largely funded by borrowings from Berkshire finance affiliates.",
+          "segments": [
+            [
+              "eq",
+              "Clayton Homes’ revenues increased"
+            ],
+            [
+              "del",
+              "8.5%"
+            ],
+            [
+              "ins",
+              "4.3% to $12.9 billion"
+            ],
+            [
+              "eq",
+              "in"
+            ],
+            [
+              "del",
+              "2024 to $12.4 billion"
+            ],
+            [
+              "ins",
+              "2025"
+            ],
+            [
+              "eq",
+              "compared to"
+            ],
+            [
+              "del",
+              "2023."
+            ],
+            [
+              "ins",
+              "2024."
+            ],
+            [
+              "eq",
+              "Revenues from home sales increased"
+            ],
+            [
+              "del",
+              "$565"
+            ],
+            [
+              "ins",
+              "$152"
+            ],
+            [
+              "eq",
+              "million"
+            ],
+            [
+              "del",
+              "(6.4%)"
+            ],
+            [
+              "ins",
+              "(1.6%)"
+            ],
+            [
+              "eq",
+              "in"
+            ],
+            [
+              "del",
+              "2024, reflecting higher new"
+            ],
+            [
+              "ins",
+              "2025 versus 2024. New"
+            ],
+            [
+              "eq",
+              "home unit sales"
+            ],
+            [
+              "ins",
+              "for the year declined slightly in 2025 from 2024, although unit sales in the fourth quarter"
+            ],
+            [
+              "eq",
+              "of"
+            ],
+            [
+              "del",
+              "11.5%, partially offset by changes"
+            ],
+            [
+              "ins",
+              "2025 declined 5.9% versus the same period"
+            ],
+            [
+              "eq",
+              "in"
+            ],
+            [
+              "del",
+              "sales mix and lower average selling prices. Also, financial"
+            ],
+            [
+              "ins",
+              "2024. Financial"
+            ],
+            [
+              "eq",
+              "services revenues increased"
+            ],
+            [
+              "del",
+              "15.5%"
+            ],
+            [
+              "ins",
+              "12.5%"
+            ],
+            [
+              "eq",
+              "in"
+            ],
+            [
+              "del",
+              "2024"
+            ],
+            [
+              "ins",
+              "2025"
+            ],
+            [
+              "eq",
+              "compared to"
+            ],
+            [
+              "del",
+              "2023,"
+            ],
+            [
+              "ins",
+              "2024,"
+            ],
+            [
+              "eq",
+              "primarily due to increased interest income from higher average loan"
+            ],
+            [
+              "del",
+              "balances."
+            ],
+            [
+              "ins",
+              "balances and average interest rates."
+            ],
+            [
+              "eq",
+              "Loan balances, net of allowances for credit losses, were approximately"
+            ],
+            [
+              "del",
+              "$27.2"
+            ],
+            [
+              "ins",
+              "$29.5"
+            ],
+            [
+              "eq",
+              "billion as of December 31,"
+            ],
+            [
+              "del",
+              "2024,"
+            ],
+            [
+              "ins",
+              "2025,"
+            ],
+            [
+              "eq",
+              "an increase of"
+            ],
+            [
+              "del",
+              "14.0%"
+            ],
+            [
+              "ins",
+              "8.6%"
+            ],
+            [
+              "eq",
+              "since December 31,"
+            ],
+            [
+              "del",
+              "2023."
+            ],
+            [
+              "ins",
+              "2024."
+            ],
+            [
+              "eq",
+              "Loan"
+            ],
+            [
+              "del",
+              "portfolio balances"
+            ],
+            [
+              "ins",
+              "portfolios"
+            ],
+            [
+              "eq",
+              "are largely funded by borrowings from Berkshire finance affiliates."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.5,
+          "before": "Underwriting expenses increased 7.7% in 2024 compared to 2023. GEICO’s expense ratio (underwriting expense to premiums earned) was 9.7% in 2024, unchanged from 2023, as improved operating efficiencies and increased operating leverage were offset by increased advertising expenses. The earnings from GEICO’s insurance agency (third-party commissions, net of operating expenses) are included as a reduction of underwriting expenses.",
+          "after": "Underwriting expenses increased 34.2% in 2025 compared to 2024. GEICO’s expense ratio (underwriting expense to premiums earned) was 12.4% in 2025, an increase of 2.7 percentage points compared to 2024. The increases were driven by higher advertising and other policy acquisition expenses. The earnings from GEICO’s insurance agency (third-party commissions, net of operating expenses) are included as a reduction of underwriting expenses.",
+          "segments": [
+            [
+              "eq",
+              "Underwriting expenses increased"
+            ],
+            [
+              "del",
+              "7.7%"
+            ],
+            [
+              "ins",
+              "34.2%"
+            ],
+            [
+              "eq",
+              "in"
+            ],
+            [
+              "del",
+              "2024"
+            ],
+            [
+              "ins",
+              "2025"
+            ],
+            [
+              "eq",
+              "compared to"
+            ],
+            [
+              "del",
+              "2023."
+            ],
+            [
+              "ins",
+              "2024."
+            ],
+            [
+              "eq",
+              "GEICO’s expense ratio (underwriting expense to premiums earned) was"
+            ],
+            [
+              "del",
+              "9.7%"
+            ],
+            [
+              "ins",
+              "12.4%"
+            ],
+            [
+              "eq",
+              "in"
+            ],
+            [
+              "del",
+              "2024, unchanged from 2023, as improved operating efficiencies"
+            ],
+            [
+              "ins",
+              "2025, an increase of 2.7 percentage points compared to 2024. The increases were driven by higher advertising"
+            ],
+            [
+              "eq",
+              "and"
+            ],
+            [
+              "del",
+              "increased operating leverage were offset by increased advertising"
+            ],
+            [
+              "ins",
+              "other policy acquisition"
+            ],
+            [
+              "eq",
+              "expenses. The earnings from GEICO’s insurance agency (third-party commissions, net of operating expenses) are included as a reduction of underwriting expenses."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.501,
+          "before": "Revenues of the industrial products group in 2023 increased $4.1 billion (13.2%) and pre-tax earnings increased $824 million (16.9%) compared to 2022. Pre-tax earnings as a percentage of revenues in 2023 increased 0.5 percentage points to 16.3%.",
+          "after": "Revenues of the industrial products group in 2025 increased $1.5 billion (4.1%) and pre-tax earnings increased $791 million (13.1%) compared to 2024. Pre-tax earnings as a percentage of revenues in 2025 were 18.3%, an increase of 1.5 percentage points compared to 2024. Operating results of the group in 2025 generally improved compared to 2024. However, we are experiencing increased costs and reduced availability of certain raw materials, which could negatively impact our earnings in 2026.",
+          "segments": [
+            [
+              "eq",
+              "Revenues of the industrial products group in"
+            ],
+            [
+              "del",
+              "2023"
+            ],
+            [
+              "ins",
+              "2025"
+            ],
+            [
+              "eq",
+              "increased"
+            ],
+            [
+              "del",
+              "$4.1"
+            ],
+            [
+              "ins",
+              "$1.5"
+            ],
+            [
+              "eq",
+              "billion"
+            ],
+            [
+              "del",
+              "(13.2%)"
+            ],
+            [
+              "ins",
+              "(4.1%)"
+            ],
+            [
+              "eq",
+              "and pre-tax earnings increased"
+            ],
+            [
+              "del",
+              "$824"
+            ],
+            [
+              "ins",
+              "$791"
+            ],
+            [
+              "eq",
+              "million"
+            ],
+            [
+              "del",
+              "(16.9%)"
+            ],
+            [
+              "ins",
+              "(13.1%)"
+            ],
+            [
+              "eq",
+              "compared to"
+            ],
+            [
+              "del",
+              "2022."
+            ],
+            [
+              "ins",
+              "2024."
+            ],
+            [
+              "eq",
+              "Pre-tax earnings as a percentage of revenues in"
+            ],
+            [
+              "del",
+              "2023 increased 0.5"
+            ],
+            [
+              "ins",
+              "2025 were 18.3%, an increase of 1.5"
+            ],
+            [
+              "eq",
+              "percentage points"
+            ],
+            [
+              "ins",
+              "compared"
+            ],
+            [
+              "eq",
+              "to"
+            ],
+            [
+              "del",
+              "16.3%."
+            ],
+            [
+              "ins",
+              "2024. Operating results of the group in 2025 generally improved compared to 2024. However, we are experiencing increased costs and reduced availability of certain raw materials, which could negatively impact our earnings in 2026."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.507,
+          "before": "In connection with the annual goodwill impairment review conducted in the fourth quarter of 2024, our estimated fair values of seven reporting units did not exceed our carrying values by at least 20%. These reporting units included PCC, as well as three reporting units acquired in late 2022 and early 2023. Our estimated fair value of PCC’s equity exceeded the carrying value of $28.5 billion, which included goodwill of approximately $7.5 billion, by nearly 20%. Of the three units acquired in 2022 and 2023, the largest was Pilot, which had an estimated fair value of approximately $20.3 billion and a carrying value of $18.3 billion, including goodwill of $6.5 billion. The remaining five other reporting units had an aggregate estimated fair value of approximately $11.7 billion, which exceeded our aggregate carrying value by approximately 12%. The carrying value of these units included goodwill of approximately $4.6 billion.",
+          "after": "In connection with the annual goodwill impairment review conducted in the fourth quarter of 2025, our estimated fair values of four reporting units did not exceed our carrying values by at least 20%. The largest unit was Pilot, which had an estimated fair value of approximately $20.2 billion and a carrying value of $18.7 billion, including goodwill of $6.5 billion. The remaining three other reporting units had an aggregate estimated fair value of approximately $7.5 billion, which approximated our carrying values, including goodwill of $2.7 billion at December 31, 2025.",
+          "segments": [
+            [
+              "eq",
+              "In connection with the annual goodwill impairment review conducted in the fourth quarter of"
+            ],
+            [
+              "del",
+              "2024,"
+            ],
+            [
+              "ins",
+              "2025,"
+            ],
+            [
+              "eq",
+              "our estimated fair values of"
+            ],
+            [
+              "del",
+              "seven"
+            ],
+            [
+              "ins",
+              "four"
+            ],
+            [
+              "eq",
+              "reporting units did not exceed our carrying values by at least 20%."
+            ],
+            [
+              "del",
+              "These reporting units included PCC, as well as three reporting units acquired in late 2022 and early 2023. Our estimated fair value of PCC’s equity exceeded the carrying value of $28.5 billion, which included goodwill of approximately $7.5 billion, by nearly 20%. Of the three units acquired in 2022 and 2023, the"
+            ],
+            [
+              "ins",
+              "The"
+            ],
+            [
+              "eq",
+              "largest"
+            ],
+            [
+              "ins",
+              "unit"
+            ],
+            [
+              "eq",
+              "was Pilot, which had an estimated fair value of approximately"
+            ],
+            [
+              "del",
+              "$20.3"
+            ],
+            [
+              "ins",
+              "$20.2"
+            ],
+            [
+              "eq",
+              "billion and a carrying value of"
+            ],
+            [
+              "del",
+              "$18.3"
+            ],
+            [
+              "ins",
+              "$18.7"
+            ],
+            [
+              "eq",
+              "billion, including goodwill of $6.5 billion. The remaining"
+            ],
+            [
+              "del",
+              "five"
+            ],
+            [
+              "ins",
+              "three"
+            ],
+            [
+              "eq",
+              "other reporting units had an aggregate estimated fair value of approximately"
+            ],
+            [
+              "del",
+              "$11.7"
+            ],
+            [
+              "ins",
+              "$7.5"
+            ],
+            [
+              "eq",
+              "billion, which"
+            ],
+            [
+              "del",
+              "exceeded"
+            ],
+            [
+              "ins",
+              "approximated"
+            ],
+            [
+              "eq",
+              "our"
+            ],
+            [
+              "del",
+              "aggregate"
+            ],
+            [
+              "eq",
+              "carrying"
+            ],
+            [
+              "del",
+              "value by approximately 12%. The carrying value of these units included"
+            ],
+            [
+              "ins",
+              "values, including"
+            ],
+            [
+              "eq",
+              "goodwill of"
+            ],
+            [
+              "del",
+              "approximately $4.6 billion."
+            ],
+            [
+              "ins",
+              "$2.7 billion at December 31, 2025."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.512,
+          "before": "Our periodic underwriting earnings may be subject to considerable volatility from the timing and magnitude of significant property catastrophe loss events. Further, we generally do not retrocede the risks we assume. We currently consider consolidated pre-tax losses exceeding $150 million from an event occurring in the current year to be significant. Significant events in 2024 included Hurricanes Milton and Helene, while significant events in 2023 included a cyclone and floods in New Zealand and a hailstorm in Italy. In 2022, significant events were Hurricane Ian and floods in Australia. In January 2025, several wildfires broke out in Southern California resulting in thousands of destroyed or damaged structures. We preliminarily estimate our insurance group could incur pre-tax losses of approximately $1.3 billion from these wildfires. Changes in estimates for unpaid losses and loss adjustment expenses, including amounts established for occurrences in prior years, and foreign currency transaction gains and losses arising from the changes in the valuation of non-U.S. Dollar denominated assets and liabilities can also significantly affect our periodic underwriting results.",
+          "after": "Our periodic underwriting earnings may be subject to considerable volatility from the timing and magnitude of significant property catastrophe loss events. We currently consider consolidated pre-tax losses exceeding $150 million from an event occurring in the current year to be significant. We incurred significant losses from the Southern California wildfires in 2025, Hurricanes Helene and Milton in 2024 and storms and/or floods in New Zealand and Italy in 2023. Changes in estimates for unpaid losses and loss adjustment expenses (“LAE”), including amounts established for occurrences in prior years, and foreign currency transaction gains and losses arising from the remeasurement of non-functional currency denominated assets and liabilities can also significantly affect our periodic underwriting results.",
+          "segments": [
+            [
+              "eq",
+              "Our periodic underwriting earnings may be subject to considerable volatility from the timing and magnitude of significant property catastrophe loss events."
+            ],
+            [
+              "del",
+              "Further, we generally do not retrocede the risks we assume."
+            ],
+            [
+              "eq",
+              "We currently consider consolidated pre-tax losses exceeding $150 million from an event occurring in the current year to be significant."
+            ],
+            [
+              "del",
+              "Significant events"
+            ],
+            [
+              "ins",
+              "We incurred significant losses from the Southern California wildfires in 2025, Hurricanes Helene and Milton"
+            ],
+            [
+              "eq",
+              "in 2024"
+            ],
+            [
+              "del",
+              "included Hurricanes Milton"
+            ],
+            [
+              "eq",
+              "and"
+            ],
+            [
+              "del",
+              "Helene, while significant events in 2023 included a cyclone and"
+            ],
+            [
+              "ins",
+              "storms and/or"
+            ],
+            [
+              "eq",
+              "floods in New Zealand and"
+            ],
+            [
+              "del",
+              "a hailstorm"
+            ],
+            [
+              "ins",
+              "Italy"
+            ],
+            [
+              "eq",
+              "in"
+            ],
+            [
+              "del",
+              "Italy. In 2022, significant events were Hurricane Ian and floods in Australia. In January 2025, several wildfires broke out in Southern California resulting in thousands of destroyed or damaged structures. We preliminarily estimate our insurance group could incur pre-tax losses of approximately $1.3 billion from these wildfires."
+            ],
+            [
+              "ins",
+              "2023."
+            ],
+            [
+              "eq",
+              "Changes in estimates for unpaid losses and loss adjustment"
+            ],
+            [
+              "del",
+              "expenses,"
+            ],
+            [
+              "ins",
+              "expenses (“LAE”),"
+            ],
+            [
+              "eq",
+              "including amounts established for occurrences in prior years, and foreign currency transaction gains and losses arising from the"
+            ],
+            [
+              "del",
+              "changes in the valuation"
+            ],
+            [
+              "ins",
+              "remeasurement"
+            ],
+            [
+              "eq",
+              "of"
+            ],
+            [
+              "del",
+              "non-U.S. Dollar"
+            ],
+            [
+              "ins",
+              "non-functional currency"
+            ],
+            [
+              "eq",
+              "denominated assets and liabilities can also significantly affect our periodic underwriting results."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.542,
+          "before": "Premiums earned in 2024 declined $74 million compared to 2023, which included a reduction of $161 million attributable to the commutations of several U.S. life contracts in the first quarter of 2023. Otherwise, premiums earned declined $235 million (4.5%) in 2024 compared to 2023, primarily attributable to reductions in non-U.S. life business, and were substantially unchanged in 2023 versus 2022.",
+          "after": "Premiums earned declined $74 million in 2024 compared to 2023, which included premium reductions of $161 million attributable to the commutations of several U.S. life contracts in 2023. Otherwise, premiums earned declined $235 million (4.5%) in 2024 compared to 2023, primarily attributable to reductions in non-U.S. life business. Pre-tax underwriting earnings declined $131 million in 2024 compared to 2023. Earnings included gains from life contract commutations of $53 million in 2024 and $134 million in 2023. Otherwise, underwriting earnings in 2024 reflected decreased earnings from non-U.S. life business and increased losses from the U.S. long-term care business in run-off, partly offset by increased earnings from U.S. life business.",
+          "segments": [
+            [
+              "eq",
+              "Premiums earned"
+            ],
+            [
+              "del",
+              "in 2024"
+            ],
+            [
+              "eq",
+              "declined $74 million"
+            ],
+            [
+              "ins",
+              "in 2024"
+            ],
+            [
+              "eq",
+              "compared to 2023, which included"
+            ],
+            [
+              "del",
+              "a reduction"
+            ],
+            [
+              "ins",
+              "premium reductions"
+            ],
+            [
+              "eq",
+              "of $161 million attributable to the commutations of several U.S. life contracts in"
+            ],
+            [
+              "del",
+              "the first quarter of"
+            ],
+            [
+              "eq",
+              "2023. Otherwise, premiums earned declined $235 million (4.5%) in 2024 compared to 2023, primarily attributable to reductions in non-U.S. life"
+            ],
+            [
+              "del",
+              "business,"
+            ],
+            [
+              "ins",
+              "business. Pre-tax underwriting earnings declined $131 million in 2024 compared to 2023. Earnings included gains from life contract commutations of $53 million in 2024"
+            ],
+            [
+              "eq",
+              "and"
+            ],
+            [
+              "del",
+              "were substantially unchanged"
+            ],
+            [
+              "ins",
+              "$134 million"
+            ],
+            [
+              "eq",
+              "in"
+            ],
+            [
+              "del",
+              "2023 versus 2022."
+            ],
+            [
+              "ins",
+              "2023. Otherwise, underwriting earnings in 2024 reflected decreased earnings from non-U.S. life business and increased losses from the U.S. long-term care business in run-off, partly offset by increased earnings from U.S. life business."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.559,
+          "before": "Premiums written increased $694 million (3.8%) in 2024 compared to 2023, primarily due to increases at NICO Primary, BH Direct and BHHC, partially offset by a 16.3% reduction at GUARD. The increases at NICO Primary and BHHC were primarily attributable to commercial auto coverage, while the increase at BH Direct reflected growth across several product lines. The decline at GUARD resulted from management’s decision to exit admitted homeowners’ insurance and to tighten underwriting guidelines in other lines of business.",
+          "after": "Premiums written increased $694 million (3.8%) in 2024 compared to 2023, primarily due to increases at NICO Primary, BH Direct and BHHC, partially offset by a 16.3% reduction at GUARD. The increases at NICO Primary and BHHC were primarily attributable to commercial auto coverage and the increase at BH Direct reflected growth across several product lines. The decline at GUARD was due to decisions to exit unprofitable lines of business and to tighten underwriting guidelines, which began in 2023.",
+          "segments": [
+            [
+              "eq",
+              "Premiums written increased $694 million (3.8%) in 2024 compared to 2023, primarily due to increases at NICO Primary, BH Direct and BHHC, partially offset by a 16.3% reduction at GUARD. The increases at NICO Primary and BHHC were primarily attributable to commercial auto"
+            ],
+            [
+              "del",
+              "coverage, while"
+            ],
+            [
+              "ins",
+              "coverage and"
+            ],
+            [
+              "eq",
+              "the increase at BH Direct reflected growth across several product lines. The decline at GUARD"
+            ],
+            [
+              "del",
+              "resulted from management’s decision"
+            ],
+            [
+              "ins",
+              "was due to decisions"
+            ],
+            [
+              "eq",
+              "to exit"
+            ],
+            [
+              "del",
+              "admitted homeowners’ insurance"
+            ],
+            [
+              "ins",
+              "unprofitable lines of business"
+            ],
+            [
+              "eq",
+              "and to tighten underwriting"
+            ],
+            [
+              "del",
+              "guidelines"
+            ],
+            [
+              "ins",
+              "guidelines, which began"
+            ],
+            [
+              "eq",
+              "in"
+            ],
+            [
+              "del",
+              "other lines of business."
+            ],
+            [
+              "ins",
+              "2023."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.594,
+          "before": "* Excludes certain acquisition accounting expenses, which primarily relates to the amortization of intangible assets recorded in connection with certain of our business acquisitions. The after-tax acquisition accounting expenses excluded from earnings were $531 million in 2024, $693 million in 2023 and $681 million in 2022. These expenses are included in “Other” in the summary of earnings on page K-33 and in the “Other” earnings table on page K-54.",
+          "after": "* Excludes certain acquisition accounting expenses, which primarily relate to intangible asset amortization in connection with certain of our business acquisitions. The after-tax acquisition accounting expenses excluded from earnings were $528 million in 2025, $531 million in 2024 and $693 million in 2023. These expenses are included in “Other” in the summary of earnings on page K-34 and in the “Other” earnings table on page K-54.",
+          "segments": [
+            [
+              "eq",
+              "* Excludes certain acquisition accounting expenses, which primarily"
+            ],
+            [
+              "del",
+              "relates"
+            ],
+            [
+              "ins",
+              "relate"
+            ],
+            [
+              "eq",
+              "to"
+            ],
+            [
+              "del",
+              "the"
+            ],
+            [
+              "ins",
+              "intangible asset"
+            ],
+            [
+              "eq",
+              "amortization"
+            ],
+            [
+              "del",
+              "of intangible assets recorded"
+            ],
+            [
+              "eq",
+              "in connection with certain of our business acquisitions. The after-tax acquisition accounting expenses excluded from earnings were"
+            ],
+            [
+              "ins",
+              "$528 million in 2025,"
+            ],
+            [
+              "eq",
+              "$531 million in"
+            ],
+            [
+              "del",
+              "2024,"
+            ],
+            [
+              "ins",
+              "2024 and"
+            ],
+            [
+              "eq",
+              "$693 million in"
+            ],
+            [
+              "del",
+              "2023 and $681 million in 2022."
+            ],
+            [
+              "ins",
+              "2023."
+            ],
+            [
+              "eq",
+              "These expenses are included in “Other” in the summary of earnings on page"
+            ],
+            [
+              "del",
+              "K-33"
+            ],
+            [
+              "ins",
+              "K-34"
+            ],
+            [
+              "eq",
+              "and in the “Other” earnings table on page K-54."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.603,
+          "before": "Berkshire’s common stock repurchase program, as amended, permits Berkshire to repurchase its Class A and Class B shares at prices below Berkshire’s intrinsic value, as conservatively determined by Warren Buffett, Berkshire’s Chairman of the Board and Chief Executive Officer. We are not committed to a minimum or subject to a maximum repurchase amount. We will not repurchase our stock if it reduces our consolidated cash, cash equivalents and U.S. Treasury Bills holdings to below $30 billion. Financial strength and redundant liquidity will always be of paramount importance at Berkshire. Berkshire paid $2.9 billion in 2024 to repurchase its common stock.",
+          "after": "Berkshire’s common stock repurchase program permits Berkshire to repurchase its Class A and Class B shares at prices below Berkshire’s intrinsic value, as conservatively determined by Berkshire’s Chief Executive Officer after consultation with the Chairman of the Board. We are not committed to a minimum or subject to a maximum repurchase amount. We will not repurchase our stock if it reduces our consolidated cash, cash equivalents and U.S. Treasury Bills holdings to below $30 billion. Financial strength and redundant liquidity will always be of paramount importance at Berkshire. There were no share repurchases in 2025.",
+          "segments": [
+            [
+              "eq",
+              "Berkshire’s common stock repurchase"
+            ],
+            [
+              "del",
+              "program, as amended,"
+            ],
+            [
+              "ins",
+              "program"
+            ],
+            [
+              "eq",
+              "permits Berkshire to repurchase its Class A and Class B shares at prices below Berkshire’s intrinsic value, as conservatively determined by"
+            ],
+            [
+              "del",
+              "Warren Buffett,"
+            ],
+            [
+              "eq",
+              "Berkshire’s"
+            ],
+            [
+              "ins",
+              "Chief Executive Officer after consultation with the"
+            ],
+            [
+              "eq",
+              "Chairman of the"
+            ],
+            [
+              "del",
+              "Board and Chief Executive Officer."
+            ],
+            [
+              "ins",
+              "Board."
+            ],
+            [
+              "eq",
+              "We are not committed to a minimum or subject to a maximum repurchase amount. We will not repurchase our stock if it reduces our consolidated cash, cash equivalents and U.S. Treasury Bills holdings to below $30 billion. Financial strength and redundant liquidity will always be of paramount importance at Berkshire."
+            ],
+            [
+              "del",
+              "Berkshire paid $2.9 billion"
+            ],
+            [
+              "ins",
+              "There were no share repurchases"
+            ],
+            [
+              "eq",
+              "in"
+            ],
+            [
+              "del",
+              "2024 to repurchase its common stock."
+            ],
+            [
+              "ins",
+              "2025."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.61,
+          "before": "We write primary insurance and reinsurance policies covering property and casualty risks, as well as life and health risks. Our insurance and reinsurance businesses are GEICO, Berkshire Hathaway Primary Group (“BH Primary”) and Berkshire Hathaway Reinsurance Group (“BHRG”). We strive to generate pre-tax underwriting earnings (defined as premiums earned less insurance losses/benefits incurred and underwriting expenses) over the long term in all business categories, except in our retroactive reinsurance and periodic payment annuity businesses. Time-value-of-money is an important consideration in establishing premiums for these policies, which we normally receive at the contract inception date. Claim and benefit payments can extend for decades and are expected to exceed premiums, producing underwriting losses over the claim settlement periods through changes in deferred charge assets established on retroactive reinsurance contracts and accretion of discounted annuity liabilities, as well as changes in the estimated ultimate liabilities.",
+          "after": "We write primary insurance and reinsurance policies covering property and casualty risks, as well as life and health risks. Our insurance and reinsurance businesses are GEICO, Berkshire Hathaway Primary Group (“BH Primary”) and Berkshire Hathaway Reinsurance Group (“BHRG”). We strive to generate pre-tax underwriting earnings (defined as premiums earned less insurance losses/benefits incurred and underwriting expenses) over the long term in all business categories, except in our retroactive reinsurance and periodic payment annuity businesses. Time-value-of-money concepts are important considerations in establishing premiums received at the inception of these policies. While no new retroactive reinsurance or periodic payment annuity contracts have been written in recent years, we will continue to record charges to earnings related to the run-off of pre-existing contracts over the remaining claim settlement periods.",
+          "segments": [
+            [
+              "eq",
+              "We write primary insurance and reinsurance policies covering property and casualty risks, as well as life and health risks. Our insurance and reinsurance businesses are GEICO, Berkshire Hathaway Primary Group (“BH Primary”) and Berkshire Hathaway Reinsurance Group (“BHRG”). We strive to generate pre-tax underwriting earnings (defined as premiums earned less insurance losses/benefits incurred and underwriting expenses) over the long term in all business categories, except in our retroactive reinsurance and periodic payment annuity businesses. Time-value-of-money"
+            ],
+            [
+              "del",
+              "is an"
+            ],
+            [
+              "ins",
+              "concepts are"
+            ],
+            [
+              "eq",
+              "important"
+            ],
+            [
+              "del",
+              "consideration"
+            ],
+            [
+              "ins",
+              "considerations"
+            ],
+            [
+              "eq",
+              "in establishing premiums"
+            ],
+            [
+              "del",
+              "for these policies, which we normally receive"
+            ],
+            [
+              "ins",
+              "received"
+            ],
+            [
+              "eq",
+              "at the"
+            ],
+            [
+              "del",
+              "contract"
+            ],
+            [
+              "eq",
+              "inception"
+            ],
+            [
+              "del",
+              "date. Claim and benefit payments can extend for decades and are expected"
+            ],
+            [
+              "ins",
+              "of these policies. While no new retroactive reinsurance or periodic payment annuity contracts have been written in recent years, we will continue"
+            ],
+            [
+              "eq",
+              "to"
+            ],
+            [
+              "del",
+              "exceed premiums, producing underwriting losses"
+            ],
+            [
+              "ins",
+              "record charges to earnings related to the run-off of pre-existing contracts"
+            ],
+            [
+              "eq",
+              "over the"
+            ],
+            [
+              "ins",
+              "remaining"
+            ],
+            [
+              "eq",
+              "claim settlement"
+            ],
+            [
+              "del",
+              "periods through changes in deferred charge assets established on retroactive reinsurance contracts and accretion of discounted annuity liabilities, as well as changes in the estimated ultimate liabilities."
+            ],
+            [
+              "ins",
+              "periods."
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

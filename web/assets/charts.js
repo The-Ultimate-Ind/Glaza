@@ -138,10 +138,15 @@ export function columnChart(el, opts) {
 }
 
 export function lineChart(el, opts) {
-  const { categories, series, format, axisFormat = format, height = 260 } = opts;
+  const {
+    categories, series, format, axisFormat = format, height = 260,
+    zeroBase = true, labelStep = 1, showDots = true,
+  } = opts;
   mount(el, (W) => {
     const all = series.flatMap((s) => s.values).filter((v) => v != null);
-    const ticks = niceTicks(Math.min(0, ...all), Math.max(...all, 0));
+    const minVal = zeroBase ? Math.min(0, ...all) : Math.min(...all);
+    const maxVal = zeroBase ? Math.max(...all, 0) : Math.max(...all);
+    const ticks = niceTicks(minVal, maxVal);
     const top = 16, bottom = 30, right = W < 420 ? 12 : 62;
     const left = leftMargin(ticks, axisFormat);
     const H = height, ih = H - top - bottom, iw = W - left - right;
@@ -158,8 +163,10 @@ export function lineChart(el, opts) {
         if (v == null) { pen = false; return; }
         d += `${pen ? "L" : "M"}${x(i)},${y(v)}`;
         pen = true;
-        dots += `<circle cx="${x(i)}" cy="${y(v)}" r="4" style="fill:${s.color};
-          stroke:var(--surface)" stroke-width="2"/>`;
+        if (showDots) {
+          dots += `<circle cx="${x(i)}" cy="${y(v)}" r="4" style="fill:${s.color};
+            stroke:var(--surface)" stroke-width="2"/>`;
+        }
       });
       lines += `<path d="${d}" fill="none" style="stroke:${s.color}" stroke-width="2"
         stroke-linejoin="round" stroke-linecap="round"/>`;
@@ -179,6 +186,7 @@ export function lineChart(el, opts) {
       });
     }
     categories.forEach((cat, i) => {
+      if (i % labelStep !== 0 && i !== categories.length - 1) return;
       labels += `<text x="${x(i)}" y="${H - 10}" text-anchor="middle" font-size="${FONT}"
         style="fill:var(--text-2)">${esc(cat)}</text>`;
     });
@@ -269,6 +277,71 @@ export function hbarChart(el, opts) {
             note: d.note,
           }, e.clientX, e.clientY));
           r.addEventListener("mouseleave", hideTip);
+        });
+      },
+    };
+  });
+}
+
+export function scatterChart(el, opts) {
+  const { points, xFormat, yFormat, xLabel, yLabel, onClick, height = 340 } = opts;
+  const valid = points.filter((p) => p.x != null && p.y != null);
+  if (!valid.length) {
+    el.innerHTML = `<div class="skeleton">No companies match both selected axes.</div>`;
+    return;
+  }
+  mount(el, (W) => {
+    const xVals = valid.map((p) => p.x);
+    const yVals = valid.map((p) => p.y);
+    const xTicks = niceTicks(Math.min(...xVals), Math.max(...xVals), 4);
+    const yTicks = niceTicks(Math.min(...yVals), Math.max(...yVals), 4);
+    const left = leftMargin(yTicks, yFormat);
+    const top = 20, right = 24, bottom = 40;
+    const H = height, iw = W - left - right, ih = H - top - bottom;
+    const xLo = xTicks[0], xHi = xTicks.at(-1);
+    const yLo = yTicks[0], yHi = yTicks.at(-1);
+    const x = (v) => left + ((v - xLo) / (xHi - xLo || 1)) * iw;
+    const y = (v) => top + ih - ((v - yLo) / (yHi - yLo || 1)) * ih;
+
+    const xGrid = xTicks.map((t) => `<line x1="${x(t)}" x2="${x(t)}" y1="${top}" y2="${top + ih}"
+      style="stroke:var(--grid)" stroke-width="1"/>
+      <text x="${x(t)}" y="${H - 18}" text-anchor="middle" font-size="11"
+        style="fill:var(--muted)" class="num">${esc(xFormat(t))}</text>`).join("");
+
+    const dots = valid.map((p, idx) => {
+      const cx = x(p.x), cy = y(p.y), r = p.r || 7;
+      return `<g data-pt="${idx}" style="cursor:pointer">
+        <circle cx="${cx}" cy="${cy}" r="${r}" style="fill:${p.color};fill-opacity:0.78;stroke:var(--surface);stroke-width:1.5"/>
+        <text x="${cx}" y="${cy - r - 3}" text-anchor="middle" font-size="10.5" font-weight="600"
+          style="fill:var(--text-2);pointer-events:none">${esc(p.ticker)}</text>
+      </g>`;
+    }).join("");
+
+    const svg = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img"
+      aria-label="${esc(opts.ariaLabel || "Scatter plot")}">
+      ${yAxis(yTicks, y, left, W - right, yFormat)}${xGrid}
+      <text x="${left + iw / 2}" y="${H - 3}" text-anchor="middle" font-size="11" font-weight="600"
+        style="fill:var(--text-2)">${esc(xLabel || "")}</text>
+      <text x="${left}" y="${top - 6}" font-size="11" font-weight="600"
+        style="fill:var(--text-2)">${esc(yLabel || "")}</text>
+      ${dots}</svg>`;
+
+    return {
+      svg,
+      bind(svgEl) {
+        svgEl.querySelectorAll("g[data-pt]").forEach((g) => {
+          const p = valid[Number(g.dataset.pt)];
+          g.addEventListener("mousemove", (e) => showTip({
+            title: `${p.ticker} · ${p.name}`,
+            rows: [
+              { key: xLabel, color: p.color, value: xFormat(p.x) },
+              { key: yLabel, value: yFormat(p.y) },
+              ...(p.extraRows || []),
+            ],
+            note: p.note,
+          }, e.clientX, e.clientY));
+          g.addEventListener("mouseleave", hideTip);
+          g.addEventListener("click", () => onClick && onClick(p));
         });
       },
     };

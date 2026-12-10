@@ -1,10 +1,11 @@
 // Compare page: 2-4 companies, horizontal bar panels + full financials & AI scores table.
 
 import {
-  bindTips, cellText, displayName, esc, fmtDate, fmtValue, loadCard, loadIndex, metricTip,
-  renderShell, showError, tipAttr,
+  bindTips, cellText, displayName, esc, fmtDate, fmtMoney, fmtPct, fmtValue,
+  loadCard, loadIndex, loadMarket, metricTip, renderShell, showError, tipAttr,
 } from "./app.js";
-import { loadAnalysis, loadMeasures, scoreChip } from "./analysis.js";
+import { aiDeltaPill, compositeSummary, loadAnalysis, loadMeasures, scoreChip } from "./analysis.js";
+import { openChatDrawer } from "./chat.js";
 import { hbarChart } from "./charts.js";
 
 renderShell("compare");
@@ -17,7 +18,7 @@ const TABLE_ROWS = ["revenue", "gross_profit", "operating_income", "net_income",
   "total_assets", "total_liabilities", "equity", "cash", "total_debt", "operating_cash_flow",
   "capex", ...PANELS.filter((id) => id !== "revenue")];
 
-let index, labels, measures = [];
+let index, labels, measures = [], marketMap = {};
 const cards = new Map();
 const analyses = new Map();
 const slotOf = new Map();
@@ -108,7 +109,7 @@ async function render() {
     const cls = m.status === "not_meaningful" ? "nm" : m.value == null ? "missing" : "";
     return `<td class="r ${cls}" ${tipAttr(metricTip(labels[id].label,
       c.card.financials.at(-1).fiscal_year, m))}>${esc(cellText(m, id))}</td>`;
-  }).join("")}</tr>`).join("") + aiRows(chosen);
+  }).join("")}</tr>`).join("") + marketRows(chosen) + aiRows(chosen);
   const table = document.getElementById("table");
   table.innerHTML = chosen.length
     ? `<table class="data"><thead>${head}</thead><tbody>${body}</tbody></table>`
@@ -116,17 +117,36 @@ async function render() {
   bindTips(table);
 }
 
+function marketRows(chosen) {
+  const specs = [
+    ["Share price", (q) => (q?.price != null ? `$${q.price.toFixed(2)}` : "—")],
+    ["Market cap", (q) => fmtMoney(q?.market_cap)],
+    ["Glaza P/E", (q) => (q?.glaza_pe != null ? `${q.glaza_pe.toFixed(1)}×` : "—")],
+    ["EV / EBITDA", (q) => (q?.ev_to_ebitda != null ? `${q.ev_to_ebitda.toFixed(1)}×` : "—")],
+    ["FCF yield", (q) => (q?.glaza_fcf_yield != null ? fmtPct(q.glaza_fcf_yield, { digits: 2 }) : "—")],
+  ];
+  const head = `<tr class="group"><td colspan="${chosen.length + 1}">Market valuation (yfinance + Glaza XBRL)</td></tr>`;
+  return head + specs.map(([label, fn]) =>
+    `<tr><td>${label}</td>${chosen.map((c) => `<td class="r">${esc(fn(marketMap[c.t]))}</td>`).join("")}</tr>`
+  ).join("");
+}
+
 function aiRows(chosen) {
   const head = `<tr class="group"><td colspan="${chosen.length + 1}">AI measures, latest fiscal year
     (0 to 10, 10 = most favorable / lowest risk)</td></tr>`;
   const on = measures.filter((m) => m.enabled);
+  const scoredOf = (t) => (analyses.get(t)?.filings || []).filter(
+    (f) => f.ai_analysis?.measures?.some((m) => m.status === "scored")
+  );
   const comp = `<tr><td><b>Composite AI Score</b></td>${chosen.map((c) => {
-    const filing = analyses.get(c.t)?.filings?.find((f) => f.ai_analysis?.measures?.some((m) => m.status === "scored"))
-      || analyses.get(c.t)?.filings?.[0];
-    const scored = (filing?.ai_analysis?.measures || []).filter((m) => m.status === "scored");
-    if (!scored.length) return `<td class="r"><span class="badge">Not scored yet</span></td>`;
-    const avg = (scored.reduce((s, m) => s + m.score, 0) / scored.length).toFixed(1);
-    return `<td class="r"><span class="badge emerald">${avg}/10 · ${scored.length}/${on.length}</span></td>`;
+    const sf = scoredOf(c.t);
+    const filing = sf[0];
+    const prior = sf[1];
+    const curS = compositeSummary(on, filing);
+    if (!curS.scoredCount) return `<td class="r"><span class="badge">Not scored yet</span></td>`;
+    const prevS = prior ? compositeSummary(on, prior) : null;
+    const dHtml = prevS?.avg != null ? ` ${aiDeltaPill(curS.avg, prevS.avg)}` : "";
+    return `<td class="r"><span class="badge emerald">${curS.avg.toFixed(1)}/10 · ${curS.scoredCount}/${on.length}</span>${dHtml}</td>`;
   }).join("")}</tr>`;
   return head + comp + on.map((m) => `<tr><td>${esc(m.name)}</td>${chosen.map((c) => {
     const filing = analyses.get(c.t)?.filings?.find((f) => f.ai_analysis?.measures?.some((x) => x.status === "scored"))
@@ -152,18 +172,32 @@ function shortDef(id) {
 }
 
 async function main() {
+  let marketData;
   try {
-    [index, measures] = await Promise.all([loadIndex(), loadMeasures()]);
+    [index, measures, marketData] = await Promise.all([loadIndex(), loadMeasures(), loadMarket()]);
   } catch (err) {
     showError(document.getElementById("panels"), err);
     return;
   }
+  marketMap = marketData?.companies || {};
   labels = Object.fromEntries(index.metrics.map((m) => [m.id, m]));
   const known = new Set(index.companies.map((c) => c.ticker));
   const fromUrl = (new URLSearchParams(location.search).get("t") || "")
     .split(",").map((s) => s.trim().toUpperCase()).filter((t) => known.has(t));
   const start = fromUrl.length ? fromUrl : ["AAPL", "MSFT", "NVDA"];
   start.slice(0, MAX).forEach((t, i) => slotOf.set(t, i));
+  document.getElementById("open-ask-compare")?.addEventListener("click", () => {
+    const sel = selected();
+    openChatDrawer({
+      title: `Compare ${sel.join(" vs ")}`,
+      tickers: sel,
+      mode: "compare",
+      suggestions: [
+        `Compare ${sel.join(", ")} supply-chain and geopolitical risks.`,
+        `Which of ${sel.join(", ")} has stronger cash generation and valuation?`,
+      ],
+    });
+  });
   renderPicker();
   await render();
 }

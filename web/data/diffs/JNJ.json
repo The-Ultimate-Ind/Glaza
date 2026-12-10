@@ -1,0 +1,998 @@
+{
+  "ticker": "JNJ",
+  "available": true,
+  "current_fiscal_year": 2025,
+  "previous_fiscal_year": 2024,
+  "generated_at": "2026-12-10T06:36:17+00:00",
+  "sections": {
+    "item_1a": {
+      "counts": {
+        "prev_paragraphs": 61,
+        "curr_paragraphs": 65,
+        "added": 6,
+        "removed": 2,
+        "modified": 4,
+        "unchanged": 55,
+        "churn_pct": 17.9
+      },
+      "added": [
+        {
+          "text": "The threat of counterfeit medicines could adversely impact our business and reputation by impacting patient confidence in our authentic products, potentially resulting in lost sales, product recalls, and an increased threat of litigation. In addition, diversion of our products from their authorized market into other channels may result in reduced revenues and negatively affect our profitability."
+        },
+        {
+          "text": "The planned separation of the Company's Orthopaedics business may not be completed on the terms or timeline currently contemplated, if at all, and may not achieve the expected results"
+        },
+        {
+          "text": "In October 2025, the Company announced its intention to separate the Company's Orthopaedics business. The Company is targeting completion of the planned separation in 18 to 24 months after initial announcement. Completion of the planned separation will be subject to the satisfaction of certain conditions, including, among others, consultations with works councils and other employee representative bodies, as may be required, final approval of the Company's Board of Directors, and receipt of other regulatory approvals. There can be no assurance regarding the ultimate timing of the planned separation or that such separation will be completed. Unanticipated developments could delay, prevent or otherwise adversely affect the planned separation, including but not limited to disruptions in general or financial market conditions or potential problems or delays in obtaining various regulatory approvals or clearances."
+        },
+        {
+          "text": "The costs to complete the planned separation will be significant. In addition, the Company may be unable to achieve some of the strategic and financial benefits that it expects to achieve from the planned separation of the Company's Orthopaedics business"
+        },
+        {
+          "text": "The Company will incur significant expenses in connection with the planned separation. In addition, the Company may not be able to achieve the full strategic and financial benefits that are expected to result from the planned separation. The anticipated benefits of the planned separation are based on a number of assumptions, some of which may prove incorrect."
+        },
+        {
+          "text": "The Company cannot predict the effect of the planned separation on the trading price of shares of its common stock, and market value of shares of its common stock may be less than, equal to or greater than the market value of shares of its common stock prior to the planned separation. In addition, the price of the Company's common stock may be more volatile around the time of the planned separation."
+        }
+      ],
+      "removed": [
+        {
+          "text": "The industry’s failure to mitigate the threat of counterfeit medicines could adversely impact our business and reputation by impacting patient confidence in our authentic products, potentially resulting in lost sales, product recalls, and an increased threat of litigation. In addition, diversion of our products from their authorized market into other channels may result in reduced revenues and negatively affect our profitability."
+        },
+        {
+          "text": "controls, to address this risk. Because of the frequently changing attack techniques, along with the increased volume and sophistication of the attacks, there is the potential for the Company to be adversely impacted. This impact could result in reputational, competitive, operational or other business harm as well as financial costs and regulatory action. Also, increasing use of AI could increase these risks. The Company maintains cybersecurity insurance in the event of an information security or cyber incident; however, the coverage may not be sufficient to cover all financial, legal, business or reputational losses."
+        }
+      ],
+      "modified": [
+        {
+          "similarity": 0.717,
+          "before": "As described above, the Company has extensive operations and business activity throughout the world. Global tensions, conflict and/or war among any of the countries in which we conduct business or distribute our products may result in foreign currency volatility, decreased demand for our products in affected countries, and challenges to our global supply chain related to increased costs of materials and other inputs for our products and suppliers. Most recently, we have experienced, and expect to continue to experience, impacts to the Company's business resulting from the Russia-Ukraine war, rising conflict in the Middle East as well as increasing tensions between the U.S. and China. In response to heightened conflict, such as the Russia-Ukraine war, governments may impose export controls and broad financial and economic sanctions. Our business and operations may be further impacted by the imposition of tariffs, trade protection measures or other policies adopted by any country that favor domestic companies and technologies over foreign competitors. Additional sanctions or other measures may be imposed by the global community, including but not limited to limitations on our ability to file, prosecute and maintain patents, trademarks and other intellectual property rights. Furthermore, in some countries, such as in Russia, action may be taken that allows companies and individuals to exploit inventions owned by patent holders from the United States and many other countries without consent or compensation and we may not be able to prevent third parties from practicing the Company's inventions in Russia or from selling or importing products in and into Russia. In addition, the U.S. government recently announced tariffs on products manufactured in several jurisdictions, including China, Mexico and Canada, and has",
+          "after": "As described above, the Company has extensive operations and business activity throughout the world. Global tensions, conflict and/or war among any of the countries in which we conduct business or distribute our products may result in foreign currency volatility, decreased demand for our products in affected countries, and challenges to our global supply chain related to increased costs of materials and other inputs for our products and suppliers. Most recently, we have experienced, and expect to continue to experience, impacts to the Company's business resulting from the Russia-Ukraine war, conflict in the Middle East as well as increasing tensions between the U.S. and China. In response to heightened conflict, such as the Russia-Ukraine war, governments may impose export controls and broad financial and economic sanctions. Our business and operations may be further impacted by the imposition of tariffs, trade protection measures or other policies - including data localization laws and restrictions on data transfers - adopted by any country that favor domestic companies and technologies over foreign competitors. Additional sanctions or other measures may be imposed by the global community, including but not limited to limitations on our ability to file, prosecute and maintain patents, trademarks and other intellectual property rights. Furthermore, in some countries, action may be taken that allows companies and individuals to exploit inventions owned by patent holders from the United States and many other countries without consent or compensation and we may not be able to prevent third parties from practicing the Company's inventions or from selling or importing products. In addition, the U.S. government has imposed and/or announced the potential imposition of tariffs on products manufactured in other jurisdictions.",
+          "segments": [
+            [
+              "eq",
+              "As described above, the Company has extensive operations and business activity throughout the world. Global tensions, conflict and/or war among any of the countries in which we conduct business or distribute our products may result in foreign currency volatility, decreased demand for our products in affected countries, and challenges to our global supply chain related to increased costs of materials and other inputs for our products and suppliers. Most recently, we have experienced, and expect to continue to experience, impacts to the Company's business resulting from the Russia-Ukraine war,"
+            ],
+            [
+              "del",
+              "rising"
+            ],
+            [
+              "eq",
+              "conflict in the Middle East as well as increasing tensions between the U.S. and China. In response to heightened conflict, such as the Russia-Ukraine war, governments may impose export controls and broad financial and economic sanctions. Our business and operations may be further impacted by the imposition of tariffs, trade protection measures or other policies"
+            ],
+            [
+              "ins",
+              "- including data localization laws and restrictions on data transfers -"
+            ],
+            [
+              "eq",
+              "adopted by any country that favor domestic companies and technologies over foreign competitors. Additional sanctions or other measures may be imposed by the global community, including but not limited to limitations on our ability to file, prosecute and maintain patents, trademarks and other intellectual property rights. Furthermore, in some countries,"
+            ],
+            [
+              "del",
+              "such as in Russia,"
+            ],
+            [
+              "eq",
+              "action may be taken that allows companies and individuals to exploit inventions owned by patent holders from the United States and many other countries without consent or compensation and we may not be able to prevent third parties from practicing the Company's inventions"
+            ],
+            [
+              "del",
+              "in Russia"
+            ],
+            [
+              "eq",
+              "or from selling or importing"
+            ],
+            [
+              "del",
+              "products in and into Russia."
+            ],
+            [
+              "ins",
+              "products."
+            ],
+            [
+              "eq",
+              "In addition, the U.S. government"
+            ],
+            [
+              "del",
+              "recently"
+            ],
+            [
+              "ins",
+              "has imposed and/or"
+            ],
+            [
+              "eq",
+              "announced"
+            ],
+            [
+              "ins",
+              "the potential imposition of"
+            ],
+            [
+              "eq",
+              "tariffs on products manufactured in"
+            ],
+            [
+              "del",
+              "several jurisdictions, including China, Mexico and Canada, and has"
+            ],
+            [
+              "ins",
+              "other jurisdictions."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.76,
+          "before": "To meet business objectives, the Company relies on both internal information technology (IT) systems and networks, and those of third parties and their vendors, to process and store sensitive data (including confidential research, business plans, financial information, intellectual property, and personal data that may be subject to legal protection) to ensure the continuity of the Company’s supply chain and operations, and as part of many of the products we deliver to customers. The extensive range of information security and cybersecurity threats, which affect companies globally, pose a persistent risk to the security and availability of these systems and networks, including to customer products that are connected to or rely on such systems and networks, and the confidentiality, integrity, and availability of the Company’s sensitive data. The Company assesses these threats, responds to attacks and breaches that it has experienced, and makes investments to increase internal protection, detection, and response capabilities, as well as ensure the Company’s third-party providers have required capabilities and",
+          "after": "To meet business objectives, the Company relies on both internal information technology (IT) systems and networks, and those of third parties and their vendors, to process and store sensitive data (including confidential research, business plans, financial information, intellectual property, and personal data that may be subject to legal protection) to ensure the continuity of the Company’s supply chain and operations, and as part of many of the products we deliver to customers. The extensive range of information security and cybersecurity threats, which affect companies globally, pose a persistent risk to the security and availability of these systems and networks, including to customer products that are connected to or rely on such systems and networks, and the confidentiality, integrity, and availability of the Company’s sensitive data. The Company assesses these threats, responds to attacks and breaches that it has experienced, and makes investments to increase internal protection, detection, and response capabilities, as well as ensure the Company’s third-party providers have required capabilities and controls, to address this risk. Because of the frequently changing attack techniques, along with the increased volume and sophistication of the attacks and increasing use and reliance on third parties, there is the potential for the Company to be adversely impacted. This impact could result in reputational, competitive, operational or other business harm as well as financial costs and regulatory action. The increasing use of AI and other emerging technology could also increase these risks. The Company maintains cybersecurity insurance in the event of an information security or cyber incident; however, the coverage may not be sufficient to cover all financial, legal, business or reputational losses.",
+          "segments": [
+            [
+              "eq",
+              "To meet business objectives, the Company relies on both internal information technology (IT) systems and networks, and those of third parties and their vendors, to process and store sensitive data (including confidential research, business plans, financial information, intellectual property, and personal data that may be subject to legal protection) to ensure the continuity of the Company’s supply chain and operations, and as part of many of the products we deliver to customers. The extensive range of information security and cybersecurity threats, which affect companies globally, pose a persistent risk to the security and availability of these systems and networks, including to customer products that are connected to or rely on such systems and networks, and the confidentiality, integrity, and availability of the Company’s sensitive data. The Company assesses these threats, responds to attacks and breaches that it has experienced, and makes investments to increase internal protection, detection, and response capabilities, as well as ensure the Company’s third-party providers have required capabilities and"
+            ],
+            [
+              "ins",
+              "controls, to address this risk. Because of the frequently changing attack techniques, along with the increased volume and sophistication of the attacks and increasing use and reliance on third parties, there is the potential for the Company to be adversely impacted. This impact could result in reputational, competitive, operational or other business harm as well as financial costs and regulatory action. The increasing use of AI and other emerging technology could also increase these risks. The Company maintains cybersecurity insurance in the event of an information security or cyber incident; however, the coverage may not be sufficient to cover all financial, legal, business or reputational losses."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.842,
+          "before": "We are subject to an increasing number of costly and complex governmental regulations in the countries in which operations are conducted which may materially adversely affect the Company’s financial condition and business operations.",
+          "after": "The Company is subject to an increasing number of costly and complex governmental regulations in the countries in which operations are conducted which may have a material adverse affect on the Company’s financial condition and business operations.",
+          "segments": [
+            [
+              "del",
+              "We are"
+            ],
+            [
+              "ins",
+              "The Company is"
+            ],
+            [
+              "eq",
+              "subject to an increasing number of costly and complex governmental regulations in the countries in which operations are conducted which may"
+            ],
+            [
+              "del",
+              "materially adversely"
+            ],
+            [
+              "ins",
+              "have a material adverse"
+            ],
+            [
+              "eq",
+              "affect"
+            ],
+            [
+              "ins",
+              "on"
+            ],
+            [
+              "eq",
+              "the Company’s financial condition and business operations."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.86,
+          "before": "Changes in tax laws or regulations around the world, including in the U.S. and as led by the Organization for Economic Cooperation and Development, such as the enactment by certain EU and non-EU countries, and the anticipated enactment by additional countries, of a global minimum tax, could negatively impact the Company’s effective tax rate and results of operations. A change in statutory tax rate or certain international tax provisions in any country would result in the revaluation of the Company’s deferred tax assets and liabilities related to that particular jurisdiction in the period in which the new tax law is enacted. This change would result in an expense or benefit recorded to the Company’s Consolidated Statement of Earnings. The Company closely monitors these proposals as they arise in the countries where it operates. Changes to tax laws or regulations may occur at any time, and any related expense or benefit recorded may be material to the fiscal quarter and year in which the law change is enacted.",
+          "after": "Changes in tax laws or regulations in the U.S. and around the world, including global minimum taxes could negatively impact the Company’s effective tax rate and results of operations. A change in statutory tax rate or certain international tax provisions in any country would result in the revaluation of the Company’s deferred tax assets and liabilities related to that particular jurisdiction in the period in which the new tax law is enacted. This change would result in an expense or benefit recorded in the Company’s Consolidated Statement of Earnings. The Company closely monitors these proposals as they arise in the countries where it operates. Changes to tax laws or regulations may occur at any time, and any related expense or benefit recorded may be material to the fiscal quarter and year in which the law change is enacted.",
+          "segments": [
+            [
+              "eq",
+              "Changes in tax laws or regulations"
+            ],
+            [
+              "ins",
+              "in the U.S. and"
+            ],
+            [
+              "eq",
+              "around the world, including"
+            ],
+            [
+              "del",
+              "in the U.S. and as led by the Organization for Economic Cooperation and Development, such as the enactment by certain EU and non-EU countries, and the anticipated enactment by additional countries, of a"
+            ],
+            [
+              "eq",
+              "global minimum"
+            ],
+            [
+              "del",
+              "tax,"
+            ],
+            [
+              "ins",
+              "taxes"
+            ],
+            [
+              "eq",
+              "could negatively impact the Company’s effective tax rate and results of operations. A change in statutory tax rate or certain international tax provisions in any country would result in the revaluation of the Company’s deferred tax assets and liabilities related to that particular jurisdiction in the period in which the new tax law is enacted. This change would result in an expense or benefit recorded"
+            ],
+            [
+              "del",
+              "to"
+            ],
+            [
+              "ins",
+              "in"
+            ],
+            [
+              "eq",
+              "the Company’s Consolidated Statement of Earnings. The Company closely monitors these proposals as they arise in the countries where it operates. Changes to tax laws or regulations may occur at any time, and any related expense or benefit recorded may be material to the fiscal quarter and year in which the law change is enacted."
+            ]
+          ]
+        }
+      ]
+    },
+    "item_7": {
+      "counts": {
+        "prev_paragraphs": 114,
+        "curr_paragraphs": 109,
+        "added": 33,
+        "removed": 38,
+        "modified": 26,
+        "unchanged": 50,
+        "churn_pct": 66.0
+      },
+      "added": [
+        {
+          "text": "In October 2025, the Company announced its intention to separate its Orthopaedics business. The Company intends to explore multiple paths to effect the planned separation with a targeted completion within 18 to 24 months after the initial announcement."
+        },
+        {
+          "text": "Sales by U.S. companies were $53.8 billion in 2025 and $50.3 billion in 2024. This represents increases of 6.9% in 2025 and 8.3% in 2024. In the fiscal year 2025, acquisitions and divestitures had a net positive impact of 2.0% on the U.S. sales growth primarily related to CAPLYTA and Shockwave. Sales by international companies were $40.4 billion in 2025 and $38.5 billion in 2024. This represents an increase of 5.0% in 2025, and a decrease of 0.5% in 2024. In fiscal 2025, acquisitions and divestitures had a net positive impact of 0.1% on the international operational* sales growth, primarily related to Shockwave. In the fiscal year 2025, the negative impact of the STELARA sales decline, due to biosimilar competition, was approximately 6.2%, 7.6% and 4.4% on worldwide, U.S. and international operational sales, respectively."
+        },
+        {
+          "text": "The five-year compound annual growth rates for worldwide, U.S. and international sales were 6.7%, 7.9% and 5.2%, respectively. The ten-year compound annual growth rates for worldwide, U.S. and international sales were 5.2%, 5.8% and 4.5%, respectively."
+        },
+        {
+          "text": "In 2025, sales by companies in Europe achieved growth of 6.5% as compared to the prior year, which included operational growth of 2.4% and a positive currency impact of 4.1%. Sales by companies in the Western Hemisphere, excluding the U.S., achieved growth of 3.4% as compared to the prior year, which included operational growth of 8.4%, and a negative currency impact of 5.0%. Sales by companies in the Asia-Pacific, Africa region achieved growth of 3.2% as compared to the prior year, including operational growth of 3.1% and a positive currency impact of 0.1%."
+        },
+        {
+          "text": "Innovative Medicine segment sales in 2025 were $60.4 billion, an increase of 6.0% from 2024, which included operational growth of 5.3% and a positive currency impact of 0.7%. U.S. sales were $36.3 billion, an increase of 7.0%. International sales were $24.1 billion, an increase of 4.6%, which included operational growth of 2.9% and a positive currency impact of 1.7%. In 2025, the net impact of acquisitions and divestitures on the worldwide Innovative Medicine segment operational sales growth was a positive 1.2%, related to CAPLYTA. In 2025, the negative impact of the STELARA sales decline, primarily due to biosimilar competition, was an approximate 10.4%, 12.3% and 7.9% on worldwide, U.S. and international Innovative Medicine segment operational sales, respectively."
+        },
+        {
+          "text": "Oncology products achieved sales of $25.4 billion in 2025, representing an increase of 22.1% as compared to the prior year. Strong sales of DARZALEX (daratumumab) were driven by continued share gains and market growth. Growth of ERLEADA (apalutamide) was primarily due to continued share gains and market growth partially offset by the impact of Medicare Part D redesign. Increased sales of CARVYKTI (ciltacabtagene autoleucel) were driven by continued share gains and capacity expansion. Additionally, sales from the ongoing launches and share gains of TECVAYLI (teclistamab-cqyv), TALVEY (talquetamab-tgvs) and RYBREVANT (amivantamab)/LAZCLUZE (lazertinib) contributed to the growth. Growth was partially offset by ZYTIGA (abiraterone acetate) due to loss of exclusivity and IMBRUVICA (ibrutinib) due to competitive pressures and the impact of Medicare Part D redesign."
+        },
+        {
+          "text": "Immunology products sales were $15.7 billion in 2025, a decline of 11.8% as compared to the prior year primarily due to the decline of STELARA (ustekinumab) sales driven by the impact of biosimilar competition and Medicare Part D redesign. The growth of TREMFYA (guselkumab) was due to share gains and market growth. The increase in SIMPONI/SIMPONI ARIA sales was primarily driven by the Merck, Sharp & Dohme return of rights in Europe in the fiscal fourth quarter of 2024. The increase in REMICADE (infliximab) sales was due to favorable patient mix, market growth and the Merck, Sharp & Dohme return of rights in Europe in the fiscal fourth quarter of 2024, partially offset by continued biosimilar competition."
+        },
+        {
+          "text": "Sales of STELARA in the United States were approximately $3.8 billion in fiscal 2025. Third parties have filed biologics license applications with the U.S. FDA, the European Medicines Agency, and other government authorities seeking approval to market biosimilar versions of STELARA around the globe. The Company expects continued launches of biosimilar versions of STELARA globally which will continue to negatively impact the Company’s sales of STELARA."
+        },
+        {
+          "text": "At least two biosimilars are pursuing regulatory approval for a SIMPONI biosimilar in the United States, which would likely result in a significant reduction in future sales."
+        },
+        {
+          "text": "Neuroscience products, which include sales of CAPLYTA (lumateperone) acquired with the Intra-Cellular Therapies (Intra-Cellular) acquisition on April 2, 2025, achieved sales of $7.8 billion in 2025, representing an increase of 10.1% as compared to the prior year. Growth of SPRAVATO (esketamine) was driven by continued increased physician and patient demand. Growth was partially offset by the sales decline of INVEGA SUSTENNA / XEPLION / INVEGA TRINZA / TREVICTA primarily due to the impact of Medicare Part D redesign."
+        },
+        {
+          "text": "Pulmonary Hypertension products achieved sales of $4.4 billion, representing an increase of 3.6% as compared to the prior year. Sales growth of OPSUMIT (macitentan)/OPSYNVI (macitentan/tadalafil) was driven by share gains and market growth partially offset by the impact of Medicare Part D redesign and UPTRAVI (selexipag) was driven by market growth partially offset by the impact of Medicare Part D redesign. The Company expects generic competition for OPSUMIT in 2026, which would likely result in a significant reduction in future sales."
+        },
+        {
+          "text": "Cardiovascular/Metabolism/Other products achieved sales were $3.8 billion, representing an increase of 6.1% as compared to the prior year. The growth of XARELTO (rivaroxaban) sales was primarily driven by the impact of Medicare Part D redesign and market growth partially offset by continued share loss."
+        },
+        {
+          "text": "AKEEGA (niraparib/abiraterone) | Treatment of patients with M1 Metastatic Castration-Sensitive Prostate Cancer (AMPLITUDE) | • | •"
+        },
+        {
+          "text": "The MedTech segment sales in 2025 were $33.8 billion, an increase of 6.1% from 2024, which included operational growth of 5.4% and a positive currency impact of 0.7%. U.S. sales were $17.4 billion, an increase of 6.6% as compared to the prior year. International sales were $16.4 billion, an increase of 5.5% as compared to the prior year, which included operational growth of 4.1% and a positive currency impact of 1.4%. In 2025, the net impact of acquisitions and divestitures on the MedTech segment worldwide operational sales growth was a positive 1.1% primarily related to the Shockwave acquisition."
+        },
+        {
+          "text": "The Surgery franchise achieved sales of $10.1 billion in 2025, representing an increase of 3.0% from 2024. Growth in Advanced Surgery was primarily due to the strength of the portfolio and commercial execution in Biosurgery as well as new products in Endocutters. This was partially offset by China volume-based procurement across all platforms and competitive pressures in Energy and Endocutters. Growth in General Surgery was primarily driven by technology penetration and upgrades within the differentiated Wound Closure portfolio. This growth was partially offset by the impact from divestitures."
+        }
+      ],
+      "removed": [
+        {
+          "text": "Sales by U.S. companies were $50.3 billion in 2024 and $46.4 billion in 2023. This represents increases of 8.3% in 2024 and 10.6% in 2023. In the fiscal 2024, acquisitions and divestitures had a net positive impact of 0.7% on the U.S. operational sales growth. Sales by international companies were $38.5 billion in 2024 and $38.7 billion in 2023. This represents a decrease of 0.5% in 2024 and an increase of 1.9% in 2023. In fiscal 2024, acquisitions and divestitures had a net positive impact of 0.2% on the international operational sales growth. In fiscal 2024, the impact of the Covid-19 Vaccine sales decline on the international operational sales was a negative 2.6%."
+        },
+        {
+          "text": "The five-year compound annual growth rates for worldwide, U.S. and international sales were 5.4%, 6.8% and 3.8%, respectively. The ten-year compound annual growth rates for worldwide, U.S. and international sales were 4.0%, 5.4% and 2.5%, respectively."
+        },
+        {
+          "text": "In 2024, sales by companies in Europe experienced a decline of 1.0% as compared to the prior year, which included an operational decline of 0.6% and a negative currency impact of 0.4%. In fiscal 2024, the net impact of the Covid-19 Vaccine on the European regions change in operational sales was a negative 4.7%. Sales by companies in the Western Hemisphere, excluding the U.S., achieved growth of 3.6% as compared to the prior year, which included operational growth of 20.4%, and a negative currency impact of 16.8%. Sales by companies in the Asia-Pacific, Africa region experienced a decline of 1.2% as compared to the prior year, including operational growth of 2.3% offset by a negative currency impact of 3.5%."
+        },
+        {
+          "text": "Innovative Medicine segment sales in 2024 were $57.0 billion, an increase of 4.0% from 2023, which included operational growth of 5.7% and a negative currency impact of 1.7%. U.S. sales were $34.0 billion, an increase of 9.0%. International sales were $23.0 billion, a decrease of 2.5%, which included operational growth of 1.3% offset by a negative currency impact of 3.8%. In 2024, acquisitions and divestitures had a net negative impact of 0.1% on the operational sales growth of the worldwide Innovative Medicine segment. In fiscal 2024, the net impact of the Covid-19 Vaccine on the total Innovative Medicine and International change in operational sales was a negative 1.8% and 4.2%, respectively."
+        },
+        {
+          "text": "Immunology products sales were $17.8 billion in 2024, representing a decrease of 1.2% as compared to the prior year. The decline of STELARA (ustekinumab) sales was driven by share loss primarily due to European biosimilar entrants. Lower sales of REMICADE (infliximab) was due to continued biosimilar competition. The growth of TREMFYA (guselkumab) was due to market growth and share gains."
+        },
+        {
+          "text": "Sales of STELARA in the United States were approximately $6.7 billion in fiscal 2024. Third parties have filed abbreviated Biologics License Applications with the FDA seeking approval to market biosimilar versions of STELARA. The Company has settled certain litigation under the Biosimilar Price Competition and Innovation Act of 2009. According to patent settlement and license agreements, the Company expects continued launches of biosimilar versions of STELARA in Europe and the United States in 2025 which will impact the Company’s sales of STELARA."
+        },
+        {
+          "text": "Biosimilar versions of REMICADE have been introduced in the United States and certain markets outside the United States and additional competitors continue to enter the market. Continued infliximab biosimilar competition will result in a further reduction in sales of REMICADE."
+        },
+        {
+          "text": "Neuroscience products sales were $7.1 billion in 2024, representing a decrease of 0.4% as compared to the prior year primarily driven by a decline in Other Neuroscience. The decline was partially offset by the growth of SPRAVATO (esketamine) driven by the ongoing launch and increased physician and patient demand."
+        },
+        {
+          "text": "Oncology products achieved sales of $20.8 billion in 2024, representing an increase of 17.7% as compared to the prior year. Strong sales of DARZALEX (daratumumab) were driven by continued share gains and market growth. Growth of ERLEADA (apalutamide) was primarily due to continued share gains and market growth. Sales of CARVYKTI (ciltacabtagene autoleucel) were driven by continued share gains, capacity expansion and manufacturing efficiencies. Additionally, sales from the ongoing launches of TECVAYLI (teclistamab-cqyv), TALVEY (talquetamab-tgvs) and RYBREVANT (amivantamab), included in Other Oncology, contributed to the growth. Growth was partially offset by ZYTIGA (abiraterone acetate) due to loss of exclusivity and IMBRUVICA (ibrutinib) due to global competitive pressures."
+        },
+        {
+          "text": "Pulmonary Hypertension products sales were $4.3 billion, representing an increase of 12.3% as compared to the prior year. Sales growth of both OPSUMIT (macitentan) and UPTRAVI (selexipag) was driven by market growth and share gains. Growth in Other Pulmonary Hypertension was driven by OPSYNVI (macitentan/tadalafil)."
+        },
+        {
+          "text": "Cardiovascular/Metabolism/Other products sales were $3.6 billion, a decline of 3.0% as compared to the prior year driven by declines in Other."
+        },
+        {
+          "text": "BALVERSA (erdafitinib) | Treatment of Patients with Locally Advanced or Metastatic Urothelial Carcinoma and Selected Fibroblast Growth Factor Receptor Gene Alterations (THOR) | • | •"
+        },
+        {
+          "text": "CARVYKTI (ciltacabtagene autoleucel) | Treatment for Relapsed and Refactor multiple myeloma with 1-3 PL (CARTITUDE-4) | • | •"
+        },
+        {
+          "text": "RYBREVANT (amivantamab) | In Combination with Chemotherapy for the First-Line Treatment of Adult Patients with Advanced Non-Small Cell Lung Cancer with Activating EGFR Exon 20 Insertion Mutations (PAPILLON) | • | •"
+        },
+        {
+          "text": "The MedTech segment sales in 2024 were $31.9 billion, an increase of 4.8% from 2023, which included operational growth of 6.2% and a negative currency impact of 1.4%. U.S. sales were $16.3 billion, an increase of 6.9% as compared to the prior year. International sales were $15.5 billion, an increase of 2.6% as compared to the prior year, which included operational growth of 5.4% and a negative currency impact of 2.8%. In 2024, the net impact of acquisitions and divestitures on the MedTech segment worldwide operational sales growth was a positive 1.5% primarily related to the Shockwave acquisition."
+        }
+      ],
+      "modified": [
+        {
+          "similarity": 0.479,
+          "before": "Provision for Taxes on Income: The worldwide effective income tax rate from continuing operations was 15.7% in 2024 and 11.5% in 2023. For discussion related to the fiscal year 2024 provision for taxes refer to Note 8 to the Consolidated Financial Statements.",
+          "after": "Provision for Taxes on Income: The worldwide effective income tax rate from continuing operations was 17.7% in 2025 and 15.7% in 2024. For discussion related to the fiscal year 2025 provision for taxes refer to Note 8 to the Consolidated Financial Statements.",
+          "segments": [
+            [
+              "eq",
+              "Provision for Taxes on Income: The worldwide effective income tax rate from continuing operations was"
+            ],
+            [
+              "ins",
+              "17.7% in 2025 and"
+            ],
+            [
+              "eq",
+              "15.7% in"
+            ],
+            [
+              "del",
+              "2024 and 11.5% in 2023."
+            ],
+            [
+              "ins",
+              "2024."
+            ],
+            [
+              "eq",
+              "For discussion related to the fiscal year"
+            ],
+            [
+              "del",
+              "2024"
+            ],
+            [
+              "ins",
+              "2025"
+            ],
+            [
+              "eq",
+              "provision for taxes refer to Note 8 to the Consolidated Financial Statements."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.485,
+          "before": "In 2024, the Company utilized three wholesalers distributing products for both segments that represented approximately 20.5%, 15.6% and 12.3% of the total gross revenues. In 2023, the Company had three wholesalers distributing products for both segments that represented approximately 18.2%, 15.1% and 14.2% of the total gross revenues.",
+          "after": "In 2025, the Company utilized three wholesalers distributing products for both segments that represented approximately 21.8%, 15.5% and 11.1% of the total gross revenues. In 2024, the Company had three wholesalers distributing products for both segments that represented approximately 20.5%, 15.6% and 12.3% of the total gross revenues.",
+          "segments": [
+            [
+              "ins",
+              "In 2025, the Company utilized three wholesalers distributing products for both segments that represented approximately 21.8%, 15.5% and 11.1% of the total gross revenues."
+            ],
+            [
+              "eq",
+              "In 2024, the Company"
+            ],
+            [
+              "del",
+              "utilized"
+            ],
+            [
+              "ins",
+              "had"
+            ],
+            [
+              "eq",
+              "three wholesalers distributing products for both segments that represented approximately 20.5%, 15.6% and 12.3% of the total gross revenues."
+            ],
+            [
+              "del",
+              "In 2023, the Company had three wholesalers distributing products for both segments that represented approximately 18.2%, 15.1% and 14.2% of the total gross revenues."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.491,
+          "before": "The Company has recorded deferred tax liabilities on all undistributed earnings prior to December 31, 2017 from its international subsidiaries. The Company has not provided deferred taxes on the undistributed earnings subsequent to January 1, 2018 from certain international subsidiaries where the earnings are considered to be indefinitely reinvested. The Company intends to continue to reinvest these earnings in those international operations. If the Company decides at a later date to repatriate these earnings to the U.S., the Company would be required to provide for the net tax effects on these amounts. The Company estimates that the tax effect of this repatriation would be approximately $0.5 billion under currently enacted tax laws and regulations and at current currency exchange rates. This amount does not include the possible benefit of U.S. foreign tax credits, which may substantially offset this cost.",
+          "after": "The Company has not provided deferred taxes on the undistributed earnings on certain international subsidiaries where the earnings are considered to be indefinitely reinvested. The Company intends to continue to reinvest these earnings in those international operations. If the Company decides at a later date to repatriate these earnings to the U.S., the Company would be required to record the net tax effects on these amounts. The Company estimates that the tax effect of this repatriation would be approximately $0.6 billion under currently enacted tax laws and regulations and at current currency exchange rates. This amount does not include the possible benefit of U.S. foreign tax credits, which may substantially offset this cost.",
+          "segments": [
+            [
+              "del",
+              "The Company has recorded deferred tax liabilities on all undistributed earnings prior to December 31, 2017 from its international subsidiaries."
+            ],
+            [
+              "eq",
+              "The Company has not provided deferred taxes on the undistributed earnings"
+            ],
+            [
+              "del",
+              "subsequent to January 1, 2018 from"
+            ],
+            [
+              "ins",
+              "on"
+            ],
+            [
+              "eq",
+              "certain international subsidiaries where the earnings are considered to be indefinitely reinvested. The Company intends to continue to reinvest these earnings in those international operations. If the Company decides at a later date to repatriate these earnings to the U.S., the Company would be required to"
+            ],
+            [
+              "del",
+              "provide for"
+            ],
+            [
+              "ins",
+              "record"
+            ],
+            [
+              "eq",
+              "the net tax effects on these amounts. The Company estimates that the tax effect of this repatriation would be approximately"
+            ],
+            [
+              "del",
+              "$0.5"
+            ],
+            [
+              "ins",
+              "$0.6"
+            ],
+            [
+              "eq",
+              "billion under currently enacted tax laws and regulations and at current currency exchange rates. This amount does not include the possible benefit of U.S. foreign tax credits, which may substantially offset this cost."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.497,
+          "before": "(3)The fiscal year 2024 includes the loss of $0.4 billion on the completion of the debt for equity exchange of the retained stake in Kenvue. The fiscal year 2023 includes $0.4 billion related to the unfavorable change in the fair value of the remaining stake in Kenvue and $0.4 billion related to the partial impairment of Idorsia convertible debt and the change in the fair value of the Idorsia equity securities held.",
+          "after": "(2)The fiscal year 2024 includes the loss of $0.4 billion on the completion of the debt for equity exchange of the retained stake in Kenvue.",
+          "segments": [
+            [
+              "del",
+              "(3)The"
+            ],
+            [
+              "ins",
+              "(2)The"
+            ],
+            [
+              "eq",
+              "fiscal year 2024 includes the loss of $0.4 billion on the completion of the debt for equity exchange of the retained stake in Kenvue."
+            ],
+            [
+              "del",
+              "The fiscal year 2023 includes $0.4 billion related to the unfavorable change in the fair value of the remaining stake in Kenvue and $0.4 billion related to the partial impairment of Idorsia convertible debt and the change in the fair value of the Idorsia equity securities held."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.572,
+          "before": "On December 15, 2022, the European Union (EU) Member States formally adopted the EU’s Pillar Two Directive, which generally provides for a minimum effective tax rate of 15%, as established by the Organization for Economic Co-operation and Development (OECD) Pillar Two Framework that was supported by over 130 countries worldwide. Several EU and non-EU countries have enacted Pillar Two legislation with an initial effective date of January 1, 2024, with other aspects of the law effective in 2025 or later. In the fiscal year 2024, the net impact of Pillar Two legislation was less than 1.0% to the Company’s effective tax rate. While countries continue to enact new provisions or issue new regulations, based on current guidance, the Company expects the net impact of Pillar Two in fiscal year 2025 to be up to 1.0% to the Company’s effective tax rate.",
+          "after": "On December 15, 2022, the European Union (EU) Member States formally adopted the EU’s Pillar Two Directive, which generally provides for a minimum effective tax rate of 15%, as established by the Organization for Economic Co-operation and Development (OECD) Pillar Two Framework that was supported by over 130 countries worldwide. Several EU and non-EU countries have enacted Pillar Two legislation with an initial effective date of January 1, 2024, with other aspects of the law effective in 2025 or later. While countries continue to enact new provisions or issue new regulations this could have an impact to the Company’s effective tax rate. The Company will continue to monitor further developments to determine any potential impact in the countries in which we operate, such as the recently issued administrative guidance on the side-by-side system that will fully exclude U.S. parented groups from certain provisions of the Pillar Two Framework.",
+          "segments": [
+            [
+              "eq",
+              "On December 15, 2022, the European Union (EU) Member States formally adopted the EU’s Pillar Two Directive, which generally provides for a minimum effective tax rate of 15%, as established by the Organization for Economic Co-operation and Development (OECD) Pillar Two Framework that was supported by over 130 countries worldwide. Several EU and non-EU countries have enacted Pillar Two legislation with an initial effective date of January 1, 2024, with other aspects of the law effective in 2025 or later."
+            ],
+            [
+              "del",
+              "In the fiscal year 2024, the net impact of Pillar Two legislation was less than 1.0% to the Company’s effective tax rate."
+            ],
+            [
+              "eq",
+              "While countries continue to enact new provisions or issue new"
+            ],
+            [
+              "del",
+              "regulations, based on current guidance, the Company expects the net"
+            ],
+            [
+              "ins",
+              "regulations this could have an"
+            ],
+            [
+              "eq",
+              "impact"
+            ],
+            [
+              "del",
+              "of Pillar Two in fiscal year 2025 to be up to 1.0%"
+            ],
+            [
+              "eq",
+              "to the Company’s effective tax rate."
+            ],
+            [
+              "ins",
+              "The Company will continue to monitor further developments to determine any potential impact in the countries in which we operate, such as the recently issued administrative guidance on the side-by-side system that will fully exclude U.S. parented groups from certain provisions of the Pillar Two Framework."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.59,
+          "before": "Infectious disease products sales were $3.4 billion in 2024, a decline of 23.1% as compared to the prior year primarily driven by a decline in COVID-19 vaccine revenue.",
+          "after": "Infectious disease products sales were $3.2 billion in 2025, a decline of 4.6% as compared to the prior year primarily driven by declines across the portfolio including COVID-19 vaccine revenue in Other Infectious Diseases. The decline was partially offset by growth of EDURANT/rilpivirine.",
+          "segments": [
+            [
+              "eq",
+              "Infectious disease products sales were"
+            ],
+            [
+              "del",
+              "$3.4"
+            ],
+            [
+              "ins",
+              "$3.2"
+            ],
+            [
+              "eq",
+              "billion in"
+            ],
+            [
+              "del",
+              "2024,"
+            ],
+            [
+              "ins",
+              "2025,"
+            ],
+            [
+              "eq",
+              "a decline of"
+            ],
+            [
+              "del",
+              "23.1%"
+            ],
+            [
+              "ins",
+              "4.6%"
+            ],
+            [
+              "eq",
+              "as compared to the prior year primarily driven by"
+            ],
+            [
+              "del",
+              "a decline in"
+            ],
+            [
+              "ins",
+              "declines across the portfolio including"
+            ],
+            [
+              "eq",
+              "COVID-19 vaccine"
+            ],
+            [
+              "del",
+              "revenue."
+            ],
+            [
+              "ins",
+              "revenue in Other Infectious Diseases. The decline was partially offset by growth of EDURANT/rilpivirine."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.606,
+          "before": "•Acquired in-process research and development expense of $1.25 billion to secure the global rights to the NM26 bispecific antibody",
+          "after": "•Acquired in-process research & development expense of $0.5 billion from the V-Wave acquisition and a Laminar milestone of $0.3 billion in the MedTech business in 2024",
+          "segments": [
+            [
+              "eq",
+              "•Acquired in-process research"
+            ],
+            [
+              "del",
+              "and"
+            ],
+            [
+              "ins",
+              "&"
+            ],
+            [
+              "eq",
+              "development expense of"
+            ],
+            [
+              "del",
+              "$1.25"
+            ],
+            [
+              "ins",
+              "$0.5"
+            ],
+            [
+              "eq",
+              "billion"
+            ],
+            [
+              "del",
+              "to secure"
+            ],
+            [
+              "ins",
+              "from"
+            ],
+            [
+              "eq",
+              "the"
+            ],
+            [
+              "del",
+              "global rights to"
+            ],
+            [
+              "ins",
+              "V-Wave acquisition and a Laminar milestone of $0.3 billion in"
+            ],
+            [
+              "eq",
+              "the"
+            ],
+            [
+              "del",
+              "NM26 bispecific antibody"
+            ],
+            [
+              "ins",
+              "MedTech business in 2024"
+            ]
+          ]
+        },
+        {
+          "similarity": 0.611,
+          "before": "The net impact of acquisitions and divestitures on the worldwide sales growth was a positive impact of 0.5% in 2024 and a positive impact of 1.5% in 2023.",
+          "after": "The net impact of acquisitions and divestitures on the worldwide sales growth was a positive impact of 1.1% in 2025, primarily related to CAPLYTA and Shockwave and a positive impact of 0.5% in 2024 primarily related to Shockwave.",
+          "segments": [
+            [
+              "eq",
+              "The net impact of acquisitions and divestitures on the worldwide sales growth was a positive impact of"
+            ],
+            [
+              "del",
+              "0.5%"
+            ],
+            [
+              "ins",
+              "1.1%"
+            ],
+            [
+              "eq",
+              "in"
+            ],
+            [
+              "del",
+              "2024"
+            ],
+            [
+              "ins",
+              "2025, primarily related to CAPLYTA and Shockwave"
+            ],
+            [
+              "eq",
+              "and a positive impact of"
+            ],
+            [
+              "del",
+              "1.5%"
+            ],
+            [
+              "ins",
+              "0.5%"
+            ],
+            [
+              "eq",
+              "in"
+            ],
+            [
+              "del",
+              "2023."
+            ],
+            [
+              "ins",
+              "2024 primarily related to Shockwave."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.622,
+          "before": "•Acquisition and integration related costs of $1.0 billion in 2024 (primarily related to the Shockwave acquisition) versus $0.2 billion in 2023 related to Abiomed",
+          "after": "•Acquisition, integration and divestiture related net expense of $0.4 billion in 2025 primarily related to Intra-Cellular and Halda Therapeutics and $0.1 billion in 2024",
+          "segments": [
+            [
+              "del",
+              "•Acquisition"
+            ],
+            [
+              "ins",
+              "•Acquisition, integration"
+            ],
+            [
+              "eq",
+              "and"
+            ],
+            [
+              "del",
+              "integration"
+            ],
+            [
+              "ins",
+              "divestiture"
+            ],
+            [
+              "eq",
+              "related"
+            ],
+            [
+              "del",
+              "costs"
+            ],
+            [
+              "ins",
+              "net expense"
+            ],
+            [
+              "eq",
+              "of"
+            ],
+            [
+              "del",
+              "$1.0"
+            ],
+            [
+              "ins",
+              "$0.4 billion in 2025 primarily related to Intra-Cellular and Halda Therapeutics and $0.1"
+            ],
+            [
+              "eq",
+              "billion in 2024"
+            ],
+            [
+              "del",
+              "(primarily related to the Shockwave acquisition) versus $0.2 billion in 2023 related to Abiomed"
+            ]
+          ]
+        },
+        {
+          "similarity": 0.626,
+          "before": "•Litigation expense of $0.4 billion in 2024, primarily related to Risperdal Gynecomastia, versus favorable litigation related items of $0.1 billion in 2023",
+          "after": "•Litigation income of $0.1 billion in 2025 versus expense of $0.4 billion in 2024, primarily related to Risperdal Gynecomastia",
+          "segments": [
+            [
+              "eq",
+              "•Litigation"
+            ],
+            [
+              "ins",
+              "income of $0.1 billion in 2025 versus"
+            ],
+            [
+              "eq",
+              "expense of $0.4 billion in 2024, primarily related to Risperdal"
+            ],
+            [
+              "del",
+              "Gynecomastia, versus favorable litigation related items of $0.1 billion in 2023"
+            ],
+            [
+              "ins",
+              "Gynecomastia"
+            ]
+          ]
+        },
+        {
+          "similarity": 0.654,
+          "before": "(2)Amounts not allocated to segments include interest (income) expense and general corporate (income) expense. The fiscal years 2024 and 2023 include charges for talc matters of approximately $5.1 billion and $7.0 billion, respectively. The fiscal 2024 includes a loss of approximately $0.4 billion related to the debt to equity exchange of the Company's remaining shares of Kenvue Common Stock. The fiscal year 2023 includes an approximately $0.4 billion unfavorable change in the fair value of the retained stake in Kenvue.",
+          "after": "(2)Amounts not allocated to segments include interest (income) expense and general corporate (income) expense. The fiscal year 2025 includes the reversal of approximately $7.0 billion, a significant portion of the previously accrued talc reserve. The fiscal year 2024 includes charges for talc matters of approximately $5.1 billion and a loss of approximately $0.4 billion related to the debt to equity exchange of the Company's remaining shares of Kenvue Common Stock.",
+          "segments": [
+            [
+              "eq",
+              "(2)Amounts not allocated to segments include interest (income) expense and general corporate (income) expense. The fiscal"
+            ],
+            [
+              "del",
+              "years"
+            ],
+            [
+              "ins",
+              "year 2025 includes the reversal of approximately $7.0 billion, a significant portion of the previously accrued talc reserve. The fiscal year"
+            ],
+            [
+              "eq",
+              "2024"
+            ],
+            [
+              "del",
+              "and 2023 include"
+            ],
+            [
+              "ins",
+              "includes"
+            ],
+            [
+              "eq",
+              "charges for talc matters of approximately $5.1 billion and"
+            ],
+            [
+              "del",
+              "$7.0 billion, respectively. The fiscal 2024 includes"
+            ],
+            [
+              "eq",
+              "a loss of approximately $0.4 billion related to the debt to equity exchange of the Company's remaining shares of Kenvue Common Stock."
+            ],
+            [
+              "del",
+              "The fiscal year 2023 includes an approximately $0.4 billion unfavorable change in the fair value of the retained stake in Kenvue."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.678,
+          "before": "•The fair value Inventory step-up of $0.4 billion related to the business combination accounting associated with Shockwave",
+          "after": "•Non-recurring, acquisition related fair value Inventory step-up of $0.1 billion in 2025 versus $0.4 billion in 2024 related to the business combination accounting associated with the Shockwave acquisition in the MedTech business",
+          "segments": [
+            [
+              "del",
+              "•The"
+            ],
+            [
+              "ins",
+              "•Non-recurring, acquisition related"
+            ],
+            [
+              "eq",
+              "fair value Inventory step-up of"
+            ],
+            [
+              "ins",
+              "$0.1 billion in 2025 versus"
+            ],
+            [
+              "eq",
+              "$0.4 billion"
+            ],
+            [
+              "ins",
+              "in 2024"
+            ],
+            [
+              "eq",
+              "related to the business combination accounting associated with"
+            ],
+            [
+              "ins",
+              "the"
+            ],
+            [
+              "eq",
+              "Shockwave"
+            ],
+            [
+              "ins",
+              "acquisition in the MedTech business"
+            ]
+          ]
+        },
+        {
+          "similarity": 0.732,
+          "before": "Income Taxes: Income taxes are recorded based on amounts refundable or payable for the current year and include the results of any difference between U.S. GAAP accounting and tax reporting, recorded as deferred tax assets or liabilities. The Company estimates deferred tax assets and liabilities based on enacted tax regulations and rates. Future changes in tax laws and rates may affect recorded deferred tax assets and liabilities.",
+          "after": "Income Taxes: Income taxes are recorded based on amounts refundable or payable for the current year and include the results of any difference between U.S. GAAP accounting and tax reporting, recorded as deferred tax assets or liabilities. The Company estimates deferred tax assets and liabilities based on enacted tax law and rates. Future changes in tax laws and rates may affect recorded deferred tax assets and liabilities in the future.",
+          "segments": [
+            [
+              "eq",
+              "Income Taxes: Income taxes are recorded based on amounts refundable or payable for the current year and include the results of any difference between U.S. GAAP accounting and tax reporting, recorded as deferred tax assets or liabilities. The Company estimates deferred tax assets and liabilities based on enacted tax"
+            ],
+            [
+              "del",
+              "regulations"
+            ],
+            [
+              "ins",
+              "law"
+            ],
+            [
+              "eq",
+              "and rates. Future changes in tax laws and rates may affect recorded deferred tax assets and"
+            ],
+            [
+              "del",
+              "liabilities."
+            ],
+            [
+              "ins",
+              "liabilities in the future."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.736,
+          "before": "(1)Includes reserve for customer rebates of $187 million at December 29, 2024 and $165 million at December 31, 2023, recorded as a contra asset.",
+          "after": "(1)Includes reserve for customer rebates of $262 million at December 28, 2025 and $187 million at December 29, 2024, recorded as a contra asset.",
+          "segments": [
+            [
+              "eq",
+              "(1)Includes reserve for customer rebates of"
+            ],
+            [
+              "ins",
+              "$262 million at December 28, 2025 and"
+            ],
+            [
+              "eq",
+              "$187 million at December 29,"
+            ],
+            [
+              "del",
+              "2024 and $165 million at December 31, 2023,"
+            ],
+            [
+              "ins",
+              "2024,"
+            ],
+            [
+              "eq",
+              "recorded as a contra asset."
+            ]
+          ]
+        },
+        {
+          "similarity": 0.736,
+          "before": "(1)Includes reserve for customer rebates of $704 million at December 29, 2024 and $740 million at December 31, 2023, recorded as a contra asset.",
+          "after": "(1)Includes reserve for customer rebates of $767 million at December 28, 2025 and $704 million at December 29, 2024, recorded as a contra asset.",
+          "segments": [
+            [
+              "eq",
+              "(1)Includes reserve for customer rebates of"
+            ],
+            [
+              "ins",
+              "$767 million at December 28, 2025 and"
+            ],
+            [
+              "eq",
+              "$704 million at December 29,"
+            ],
+            [
+              "del",
+              "2024 and $740 million at December 31, 2023,"
+            ],
+            [
+              "ins",
+              "2024,"
+            ],
+            [
+              "eq",
+              "recorded as a contra asset."
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

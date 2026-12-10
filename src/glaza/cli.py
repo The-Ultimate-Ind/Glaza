@@ -12,8 +12,13 @@ from pathlib import Path
 
 import pandas as pd
 
-from . import llm_runner
-from .cache import add_ticker, cache_status, remove_ticker
+from . import insiders, llm_runner, market, quarterly, risk_diff, screener_data
+from .cache import (
+    add_ticker,
+    backfill_historical_scores,
+    cache_status,
+    remove_ticker,
+)
 from .config import ROOT, load_config, load_tag_map
 from .export import export_all
 from .fetch import SecClient
@@ -319,6 +324,7 @@ def cmd_score(args) -> int:
         for t in tickers:
             build_output(t, paths)
         write_web_measures()
+        screener_data.build_screener(cfg)
         print(f"{len(tickers)} files valid against the schema and saved in output/")
     elif cmd == "report":
         c = coverage(tickers)
@@ -346,6 +352,9 @@ def cmd_score(args) -> int:
         except llm_runner.BudgetError as exc:
             print("BLOCKED:", exc)
             return 2
+    elif cmd == "backfill":
+        res = backfill_historical_scores(cfg, paths, tickers=args.tickers)
+        print(json.dumps(res, indent=1))
     return 0
 
 
@@ -393,6 +402,48 @@ def cmd_query(args) -> int:
 
 def cmd_serve(args) -> int:
     serve_site(port=args.port, read_only=args.read_only)
+    return 0
+
+
+def cmd_market(args) -> int:
+    cfg = load_config()
+    res = market.refresh_all_market(cfg, tickers=args.tickers, refresh=args.refresh)
+    screener_data.build_screener(cfg)
+    print(f"Market quotes: {len(res['companies'])} updated, {len(res['errors'])} errors")
+    return 0
+
+
+def cmd_quarterly(args) -> int:
+    cfg = load_config()
+    res = quarterly.export_all_quarterly(cfg, tickers=args.tickers)
+    screener_data.build_screener(cfg)
+    print(f"Quarterly 10-Q: {res['companies_exported']} companies exported")
+    return 0
+
+
+def cmd_insiders(args) -> int:
+    cfg = load_config()
+    res = insiders.export_all_insiders(cfg, tickers=args.tickers)
+    screener_data.build_screener(cfg)
+    print(
+        f"Form 4 insiders: {res['companies_exported']} companies exported "
+        f"({res['xml_fetched']} XML filings parsed)"
+    )
+    return 0
+
+
+def cmd_diff(args) -> int:
+    cfg = load_config()
+    res = risk_diff.export_all_diffs(cfg, Paths(), tickers=args.tickers)
+    screener_data.build_screener(cfg)
+    print(f"YoY 10-K diffs: {res['companies_diffed']} companies exported")
+    return 0
+
+
+def cmd_screener_build(_args) -> int:
+    cfg = load_config()
+    res = screener_data.build_screener(cfg)
+    print(f"Screener dataset: {res['count']} companies saved to web/data/screener.json")
     return 0
 
 
@@ -464,6 +515,8 @@ def build_parser() -> argparse.ArgumentParser:
         sc_sub.add_parser(name)
     p = sc_sub.add_parser("run-api")
     p.add_argument("-n", type=int, default=1)
+    p = sc_sub.add_parser("backfill")
+    p.add_argument("--tickers", nargs="*")
     sc.set_defaults(func=cmd_score)
 
     p = sub.add_parser("update", help="Check EDGAR for new 10-Ks and 10-K/A amendments")
@@ -486,6 +539,26 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--port", type=int, default=8000)
     p.add_argument("--read-only", action="store_true")
     p.set_defaults(func=cmd_serve)
+
+    p = sub.add_parser("market", help="Fetch & cache yfinance quotes, 1Y history & multiples")
+    p.add_argument("--tickers", nargs="*")
+    p.add_argument("--refresh", action="store_true")
+    p.set_defaults(func=cmd_market)
+
+    p = sub.add_parser("quarterly", help="Export 8-quarter 10-Q XBRL series per company")
+    p.add_argument("--tickers", nargs="*")
+    p.set_defaults(func=cmd_quarterly)
+
+    p = sub.add_parser("insiders", help="Parse SEC Form 4 insider buying/selling activity")
+    p.add_argument("--tickers", nargs="*")
+    p.set_defaults(func=cmd_insiders)
+
+    p = sub.add_parser("diff", help="Compute YoY Item 1A & Item 7 10-K paragraph diffs")
+    p.add_argument("--tickers", nargs="*")
+    p.set_defaults(func=cmd_diff)
+
+    p = sub.add_parser("screener-build", help="Rebuild unified web/data/screener.json")
+    p.set_defaults(func=cmd_screener_build)
 
     return ap
 

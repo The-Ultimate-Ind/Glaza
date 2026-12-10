@@ -1353,7 +1353,823 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-10T06:47:27+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 8,
+            "summary": "P&G discloses an experienced CISO (>15 years) reporting to the CIO, Audit Committee updates at least three times yearly, phishing/tabletop exercises, third-party assessments, and an explicit no-material-impact statement. Lack of a named external cybersecurity framework such as NIST or ISO keeps it at 8 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "These updates occur at least three times a year, with interim updates as needed.",
+                "char_start": 3527,
+                "char_end": 3607,
+                "context": {
+                  "before": "Governance",
+                  "paragraph": "The Company’s Board of Directors oversees cybersecurity risks consistent with its general risk oversight responsibility. The Audit Committee of the Board has specific responsibility for reviewing the status of the security of the Company’s electronic data processing information systems and the general security, including cybersecurity, of the Company’s people, assets and information systems. In support of this general oversight, the full Board reviews, at least annually, the most significant enterprise risks facing the Company, including cybersecurity risks, as identified in the Company’s Enterprise Risk Management program. This review, which includes key members of senior management, covers key risks from information security that have been identified and corresponding action plans. The Audit Committee also receives regular updates from the Company’s CIO and CISO about the Company’s information security and systems security programs and plans, including emerging trends and progress on overall enterprise cybersecurity programs and priorities. These updates occur at least three times a year, with interim updates as needed.",
+                  "after": "The Company’s management is responsible for implementing its strategic plans, including identifying, evaluating, managing and mitigating the risks inherent in them, such as cybersecurity risks. Within management, the Company’s CISO has specific responsibility for cybersecurity risk management, reporting to the CIO.",
+                  "quote_start_in_paragraph": 1059,
+                  "quote_end_in_paragraph": 1139
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "The Company’s CISO has over 15 years of experience in cybersecurity, information security and information risk management, including several years each in security engineering and in operations, as well as running incident response organizations.",
+                "char_start": 3925,
+                "char_end": 4171,
+                "context": {
+                  "before": "The Company’s management is responsible for implementing its strategic plans, including identifying, evaluating, managing and mitigating the risks inherent in them, such as cybersecurity risks. Within management, the Company’s CISO has specific responsibility for cybersecurity risk management, reporting to the CIO.",
+                  "paragraph": "The Company’s CISO has over 15 years of experience in cybersecurity, information security and information risk management, including several years each in security engineering and in operations, as well as running incident response organizations. The CISO's organization includes a dedicated team of centralized information security experts and a network of security professionals embedded in each business unit and function.",
+                  "after": "10 The Procter & Gamble Company",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 246
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "we have not identified any cybersecurity threats that have materially affected or are reasonably likely to materially affect our business strategy, results of our operations or financial condition.",
+                "char_start": 2042,
+                "char_end": 2239,
+                "context": {
+                  "before": "Cybersecurity reviews are embedded into the Company’s Third-Party Risk Management program. Generally under this program, third parties that process personal data or high-risk business data on behalf of the Company complete privacy and cybersecurity assessments on a risk basis, which may require such third parties to sign data processing agreements, comply with particular security controls or complete an additional security and privacy assessment.",
+                  "paragraph": "As a global company, we manage a variety of cybersecurity threats and cannot wholly eliminate the risk of adverse impacts from such incidents. However, as of the date of this Form 10-K, we have not identified any cybersecurity threats that have materially affected or are reasonably likely to materially affect our business strategy, results of our operations or financial condition. For additional information on the risks from cybersecurity threats that we have faced in the past and expect to continue to face in the future, please refer to the “Risk Factors” in Part I, Item 1A of this Form 10-K.",
+                  "after": "Governance",
+                  "quote_start_in_paragraph": 186,
+                  "quote_end_in_paragraph": 383
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:27+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 8,
+            "summary": "P&G details a 2040 net-zero ambition and Climate Transition Action Plan informed by GRI and TCFD, workforce diversity figures (42% women globally, 32% U.S. multicultural), and board committee oversight. Absence of specific dated interim emissions results in the 10-K keeps it from 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Our Climate Transition Action Plan outlines the Company’s ongoing efforts toward reducing greenhouse gas emissions across scopes 1 and 2 and elements of scope 3.",
+                "char_start": 12464,
+                "char_end": 12625,
+                "context": {
+                  "before": "Combined, this approach intends to positively impact the total environmental impact of the Company while driving market growth and value creation.",
+                  "paragraph": "In 2021, the Company announced a 2040 net zero ambition. Our Climate Transition Action Plan outlines the Company’s ongoing efforts toward reducing greenhouse gas emissions across scopes 1 and 2 and elements of scope 3. The Company has also declared ambitions towards purchasing renewable electricity for our operations, reducing intensity of virgin petroleum-based plastic in packaging, designing more consumer packaging to be recyclable or reusable, responsible sourcing of key forest-based commodities, improving efficiency of water usage in our operations and driving a global portfolio of water restoration projects in key water basins. While we have met or exceeded some of the goals and are making significant progress against others, scalable infrastructure and cost-effective solutions are not yet available to us to fully deliver against some of our stated ambitions.",
+                  "after": "Sustainability related disclosures included in this Annual Report, our Proxy Statement and our sustainability reports are informed by standards and guidelines such as the Global Reporting Initiative (GRI) and the Task Force on Climate-related Financial Disclosures (TCFD). The “materiality” thresholds in those standards and guidelines may differ from the concept of “materiality” for purposes of the federal securities laws and disclosures required by the Commission’s rules in this Annual Report. References to our sustainability reports and website are for informational purposes only and neither the sustainability reports nor the other information on our website is incorporated by reference into this Annual Report on Form 10-K. Additional detailed information on our sustainability efforts can be found on our website at https://pginvestor.com/esg.",
+                  "quote_start_in_paragraph": 57,
+                  "quote_end_in_paragraph": 218
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "While we have met or exceeded some of the goals and are making significant progress against others",
+                "char_start": 13048,
+                "char_end": 13146,
+                "context": {
+                  "before": "Combined, this approach intends to positively impact the total environmental impact of the Company while driving market growth and value creation.",
+                  "paragraph": "In 2021, the Company announced a 2040 net zero ambition. Our Climate Transition Action Plan outlines the Company’s ongoing efforts toward reducing greenhouse gas emissions across scopes 1 and 2 and elements of scope 3. The Company has also declared ambitions towards purchasing renewable electricity for our operations, reducing intensity of virgin petroleum-based plastic in packaging, designing more consumer packaging to be recyclable or reusable, responsible sourcing of key forest-based commodities, improving efficiency of water usage in our operations and driving a global portfolio of water restoration projects in key water basins. While we have met or exceeded some of the goals and are making significant progress against others, scalable infrastructure and cost-effective solutions are not yet available to us to fully deliver against some of our stated ambitions.",
+                  "after": "Sustainability related disclosures included in this Annual Report, our Proxy Statement and our sustainability reports are informed by standards and guidelines such as the Global Reporting Initiative (GRI) and the Task Force on Climate-related Financial Disclosures (TCFD). The “materiality” thresholds in those standards and guidelines may differ from the concept of “materiality” for purposes of the federal securities laws and disclosures required by the Commission’s rules in this Annual Report. References to our sustainability reports and website are for informational purposes only and neither the sustainability reports nor the other information on our website is incorporated by reference into this Annual Report on Form 10-K. Additional detailed information on our sustainability efforts can be found on our website at https://pginvestor.com/esg.",
+                  "quote_start_in_paragraph": 641,
+                  "quote_end_in_paragraph": 739
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "42% of our global employees are women and 32% of our U.S. employees identify as multicultural.",
+                "char_start": 9541,
+                "char_end": 9635,
+                "context": {
+                  "before": "Employees",
+                  "paragraph": "As of June 30, 2025, the Company had approximately 109,000 employees, an increase of 2% versus the prior year due to business growth. The total number of employees is an estimate of total Company employees excluding interns, co-ops, contractors and employees of joint ventures. 49% of our employees are in manufacturing roles and 28% of our employees are located in the United States. 42% of our global employees are women and 32% of our U.S. employees identify as multicultural.",
+                  "after": "Training and Development",
+                  "quote_start_in_paragraph": 385,
+                  "quote_end_in_paragraph": 479
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:27+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 6,
+            "summary": "P&G faces ordinary CPG climate exposures including extreme weather supply disruption, plastic/packaging perception risks, and expanding environmental reporting mandates. Management expects current environmental compliance expenditures not to be material in FY2026 and treats sustainability as an innovation driver, fitting 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "increasing severity or frequency of extreme weather events due to climate change or otherwise, acts of war or terrorism, disease outbreaks or other external factors over which we have no control",
+                "char_start": 12107,
+                "char_end": 12301,
+                "context": {
+                  "before": "Our business results depend on our ability to manage disruptions in our global supply chain.",
+                  "paragraph": "Our ability to meet our customers’ needs and achieve cost targets depends on our ability to maintain key manufacturing and supply arrangements, including execution of supply chain optimizations and certain sole supplier or sole manufacturing plant arrangements. The loss or disruption of such manufacturing and supply arrangements, including for issues such as labor disputes or controversies, loss or impairment of key manufacturing sites, discontinuity or disruptions in our internal information and data systems or those of our suppliers, cybersecurity incidents including but not limited to ransomware attacks, misuse of artificial intelligence and machine learning technologies, inability to procure sufficient raw or input materials (including water, recycled materials and materials that meet our labor standards), significant changes in trade policy, natural disasters, increasing severity or frequency of extreme weather events due to climate change or otherwise, acts of war or terrorism, disease outbreaks or other external factors over which we have no control, have at times interrupted and could, in the future, interrupt product supply and, if not effectively managed and remedied, could have an adverse impact on our business, financial condition, results of operations or cash flows.",
+                  "after": "Our businesses face cost fluctuations and pressures that could affect our results.",
+                  "quote_start_in_paragraph": 878,
+                  "quote_end_in_paragraph": 1072
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "environmental (including increasing focus on the climate, nature, water and waste impacts of consumer packaged goods companies' operations and products)",
+                "char_start": 33340,
+                "char_end": 33492,
+                "context": {
+                  "before": "We must successfully manage compliance with current and expanding laws and regulations, as well as manage new and pending legal and regulatory matters in the U.S. and abroad.",
+                  "paragraph": "Our business is subject to a wide variety of laws, regulations, policies and related interpretations across the countries in which we do business, including those laws and regulations involving intellectual property, product liability, product composition or formulation, manufacturing processes, packaging content or corporate responsibility for packaging and product disposal, marketing, antitrust and competition, privacy, cybersecurity, data protection and data transfers, artificial intelligence, environmental (including increasing focus on the climate, nature, water and waste impacts of consumer packaged goods companies' operations and products), employment, healthcare, anti-bribery and anti-corruption (including interactions with health care professionals and government officials as well as corresponding internal controls and record-keeping requirements), trade (including tariffs, sanctions and export controls), tax, accounting and financial reporting or other matters. In addition, governmental and societal attention to environmental, social and governance (ESG) matters, including changing and differing mandatory and voluntary reporting, diligence and disclosure on topics such as climate change, waste production, water usage, nature impacts, human capital, respect for human rights, labor and risk oversight, could expand the nature, scope and complexity of matters that we are required to control, assess and report. These and other rapidly changing laws, regulations, policies and related interpretations as well as increased enforcement actions by various governmental and regulatory agencies, create challenges for the Company, may alter the environment in which we do business, may increase the ongoing costs and complexities of compliance including by requiring investments in technology or other compliance systems and may ultimately result in the need to cease manufacturing, sales or other business activities in certain jurisdictions, which could adversely impact our results of operations and cash flows. If we are unable to continue to meet these challenges and comply with all laws, regulations, policies and related interpretations, it could negatively impact our reputation and our business results. Additionally, we are currently, and in the future may be, subject to a number of inquiries, investigations, claims, proceedings and requests for information from governmental agencies or private parties, the adverse outcomes of which could harm our business. Failure to successfully manage these new or pending regulatory and legal matters and resolve such matters without significant liability or damage to our reputation may materially adversely impact our financial condition, results of operations and cash flows. Furthermore, if new or pending legal or regulatory matters result in fines or costs in excess of the amounts accrued to date, that may also materially impact our results of operations and financial position.",
+                  "after": "Changes in applicable tax laws and regulations and resolutions of tax disputes could negatively affect our financial results.",
+                  "quote_start_in_paragraph": 502,
+                  "quote_end_in_paragraph": 654
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We do not expect that the Company’s expenditures for compliance with current government regulations, including current environmental regulations, will have a material effect on our total capital expenditures",
+                "char_start": 8042,
+                "char_end": 8249,
+                "context": {
+                  "before": "In addition, many foreign jurisdictions in which we do business have regulations and regulatory bodies that govern similar aspects of our operations and products, in some cases to an even more significant degree. We are also subject to expanding laws and regulations related to environmental protection and other sustainability-related matters, non-financial reporting and diligence, labor and employment, trade, taxation and privacy and data protection, including the European Union’s General Data Protection Regulation and similar regulations in states within the United States and in countries around the world.",
+                  "paragraph": "The Company has in place compliance programs and internal and external experts to help guide our business in complying with these and other existing laws and regulations that apply to us around the globe; and we have made, and plan to continue making, necessary expenditures for compliance with these laws and regulations. We also expect that our many suppliers, consultants and other third parties working on our behalf share our commitment to compliance, and we have policies and procedures in place to manage these relationships, though they inherently involve a lesser degree of control over operations and governance. We do not expect that the Company’s expenditures for compliance with current government regulations, including current environmental regulations, will have a material effect on our total capital expenditures, earnings or competitive position in fiscal year 2026 as compared to prior periods.",
+                  "after": "Human Capital. Our employees are a key source of competitive advantage. Their actions, guided by our Purpose, Values and Principles (PVPs), are critical to the long-term success of our business. We aim to retain our talented employees by offering competitive compensation and benefits, strong career development and a respectful and inclusive culture that provides equal opportunity for all.",
+                  "quote_start_in_paragraph": 623,
+                  "quote_end_in_paragraph": 830
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:27+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 6,
+            "summary": "MD&A balances strong operating income growth (+10% to $20.5 billion) and confidence in P&G's long-term top-third TSR strategy with candid discussion of a 10% operating cash flow decline, 14% lower adjusted free cash flow, and Greater China contraction. Mixed results prevent 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Operating income increased $1.9 billion, or 10%, to $20.5 billion and operating margin increased 220 basis points to 24.3% due primarily to the decrease in SG&A",
+                "char_start": 36780,
+                "char_end": 36940,
+                "context": {
+                  "before": "The Procter & Gamble Company 21",
+                  "paragraph": "Operating income increased $1.9 billion, or 10%, to $20.5 billion and operating margin increased 220 basis points to 24.3% due primarily to the decrease in SG&A and the non-cash impairment charge of $1.3 billion ($1.0 billion after tax) on the Gillette intangible asset in the prior year. For further discussion of the Gillette impairment charge, refer to Note 4 to the Consolidated Financial Statements.",
+                  "after": "Non-Operating Items",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 160
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Adjusted free cash flow was $14.6 billion in 2025, a decrease of 14% versus the prior year. The decrease was primarily driven by the decrease in operating cash flows as discussed above.",
+                "char_start": 59283,
+                "char_end": 59468,
+                "context": {
+                  "before": "Adjusted Free Cash Flow. We view adjusted free cash flow as an important non-GAAP measure because it is a factor impacting the amount of cash available for dividends, share repurchases, acquisitions and other discretionary investments. It is defined as operating cash flow less capital expenditures and excluding payments for the transitional tax resulting from the 2017 U.S. Tax Act. Adjusted free cash flow is one of the measures used to evaluate senior management and determine their at-risk compensation.",
+                  "paragraph": "Adjusted free cash flow was $14.6 billion in 2025, a decrease of 14% versus the prior year. The decrease was primarily driven by the decrease in operating cash flows as discussed above. Adjusted free cash flow productivity, defined as the ratio of adjusted free cash flow to net earnings excluding the non-cash charge for accumulated foreign currency translation losses due to the divestiture of operations in Argentina, was 87% in 2025.",
+                  "after": "Investing Cash Flow",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 185
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We believe this strategy is right for the long-term health of the Company and our objective of delivering total shareholder return in the top one-third of our peer group.",
+                "char_start": 20802,
+                "char_end": 20972,
+                "context": {
+                  "before": "Additionally, to further strengthen our integrated strategy, we have declared four focus areas. These are 1) leveraging environmental sustainability as an additional driver of superior performing products and packaging innovations, 2) increasing digital acumen to drive consumer and customer preference, reduce cost and enable rapid and efficient decision making, 3) developing next-level supply chain capabilities to enable flexibility, agility, resilience and a new level of productivity and 4) delivering a superior employee value equation for all employees inclusive of all genders, races, ethnicities, sexual orientations, ages and abilities to ensure we continue to attract, retain and develop the best talent to better serve our increasingly diverse consumer base.",
+                  "paragraph": "We believe this strategy is right for the long-term health of the Company and our objective of delivering total shareholder return in the top one-third of our peer group.",
+                  "after": "The Company expects the delivery of the following long-term growth algorithm will result in total shareholder returns in the top third of the competitive, fast-moving consumer goods peer group:",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 170
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:27+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 8,
+            "summary": "P&G defines a coherent superiority strategy across five vectors backed by four focus areas, productivity savings, top-third peer TSR targets, and compensation-linked Adjusted FCF metrics. It stops at 8 rather than 9-10 because multi-year numerical operational targets are limited.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "We win with consumers by delivering irresistible superiority across five key vectors - product performance, packaging, brand communication, retail execution and value.",
+                "char_start": 18275,
+                "char_end": 18442,
+                "context": {
+                  "before": "The Company competes in daily-use product categories where performance plays a significant role in the consumer's choice of brands, and therefore, plays to P&G's strengths. Our focused portfolio of businesses consists of product categories where P&G has strong brands and consumer-meaningful product technologies with typically leadership market positions.",
+                  "paragraph": "Within these categories, our strategic choices are focused on delighting and winning with consumers. Our consumers are at the center of everything we do. We win with consumers by delivering irresistible superiority across five key vectors - product performance, packaging, brand communication, retail execution and value. Winning with consumers around the world and against our best competitors requires superior innovation. Innovation has always been, and continues to be, P&G’s lifeblood. Superior products delivered with superior execution drive market growth, value creation for retailers and build share growth for P&G.",
+                  "after": "Ongoing productivity improvement is strategic and crucial to delivering our balanced top- and bottom-line growth, cash generation and value creation objectives. Productivity improvement enables investments to strengthen the superiority of our brands via product and packaging innovation, more efficient and effective supply chains, equity and awareness-building brand advertising and other programs and expansion of sales coverage and research and development programs. Productivity improvements also enable us to mitigate and manage through periods of challenging cost environments (including periods of increasing commodity, inflation and negative foreign exchange impacts). Our objective is to drive productivity improvements across all elements of the statement of earnings and balance sheet, including cost of goods sold, marketing and promotional spending, overhead costs and capital spending.",
+                  "quote_start_in_paragraph": 154,
+                  "quote_end_in_paragraph": 321
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Ongoing productivity improvement is strategic and crucial to delivering our balanced top- and bottom-line growth, cash generation and value creation objectives.",
+                "char_start": 18746,
+                "char_end": 18906,
+                "context": {
+                  "before": "Within these categories, our strategic choices are focused on delighting and winning with consumers. Our consumers are at the center of everything we do. We win with consumers by delivering irresistible superiority across five key vectors - product performance, packaging, brand communication, retail execution and value. Winning with consumers around the world and against our best competitors requires superior innovation. Innovation has always been, and continues to be, P&G’s lifeblood. Superior products delivered with superior execution drive market growth, value creation for retailers and build share growth for P&G.",
+                  "paragraph": "Ongoing productivity improvement is strategic and crucial to delivering our balanced top- and bottom-line growth, cash generation and value creation objectives. Productivity improvement enables investments to strengthen the superiority of our brands via product and packaging innovation, more efficient and effective supply chains, equity and awareness-building brand advertising and other programs and expansion of sales coverage and research and development programs. Productivity improvements also enable us to mitigate and manage through periods of challenging cost environments (including periods of increasing commodity, inflation and negative foreign exchange impacts). Our objective is to drive productivity improvements across all elements of the statement of earnings and balance sheet, including cost of goods sold, marketing and promotional spending, overhead costs and capital spending.",
+                  "after": "We act with agility and are constructively disrupting our highly competitive industry and the way we do business, including how we innovate, communicate and leverage new technologies, to create more value.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 160
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Adjusted free cash flow is one of the measures used to evaluate senior management and determine their at-risk compensation.",
+                "char_start": 59159,
+                "char_end": 59282,
+                "context": {
+                  "before": "Operating cash flow was $17.8 billion in 2025, a 10% decrease versus the prior year. Net earnings, adjusted for certain non-cash items (depreciation and amortization, share-based compensation expense, deferred income taxes and loss on sale of assets) generated approximately $20.3 billion of operating cash flow. Working capital and other impacts consumed $2.5 billion of cash in the period. Accounts receivable decreased slightly resulting in $45 million of cash flow help. Days sales outstanding were flat. Total inventories increased, consuming $324 million of cash, driven primarily by increased safety stock levels and higher commodity costs. These increased input costs and higher inventory levels resulted in a four-day increase in days on hand. Accounts payable decreased, resulting in $542 million use of cash, primarily driven by marketing and overhead activities. Other impacts reduced cash by $1.7 billion primarily driven by postretirement benefit impacts of $806, the payment of the transitional tax related to the 2017 U.S. Tax Act of $562 and a reduction in compensation and marketing accruals.",
+                  "paragraph": "Adjusted Free Cash Flow. We view adjusted free cash flow as an important non-GAAP measure because it is a factor impacting the amount of cash available for dividends, share repurchases, acquisitions and other discretionary investments. It is defined as operating cash flow less capital expenditures and excluding payments for the transitional tax resulting from the 2017 U.S. Tax Act. Adjusted free cash flow is one of the measures used to evaluate senior management and determine their at-risk compensation.",
+                  "after": "Adjusted free cash flow was $14.6 billion in 2025, a decrease of 14% versus the prior year. The decrease was primarily driven by the decrease in operating cash flows as discussed above. Adjusted free cash flow productivity, defined as the ratio of adjusted free cash flow to net earnings excluding the non-cash charge for accumulated foreign currency translation losses due to the divestiture of operations in Argentina, was 87% in 2025.",
+                  "quote_start_in_paragraph": 385,
+                  "quote_end_in_paragraph": 508
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:27+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 8,
+            "summary": "P&G highlights global leadership across ~180 countries, strong brand equities, proprietary patents and trademarks, and five-vector product superiority. Ongoing pricing, private-label, hard-discounter, and e-commerce competition prevent a 9-10 rating.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "The Procter & Gamble Company (the Company) is a world-leading multinational consumer goods company focused on providing trusted, branded products of superior quality, performance and value",
+                "char_start": 18,
+                "char_end": 206,
+                "context": {
+                  "before": "Item 1. Business.",
+                  "paragraph": "The Procter & Gamble Company (the Company) is a world-leading multinational consumer goods company focused on providing trusted, branded products of superior quality, performance and value to improve the lives of consumers around the world - now and for generations to come. Our products are sold in about 180 countries and territories throughout the world. The Company was incorporated in Ohio in 1905, having first been established as a New Jersey corporation in 1890, and was built from a business founded in Cincinnati in 1837 by William Procter and James Gamble.",
+                  "after": "Additional information required by this item is incorporated herein by reference to Management's Discussion and Analysis (MD&A); and Notes 1 and 2 to our Consolidated Financial Statements. Unless the context indicates otherwise, the terms \"Company,\" \"P&G,\" \"we,\" \"our\" or \"us\" as used herein refer to The Procter & Gamble Company (the registrant) and its subsidiaries. Throughout this Form 10-K, we incorporate by reference information from other documents filed with the Securities and Exchange Commission (SEC).",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 188
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "In this highly competitive setting, we are well positioned in the industry segments and markets in which we operate, often holding a leadership or significant market share position.",
+                "char_start": 5648,
+                "char_end": 5829,
+                "context": {
+                  "before": "Trademarks and Patents. We own or have rights to patents and trademarks, which are used in connection with our activity in all businesses. Our patents cover a range of product features, including significant product formulation and processes used to manufacture our products. The trademarks are important to the overall marketing and branding of our products. In part, our success can be attributed to the existence and continued protection of these trademarks and patents.",
+                  "paragraph": "Competitive Condition. The markets in which our products are sold are highly competitive. Our products compete against similar products from a broad range of companies, both large and small, both established and new, including well-known global competitors. In many of the markets and industry segments, we compete against other branded products as well as retailers' private-label brands. In this highly competitive setting, we are well positioned in the industry segments and markets in which we operate, often holding a leadership or significant market share position. Our integrated strategy and our focus on driving superiority across product, packaging, brand communication, retail execution and value are key differentiators in the marketplace.",
+                  "after": "2 The Procter & Gamble Company",
+                  "quote_start_in_paragraph": 390,
+                  "quote_end_in_paragraph": 571
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "As a result, we experience ongoing competitive pressures in the environments in which we operate, which may result in challenges in maintaining sales and profit margins.",
+                "char_start": 13743,
+                "char_end": 13912,
+                "context": {
+                  "before": "The ability to achieve our business objectives depends on how well we can compete with our local and global competitors in new and existing markets and channels.",
+                  "paragraph": "The consumer products industry is highly competitive. Across all of our categories, we compete against a wide variety of global and local competitors. As a result, we experience ongoing competitive pressures in the environments in which we operate, which may result in challenges in maintaining sales and profit margins. To address these challenges, we must be able to successfully respond to competitive factors and emerging retail trends, including pricing, promotional incentives, product delivery windows and trade terms. In addition, evolving sales channels and business models may affect customer and consumer preferences as well as market dynamics, which, for example, may be seen in the growing consumer preference for shopping online, ease of competitive entry into certain categories and growth in hard discounter channels. Failure to successfully respond to competitive factors and emerging retail trends and effectively compete in growing sales channels and business models, particularly e-commerce and mobile or social commerce applications, could negatively impact our results of operations or cash flows.",
+                  "after": "A significant change in customer relationships or in customer demand for our products could have a significant impact on our business.",
+                  "quote_start_in_paragraph": 151,
+                  "quote_end_in_paragraph": 320
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:27+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 5,
+            "summary": "Walmart Inc. and its affiliates represent approximately 16% of FY2025 total sales and the top ten customers account for 43%, creating notable retail concentration and margin/trade-term risk. No other customer exceeds 10%, keeping it from 3-4.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Sales to Walmart Inc. and its affiliates represent approximately 16% of our total sales in 2025 and 2024 and 15% in 2023. No other customer represents more than 10% of our total sales.",
+                "char_start": 3679,
+                "char_end": 3863,
+                "context": {
+                  "before": "Key Product Categories. Information on key product categories can be found in the MD&A and Note 2 to our Consolidated Financial Statements.",
+                  "paragraph": "Key Customers. Our customers include mass merchandisers, e-commerce (including social commerce) channels, grocery stores, membership club stores, drug stores, department stores, distributors, wholesalers, specialty beauty stores (including airport duty-free stores), high-frequency stores, pharmacies, electronics stores and professional channels. We also sell direct to consumers. Sales to Walmart Inc. and its affiliates represent approximately 16% of our total sales in 2025 and 2024 and 15% in 2023. No other customer represents more than 10% of our total sales. Our top ten customers accounted for 43% of our total net sales in 2025, 42% in 2024 and 40% in 2023.",
+                  "after": "Sources and Availability of Materials. Almost all of the raw and packaging materials used by the Company are purchased from third parties, some of whom are single-source suppliers. We produce certain raw materials, primarily chemicals, for further use in the manufacturing process. In addition, fuel, natural gas and derivative products are important commodities consumed in our manufacturing processes and in the transportation of input materials and finished products. The prices we pay for materials and other commodities are subject to fluctuation including new or increased tariffs. When prices for these items change, we may or may not pass the change to our customers. The Company purchases a substantial variety of other raw and packaging materials, none of which are material to our business taken as a whole.",
+                  "quote_start_in_paragraph": 382,
+                  "quote_end_in_paragraph": 566
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Our top ten customers accounted for 43% of our total net sales in 2025, 42% in 2024 and 40% in 2023.",
+                "char_start": 3864,
+                "char_end": 3964,
+                "context": {
+                  "before": "Key Product Categories. Information on key product categories can be found in the MD&A and Note 2 to our Consolidated Financial Statements.",
+                  "paragraph": "Key Customers. Our customers include mass merchandisers, e-commerce (including social commerce) channels, grocery stores, membership club stores, drug stores, department stores, distributors, wholesalers, specialty beauty stores (including airport duty-free stores), high-frequency stores, pharmacies, electronics stores and professional channels. We also sell direct to consumers. Sales to Walmart Inc. and its affiliates represent approximately 16% of our total sales in 2025 and 2024 and 15% in 2023. No other customer represents more than 10% of our total sales. Our top ten customers accounted for 43% of our total net sales in 2025, 42% in 2024 and 40% in 2023.",
+                  "after": "Sources and Availability of Materials. Almost all of the raw and packaging materials used by the Company are purchased from third parties, some of whom are single-source suppliers. We produce certain raw materials, primarily chemicals, for further use in the manufacturing process. In addition, fuel, natural gas and derivative products are important commodities consumed in our manufacturing processes and in the transportation of input materials and finished products. The prices we pay for materials and other commodities are subject to fluctuation including new or increased tariffs. When prices for these items change, we may or may not pass the change to our customers. The Company purchases a substantial variety of other raw and packaging materials, none of which are material to our business taken as a whole.",
+                  "quote_start_in_paragraph": 567,
+                  "quote_end_in_paragraph": 667
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Continued concentration among our retail customers could create significant cost and margin pressure on our business",
+                "char_start": 15465,
+                "char_end": 15581,
+                "context": {
+                  "before": "A significant change in customer relationships or in customer demand for our products could have a significant impact on our business.",
+                  "paragraph": "We sell most of our products via retail customers, which include mass merchandisers, e-commerce (including social commerce) channels, grocery stores, membership club stores, drug stores, department stores, distributors, wholesalers, specialty beauty stores (including airport duty-free stores), high-frequency stores, pharmacies, electronics stores and professional channels. Our success depends on our ability to successfully manage relationships with our retail trade customers, which includes our ability to offer trade terms that are mutually acceptable and are aligned with our pricing and profitability targets. Continued concentration among our retail customers could create significant cost and margin pressure on our business, and our business performance could suffer if we cannot reach agreement with a key customer on trade terms and principles. Our business could also be negatively impacted if a key customer were to significantly reduce the inventory level of or shelf space allocated to our products as a result of increased offerings of other branded manufacturers, private label brands and generic non-branded products or, for other reasons, significantly tighten product delivery windows or experience a significant business disruption.",
+                  "after": "If the reputation of the Company or one or more of our brands erodes significantly, it could have a material impact on our financial results.",
+                  "quote_start_in_paragraph": 618,
+                  "quote_end_in_paragraph": 734
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:27+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 5,
+            "summary": "P&G buys almost all materials from third parties including some single-source suppliers and operates certain sole-manufacturing-plant arrangements, while noting no individual purchased material is material to the business overall. Single-source and tariff/weather vulnerabilities keep it in 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Almost all of the raw and packaging materials used by the Company are purchased from third parties, some of whom are single-source suppliers.",
+                "char_start": 4004,
+                "char_end": 4145,
+                "context": {
+                  "before": "Key Customers. Our customers include mass merchandisers, e-commerce (including social commerce) channels, grocery stores, membership club stores, drug stores, department stores, distributors, wholesalers, specialty beauty stores (including airport duty-free stores), high-frequency stores, pharmacies, electronics stores and professional channels. We also sell direct to consumers. Sales to Walmart Inc. and its affiliates represent approximately 16% of our total sales in 2025 and 2024 and 15% in 2023. No other customer represents more than 10% of our total sales. Our top ten customers accounted for 43% of our total net sales in 2025, 42% in 2024 and 40% in 2023.",
+                  "paragraph": "Sources and Availability of Materials. Almost all of the raw and packaging materials used by the Company are purchased from third parties, some of whom are single-source suppliers. We produce certain raw materials, primarily chemicals, for further use in the manufacturing process. In addition, fuel, natural gas and derivative products are important commodities consumed in our manufacturing processes and in the transportation of input materials and finished products. The prices we pay for materials and other commodities are subject to fluctuation including new or increased tariffs. When prices for these items change, we may or may not pass the change to our customers. The Company purchases a substantial variety of other raw and packaging materials, none of which are material to our business taken as a whole.",
+                  "after": "Trademarks and Patents. We own or have rights to patents and trademarks, which are used in connection with our activity in all businesses. Our patents cover a range of product features, including significant product formulation and processes used to manufacture our products. The trademarks are important to the overall marketing and branding of our products. In part, our success can be attributed to the existence and continued protection of these trademarks and patents.",
+                  "quote_start_in_paragraph": 39,
+                  "quote_end_in_paragraph": 180
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The Company purchases a substantial variety of other raw and packaging materials, none of which are material to our business taken as a whole.",
+                "char_start": 4641,
+                "char_end": 4783,
+                "context": {
+                  "before": "Key Customers. Our customers include mass merchandisers, e-commerce (including social commerce) channels, grocery stores, membership club stores, drug stores, department stores, distributors, wholesalers, specialty beauty stores (including airport duty-free stores), high-frequency stores, pharmacies, electronics stores and professional channels. We also sell direct to consumers. Sales to Walmart Inc. and its affiliates represent approximately 16% of our total sales in 2025 and 2024 and 15% in 2023. No other customer represents more than 10% of our total sales. Our top ten customers accounted for 43% of our total net sales in 2025, 42% in 2024 and 40% in 2023.",
+                  "paragraph": "Sources and Availability of Materials. Almost all of the raw and packaging materials used by the Company are purchased from third parties, some of whom are single-source suppliers. We produce certain raw materials, primarily chemicals, for further use in the manufacturing process. In addition, fuel, natural gas and derivative products are important commodities consumed in our manufacturing processes and in the transportation of input materials and finished products. The prices we pay for materials and other commodities are subject to fluctuation including new or increased tariffs. When prices for these items change, we may or may not pass the change to our customers. The Company purchases a substantial variety of other raw and packaging materials, none of which are material to our business taken as a whole.",
+                  "after": "Trademarks and Patents. We own or have rights to patents and trademarks, which are used in connection with our activity in all businesses. Our patents cover a range of product features, including significant product formulation and processes used to manufacture our products. The trademarks are important to the overall marketing and branding of our products. In part, our success can be attributed to the existence and continued protection of these trademarks and patents.",
+                  "quote_start_in_paragraph": 676,
+                  "quote_end_in_paragraph": 818
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "depends on our ability to maintain key manufacturing and supply arrangements, including execution of supply chain optimizations and certain sole supplier or sole manufacturing plant arrangements.",
+                "char_start": 11295,
+                "char_end": 11490,
+                "context": {
+                  "before": "Our business results depend on our ability to manage disruptions in our global supply chain.",
+                  "paragraph": "Our ability to meet our customers’ needs and achieve cost targets depends on our ability to maintain key manufacturing and supply arrangements, including execution of supply chain optimizations and certain sole supplier or sole manufacturing plant arrangements. The loss or disruption of such manufacturing and supply arrangements, including for issues such as labor disputes or controversies, loss or impairment of key manufacturing sites, discontinuity or disruptions in our internal information and data systems or those of our suppliers, cybersecurity incidents including but not limited to ransomware attacks, misuse of artificial intelligence and machine learning technologies, inability to procure sufficient raw or input materials (including water, recycled materials and materials that meet our labor standards), significant changes in trade policy, natural disasters, increasing severity or frequency of extreme weather events due to climate change or otherwise, acts of war or terrorism, disease outbreaks or other external factors over which we have no control, have at times interrupted and could, in the future, interrupt product supply and, if not effectively managed and remedied, could have an adverse impact on our business, financial condition, results of operations or cash flows.",
+                  "after": "Our businesses face cost fluctuations and pressures that could affect our results.",
+                  "quote_start_in_paragraph": 66,
+                  "quote_end_in_paragraph": 261
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:27+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 6,
+            "summary": "Item 3 discloses no material environmental proceedings above the $1 million threshold and Pillar Two is not expected to be material, while P&G faces broad global regulatory scrutiny across FDA/EPA/GDPR/ESG rules and tax audit contingencies such as Coty divestiture tax treatment. Broad regulation keeps it from 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_3",
+                "quote": "There are no other relevant matters to disclose under this Item for this period. See Note 13 to our Consolidated Financial Statements for information on certain legal proceedings for which there are contingencies.",
+                "char_start": 1549,
+                "char_end": 1762,
+                "context": {
+                  "before": "On November 22, 2023, Procter & Gamble UK (“P&G UK”), a United Kingdom based wholly owned subsidiary of the Company, received notification from the U.K. Environment Agency of its intent to assess an unspecified civil penalty for P&G UK’s prior inadvertent failure to secure a required permit for its London-based manufacturing site under the European Union’s and United Kingdom’s Emission Trading Systems. Among other requirements, these Emissions Trading Systems require registration of the site and accounting of and payment for certain past greenhouse gas emissions. The site has been properly registered since March 2021, and P&G UK proactively notified the U.K. Environment Agency after learning of the prior issue. In July 2025, the U.K. Environmental Agency notified P&G UK of its intent to impose a civil penalty of less than $2 million. The matter is not yet resolved.",
+                  "paragraph": "There are no other relevant matters to disclose under this Item for this period. See Note 13 to our Consolidated Financial Statements for information on certain legal proceedings for which there are contingencies.",
+                  "after": "This item should be read in conjunction with the Company's Risk Factors in Part I, Item 1A for additional information.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 213
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Failure to successfully manage these new or pending regulatory and legal matters and resolve such matters without significant liability or damage to our reputation",
+                "char_start": 35334,
+                "char_end": 35497,
+                "context": {
+                  "before": "We must successfully manage compliance with current and expanding laws and regulations, as well as manage new and pending legal and regulatory matters in the U.S. and abroad.",
+                  "paragraph": "Our business is subject to a wide variety of laws, regulations, policies and related interpretations across the countries in which we do business, including those laws and regulations involving intellectual property, product liability, product composition or formulation, manufacturing processes, packaging content or corporate responsibility for packaging and product disposal, marketing, antitrust and competition, privacy, cybersecurity, data protection and data transfers, artificial intelligence, environmental (including increasing focus on the climate, nature, water and waste impacts of consumer packaged goods companies' operations and products), employment, healthcare, anti-bribery and anti-corruption (including interactions with health care professionals and government officials as well as corresponding internal controls and record-keeping requirements), trade (including tariffs, sanctions and export controls), tax, accounting and financial reporting or other matters. In addition, governmental and societal attention to environmental, social and governance (ESG) matters, including changing and differing mandatory and voluntary reporting, diligence and disclosure on topics such as climate change, waste production, water usage, nature impacts, human capital, respect for human rights, labor and risk oversight, could expand the nature, scope and complexity of matters that we are required to control, assess and report. These and other rapidly changing laws, regulations, policies and related interpretations as well as increased enforcement actions by various governmental and regulatory agencies, create challenges for the Company, may alter the environment in which we do business, may increase the ongoing costs and complexities of compliance including by requiring investments in technology or other compliance systems and may ultimately result in the need to cease manufacturing, sales or other business activities in certain jurisdictions, which could adversely impact our results of operations and cash flows. If we are unable to continue to meet these challenges and comply with all laws, regulations, policies and related interpretations, it could negatively impact our reputation and our business results. Additionally, we are currently, and in the future may be, subject to a number of inquiries, investigations, claims, proceedings and requests for information from governmental agencies or private parties, the adverse outcomes of which could harm our business. Failure to successfully manage these new or pending regulatory and legal matters and resolve such matters without significant liability or damage to our reputation may materially adversely impact our financial condition, results of operations and cash flows. Furthermore, if new or pending legal or regulatory matters result in fines or costs in excess of the amounts accrued to date, that may also materially impact our results of operations and financial position.",
+                  "after": "Changes in applicable tax laws and regulations and resolutions of tax disputes could negatively affect our financial results.",
+                  "quote_start_in_paragraph": 2496,
+                  "quote_end_in_paragraph": 2659
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "we do not anticipate the Pillar Two global minimum tax to have a material impact to our financial condition, results of operations, cash flows or effective tax rate.",
+                "char_start": 37023,
+                "char_end": 37188,
+                "context": {
+                  "before": "The Procter & Gamble Company 9",
+                  "paragraph": "In December 2021, the Organisation for Economic Co-operation and Development (OECD) issued “Pillar Two” model rules which established a global minimum corporate tax rate of 15% for large multinational corporations. Many countries have implemented or are in the process of implementing Pillar Two legislation into their respective domestic laws. Based on current legislation, available guidance and the June 28, 2025 G7 Pillar Two Statement committing to a side-by-side solution for U.S. parented groups, we do not anticipate the Pillar Two global minimum tax to have a material impact to our financial condition, results of operations, cash flows or effective tax rate. The Company continues to assess the overall impact of potential changes as developments occur, consistent with our practice to monitor all changes in tax laws. As the Pillar Two global minimum tax and other tax laws and related regulations are revised, enacted and implemented, a material impact to our financial condition, results of operations, cash flows or effective tax rate may occur.",
+                  "after": "Furthermore, we are subject to regular review and audit by both foreign and domestic tax authorities. While we believe our tax positions will be sustained, the final outcome of tax audits and related litigation, including maintaining our intended tax treatment of divestiture transactions such as the fiscal 2017 Beauty Brands transaction with Coty, may differ materially from the tax amounts recorded in our Consolidated Financial Statements, which could adversely impact our results of operations and cash flows.",
+                  "quote_start_in_paragraph": 504,
+                  "quote_end_in_paragraph": 669
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:27+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 6,
+            "summary": "Innovation is described as P&G's lifeblood, protected by patents and driving growth in segments such as Personal Care, Oral Care, and Fabric Care, funded by ongoing productivity savings. Absence of disclosed R&D dollar amounts or specific pipeline disclosures prevents 7-8.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Winning with consumers around the world and against our best competitors requires superior innovation. Innovation has always been, and continues to be, P&G’s lifeblood.",
+                "char_start": 18443,
+                "char_end": 18611,
+                "context": {
+                  "before": "The Company competes in daily-use product categories where performance plays a significant role in the consumer's choice of brands, and therefore, plays to P&G's strengths. Our focused portfolio of businesses consists of product categories where P&G has strong brands and consumer-meaningful product technologies with typically leadership market positions.",
+                  "paragraph": "Within these categories, our strategic choices are focused on delighting and winning with consumers. Our consumers are at the center of everything we do. We win with consumers by delivering irresistible superiority across five key vectors - product performance, packaging, brand communication, retail execution and value. Winning with consumers around the world and against our best competitors requires superior innovation. Innovation has always been, and continues to be, P&G’s lifeblood. Superior products delivered with superior execution drive market growth, value creation for retailers and build share growth for P&G.",
+                  "after": "Ongoing productivity improvement is strategic and crucial to delivering our balanced top- and bottom-line growth, cash generation and value creation objectives. Productivity improvement enables investments to strengthen the superiority of our brands via product and packaging innovation, more efficient and effective supply chains, equity and awareness-building brand advertising and other programs and expansion of sales coverage and research and development programs. Productivity improvements also enable us to mitigate and manage through periods of challenging cost environments (including periods of increasing commodity, inflation and negative foreign exchange impacts). Our objective is to drive productivity improvements across all elements of the statement of earnings and balance sheet, including cost of goods sold, marketing and promotional spending, overhead costs and capital spending.",
+                  "quote_start_in_paragraph": 322,
+                  "quote_end_in_paragraph": 490
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Our patents cover a range of product features, including significant product formulation and processes used to manufacture our products.",
+                "char_start": 4923,
+                "char_end": 5059,
+                "context": {
+                  "before": "Sources and Availability of Materials. Almost all of the raw and packaging materials used by the Company are purchased from third parties, some of whom are single-source suppliers. We produce certain raw materials, primarily chemicals, for further use in the manufacturing process. In addition, fuel, natural gas and derivative products are important commodities consumed in our manufacturing processes and in the transportation of input materials and finished products. The prices we pay for materials and other commodities are subject to fluctuation including new or increased tariffs. When prices for these items change, we may or may not pass the change to our customers. The Company purchases a substantial variety of other raw and packaging materials, none of which are material to our business taken as a whole.",
+                  "paragraph": "Trademarks and Patents. We own or have rights to patents and trademarks, which are used in connection with our activity in all businesses. Our patents cover a range of product features, including significant product formulation and processes used to manufacture our products. The trademarks are important to the overall marketing and branding of our products. In part, our success can be attributed to the existence and continued protection of these trademarks and patents.",
+                  "after": "Competitive Condition. The markets in which our products are sold are highly competitive. Our products compete against similar products from a broad range of companies, both large and small, both established and new, including well-known global competitors. In many of the markets and industry segments, we compete against other branded products as well as retailers' private-label brands. In this highly competitive setting, we are well positioned in the industry segments and markets in which we operate, often holding a leadership or significant market share position. Our integrated strategy and our focus on driving superiority across product, packaging, brand communication, retail execution and value are key differentiators in the marketplace.",
+                  "quote_start_in_paragraph": 139,
+                  "quote_end_in_paragraph": 275
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The unit volume increase was driven by growth in North America (due to innovation), Europe (due to distribution expansion and innovation) and Latin America (due to market growth)",
+                "char_start": 42394,
+                "char_end": 42572,
+                "context": {
+                  "before": "•Hair Care net sales decreased low single digits. Positive impacts of favorable product mix and higher pricing (driven by Latin America, Europe and North America) were partially offset by negative impacts of divestitures, unfavorable foreign exchange and a unit volume decline. The unit volume decline was driven by a decline in Greater China (due to market contraction and the impact of divestitures), partially offset by increases in Latin America and Europe (both due to market growth). Organic sales increased low single digits due to double-digit growth in Latin America, mid-single-digit growth in Europe and low single-digit growth in North America, partially offset by a high single-digit decline in Greater China. Global market share of the hair care category decreased 0.9 points.",
+                  "paragraph": "•Personal Care net sales increased high single digits due to a unit volume increase and the positive impacts of higher pricing (driven by North America), partially offset by negative impacts of unfavorable foreign exchange. The unit volume increase was driven by growth in North America (due to innovation), Europe (due to distribution expansion and innovation) and Latin America (due to market growth), partially offset by a decline in Greater China (due to market contraction). Organic sales increased high single digits due to a more than 20% increase in Europe, a high-teens increase in Latin America and a high single-digit increase in North America, partially offset by a mid-single-digit decrease in Greater China. Global market share of the personal care category increased 0.5 points.",
+                  "after": "•Skin Care net sales decreased high single digits. A unit volume decrease and negative impacts of unfavorable product mix were partially offset by the positive impacts of higher pricing (driven by Greater China and Asia Pacific). The unit volume decrease was driven by a decline in North America (due to distribution losses). Organic sales also decreased high single digits due to mid-teens declines in North America and Asia Pacific and a low single-digit decline in Greater China. Global market share of the skin care category decreased 0.7 points.",
+                  "quote_start_in_paragraph": 224,
+                  "quote_end_in_paragraph": 402
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:27+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 9,
+            "summary": "P&G generated $17.8 billion in operating cash flow and $14.6 billion in adjusted free cash flow in FY2025, supporting $14.0 billion of financing cash outflows largely for dividends and share repurchases alongside Aa3/AA- credit ratings. Modest 10% OCF decline keeps it at 9.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Operating cash flow was $17.8 billion in 2025, a 10% decrease versus the prior year.",
+                "char_start": 57663,
+                "char_end": 57747,
+                "context": {
+                  "before": "Operating Cash Flow",
+                  "paragraph": "Operating cash flow was $17.8 billion in 2025, a 10% decrease versus the prior year. Net earnings, adjusted for certain non-cash items (depreciation and amortization, share-based compensation expense, deferred income taxes and loss on sale of assets) generated approximately $20.3 billion of operating cash flow. Working capital and other impacts consumed $2.5 billion of cash in the period. Accounts receivable decreased slightly resulting in $45 million of cash flow help. Days sales outstanding were flat. Total inventories increased, consuming $324 million of cash, driven primarily by increased safety stock levels and higher commodity costs. These increased input costs and higher inventory levels resulted in a four-day increase in days on hand. Accounts payable decreased, resulting in $542 million use of cash, primarily driven by marketing and overhead activities. Other impacts reduced cash by $1.7 billion primarily driven by postretirement benefit impacts of $806, the payment of the transitional tax related to the 2017 U.S. Tax Act of $562 and a reduction in compensation and marketing accruals.",
+                  "after": "Adjusted Free Cash Flow. We view adjusted free cash flow as an important non-GAAP measure because it is a factor impacting the amount of cash available for dividends, share repurchases, acquisitions and other discretionary investments. It is defined as operating cash flow less capital expenditures and excluding payments for the transitional tax resulting from the 2017 U.S. Tax Act. Adjusted free cash flow is one of the measures used to evaluate senior management and determine their at-risk compensation.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 84
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Adjusted free cash flow was $14.6 billion in 2025, a decrease of 14% versus the prior year.",
+                "char_start": 59283,
+                "char_end": 59374,
+                "context": {
+                  "before": "Adjusted Free Cash Flow. We view adjusted free cash flow as an important non-GAAP measure because it is a factor impacting the amount of cash available for dividends, share repurchases, acquisitions and other discretionary investments. It is defined as operating cash flow less capital expenditures and excluding payments for the transitional tax resulting from the 2017 U.S. Tax Act. Adjusted free cash flow is one of the measures used to evaluate senior management and determine their at-risk compensation.",
+                  "paragraph": "Adjusted free cash flow was $14.6 billion in 2025, a decrease of 14% versus the prior year. The decrease was primarily driven by the decrease in operating cash flows as discussed above. Adjusted free cash flow productivity, defined as the ratio of adjusted free cash flow to net earnings excluding the non-cash charge for accumulated foreign currency translation losses due to the divestiture of operations in Argentina, was 87% in 2025.",
+                  "after": "Investing Cash Flow",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 91
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Net financing activities used $14.0 billion of cash in 2025, mainly due to dividends to shareholders and treasury stock purchases, partially offset by the impact of stock options and other and a net debt increase.",
+                "char_start": 59860,
+                "char_end": 60073,
+                "context": {
+                  "before": "Financing Cash Flow",
+                  "paragraph": "Net financing activities used $14.0 billion of cash in 2025, mainly due to dividends to shareholders and treasury stock purchases, partially offset by the impact of stock options and other and a net debt increase.",
+                  "after": "Liquidity",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 213
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:27+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 8,
+            "summary": "P&G holds $34.9 billion in total debt with spread maturities, strong Aa3/AA- and P-1/A-1+ ratings (stable outlook), an automatic Form S-3 shelf, and immaterial near-term interest-rate risk at a 95% confidence level. Roughly $9.6 billion in near-term debt due within one year prevents 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "On June 30, 2025, our short-term credit ratings were P-1 (Moody's) and A-1+ (Standard & Poor's), while our long-term credit ratings were Aa3 (Moody's) and AA- (Standard & Poor's), all with a stable outlook.",
+                "char_start": 61515,
+                "char_end": 61721,
+                "context": {
+                  "before": "We utilize short- and long-term debt to fund discretionary items, such as acquisitions and share repurchases. We have strong short- and long-term debt ratings, which have enabled and should continue to enable us to refinance our debt as it becomes due in commercial paper and bond markets. In addition, we have agreements with a diverse group of financial institutions that, if needed, should provide sufficient funding to meet short-term financing requirements.",
+                  "paragraph": "On June 30, 2025, our short-term credit ratings were P-1 (Moody's) and A-1+ (Standard & Poor's), while our long-term credit ratings were Aa3 (Moody's) and AA- (Standard & Poor's), all with a stable outlook.",
+                  "after": "We maintain bank credit facilities to support our ongoing commercial paper program. The current facility is an $8.0 billion facility split between a $3.2 billion five-year facility and a $4.8 billion 364-day facility, which expire in October 2029 and October 2025, respectively. Both facilities can be extended for certain periods of time as specified in the terms of the credit agreement. These facilities are currently undrawn and we anticipate that they will remain undrawn. These credit facilities do not have cross-default or ratings triggers, nor do they have material adverse events clauses, except at the time of signing. In addition",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 206
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "We have strong short- and long-term debt ratings, which have enabled and should continue to enable us to refinance our debt as it becomes due in commercial paper and bond markets.",
+                "char_start": 61162,
+                "char_end": 61341,
+                "context": {
+                  "before": "At June 30, 2025, our current liabilities exceeded current assets by $10.7 billion, largely due to accounts payable, short-term borrowings and debt due within one year. We anticipate being able to support our short-term liquidity and operating needs largely through cash generated from operations. The Company regularly assesses its cash needs and the available sources to fund these needs. As of June 30, 2025, the Company had $8.1 billion of cash and cash equivalents related to foreign subsidiaries, primarily in various European and Asian countries. We did not have material cash and cash equivalents related to any country subject to exchange controls that significantly restrict our ability to access or repatriate the funds. Under current law, we do not expect restrictions or taxes on repatriation of cash held outside of the U.S. to have a material effect on our overall liquidity, financial condition or the results of operations for the foreseeable future.",
+                  "paragraph": "We utilize short- and long-term debt to fund discretionary items, such as acquisitions and share repurchases. We have strong short- and long-term debt ratings, which have enabled and should continue to enable us to refinance our debt as it becomes due in commercial paper and bond markets. In addition, we have agreements with a diverse group of financial institutions that, if needed, should provide sufficient funding to meet short-term financing requirements.",
+                  "after": "On June 30, 2025, our short-term credit ratings were P-1 (Moody's) and A-1+ (Standard & Poor's), while our long-term credit ratings were Aa3 (Moody's) and AA- (Standard & Poor's), all with a stable outlook.",
+                  "quote_start_in_paragraph": 110,
+                  "quote_end_in_paragraph": 289
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "we believe a near-term change in interest rates, at a 95% confidence level based on historical interest rate movements, would not materially affect our financial statements.",
+                "char_start": 83455,
+                "char_end": 83628,
+                "context": {
+                  "before": "Interest Rate Exposure. We are exposed to interest rate movements due to our long and short-term borrowing program. Interest rate swaps are used to manage exposures to interest rates on underlying debt obligations. Certain interest rate swaps denominated in foreign currencies are designated to hedge exposures to currency exchange rate movements on our investments in foreign operations. These currency interest rate swaps are designated as hedges of the Company's foreign net investments.",
+                  "paragraph": "Based on our interest rate exposure as of and during the fiscal year ended June 30, 2025, including derivative and other instruments sensitive to interest rates, we believe a near-term change in interest rates, at a 95% confidence level based on historical interest rate movements, would not materially affect our financial statements.",
+                  "after": "Currency Rate Exposure. Because we manufacture and sell products and finance operations in a number of countries throughout the world, we are exposed to movements in currency exchange rates. We leverage the Company’s diversified portfolio of exposures as a natural hedge. Corporate policy prescribes the range of allowable hedging activity. To manage the exchange rate risk associated with the financing of our operations, we primarily use forward contracts and currency swaps with maturities of less than 18 months.",
+                  "quote_start_in_paragraph": 162,
+                  "quote_end_in_paragraph": 335
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:27+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 6,
+            "summary": "More than half of P&G's sales are outside the U.S. across ~180 countries, exposing results to FX swings, tariffs, Greater China weakness, and Russia-Ukraine impacts, though diversification keeps Russia at just 1% of net sales and assets. Broad geographic spread fits 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Our products are sold in numerous countries worldwide, with more than half our sales generated outside the United States.",
+                "char_start": 27619,
+                "char_end": 27740,
+                "context": {
+                  "before": "ECONOMIC CONDITIONS AND UNCERTAINTIES",
+                  "paragraph": "Global Economic Conditions. Our products are sold in numerous countries worldwide, with more than half our sales generated outside the United States. Our largest international markets are Greater China, the United Kingdom, Canada, Japan and Germany and collectively comprised approximately 21% of our net sales in fiscal 2025. As a result, we are exposed to global macroeconomic factors, geopolitical tensions and government policies. We are exposed to various risks due to economic, political and social instabilities, market volatility, natural disasters, debt and credit issues, currency controls, new or increased tariffs, foreign exchange and interest rate changes. These risks can negatively impact our net sales, net earnings and cash flows. For example, we are exposed to risks due to the ongoing war between Russia and Ukraine. Our Russia business accounted for 1% of consolidated net sales, net earnings and net assets as of June 30, 2025.",
+                  "after": "Foreign Exchange. We have significant exposure to exchange rate fluctuations, both due to translation and transaction exposures. Translation exposures arise from measuring income statements of foreign subsidiaries with functional currencies other than the U.S. dollar. Transaction exposures involve impacts from 1) input costs that are denominated in currencies other than the local reporting currency and 2) revaluation of working capital balances denominated in currencies other than the functional currency. We have experienced significant foreign exchange impacts in the past due to the weakening of certain foreign currencies versus the U.S. dollar, which have negatively impacted net sales, net earnings and cash flows. In response to the devaluation of foreign currencies (including those deemed highly inflationary), any lags or inability (due to government restrictions) to implement price increases or the negative impacts of such actions on product consumption may lead to a decline in our net sales, net earnings and cash flows.",
+                  "quote_start_in_paragraph": 28,
+                  "quote_end_in_paragraph": 149
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Our largest international markets are Greater China, the United Kingdom, Canada, Japan and Germany and collectively comprised approximately 21% of our net sales in fiscal 2025.",
+                "char_start": 27741,
+                "char_end": 27917,
+                "context": {
+                  "before": "ECONOMIC CONDITIONS AND UNCERTAINTIES",
+                  "paragraph": "Global Economic Conditions. Our products are sold in numerous countries worldwide, with more than half our sales generated outside the United States. Our largest international markets are Greater China, the United Kingdom, Canada, Japan and Germany and collectively comprised approximately 21% of our net sales in fiscal 2025. As a result, we are exposed to global macroeconomic factors, geopolitical tensions and government policies. We are exposed to various risks due to economic, political and social instabilities, market volatility, natural disasters, debt and credit issues, currency controls, new or increased tariffs, foreign exchange and interest rate changes. These risks can negatively impact our net sales, net earnings and cash flows. For example, we are exposed to risks due to the ongoing war between Russia and Ukraine. Our Russia business accounted for 1% of consolidated net sales, net earnings and net assets as of June 30, 2025.",
+                  "after": "Foreign Exchange. We have significant exposure to exchange rate fluctuations, both due to translation and transaction exposures. Translation exposures arise from measuring income statements of foreign subsidiaries with functional currencies other than the U.S. dollar. Transaction exposures involve impacts from 1) input costs that are denominated in currencies other than the local reporting currency and 2) revaluation of working capital balances denominated in currencies other than the functional currency. We have experienced significant foreign exchange impacts in the past due to the weakening of certain foreign currencies versus the U.S. dollar, which have negatively impacted net sales, net earnings and cash flows. In response to the devaluation of foreign currencies (including those deemed highly inflationary), any lags or inability (due to government restrictions) to implement price increases or the negative impacts of such actions on product consumption may lead to a decline in our net sales, net earnings and cash flows.",
+                  "quote_start_in_paragraph": 150,
+                  "quote_end_in_paragraph": 326
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Our Russia business accounted for 1% of consolidated net sales, net earnings and net assets as of June 30, 2025.",
+                "char_start": 28428,
+                "char_end": 28540,
+                "context": {
+                  "before": "ECONOMIC CONDITIONS AND UNCERTAINTIES",
+                  "paragraph": "Global Economic Conditions. Our products are sold in numerous countries worldwide, with more than half our sales generated outside the United States. Our largest international markets are Greater China, the United Kingdom, Canada, Japan and Germany and collectively comprised approximately 21% of our net sales in fiscal 2025. As a result, we are exposed to global macroeconomic factors, geopolitical tensions and government policies. We are exposed to various risks due to economic, political and social instabilities, market volatility, natural disasters, debt and credit issues, currency controls, new or increased tariffs, foreign exchange and interest rate changes. These risks can negatively impact our net sales, net earnings and cash flows. For example, we are exposed to risks due to the ongoing war between Russia and Ukraine. Our Russia business accounted for 1% of consolidated net sales, net earnings and net assets as of June 30, 2025.",
+                  "after": "Foreign Exchange. We have significant exposure to exchange rate fluctuations, both due to translation and transaction exposures. Translation exposures arise from measuring income statements of foreign subsidiaries with functional currencies other than the U.S. dollar. Transaction exposures involve impacts from 1) input costs that are denominated in currencies other than the local reporting currency and 2) revaluation of working capital balances denominated in currencies other than the functional currency. We have experienced significant foreign exchange impacts in the past due to the weakening of certain foreign currencies versus the U.S. dollar, which have negatively impacted net sales, net earnings and cash flows. In response to the devaluation of foreign currencies (including those deemed highly inflationary), any lags or inability (due to government restrictions) to implement price increases or the negative impacts of such actions on product consumption may lead to a decline in our net sales, net earnings and cash flows.",
+                  "quote_start_in_paragraph": 837,
+                  "quote_end_in_paragraph": 949
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:27+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 7,
+            "summary": "P&G discloses headcount growth (+2% to ~109,000), diversity figures, C&LD Committee oversight, a develop-from-within leadership model, and competitive total rewards, offset by ongoing productivity staffing adjustments and intense talent competition in growth markets. Lack of turnover or engagement metrics keeps it at 7.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "As of June 30, 2025, the Company had approximately 109,000 employees, an increase of 2% versus the prior year due to business growth.",
+                "char_start": 9156,
+                "char_end": 9289,
+                "context": {
+                  "before": "Employees",
+                  "paragraph": "As of June 30, 2025, the Company had approximately 109,000 employees, an increase of 2% versus the prior year due to business growth. The total number of employees is an estimate of total Company employees excluding interns, co-ops, contractors and employees of joint ventures. 49% of our employees are in manufacturing roles and 28% of our employees are located in the United States. 42% of our global employees are women and 32% of our U.S. employees identify as multicultural.",
+                  "after": "Training and Development",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 133
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Given our develop-from-within model for staffing most of our senior leadership positions, it is particularly important for us to ensure holistic growth and full engagement of our employees.",
+                "char_start": 10049,
+                "char_end": 10238,
+                "context": {
+                  "before": "Training and Development",
+                  "paragraph": "We focus on attracting, developing and retaining the broadest pool of talent available, both from universities and the broader market. We recruit from universities across markets in which we compete and are generally able to select from the top talent. We focus on developing our employees by providing a variety of job experiences, training programs and skill development opportunities. Given our develop-from-within model for staffing most of our senior leadership positions, it is particularly important for us to ensure holistic growth and full engagement of our employees.",
+                  "after": "Equality and Inclusion",
+                  "quote_start_in_paragraph": 388,
+                  "quote_end_in_paragraph": 577
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Our financial projections assume certain new and ongoing productivity improvements and cost savings, including staffing adjustments and employee departures.",
+                "char_start": 31371,
+                "char_end": 31527,
+                "context": {
+                  "before": "Our business results depend on our ability to successfully manage productivity improvements and ongoing organizational change, including attracting and retaining key talent as part of our overall succession planning.",
+                  "paragraph": "Our financial projections assume certain new and ongoing productivity improvements and cost savings, including staffing adjustments and employee departures. Failure to deliver these planned productivity improvements and cost savings, while continuing to invest in business growth, could adversely impact our results of operations and cash flows. Additionally, successfully executing organizational change, management transitions at leadership levels of the Company and motivation and retention of key employees is critical to our business success. Factors that may affect our ability to attract and retain sufficient numbers of qualified employees include: employee morale; our reputation; the impacts of political, social and geopolitical polarization; competition from other employers and availability of qualified individuals. Our success depends on identifying, developing and retaining key employees to provide uninterrupted leadership and direction for our business. This includes developing and retaining organizational capabilities in key growth markets where the depth of skilled or experienced employees may be limited and competition for these resources is intense as well as continuing the development and execution of robust leadership succession plans.",
+                  "after": "LEGAL & REGULATORY RISKS",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 156
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:27+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 8,
+            "summary": "The CEO and CFO concluded disclosure controls and procedures were effective, management and independent auditor ICFR reports are referenced in Item 8, no material Q4 ICFR changes occurred, and three independent Audit Committee financial experts are named. Full governance details are incorporated by reference, preventing 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "Messrs. Moeller and Schulten have concluded that the Company’s disclosure controls and procedures were effective",
+                "char_start": 463,
+                "char_end": 575,
+                "context": {
+                  "before": "The Company’s Chairman of the Board, President and Chief Executive Officer, Jon R. Moeller, and the Company’s Chief Financial Officer, Andre Schulten, performed an evaluation of the Company’s disclosure controls and procedures (as defined in Rules 13a-15(e) and 15d-15(e) of the Securities Exchange Act of 1934 (Exchange Act)) as of the end of the period covered by this report.",
+                  "paragraph": "Messrs. Moeller and Schulten have concluded that the Company’s disclosure controls and procedures were effective to ensure that information required to be disclosed in reports we file or submit under the Exchange Act is (1) recorded, processed, summarized and reported within the time periods specified in SEC rules and forms, and (2) accumulated and communicated to our management, including Messrs. Moeller and Schulten, to allow their timely decisions regarding required disclosure.",
+                  "after": "Reports on Internal Control over Financial Reporting.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 112
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "There were no changes in our internal control over financial reporting that occurred during the Company's fourth fiscal quarter that have materially affected",
+                "char_start": 1294,
+                "char_end": 1451,
+                "context": {
+                  "before": "Changes in Internal Control over Financial Reporting.",
+                  "paragraph": "There were no changes in our internal control over financial reporting that occurred during the Company's fourth fiscal quarter that have materially affected, or are reasonably likely to materially affect, the Company's internal control over financial reporting.",
+                  "after": "",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 157
+                }
+              },
+              {
+                "section_id": "item_10",
+                "quote": "The Board of Directors has determined that the following members of the Audit Committee are independent and are Audit Committee financial experts as defined by SEC rules",
+                "char_start": 65,
+                "char_end": 234,
+                "context": {
+                  "before": "Item 10. Directors, Executive Officers and Corporate Governance.",
+                  "paragraph": "The Board of Directors has determined that the following members of the Audit Committee are independent and are Audit Committee financial experts as defined by SEC rules: Mr. Brett Biggs, Ms. Christine McCarthy (Chair) and Ms. Patricia Woertz.",
+                  "after": "The information required by this item is incorporated by reference to the following sections of the 2025 Proxy Statement filed pursuant to Regulation 14A, which will be filed no later than 120 days after June 30, 2025: the subsection of the Proxy Summary section entitled Code of Ethics; the section entitled Election of Directors; the subsection of the Corporate Governance section entitled Board Meetings and Committees of the Board; and the subsection of the Other Matters section entitled Shareholder Recommendations or Nominations of Director Candidates. Pursuant to the Instruction to Item 401 of Regulation S-K, Executive Officers of the Registrant are reported in Part I of this report.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 169
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:27+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2024,

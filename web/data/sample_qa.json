@@ -1,0 +1,275 @@
+{
+  "samples": [
+    {
+      "id": "nvda-amd-foundry",
+      "title": "NVDA vs AMD: Supply Chain & Geopolitics",
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ],
+      "question": "Compare NVIDIA and AMD supply-chain and geopolitical exposure based on their latest 10-Ks.",
+      "answer": "Both NVIDIA (FY2026, AI score 6.6/10) and AMD (FY2025, AI score 6.53/10) disclose concentrated external semiconductor manufacturing dependencies and international export restrictions.",
+      "key_numbers": [
+        {
+          "ticker": "NVDA",
+          "label": "FY2026 Revenue",
+          "value": "$26.9B"
+        },
+        {
+          "ticker": "NVDA",
+          "label": "Operating Margin",
+          "value": "37.3%"
+        },
+        {
+          "ticker": "AMD",
+          "label": "FY2025 Revenue",
+          "value": "$16.4B"
+        },
+        {
+          "ticker": "AMD",
+          "label": "Operating Margin",
+          "value": "22.2%"
+        }
+      ],
+      "follow_ups": [
+        "What geopolitical tariff risks do NVDA and AMD highlight?",
+        "How do gross margins compare between NVDA and AMD?"
+      ],
+      "citations": [
+        {
+          "ticker": "NVDA",
+          "fiscal_year": 2026,
+          "section_id": "item_1",
+          "quote": "We utilize foundries, such as Taiwan Semiconductor Manufacturing Company Limited, or TSMC, and Samsung Electronics Co., Ltd., or Samsung, to produce our semiconductor wafers.",
+          "char_start": 27127,
+          "char_end": 27301,
+          "context": {
+            "before": "We utilize a fabless and contracting manufacturing strategy, whereby we employ and partner with key suppliers for all phases of the manufacturing process, including wafer fabrication, assembly, testing, and packaging. We use the expertise of industry-leading suppliers that are certified by the International Organization for Standardization in such areas as fabrication, assembly, quality control and assurance, reliability, and testing. Additionally, we can avoid many of the significant costs and risks associated with owning and operating manufacturing operations. While we may directly procure certain raw materials used in the production of our products, such as memory, substrates, and a variety of components, our suppliers are responsible for procurement of most raw materials used in the production of our products. As a result, we can focus our resources on product design, quality assurance, marketing, and customer support. In periods of growth, we may place non-cancellable inventory orders for certain product components in advance of our historical lead times, pay premiums, or provide deposits to secure future supply and capacity and may need to continue to do so.",
+            "paragraph": "We have expanded our supplier relationships to build redundancy and resilience in our operations to provide long-term manufacturing capacity aligned with growing customer demand. While currently our supply chain is mainly concentrated in Asia, we are expanding into the U.S. and Latin America. We utilize foundries, such as Taiwan Semiconductor Manufacturing Company Limited, or TSMC, and Samsung Electronics Co., Ltd., or Samsung, to produce our semiconductor wafers. We purchase memory from SK Hynix Inc., Micron Technology, Inc., and Samsung. We utilize CoWoS technology for semiconductor packaging. We engage with independent subcontractors and contract manufacturers such as Hon Hai Precision Industry Co., Ltd., Wistron Corporation, and Fabrinet to perform assembly, testing and packaging of our final products.",
+            "after": "Competition",
+            "quote_start_in_paragraph": 294,
+            "quote_end_in_paragraph": 468
+          },
+          "note": "NVIDIA relies on Asian fabless foundries (TSMC, Samsung), CoWoS packaging, and three memory suppliers, with supply constraints already expec",
+          "verified": true
+        },
+        {
+          "ticker": "AMD",
+          "fiscal_year": 2025,
+          "section_id": "item_1a",
+          "quote": "if TSMC is not able to manufacture wafers for our microprocessor and GPU products at 7 nm or smaller nodes and our newest IC products in sufficient quantities to meet customer demand",
+          "char_start": 30244,
+          "char_end": 30426,
+          "context": {
+            "before": "We utilize third-party wafer foundries to fabricate the silicon wafers for all of our products. We rely on Taiwan Semiconductor Manufacturing Company Limited (TSMC) for the production of all wafers for microprocessor and GPU products at 7 nanometer (nm) or smaller nodes, and we rely primarily on GLOBALFOUNDRIES Inc. (GF) for wafers for microprocessor and GPU products manufactured at process nodes larger than 7 nm. We also utilize TSMC, United Microelectronics Corporation (UMC) and Samsung Electronics Co., Ltd. for our integrated circuits (IC) in the form of programmable logic devices. We also rely on third-party manufacturers to assemble, test, mark and pack (ATMP) our products. Our third-party package assembly partners are responsible for packaging technology used to fabricate our products. It is important to have reliable relationships with all of these third-party manufacturing suppliers to ensure adequate product supply to respond to customer demand.",
+            "paragraph": "We cannot guarantee that these manufacturers or our other third-party manufacturing suppliers will be able to meet our near-term or long-term manufacturing requirements. If we experience supply constraints from our third-party manufacturing suppliers, we may be required to allocate the reduced quantities of affected products amongst our customers, which could have a material adverse effect on our relationships with these customers and on our financial condition. In addition, if we are unable to meet customer demand due to fluctuating or late supply from our manufacturing suppliers, it could result in lost sales and have a material adverse effect on our business. For example, if TSMC is not able to manufacture wafers for our microprocessor and GPU products at 7 nm or smaller nodes and our newest IC products in sufficient quantities to meet customer demand, it could have a material adverse effect on our business.",
+            "after": "We do not have long-term commitment contracts with some of our third-party manufacturing suppliers. We obtain many of these manufacturing services on a purchase order basis and these manufacturers are not required to provide us with any specified minimum quantity of product beyond the quantities in an existing purchase order. Accordingly, we depend on these suppliers to allocate to us a portion of their manufacturing capacity sufficient to meet our needs, to produce products of acceptable quality and at acceptable manufacturing yields and to deliver those products to us on a timely basis and at acceptable prices. The manufacturers we use also fabricate wafers and ATMP products for other companies, including certain of our competitors. They could choose to prioritize capacity for other customers, increase the prices that they charge us on short notice, require onerous prepayments, or reduce or eliminate deliveries to us, which could have a material adverse effect on our business. If we overestimate our customer demand or experience a decrease in customer demand, either could result in excess inventory and an increase in our production costs. We are party to a wafer supply agreement…",
+            "quote_start_in_paragraph": 684,
+            "quote_end_in_paragraph": 866
+          },
+          "note": "AMD depends critically on TSMC for 7nm and smaller leading-edge wafers and conducts nearly all assembly and final testing at third-party sit",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "wmt-strategy-innovation",
+      "title": "Walmart: Strategy & Omnichannel Execution",
+      "tickers": [
+        "WMT"
+      ],
+      "question": "How does Walmart describe its strategic direction and innovation investments in FY2026?",
+      "answer": "Walmart (FY2026 revenue $572.8B, AI composite 7.0/10) highlights omnichannel, supply chain, and technology execution alongside Item 1A churn of 54.3%.",
+      "key_numbers": [
+        {
+          "ticker": "WMT",
+          "label": "FY2026 Revenue",
+          "value": "$572.8B"
+        },
+        {
+          "ticker": "WMT",
+          "label": "Net Margin",
+          "value": "2.4%"
+        },
+        {
+          "ticker": "WMT",
+          "label": "Item 1A Risk Churn",
+          "value": "54.3%"
+        }
+      ],
+      "follow_ups": [
+        "What changed most in Walmart Item 1A vs FY2025?",
+        "How does WMT FCF yield compare to COST?"
+      ],
+      "citations": [
+        {
+          "ticker": "WMT",
+          "fiscal_year": 2026,
+          "section_id": "item_1",
+          "quote": "Our strategy is to make every day easier for busy families, operate with discipline, sharpen our culture and become more digital, and make trust a competitive advantage.",
+          "char_start": 709,
+          "char_end": 878,
+          "context": {
+            "before": "Walmart Inc. (\"Walmart,\" the \"Company\" or \"we\") is a people-led, technology-powered omnichannel retailer dedicated to helping people around the world save money and live better by providing the opportunity to shop in both retail stores and through eCommerce, and to access our other service offerings. Through innovation, we strive to continuously improve a customer-centric experience that seamlessly integrates our eCommerce and retail stores in an omnichannel offering that saves time for our customers. Each week, we serve approximately 280 million customers who visit more than 10,900 stores in 19 countries and through our numerous eCommerce websites and mobile applications.",
+            "paragraph": "Our strategy is to make every day easier for busy families, operate with discipline, sharpen our culture and become more digital, and make trust a competitive advantage. Making life easier for busy families includes our commitment to price leadership, which has been and will remain a cornerstone of our business, as well as increasing convenience to save our customers time. By leading on price, we earn the trust of our customers every day by providing a broad assortment of quality merchandise and services at everyday low prices (\"EDLP\"). EDLP is our pricing philosophy under which we price items at a low price every day so our customers trust that our prices will not change under frequent promotional activity. Everyday low cost (\"EDLC\") is our commitment to control expenses so our cost savings can be passed along to our customers.",
+            "after": "Our operations comprise three reportable segments: Walmart U.S., Walmart International and Sam's Club U.S. Our fiscal year ends on January 31 for our United States (\"U.S.\") and Canadian operations. We consolidate all other operations generally using a one-month lag and on a calendar year basis. Our discussion is as of, and for the fiscal years ended, January 31, 2026 (\"fiscal 2026\"), January 31, 2025 (\"fiscal 2025\") and January 31, 2024 (\"fiscal 2024\"). During fiscal 2026, we generated total revenues of $713.2 billion, which primarily comprised net sales of $706.4 billion.",
+            "quote_start_in_paragraph": 0,
+            "quote_end_in_paragraph": 169
+          },
+          "note": "Walmart articulates clear strategic pillars (EDLP, EDLC, omnichannel digital growth, trust) linked to a Growth-Margin-Return financial frame",
+          "verified": true
+        },
+        {
+          "ticker": "WMT",
+          "fiscal_year": 2026,
+          "section_id": "item_1",
+          "quote": "We continue to heavily invest in omnichannel and eCommerce innovation, as well as supply chain capabilities, which enables us to leverage technology, talent and expertise, and expand our assortment and service offerings",
+          "char_start": 3707,
+          "char_end": 3926,
+          "context": {
+            "before": "The businesses conducted by our founders began in 1945 when Sam M. Walton opened a franchise Ben Franklin variety store in Newport, Arkansas. In 1946, his brother, James L. Walton, opened a similar store in Versailles, Missouri. Until 1962, our founders' business was devoted entirely to the operation of variety stores, at which time we began to open discount stores. We completed our initial public offering in 1970. In 1983, we opened our first Sam's Club, and in 1988, we opened our first supercenter. In 1998, we opened our first Walmart Neighborhood Market. In 1991, we began our first international initiative when we entered into a joint venture in Mexico and, as of January 31, 2026, our Walmart International segment conducted business in 18 countries.",
+            "paragraph": "In 1996, we began our first eCommerce initiative by creating both walmart.com and samsclub.com. Since then, our eCommerce presence has continued to grow. In 2007, leveraging our physical stores, walmart.com launched its Site-to-Store service, enabling customers to make a purchase online and pick up merchandise in stores. Today, customers can access pickup or delivery services at over 8,400 locations globally, reflecting our ability to leverage our store and club footprint to expand customer access. In 2018, we expanded our eCommerce and digital presence through acquisitions with our majority stakes in Flipkart and PhonePe in India. We continue to heavily invest in omnichannel and eCommerce innovation, as well as supply chain capabilities, which enables us to leverage technology, talent and expertise, and expand our assortment and service offerings, including through the integration of advanced technologies such as AI.",
+            "after": "We are enhancing our omnichannel capabilities through a combination of stores, eCommerce websites, mobile applications and service offerings, as well as our supply chain, combined with approximately 2.1 million associates as of January 31, 2026, to better serve our customers. Our strategies increasingly include the use of AI-powered tools to support customer and member-facing experiences, associate productivity and operational efficiency across our ecosystem. Together, these elements produce a global retail ecosystem that we believe allows customers to view Walmart as their primary retail destination. As we execute on our strategy globally, our business continues to expand through offerings such as membership, advertising, marketplace and fulfillment services, and financial services. These offerings represent mutually reinforcing pieces of our omnichannel model centered on our customers around the world who are increasingly seeking convenience.",
+            "quote_start_in_paragraph": 640,
+            "quote_end_in_paragraph": 859
+          },
+          "note": "Technology, AI integration, eCommerce, and supply-chain automation are central to Walmart's transformation, supported by $16.5B in FY26 tech",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "jpm-regulatory-cyber",
+      "title": "JPMorgan Chase: Regulatory Risk & Cyber Governance",
+      "tickers": [
+        "JPM"
+      ],
+      "question": "How does JPMorgan address regulatory risk and cybersecurity controls in its 10-K?",
+      "answer": "JPMorgan (FY2025 net income $48.3B, ROE 16.9%, AI composite 6.67/10) pairs rigorous cyber governance disclosures with heightened regulatory capital and legal scrutiny.",
+      "key_numbers": [
+        {
+          "ticker": "JPM",
+          "label": "Net Income",
+          "value": "$48.3B"
+        },
+        {
+          "ticker": "JPM",
+          "label": "ROE",
+          "value": "16.9%"
+        },
+        {
+          "ticker": "JPM",
+          "label": "AI Composite",
+          "value": "6.67/10"
+        }
+      ],
+      "follow_ups": [
+        "Compare JPM AI scores against MA and V.",
+        "What is JPM’s Item 7 MD&A risk tone?"
+      ],
+      "citations": [
+        {
+          "ticker": "JPM",
+          "fiscal_year": 2025,
+          "section_id": "item_1",
+          "quote": "The Firm is subject to extensive and comprehensive regulation under U.S. federal and state laws, as well as the applicable laws of the jurisdictions outside the U.S. in which the Firm does business.",
+          "char_start": 4790,
+          "char_end": 4988,
+          "context": {
+            "before": "Supervision and regulation",
+            "paragraph": "The Firm is subject to extensive and comprehensive regulation under U.S. federal and state laws, as well as the applicable laws of the jurisdictions outside the U.S. in which the Firm does business. From time to time, trade organizations representing the financial services industry and others have filed or may file lawsuits challenging various laws, rules and regulations. Such regulatory challenges may affect the scope, requirements or effective dates of the regulations applicable to the Firm.",
+            "after": "Financial holding company:",
+            "quote_start_in_paragraph": 0,
+            "quote_end_in_paragraph": 198
+          },
+          "note": "JPM operates under extensive global banking supervision, heightened regulatory oversight, an active March 2024 OCC consent order, and numero",
+          "verified": true
+        },
+        {
+          "ticker": "JPM",
+          "fiscal_year": 2025,
+          "section_id": "item_1c",
+          "quote": "Risks from cybersecurity threats, including any previous cybersecurity events, have not materially affected the Firm or its business strategy, results of operations or financial condition.",
+          "char_start": 2605,
+          "char_end": 2793,
+          "context": {
+            "before": "Clients and customers are also sources of cybersecurity risk to the Firm and its information assets, particularly when their activities and systems are beyond the Firm’s own security and control systems. The Firm engages in periodic discussions with its clients, customers and other external parties concerning cybersecurity risks including opportunities to improve cybersecurity.",
+            "paragraph": "Risks from cybersecurity threats, including any previous cybersecurity events, have not materially affected the Firm or its business strategy, results of operations or financial condition. Notwithstanding the comprehensive approach that the Firm takes to address cybersecurity risk, the Firm may not be",
+            "after": "successful in preventing or mitigating a future cybersecurity incident that could have a material adverse effect on the Firm or its business strategy, results of operations or financial condition.",
+            "quote_start_in_paragraph": 0,
+            "quote_end_in_paragraph": 188
+          },
+          "note": "JPM discloses an experienced CISO reporting to the CIO, CTOC oversight, IRM independent challenge, simulation exercises, phishing tests, thi",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "msft-googl-ai-risks",
+      "title": "MSFT vs GOOGL: Innovation & Regulatory Exposure",
+      "tickers": [
+        "MSFT",
+        "GOOGL"
+      ],
+      "question": "Compare Microsoft and Alphabet innovation posture and regulatory risk in their latest 10-Ks.",
+      "answer": "Microsoft (op margin 42.1%, Glaza P/E 46.75x) and Alphabet (op margin 30.6%, Glaza P/E 45.68x) both balance aggressive AI investment against intensifying global regulatory oversight.",
+      "key_numbers": [
+        {
+          "ticker": "MSFT",
+          "label": "Operating Margin",
+          "value": "42.1%"
+        },
+        {
+          "ticker": "GOOGL",
+          "label": "Operating Margin",
+          "value": "30.6%"
+        },
+        {
+          "ticker": "MSFT",
+          "label": "Glaza P/E",
+          "value": "46.75x"
+        }
+      ],
+      "follow_ups": [
+        "Compare MSFT and GOOGL 5-year FCF trends.",
+        "Which company in Glaza has the lowest Item 1A risk churn?"
+      ],
+      "citations": [
+        {
+          "ticker": "MSFT",
+          "fiscal_year": 2026,
+          "section_id": "item_7",
+          "quote": "Research and development expenses increased $3.1 billion or 9% driven by continued investments in compute capacity, AI talent, and data to support product development that benefits the entire portfolio",
+          "char_start": 21127,
+          "char_end": 21328,
+          "context": {
+            "before": "Fiscal Year 2026 Compared with Fiscal Year 2025",
+            "paragraph": "Research and development expenses increased $3.1 billion or 9% driven by continued investments in compute capacity, AI talent, and data to support product development that benefits the entire portfolio, as well as impairment and other related expenses in our XBOX business.",
+            "after": "Sales and Marketing",
+            "quote_start_in_paragraph": 0,
+            "quote_end_in_paragraph": 201
+          },
+          "note": "R&D spending increased $3.1 billion (+9%) to expand AI training compute and talent, backed by 77,000 product R&D employees, Azure AI Foundry",
+          "verified": true
+        },
+        {
+          "ticker": "GOOGL",
+          "fiscal_year": 2025,
+          "section_id": "item_1a",
+          "quote": "In August 2024, the US District Court for the District of Columbia ruled against Google, and in December 2025, entered a final judgment requiring remedies",
+          "char_start": 58162,
+          "char_end": 58316,
+          "context": {
+            "before": "Table of Contents | Alphabet Inc.",
+            "paragraph": "For example, the DOJ and a number of state Attorneys General filed a lawsuit concerning our Search and Search advertising practices and our compliance with US antitrust laws. In August 2024, the US District Court for the District of Columbia ruled against Google, and in December 2025, entered a final judgment requiring remedies, which, among other things, imposes restrictions on how we distribute our services and requires us to share certain search data with and offer syndication services to certain competitors. In January 2026, we appealed the final judgment and moved to pause implementation of certain remedies. In February 2026, the DOJ and state Attorneys General also appealed.",
+            "after": "Furthermore, in December 2020, a number of state Attorneys General, led by the Texas Attorney General, filed a lawsuit in the US District Court for the Eastern District of Texas concerning our advertising technology and our compliance with US antitrust laws and other laws. In January 2023, the DOJ and a number of state Attorneys General sued in the Eastern District of Virginia alleging similar antitrust violations relating to our advertising technology. In April 2025, the presiding judge issued a mixed decision in the DOJ case against us, ruling that neither our advertiser tools nor the DoubleClick and AdMeld acquisitions were anticompetitive, but that our publisher tools unfairly excluded rivals. A separate proceeding to determine remedies, the range of which varies widely, took place in September 2025 with the parties presenting differing remedy proposals. The DOJ's remedy proposal includes structural remedies that could harm our business. Closing arguments were held in November 2025, and we are awaiting a final judgment. After that judgment, we plan to appeal the adverse portion of the April 2025 decision and potentially aspects of the remedies decision. A trial in the state At…",
+            "quote_start_in_paragraph": 175,
+            "quote_end_in_paragraph": 329
+          },
+          "note": "Following adverse U.S. antitrust liability rulings in Search (with a December 2025 remedy judgment requiring distribution limits and data sh",
+          "verified": true
+        }
+      ]
+    }
+  ]
+}

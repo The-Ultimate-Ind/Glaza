@@ -248,10 +248,22 @@ function evidence(m, measureDef, filing) {
 
 function cards(doc, measures, filing) {
   const byId = Object.fromEntries((filing.ai_analysis?.measures || []).map((m) => [m.measure_id, m]));
+  const prior = doc.filings.find(
+    (f) => f.fiscal_year < filing.fiscal_year && f.ai_analysis?.measures?.some((m) => m.status === "scored")
+  );
+  const prevById = Object.fromEntries((prior?.ai_analysis?.measures || []).map((m) => [m.measure_id, m]));
   return measures.filter((d) => d.enabled || byId[d.id]).map((d) => {
     const m = byId[d.id];
+    const pm = prevById[d.id];
+    const dHtml = (m?.status === "scored" && pm?.status === "scored")
+      ? (() => {
+          const diff = m.score - pm.score;
+          if (diff === 0) return "";
+          return `<span class="delta-pill ${diff > 0 ? "up" : "down"}">${diff > 0 ? `+${diff}` : `−${Math.abs(diff)}`}</span>`;
+        })()
+      : "";
     return `<article class="card dim-card">
-      <div class="dim-top"><h3>${esc(d.name)}</h3>${scoreChip(m?.status || "pending", m?.score)}</div>
+      <div class="dim-top"><h3>${esc(d.name)}</h3><div style="display:flex;gap:6px;align-items:center">${dHtml}${scoreChip(m?.status || "pending", m?.score)}</div></div>
       ${history(doc.filings, d.id)}
       <p>${esc(m ? m.summary : d.definition)}</p>
       ${m?.status === "scored" ? `<p class="small">Confidence: <b>${m.confidence}</b></p>` : ""}
@@ -276,8 +288,51 @@ function renderHighlightedParagraph(para, start, end) {
   return `${esc(para.slice(0, start))}<mark class="quote-hl">${esc(para.slice(start, end))}</mark>${esc(para.slice(end))}`;
 }
 
-function openQuoteDrawer(ticker, filing, measureName, measureResult, ev) {
-  const backdrop = document.getElementById("quote-drawer-backdrop");
+export function ensureQuoteDrawer() {
+  let backdrop = document.getElementById("quote-drawer-backdrop");
+  if (!backdrop) {
+    backdrop = document.createElement("div");
+    backdrop.className = "drawer-backdrop";
+    backdrop.id = "quote-drawer-backdrop";
+    backdrop.hidden = true;
+    backdrop.innerHTML = `<aside class="drawer" id="quote-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <div class="drawer-head">
+        <div>
+          <span class="eyebrow" id="drawer-eyebrow">Verified 10-K Evidence</span>
+          <h2 id="drawer-title">Quote context</h2>
+        </div>
+        <button class="icon-btn" id="drawer-close" type="button" aria-label="Close quote drawer">✕</button>
+      </div>
+      <div class="drawer-body" id="drawer-body"></div>
+    </aside>`;
+    document.body.append(backdrop);
+  }
+  bindDrawerEvents();
+  return backdrop;
+}
+
+export function openCitationDrawer(cite) {
+  const secUrl = `https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=${encodeURIComponent(cite.ticker)}&type=10-K`;
+  openQuoteDrawer(
+    cite.ticker,
+    { fiscal_year: cite.fiscal_year, source_url: cite.source_url || secUrl },
+    `${cite.ticker} · ${sectionName(cite.section_id)}`,
+    { status: "citation", score: null, summary: cite.note || "Verified verbatim excerpt from filing." },
+    cite,
+  );
+}
+
+export function aiDeltaPill(cur, prev) {
+  if (cur == null || prev == null) return "";
+  const d = cur - prev;
+  const cls = Math.abs(d) < 0.05 ? "flat" : d > 0 ? "up" : "down";
+  const arrow = cls === "up" ? "▲" : cls === "down" ? "▼" : "●";
+  const txt = `${d >= 0 ? "+" : "−"}${Math.abs(d).toFixed(1)}`;
+  return `<span class="delta-pill ${cls}" title="Change vs prior scored 10-K">${arrow} ${txt} YoY</span>`;
+}
+
+export function openQuoteDrawer(ticker, filing, measureName, measureResult, ev) {
+  const backdrop = ensureQuoteDrawer();
   const title = document.getElementById("drawer-title");
   const eyebrow = document.getElementById("drawer-eyebrow");
   const body = document.getElementById("drawer-body");
@@ -298,7 +353,9 @@ function openQuoteDrawer(ticker, filing, measureName, measureResult, ev) {
 
   body.innerHTML = `
     <div class="co-actions" style="justify-content:space-between">
-      ${scoreChip(measureResult.status, measureResult.score)}
+      ${measureResult.score != null
+        ? scoreChip(measureResult.status, measureResult.score)
+        : `<span class="badge emerald">Verified verbatim quote</span>`}
       <span class="small muted num">chars ${ev.char_start}–${ev.char_end}</span>
     </div>
     <p class="small muted">${esc(measureResult.summary)}</p>

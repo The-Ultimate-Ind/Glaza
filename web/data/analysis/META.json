@@ -1340,7 +1340,797 @@
           }
         }
       },
-      "ai_analysis": null
+      "ai_analysis": {
+        "model": "gemini-4-neon",
+        "prompt_version": "v2.0",
+        "generated_at": "2026-12-10T06:47:23+00:00",
+        "measures": [
+          {
+            "measure_id": "cyber_risk",
+            "status": "scored",
+            "score": 8,
+            "summary": "Meta discloses Audit & Risk Oversight Committee governance, experienced CISO Guy Rosen, regular risk assessments, internal audit assurance, annual employee training, a Third-Party Assessment vendor program, and no material 2024 cyber impact. It stops short of 9-10 because reporting cadence and testing exercises lack specific frequency/framework names and Meta faces frequent attacks.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1c",
+                "quote": "Our board of directors has oversight of our strategic and business risk management and has delegated cybersecurity risk management oversight to the audit & risk oversight committee of our board of directors",
+                "char_start": 3626,
+                "char_end": 3832,
+                "context": {
+                  "before": "In addition, we maintain specific policies and practices governing our third-party security risks, including our third-party assessment (TPA) process. Under our TPA process, we gather information from certain third parties who contract with Meta and share or receive data, or have access to or integrate with our systems, in order to help us assess potential risks associated with their security controls. We also generally require third parties to, among other things, maintain security controls to protect our confidential information and data, and notify us of material data breaches that may impact our data.",
+                  "paragraph": "Our board of directors has oversight of our strategic and business risk management and has delegated cybersecurity risk management oversight to the audit & risk oversight committee of our board of directors (Audit & Risk Oversight Committee). Our Audit & Risk Oversight Committee is responsible for ensuring that management has processes in place designed to identify and evaluate cybersecurity risks to which the company is exposed and to implement processes and programs to manage cybersecurity risks and mitigate cybersecurity incidents. The privacy & product compliance committee of our board of directors (Privacy & Product Compliance Committee) oversees risks related to privacy and data use, including overseeing compliance with our comprehensive privacy program. Management is responsible for identifying, assessing, and managing material cybersecurity risks on an ongoing basis, establishing processes to ensure that such potential cybersecurity risk exposures are monitored, putting in place appropriate mitigation measures, maintaining cybersecurity policies and procedures, and providing regular reports to our board of directors, including through the Audit & Risk Oversight Committee and Privacy & Product Compliance Committee.",
+                  "after": "Our Chief Information Security Officer (CISO), Guy Rosen, leads our cybersecurity program and oversees teams across the company supporting our security functions of identify, prevent, detect, respond, and recover. These teams are comprised of personnel with a broad range of experience across the private and public sectors, the technology industry, and different geographic regions. Mr. Rosen has two decades of experience in various cybersecurity, software development, product management, and other technology-related roles. Mr. Rosen has served in a number of significant leadership roles at our company since 2013, including oversight of security, safety, and integrity initiatives, and was appointed as our CISO in 2022. Prior to joining our company, Mr. Rosen served in senior leadership, engineering, and operational roles across technology organizations.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 206
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "Our Chief Information Security Officer (CISO), Guy Rosen, leads our cybersecurity program and oversees teams across the company supporting our security functions of identify, prevent, detect, respond, and recover.",
+                "char_start": 4868,
+                "char_end": 5081,
+                "context": {
+                  "before": "…r strategic and business risk management and has delegated cybersecurity risk management oversight to the audit & risk oversight committee of our board of directors (Audit & Risk Oversight Committee). Our Audit & Risk Oversight Committee is responsible for ensuring that management has processes in place designed to identify and evaluate cybersecurity risks to which the company is exposed and to implement processes and programs to manage cybersecurity risks and mitigate cybersecurity incidents. The privacy & product compliance committee of our board of directors (Privacy & Product Compliance Committee) oversees risks related to privacy and data use, including overseeing compliance with our comprehensive privacy program. Management is responsible for identifying, assessing, and managing material cybersecurity risks on an ongoing basis, establishing processes to ensure that such potential cybersecurity risk exposures are monitored, putting in place appropriate mitigation measures, maintaining cybersecurity policies and procedures, and providing regular reports to our board of directors, including through the Audit & Risk Oversight Committee and Privacy & Product Compliance Committee.",
+                  "paragraph": "Our Chief Information Security Officer (CISO), Guy Rosen, leads our cybersecurity program and oversees teams across the company supporting our security functions of identify, prevent, detect, respond, and recover. These teams are comprised of personnel with a broad range of experience across the private and public sectors, the technology industry, and different geographic regions. Mr. Rosen has two decades of experience in various cybersecurity, software development, product management, and other technology-related roles. Mr. Rosen has served in a number of significant leadership roles at our company since 2013, including oversight of security, safety, and integrity initiatives, and was appointed as our CISO in 2022. Prior to joining our company, Mr. Rosen served in senior leadership, engineering, and operational roles across technology organizations.",
+                  "after": "Our cybersecurity teams monitor the prevention, detection, mitigation, and remediation of cybersecurity incidents through a variety of technical and operational measures, and regularly report to our CISO. Our CISO is part of the senior management team at the company and regularly updates the Audit & Risk Oversight Committee on the company’s cybersecurity program, including cybersecurity risks, incidents, and mitigation strategies.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 213
+                }
+              },
+              {
+                "section_id": "item_1c",
+                "quote": "In 2024, we did not identify any cybersecurity threats that have materially affected or are reasonably likely to materially affect our business strategy, results of operations, or financial condition.",
+                "char_start": 6167,
+                "char_end": 6367,
+                "context": {
+                  "before": "Our cybersecurity teams monitor the prevention, detection, mitigation, and remediation of cybersecurity incidents through a variety of technical and operational measures, and regularly report to our CISO. Our CISO is part of the senior management team at the company and regularly updates the Audit & Risk Oversight Committee on the company’s cybersecurity program, including cybersecurity risks, incidents, and mitigation strategies.",
+                  "paragraph": "In 2024, we did not identify any cybersecurity threats that have materially affected or are reasonably likely to materially affect our business strategy, results of operations, or financial condition. However, despite our efforts, we cannot eliminate all risks from cybersecurity threats, or provide assurances that we have not experienced undetected cybersecurity incidents. For additional information about these risks, see Part I, Item 1A, \"Risk Factors\" in this Annual Report on Form 10-K.",
+                  "after": "",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 200
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:23+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "esg_commitment",
+            "status": "scored",
+            "score": 5,
+            "summary": "Item 1 details named workforce and social programs such as Life@ Meta benefits, Meta Resource Groups, twice-yearly reviews, and regular employee surveys. However, the filing omits measurable ESG goals or environmental program disclosures beyond noting regulatory compliance risks in Item 1A, keeping it in the 5-6 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Through Life@ Meta, our holistic approach to benefits, we continue to provide our employees and their dependents with resources to help them thrive.",
+                "char_start": 36378,
+                "char_end": 36526,
+                "context": {
+                  "before": "We offer competitive compensation to attract and retain the best people, and we help care for our people so they can focus on our mission. Our employees' total compensation package includes market-competitive salary, bonuses or sales incentives, and equity. We generally offer full-time employees equity at the time of hire and through annual equity grants because we want them to be owners of the company and committed to our long-term success. We have conducted pay equity analyses for many years, and continue to be committed to pay equity. For example, in September 2024, we announced that we continue to have pay equity for gender globally and ethnicity in the United States.",
+                  "paragraph": "Through Life@ Meta, our holistic approach to benefits, we continue to provide our employees and their dependents with resources to help them thrive. We offer a wide range of benefits across areas such as health, family, finance, community,",
+                  "after": "and time away, including family building benefits, family care resources, retirement savings plans, access to legal services, Meta Resource Groups to build community at Meta, and health and well-being benefits.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 148
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Each year, we conduct company-wide employee surveys to help us understand how employees feel about working at Meta and what we can do to improve their experience.",
+                "char_start": 35061,
+                "char_end": 35223,
+                "context": {
+                  "before": "The Pulse of Our Workforce",
+                  "paragraph": "Each year, we conduct company-wide employee surveys to help us understand how employees feel about working at Meta and what we can do to improve their experience. Our surveys help us measure company, manager, team, and personal experience over time. Further, our more frequent surveys, such as those that have been administered daily to an ongoing random sample of employees, allow us to measure real-time sentiment around emerging events and company changes. These surveys are designed to invite feedback and actionable suggestions, inform decisions, and drive change across the company.",
+                  "after": "Compensation, Benefits, Health, and Well-being",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 162
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We are also subject to disclosure, reporting, and diligence requirements regarding our social and environmental risks and initiatives.",
+                "char_start": 138160,
+                "char_end": 138294,
+                "context": {
+                  "before": "…d, we may not be able to comply with certain of these statutes by their respective effective dates. We may face similar challenges in light of recent legislation in Australia which imposes a social media ban for users under 16 years old that is expected to be effective by December 2025, requiring certain social media companies to take reasonable steps to ensure under 16 year olds do not create user accounts. Legislative proposals and evolving interpretation of existing laws in Europe, Asia-Pacific, and other jurisdictions may also subject us to new requirements relating to allegedly fraudulent or illegal activities by third parties on our platform, which could cause us to incur significant compliance costs or make changes to our products or business practices, and could subject us to additional fines and penalties or liability for losses to users or other third parties in such transactions. In addition, the Province of British Columbia has considered, and may in the future consider, a bill that would permit the government to recover public health-related costs potentially associated with providing goods and services in British Columbia, including potentially social media services.",
+                  "paragraph": "We are also subject to disclosure, reporting, and diligence requirements regarding our social and environmental risks and initiatives. There has been increased focus on these initiatives by many regulators, investors, and other stakeholders and any actual or perceived failure by us to comply with applicable federal, state, local or international laws and regulations could result in legal and regulatory proceedings against us and materially and adversely affect our business, financial condition, and results of operations.",
+                  "after": "These laws and regulations, as well as any associated claims, inquiries, or investigations or any government actions, have led to, and may in the future lead to, unfavorable outcomes including increased compliance costs, changes to our products, loss of revenue, delays or impediments in the development of new products, negative publicity and reputational harm, increased operating costs, diversion of management time and attention, and remedies that harm our business, including fines, damages, or orders that we modify or cease existing business practices.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 134
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:23+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "climate_risk",
+            "status": "scored",
+            "score": 7,
+            "summary": "Meta's climate risk is largely limited to physical severe-weather disruption and higher energy costs for data centers, plus social and environmental disclosure mandates. Because these risks do not threaten its core digital advertising model, it sits in the 7-8 band rather than 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "Global climate change could result in certain types of natural disasters occurring more frequently or with more intense effects.",
+                "char_start": 70616,
+                "char_end": 70744,
+                "context": {
+                  "before": "Our business is dependent on our ability to maintain and scale our technical infrastructure, and any significant disruption in our products and services could damage our reputation, result in a potential loss of users and engagement, and adversely affect our financial results.",
+                  "paragraph": "Our reputation and ability to attract, retain, and serve our users is dependent upon the reliable performance of our products and services and our underlying technical infrastructure. We have experienced, and may in the future experience, interruptions in the availability or performance of our products and services from time to time. Our systems may not be adequately designed or may not operate with the reliability and redundancy necessary to avoid performance delays or outages that could be harmful to our business. If our products or services are unavailable when users attempt to access them, or if they do not load as quickly as expected, users may not use our products or services as often in the future, or at all, and our ability to serve ads may be disrupted, any of which could adversely affect our business and financial performance. We have experienced such issues to varying degrees from time to time. In addition, as the amount and types of information shared on our products continue to grow and evolve, as the usage patterns of our global community continue to evolve, and as our internal operational demands continue to grow, especially with the deployment of AI technologies, we will need an increasing amount of technical infrastructure, including network capacity, computing power, and related energy requirements, to continue to satisfy our needs. Although we are making significant investments in our technical infrastructure, it is possible that we may fail to continue to effectively scale and grow our technical infrastructure to accommodate these increased demands or achieve our business objectives, which may adversely affect our user engagement and advertising revenue. In addition, our business may be subject to interruptions, delays, or failures resulting from earthquakes, adverse weather conditions, other natural disasters, power loss, terrorism, geopolitical conflict, other physical security threats, cyber-attacks, or other catastrophic events and crises. Global climate change could result in certain types of natural disasters occurring more frequently or with more intense effects. Any such events may result in users being subject to service disruptions or outages and we may not be able to recover our technical infrastructure and user data in a timely manner to restart or provide our services, which may adversely affect our financial results. We also have been, and may in the future be, subject to increased energy and/or other costs to maintain the availability or performance of our products and services in connection with any such events.",
+                  "after": "A substantial portion of our technical infrastructure is provided by third parties. Any disruption or failure in the services we receive from these providers could harm our ability to handle existing or increased traffic and could significantly harm our business. Any financial or other difficulties these providers face may adversely affect our business, and we exercise little control over these providers, which increases our vulnerability to problems with the services they provide. We have experienced, and expect to continue to experience, various challenges with the supply chain related to supporting our technical infrastructure. As a result, we have adjusted, and may continue to adjust in the future, our procurement practices to adapt to the evolving landscape. We may not be able to secure sufficient components, equipment, or services from third parties to satisfy our needs, or we may be required to procure such components, equipment, or services on unfavorable terms.",
+                  "quote_start_in_paragraph": 1998,
+                  "quote_end_in_paragraph": 2126
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We also have been, and may in the future be, subject to increased energy and/or other costs to maintain the availability or performance of our products and services",
+                "char_start": 71011,
+                "char_end": 71175,
+                "context": {
+                  "before": "Our business is dependent on our ability to maintain and scale our technical infrastructure, and any significant disruption in our products and services could damage our reputation, result in a potential loss of users and engagement, and adversely affect our financial results.",
+                  "paragraph": "Our reputation and ability to attract, retain, and serve our users is dependent upon the reliable performance of our products and services and our underlying technical infrastructure. We have experienced, and may in the future experience, interruptions in the availability or performance of our products and services from time to time. Our systems may not be adequately designed or may not operate with the reliability and redundancy necessary to avoid performance delays or outages that could be harmful to our business. If our products or services are unavailable when users attempt to access them, or if they do not load as quickly as expected, users may not use our products or services as often in the future, or at all, and our ability to serve ads may be disrupted, any of which could adversely affect our business and financial performance. We have experienced such issues to varying degrees from time to time. In addition, as the amount and types of information shared on our products continue to grow and evolve, as the usage patterns of our global community continue to evolve, and as our internal operational demands continue to grow, especially with the deployment of AI technologies, we will need an increasing amount of technical infrastructure, including network capacity, computing power, and related energy requirements, to continue to satisfy our needs. Although we are making significant investments in our technical infrastructure, it is possible that we may fail to continue to effectively scale and grow our technical infrastructure to accommodate these increased demands or achieve our business objectives, which may adversely affect our user engagement and advertising revenue. In addition, our business may be subject to interruptions, delays, or failures resulting from earthquakes, adverse weather conditions, other natural disasters, power loss, terrorism, geopolitical conflict, other physical security threats, cyber-attacks, or other catastrophic events and crises. Global climate change could result in certain types of natural disasters occurring more frequently or with more intense effects. Any such events may result in users being subject to service disruptions or outages and we may not be able to recover our technical infrastructure and user data in a timely manner to restart or provide our services, which may adversely affect our financial results. We also have been, and may in the future be, subject to increased energy and/or other costs to maintain the availability or performance of our products and services in connection with any such events.",
+                  "after": "A substantial portion of our technical infrastructure is provided by third parties. Any disruption or failure in the services we receive from these providers could harm our ability to handle existing or increased traffic and could significantly harm our business. Any financial or other difficulties these providers face may adversely affect our business, and we exercise little control over these providers, which increases our vulnerability to problems with the services they provide. We have experienced, and expect to continue to experience, various challenges with the supply chain related to supporting our technical infrastructure. As a result, we have adjusted, and may continue to adjust in the future, our procurement practices to adapt to the evolving landscape. We may not be able to secure sufficient components, equipment, or services from third parties to satisfy our needs, or we may be required to procure such components, equipment, or services on unfavorable terms.",
+                  "quote_start_in_paragraph": 2393,
+                  "quote_end_in_paragraph": 2557
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "We are also subject to disclosure, reporting, and diligence requirements regarding our social and environmental risks and initiatives.",
+                "char_start": 138160,
+                "char_end": 138294,
+                "context": {
+                  "before": "…d, we may not be able to comply with certain of these statutes by their respective effective dates. We may face similar challenges in light of recent legislation in Australia which imposes a social media ban for users under 16 years old that is expected to be effective by December 2025, requiring certain social media companies to take reasonable steps to ensure under 16 year olds do not create user accounts. Legislative proposals and evolving interpretation of existing laws in Europe, Asia-Pacific, and other jurisdictions may also subject us to new requirements relating to allegedly fraudulent or illegal activities by third parties on our platform, which could cause us to incur significant compliance costs or make changes to our products or business practices, and could subject us to additional fines and penalties or liability for losses to users or other third parties in such transactions. In addition, the Province of British Columbia has considered, and may in the future consider, a bill that would permit the government to recover public health-related costs potentially associated with providing goods and services in British Columbia, including potentially social media services.",
+                  "paragraph": "We are also subject to disclosure, reporting, and diligence requirements regarding our social and environmental risks and initiatives. There has been increased focus on these initiatives by many regulators, investors, and other stakeholders and any actual or perceived failure by us to comply with applicable federal, state, local or international laws and regulations could result in legal and regulatory proceedings against us and materially and adversely affect our business, financial condition, and results of operations.",
+                  "after": "These laws and regulations, as well as any associated claims, inquiries, or investigations or any government actions, have led to, and may in the future lead to, unfavorable outcomes including increased compliance costs, changes to our products, loss of revenue, delays or impediments in the development of new products, negative publicity and reputational harm, increased operating costs, diversion of management time and attention, and remedies that harm our business, including fines, damages, or orders that we modify or cease existing business practices.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 134
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:23+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "mdna_tone",
+            "status": "scored",
+            "score": 8,
+            "summary": "Management emphasizes strong operating momentum with 22% revenue growth, 48% operating income growth, AI-driven engagement gains, and efficiency discipline. Tone stays below 9-10 because management candidly highlights $17.73 billion in Reality Labs operating losses, expected higher 2025 RL losses, and regulatory/Reels monetization headwinds.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Total revenue for 2024 was $164.50 billion, an increase of 22% compared to 2023, due to an increase in advertising revenue.",
+                "char_start": 2946,
+                "char_end": 3069,
+                "context": {
+                  "before": "Our mission is to build the future of human connection and the technology that makes it possible.",
+                  "paragraph": "Our financial results and key Family metrics for 2024 are set forth below. Total revenue for 2024 was $164.50 billion, an increase of 22% compared to 2023, due to an increase in advertising revenue. Revenue on a constant currency basis would have increased 23% compared to 2023. Ad impressions delivered across our Family of Apps in 2024 increased 11% year-over-year, and our average price per ad increased 10% year-over-year.",
+                  "after": "Income from operations for 2024 was $69.38 billion, an increase of $22.63 billion, or 48%, compared to 2023, driven by an increase in advertising revenue, partially offset by an increase in costs and expenses. The increase in costs and expenses was mainly due to increases in operational expenses related to our data centers and technical infrastructure and employee compensation, partially offset by lower restructuring and legal-related costs.",
+                  "quote_start_in_paragraph": 75,
+                  "quote_end_in_paragraph": 198
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Income from operations for 2024 was $69.38 billion, an increase of $22.63 billion, or 48%, compared to 2023, driven by an increase in advertising revenue",
+                "char_start": 3298,
+                "char_end": 3451,
+                "context": {
+                  "before": "Our financial results and key Family metrics for 2024 are set forth below. Total revenue for 2024 was $164.50 billion, an increase of 22% compared to 2023, due to an increase in advertising revenue. Revenue on a constant currency basis would have increased 23% compared to 2023. Ad impressions delivered across our Family of Apps in 2024 increased 11% year-over-year, and our average price per ad increased 10% year-over-year.",
+                  "paragraph": "Income from operations for 2024 was $69.38 billion, an increase of $22.63 billion, or 48%, compared to 2023, driven by an increase in advertising revenue, partially offset by an increase in costs and expenses. The increase in costs and expenses was mainly due to increases in operational expenses related to our data centers and technical infrastructure and employee compensation, partially offset by lower restructuring and legal-related costs.",
+                  "after": "Consolidated and Segment Results",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 153
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "In 2024, our RL segment reduced our overall operating profit by approximately $17.73 billion, and we continue to expect our RL operating losses to increase in 2025.",
+                "char_start": 14921,
+                "char_end": 15085,
+                "context": {
+                  "before": "We expect to continue to build on the discipline and habits that we developed in 2022 when we initiated several efforts to increase our operating efficiency, while still remaining focused on investing in significant opportunities. In 2024, 79% of our total costs and expenses were recognized in FoA and 21% were recognized in RL. Our FoA investments include expenses relating to headcount, data centers, and technical infrastructure as part of our efforts to develop our apps and our advertising services. These efforts include significant investments in AI initiatives, including to recommend relevant content across our products, enhance our advertising tools, develop new products, and develop new features for existing products using generative AI. In particular, we expect our AI initiatives will require increased investment in infrastructure and headcount.",
+                  "paragraph": "We are also making significant investments in our metaverse and wearables efforts, including developing virtual, augmented, and mixed reality devices, software for social platforms, neural interfaces, and other foundational technologies. Our RL investments include expenses relating to technology development across these efforts. Many of our RL investments are directed toward long-term, cutting-edge research and development for products that may only be fully realized in the next decade. In 2024, our RL segment reduced our overall operating profit by approximately $17.73 billion, and we continue to expect our RL operating losses to increase in 2025. We expect this will be a complex, evolving, and long-term initiative, and our ability to support our RL efforts is dependent on generating sufficient profits from other areas of our business. We are investing now because we believe this is the next chapter of the internet and will unlock monetization opportunities for businesses, developers, and creators, including around advertising, hardware, and digital goods.",
+                  "after": "Trends in Our Revenue by User Geography",
+                  "quote_start_in_paragraph": 492,
+                  "quote_end_in_paragraph": 656
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:23+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "strategic_clarity",
+            "status": "scored",
+            "score": 8,
+            "summary": "Meta specifies clear 2025 investment priorities—generative AI, discovery engine, metaverse and wearables, Threads, monetization, platform integrity, and infrastructure—backed by segment cost splits (79% FoA, 21% RL) and a 50/50 RL wearables-metaverse allocation. Lack of quantified long-term return milestones keeps it in the 7-8 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "In 2025, we intend to focus on several key investment areas: generative AI, our discovery engine, the metaverse and wearables, Threads, monetization of our products and services",
+                "char_start": 2655,
+                "char_end": 2832,
+                "context": {
+                  "before": "We report financial results for two segments: Family of Apps (FoA) and Reality Labs (RL). Currently, we generate substantially all of our revenue from selling advertising placements on our family of apps to marketers, which is reflected in FoA. Ads on our platform enable marketers to reach people across a range of marketing objectives, such as generating leads or driving awareness. Marketers purchase ads that can appear in multiple places including on Facebook, Instagram, Messenger, and third-party applications and websites. RL generates revenue from sales of consumer hardware products, software, and content.",
+                  "paragraph": "We invest in our business based on our company priorities. In 2025, we intend to focus on several key investment areas: generative AI, our discovery engine, the metaverse and wearables, Threads, monetization of our products and services, platform integrity and community support, and infrastructure capacity.",
+                  "after": "The majority of our investments are directed toward developing our family of apps. In 2024, 79% of our total costs and expenses were recognized in FoA and 21% were recognized in RL. Our FoA investments were $75.25 billion in 2024 and include expenses relating to headcount, data centers and technical infrastructure as part of our efforts to develop our apps and our advertising services. We are also making significant investments in our metaverse and wearables efforts. This includes developing virtual, mixed, and augmented reality devices, software for social platforms, neural interfaces, and other foundational technologies. Our total RL investments were $19.88 billion in 2024 and include expenses relating to headcount and technology development across these efforts. These are fundamentally new technologies that we expect will evolve as the next computing platform develops, and many products may only be fully realized in the next decade. Although it is inherently difficult to predict when and how the next computing platform will develop, we expect our RL segment to continue to operate at a loss for the foreseeable future, and our ability to support our efforts to build the next comp…",
+                  "quote_start_in_paragraph": 59,
+                  "quote_end_in_paragraph": 236
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "In 2024, 79% of our total costs and expenses were recognized in FoA and 21% were recognized in RL.",
+                "char_start": 2988,
+                "char_end": 3086,
+                "context": {
+                  "before": "We invest in our business based on our company priorities. In 2025, we intend to focus on several key investment areas: generative AI, our discovery engine, the metaverse and wearables, Threads, monetization of our products and services, platform integrity and community support, and infrastructure capacity.",
+                  "paragraph": "The majority of our investments are directed toward developing our family of apps. In 2024, 79% of our total costs and expenses were recognized in FoA and 21% were recognized in RL. Our FoA investments were $75.25 billion in 2024 and include expenses relating to headcount, data centers and technical infrastructure as part of our efforts to develop our apps and our advertising services. We are also making significant investments in our metaverse and wearables efforts. This includes developing virtual, mixed, and augmented reality devices, software for social platforms, neural interfaces, and other foundational technologies. Our total RL investments were $19.88 billion in 2024 and include expenses relating to headcount and technology development across these efforts. These are fundamentally new technologies that we expect will evolve as the next computing platform develops, and many products may only be fully realized in the next decade. Although it is inherently difficult to predict when and how the next computing platform will develop, we expect our RL segment to continue to operate at a loss for the foreseeable future, and our ability to support our efforts to build the next computing platform is dependent on generating sufficient profits from other areas of our business. We expect this will be a complex, evolving, and long-term initiative. We are investing now because we believe this is the next chapter of the internet and will unlock monetization opportunities for businesses, developers, and creators, including around advertising, hardware, and digital goods.",
+                  "after": "Family of Apps Products",
+                  "quote_start_in_paragraph": 83,
+                  "quote_end_in_paragraph": 181
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "For example, in 2025, we expect to spend approximately 50% of our Reality Labs operating expenses on our wearables initiatives, and the remaining 50% on our metaverse initiatives.",
+                "char_start": 8264,
+                "char_end": 8443,
+                "context": {
+                  "before": "Our wearables efforts include our AR initiatives. We have continued to advance our roadmap to include additional AI-enabled offerings such as the Ray-Ban Meta AI glasses, which feature Meta AI, our advanced conversational assistant, as well as other features such as hands-free interaction. As we continue our long-term efforts to bring AR glasses to market, in 2024 we also unveiled our Orion prototype, a pair of true AR glasses that overlay content on top of the physical world. It does this with an industry-leading field of view and in glasses form factor for comfortable wear.",
+                  "paragraph": "In general, while all of these investments are part of our long-term initiative to help build the next computing platform, our metaverse efforts also include notable shorter-term projects developing specific products and services to go to market, whereas our wearables efforts are primarily directed toward longer-term research and development projects. For example, in 2025, we expect to spend approximately 50% of our Reality Labs operating expenses on our wearables initiatives, and the remaining 50% on our metaverse initiatives. We apply significant judgment in estimating this expense breakdown as there are certain shared costs across product lines, and our expectations are subject to change, including as the next computing platform and our business strategies evolve. In particular, we regularly evaluate our product roadmaps and make significant changes as our understanding of the technological challenges and market landscape and our product ideas and designs evolve.",
+                  "after": "Competition",
+                  "quote_start_in_paragraph": 354,
+                  "quote_end_in_paragraph": 533
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:23+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "competitive_position",
+            "status": "scored",
+            "score": 8,
+            "summary": "Meta benefits from massive global scale (>100 languages, ~40 countries), organic network effects, leading social brands, and a broad self-service ad platform enhanced by AI. Ongoing competitive pressure from rivals such as TikTok and AI competitors keeps it at 8 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "Historically, our communities have generally grown organically with people inviting their friends to connect with them, supported by internal efforts to stimulate awareness and interest.",
+                "char_start": 13288,
+                "char_end": 13474,
+                "context": {
+                  "before": "Marketing",
+                  "paragraph": "Historically, our communities have generally grown organically with people inviting their friends to connect with them, supported by internal efforts to stimulate awareness and interest. In addition, we have invested and will continue to invest in marketing our products and services to grow our brand and help build community around the world.",
+                  "after": "Intellectual Property",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 186
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "The majority of our marketers use our self-service ad platform to launch and manage their advertising campaigns.",
+                "char_start": 12285,
+                "char_end": 12397,
+                "context": {
+                  "before": "Sales and Operations",
+                  "paragraph": "The majority of our marketers use our self-service ad platform to launch and manage their advertising campaigns. We also have a global sales force that is focused on attracting and retaining advertisers and providing support to them throughout the stages of the marketing cycle from pre-purchase decision-making to real-time optimizations to post-campaign analytics. We work directly with these advertisers, as well as through advertising agencies and resellers. We operate offices in more than 90 cities around the globe, the majority of which have a sales presence. We also invest in and rely on self-service tools to provide direct customer support to our users and partners.",
+                  "after": "For our RL products, our sales and operations efforts utilize third-party sales channels such as retailers, resellers, and our direct-to-consumer channel, Meta.com. These efforts are focused on driving consumer and enterprise sales and adoption of our Meta Quest portfolio of products and Ray-Ban Meta AI glasses.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 112
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "Our business is highly competitive. Competition presents an ongoing threat to the success of our business.",
+                "char_start": 49653,
+                "char_end": 49759,
+                "context": {
+                  "before": "Risks Related to Our Business Operations and Financial Results",
+                  "paragraph": "Our business is highly competitive. Competition presents an ongoing threat to the success of our business.",
+                  "after": "We compete with companies providing connection, sharing, discovery, and communication products and services to users online, as well as companies that sell advertising to businesses looking to reach consumers and/or develop tools and systems for managing and optimizing advertising campaigns. We face significant competition in every aspect of our business, including, but not limited to, companies that facilitate the ability of users to create, share, communicate, and discover content",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 106
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:23+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "customer_concentration",
+            "status": "scored",
+            "score": 8,
+            "summary": "Revenue comes from a broad global base of marketers predominantly using Meta's self-service ad platform, with no single 10% customer disclosed. It sits below 9-10 because Item 1A notes meaningful China advertising revenue relies on a small number of resellers.",
+            "confidence": "medium",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "The majority of our marketers use our self-service ad platform to launch and manage their advertising campaigns.",
+                "char_start": 12285,
+                "char_end": 12397,
+                "context": {
+                  "before": "Sales and Operations",
+                  "paragraph": "The majority of our marketers use our self-service ad platform to launch and manage their advertising campaigns. We also have a global sales force that is focused on attracting and retaining advertisers and providing support to them throughout the stages of the marketing cycle from pre-purchase decision-making to real-time optimizations to post-campaign analytics. We work directly with these advertisers, as well as through advertising agencies and resellers. We operate offices in more than 90 cities around the globe, the majority of which have a sales presence. We also invest in and rely on self-service tools to provide direct customer support to our users and partners.",
+                  "after": "For our RL products, our sales and operations efforts utilize third-party sales channels such as retailers, resellers, and our direct-to-consumer channel, Meta.com. These efforts are focused on driving consumer and enterprise sales and adoption of our Meta Quest portfolio of products and Ray-Ban Meta AI glasses.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 112
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "For example, we generate meaningful revenue from a small number of resellers serving advertisers based in China",
+                "char_start": 120513,
+                "char_end": 120624,
+                "context": {
+                  "before": "…r countries may seek to restrict user access to our products if they consider us to be in violation of their laws or a threat to public safety or for other reasons, and certain of our products have been restricted by governments in other countries from time to time. For example, in 2020, Hong Kong adopted a National Security Law that provides authorities with the ability to obtain information, remove and block access to content, and suspend user services, and if we are found to be in violation of this law then the use of our products may be restricted. Hong Kong has passed additional national security legislation in 2024. In addition, if we are required to or elect to make changes to our marketing and sales or other operations in Hong Kong as a result of the National Security Law or other legislation, our revenue and business in the region will be adversely affected. In addition, in connection with the war in Ukraine in the first quarter of 2022, access to Facebook and Instagram was restricted in Russia and the services were then prohibited by the Russian government, which has adversely affected, and will likely continue to adversely affect, our revenue and business in the region.",
+                  "paragraph": "It is also possible that government authorities could take action that impairs our ability to sell or deliver advertising, including in countries where access to our consumer-facing products may be blocked or restricted. For example, we generate meaningful revenue from a small number of resellers serving advertisers based in China, and it is possible that the Chinese, United States, or other government could take action that reduces or eliminates our China-based advertising revenue, whether as a result of the trade dispute with the United States, including any tariffs implemented by the United States or China, in response to content issues or information requests in Hong Kong or elsewhere, or for other reasons, or take other action against us, such as imposing taxes or other penalties, which could adversely affect our financial results.",
+                  "after": "Similarly, if we are found to be out of compliance with certain legal requirements for companies in Turkey, the Turkish government could take action to reduce or eliminate our Turkey-based advertising revenue or otherwise adversely impact access to our products. In the event that content shown on Facebook or our other products is subject to censorship, access to our products is restricted, in whole or in part, in one or more countries, we are required to or elect to make changes to our operations, or other restrictions are imposed on our products, or our competitors are able to successfully penetrate new geographic markets or capture a greater share of existing geographic markets that we cannot access or where we face other restrictions, our ability to retain or increase our user base, user engagement, or the level of advertising by marketers may be adversely affected, we may not be able to maintain or grow our revenue as anticipated, and our financial results could be adversely affected.",
+                  "quote_start_in_paragraph": 221,
+                  "quote_end_in_paragraph": 332
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:23+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "supply_chain_risk",
+            "status": "scored",
+            "score": 4,
+            "summary": "Both Meta's technical/AI infrastructure equipment and consumer hardware rely on a small number of third-party manufacturers often concentrated in Asia, with ongoing supply chain challenges disclosed. This concentrated, limited-source reliance fits the 3-4 band rather than 5-6.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "We have experienced, and expect to continue to experience, various challenges with the supply chain related to supporting our technical infrastructure.",
+                "char_start": 71699,
+                "char_end": 71850,
+                "context": {
+                  "before": "…g significant investments in our technical infrastructure, it is possible that we may fail to continue to effectively scale and grow our technical infrastructure to accommodate these increased demands or achieve our business objectives, which may adversely affect our user engagement and advertising revenue. In addition, our business may be subject to interruptions, delays, or failures resulting from earthquakes, adverse weather conditions, other natural disasters, power loss, terrorism, geopolitical conflict, other physical security threats, cyber-attacks, or other catastrophic events and crises. Global climate change could result in certain types of natural disasters occurring more frequently or with more intense effects. Any such events may result in users being subject to service disruptions or outages and we may not be able to recover our technical infrastructure and user data in a timely manner to restart or provide our services, which may adversely affect our financial results. We also have been, and may in the future be, subject to increased energy and/or other costs to maintain the availability or performance of our products and services in connection with any such events.",
+                  "paragraph": "A substantial portion of our technical infrastructure is provided by third parties. Any disruption or failure in the services we receive from these providers could harm our ability to handle existing or increased traffic and could significantly harm our business. Any financial or other difficulties these providers face may adversely affect our business, and we exercise little control over these providers, which increases our vulnerability to problems with the services they provide. We have experienced, and expect to continue to experience, various challenges with the supply chain related to supporting our technical infrastructure. As a result, we have adjusted, and may continue to adjust in the future, our procurement practices to adapt to the evolving landscape. We may not be able to secure sufficient components, equipment, or services from third parties to satisfy our needs, or we may be required to procure such components, equipment, or services on unfavorable terms.",
+                  "after": "Any of these developments may result in interruptions in the availability or performance of our products or services, require unfavorable changes to existing products or services, delay the introduction of future products or services, or otherwise adversely affect our business and financial results.",
+                  "quote_start_in_paragraph": 487,
+                  "quote_end_in_paragraph": 638
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "we rely on certain third-party equipment and components for our technical infrastructure that are manufactured by a small number of third parties, often with significant operations in a single region such as Asia.",
+                "char_start": 74055,
+                "char_end": 74268,
+                "context": {
+                  "before": "We have designed and built our own data centers and key portions of our technical infrastructure through which we serve our products, and we plan to continue to significantly expand the size of our infrastructure primarily through data centers, subsea and terrestrial fiber optic cable systems, and other projects. The infrastructure expansion we are undertaking is complex and involves projects in multiple locations around the world, including in developing regions that expose us to increased risks relating to anti-corruption compliance, trade compliance, and political challenges, among others. We have",
+                  "paragraph": "changed, suspended, and terminated certain of these projects as a result of various factors, and may continue to do so in the future. Additional unanticipated delays or disruptions in the completion of these projects, including due to the availability of components, power or network capacity, or any shortage of labor necessary in building portions of such projects, challenges in obtaining required government or regulatory approvals, or other geopolitical challenges or actions by governments, whether as a result of trade disputes or otherwise, may lead to increased project costs, operational inefficiencies, interruptions in the delivery or degradation of the quality or reliability of our products and services, or impairment of assets on our balance sheet. For example, like others in our industry, we rely on certain third-party equipment and components for our technical infrastructure that are manufactured by a small number of third parties, often with significant operations in a single region such as Asia. Any of the foregoing delays or disruptions, including actions by governments or geopolitical events such as international conflicts, could result in tariffs, sanctions, export or import controls, and other measures that restrict international trade, could reduce or eliminate the ability of our suppliers, manufacturers, or other third-party providers to continue their operations to manufacture, or limit or eliminate our ability to purchase, key components of our technical infrastructure.",
+                  "after": "In addition, there may be issues related to this infrastructure that are not identified during the testing phases of design and implementation, which may only become evident after we have started to fully utilize the underlying equipment, that could further degrade the user experience or increase our costs. Further, much of our technical infrastructure is located outside the United States, and action by a foreign government, or our response to such government action, has resulted, and may result in the future, in the impairment of a portion of our technical infrastructure, which may interrupt the delivery or degrade the quality or reliability of our products and lead to a negative user experience or increase our costs. Any of these events could adversely affect our business, reputation, or financial results.",
+                  "quote_start_in_paragraph": 807,
+                  "quote_end_in_paragraph": 1020
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "The manufacturing of our consumer hardware products depends on a small number of third parties, often with significant operations in a single region such as Asia.",
+                "char_start": 93039,
+                "char_end": 93201,
+                "context": {
+                  "before": "We face a number of risks related to design, manufacturing, and supply chain management with respect to our consumer hardware products. For example, the consumer hardware products we sell from time to time have had, and in the future may have, quality issues resulting from the design or manufacture of the products, or from the software used in the products. Sometimes, these issues may be caused by components we purchase from other manufacturers or suppliers. Our brand and financial results could be adversely affected by any such quality issues, other failures to meet our customers' expectations, or findings of our consumer hardware products to be defective.",
+                  "paragraph": "We rely on third parties to manufacture and manage the logistics of transporting and distributing our consumer hardware products, which subjects us to a number of risks. The manufacturing of our consumer hardware products depends on a small number of third parties, often with significant operations in a single region such as Asia. We have experienced, and may in the future experience, supply or labor shortages, strikes or other disruptions in logistics and the supply chain, which could result in shipping delays and negatively impact our operations, product development, and sales. We could be negatively affected if we are not able to engage third parties with the necessary capabilities or capacity on reasonable terms, or if those we engage with fail to meet their obligations (whether due to financial difficulties, manufacturing or supply constraints, or other reasons), or make adverse changes in the pricing or other material terms of such arrangements with them. The manufacturing, distribution, and sale of our consumer hardware products also may be negatively impacted by macroeconomic conditions, geopolitical challenges, trade disputes, or other actions by governments or non-state actors (including international conflicts, tariffs, sanctions, export controls, and other measures that restrict international trade) that subject us to supply shortages, increased costs, or supply chain or logistics disruptions.",
+                  "after": "We also require the suppliers and business partners of our consumer hardware products to comply with laws and certain company policies regarding sourcing practices and standards on labor, trade compliance, health and safety, the environment, and business ethics, but we do not control them or their practices and standards and have experienced violations of these requirements from time to time. If any supplier or business partner violates laws, fails to implement changes in accordance with newly enacted laws, or implements practices or standards regarded as unethical, corrupt, or non-compliant, we could experience supply chain disruptions, government action or fines, canceled orders, or damage to our reputation.",
+                  "quote_start_in_paragraph": 170,
+                  "quote_end_in_paragraph": 332
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:23+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "legal_regulatory_risk",
+            "status": "scored",
+            "score": 2,
+            "summary": "Meta faces an active FTC antitrust lawsuit seeking divestiture of Instagram and WhatsApp, an FTC proceeding threatening product/data limits, EU DMA/DSA/AI Act scrutiny including a November 2024 fine, and major youth-harm lawsuits. Potential structural and business-model remedies place this in the 0-2 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "The complaint seeks a permanent injunction against our company's alleged violations of the antitrust laws, and other equitable relief, including divestiture or reconstruction of Instagram and WhatsApp.",
+                "char_start": 144682,
+                "char_end": 144883,
+                "context": {
+                  "before": "…d European Union privacy regulator under the GDPR, and other regulators of certain other personal data breaches and privacy issues, issue similar notifications to European regulators under other laws (such as UK GDPR and Member State implementations of the ePrivacy Directive), and are subject to inquiries and investigations by the IDPC and other regulators regarding various aspects of our regulatory compliance. In addition, we are subject to inquiries and investigations by the European Commission regarding our compliance with various provisions of the DSA relating to the use of Facebook and Instagram, including matters related to elections, content reporting and appeals, third-party access to data, political content recommendations, potential deceptive advertising and disinformation, and minors and other vulnerable users. We have been, and may in the future be, subject to penalties, fines, and requirements to change our business practices as a result of such inquiries and investigations. In addition, in July 2024, we entered into a settlement to resolve a lawsuit by the state of Texas in connection with the \"tag suggestions\" feature and other uses of facial recognition technology.",
+                  "paragraph": "We are also subject to various litigation and formal and informal inquiries and investigations by competition authorities in the United States, Europe, and other jurisdictions, which relate to many aspects of our business, including with respect to users and advertisers. Such inquiries, investigations, and lawsuits concern, among other things, our business practices in the areas of social networking or social media services, messaging services, digital advertising, and/or mobile or online applications, as well as our acquisitions. For example, beginning in 2019, we became the subject of antitrust inquiries and investigations by the FTC and the U.S. Department of Justice. Beginning in 2020, we became subject to a lawsuit by the FTC alleging that we violated antitrust laws, including by acquiring Instagram in 2012 and WhatsApp in 2014. The complaint seeks a permanent injunction against our company's alleged violations of the antitrust laws, and other equitable relief, including divestiture or reconstruction of Instagram and WhatsApp. In addition, in November 2024, the European Commission issued a fine as a result of its finding that we tied Facebook Marketplace to Facebook and use data in a manner that infringes European Union competition rules. We are also subject to other government inquiries and investigations relating to our business activities and disclosure practices. For example, beginning in September 2021, we became subject to government investigations and requests relating to allegations and the release of internal company documents by a former employee.",
+                  "after": "Orders issued by, or inquiries or enforcement actions initiated by, government or regulatory authorities could cause us to incur substantial costs, expose us to civil and criminal liability (including liability for our personnel) or penalties (including substantial monetary remedies), interrupt or require us to change our business practices in a manner materially adverse to our business (including changes to our products or user data practices), result in negative publicity and reputational harm, divert resources and the time and attention of management from our business, or subject us to other structural or behavioral remedies that adversely affect our business, and we have experienced some of these adverse effects to varying degrees from time to time.",
+                  "quote_start_in_paragraph": 846,
+                  "quote_end_in_paragraph": 1047
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "in November 2024, the European Commission issued a fine as a result of its finding that we tied Facebook Marketplace to Facebook",
+                "char_start": 144897,
+                "char_end": 145025,
+                "context": {
+                  "before": "…d European Union privacy regulator under the GDPR, and other regulators of certain other personal data breaches and privacy issues, issue similar notifications to European regulators under other laws (such as UK GDPR and Member State implementations of the ePrivacy Directive), and are subject to inquiries and investigations by the IDPC and other regulators regarding various aspects of our regulatory compliance. In addition, we are subject to inquiries and investigations by the European Commission regarding our compliance with various provisions of the DSA relating to the use of Facebook and Instagram, including matters related to elections, content reporting and appeals, third-party access to data, political content recommendations, potential deceptive advertising and disinformation, and minors and other vulnerable users. We have been, and may in the future be, subject to penalties, fines, and requirements to change our business practices as a result of such inquiries and investigations. In addition, in July 2024, we entered into a settlement to resolve a lawsuit by the state of Texas in connection with the \"tag suggestions\" feature and other uses of facial recognition technology.",
+                  "paragraph": "We are also subject to various litigation and formal and informal inquiries and investigations by competition authorities in the United States, Europe, and other jurisdictions, which relate to many aspects of our business, including with respect to users and advertisers. Such inquiries, investigations, and lawsuits concern, among other things, our business practices in the areas of social networking or social media services, messaging services, digital advertising, and/or mobile or online applications, as well as our acquisitions. For example, beginning in 2019, we became the subject of antitrust inquiries and investigations by the FTC and the U.S. Department of Justice. Beginning in 2020, we became subject to a lawsuit by the FTC alleging that we violated antitrust laws, including by acquiring Instagram in 2012 and WhatsApp in 2014. The complaint seeks a permanent injunction against our company's alleged violations of the antitrust laws, and other equitable relief, including divestiture or reconstruction of Instagram and WhatsApp. In addition, in November 2024, the European Commission issued a fine as a result of its finding that we tied Facebook Marketplace to Facebook and use data in a manner that infringes European Union competition rules. We are also subject to other government inquiries and investigations relating to our business activities and disclosure practices. For example, beginning in September 2021, we became subject to government investigations and requests relating to allegations and the release of internal company documents by a former employee.",
+                  "after": "Orders issued by, or inquiries or enforcement actions initiated by, government or regulatory authorities could cause us to incur substantial costs, expose us to civil and criminal liability (including liability for our personnel) or penalties (including substantial monetary remedies), interrupt or require us to change our business practices in a manner materially adverse to our business (including changes to our products or user data practices), result in negative publicity and reputational harm, divert resources and the time and attention of management from our business, or subject us to other structural or behavioral remedies that adversely affect our business, and we have experienced some of these adverse effects to varying degrees from time to time.",
+                  "quote_start_in_paragraph": 1061,
+                  "quote_end_in_paragraph": 1189
+                }
+              },
+              {
+                "section_id": "item_3",
+                "quote": "Over the last several years, the number and potential significance of the litigation and investigations involving the company have increased, and there can be no assurance that this trend will not continue.",
+                "char_start": 1714,
+                "char_end": 1920,
+                "context": {
+                  "before": "…ble judgment that may not be reversed upon appeal. We may also decide to settle litigation, disputes, or other legal proceedings in some instances on terms that are unfavorable to us. In addition, we may become subject to orders or consent decrees imposed by government or regulatory authorities. Any such developments could cause us to incur substantial costs, expose us to civil and criminal liability (including liability for our personnel) or penalties (including substantial monetary remedies), interrupt or require us to change our business practices in a manner materially adverse to our business (including changes to our products and services or user data practices), result in negative publicity and reputational harm, divert resources and the time and attention of management from our business, or subject us to other structural or behavioral remedies that adversely affect our business. We have experienced such outcomes to varying degrees in the past, and we expect to continue to face a challenging litigation and regulatory environment, including in light of complex and evolving laws and regulations, as well as the scale of our business and the size of our user and advertiser base.",
+                  "paragraph": "Over the last several years, the number and potential significance of the litigation and investigations involving the company have increased, and there can be no assurance that this trend will not continue. For example, we are facing numerous cases in the United States in which plaintiffs are attempting to avoid or limit the application of Section 230 of the Communications Decency Act to their claims and certain of those matters have survived motions to dismiss, including through the use of products liability theories. Outside of the United States, we are subject to new regulatory regimes, including the Digital Services Act, Digital Markets Act, EU AI Act and similar statutes in non-EU countries such as the UK Digital Markets, Competition and Consumer Act, and new fining guidelines under existing regulatory regimes like the General Data Protection Regulation (GDPR). We are facing inquiries and investigations regarding various aspects of our regulatory compliance, as well as private litigation in Europe, including class and mass actions, claiming damages (including for loss of control of data without other damage) and/or injunctions in respect of alleged failings to comply with such regulatory requirements. We are also responding to litigation and government investigations related to our alleged role in causing or contributing to various societal harms, including mental and physical health and safety impacts on users, particularly younger users, child and adult sexual exploitation, illegal activity with respect to drugs, fraud, unlawful discrimination, and other harms potentially impacting large numbers of people. This is in addition to significant tax, competition and antitrust, stockholder, commercial, consumer, and privacy litigation and investigations. Furthermore, as the number of our users and amount of our revenue have grown, our potential exposure to substantial damages awards and fines has increased.",
+                  "after": "In some instances, particularly with novel legal and factual claims, new regulatory regimes or statutes that have not previously been enforced, or where the nature or type of enforcement pursued against us is novel, it can be very difficult to assess the likelihood or extent of potential liabilities, including the nature and extent of injunctive or other non-monetary relief and the applicability and amount of any potential forfeitures, disgorgement, fines or penalties. While we have identified below certain matters that we believe to be material, there can be no assurance that additional material losses or limitations on our activities will not result from claims that have not yet been asserted or are not yet determined to be material.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 206
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:23+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "innovation",
+            "status": "scored",
+            "score": 10,
+            "summary": "Innovation is the core of Meta's business, backed by $43.87 billion in 2024 R&D expense (up 14% year-over-year), $19.88 billion in Reality Labs investments, open-source Llama models, Meta AI, and next-generation AR/neural interfaces. Large rising spending and concrete AI and hardware outputs merit the top band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Research and development expenses in 2024 increased $5.39 billion, or 14%, compared to 2023.",
+                "char_start": 42829,
+                "char_end": 42921,
+                "context": {
+                  "before": "Percentage of revenue | 27 | % | 29 | % | 30 | %",
+                  "paragraph": "Research and development expenses in 2024 increased $5.39 billion, or 14%, compared to 2023. The increase was mostly due to higher employee compensation as well as infrastructure costs for research and development, partially offset by lower restructuring charges.",
+                  "after": "The higher employee compensation was mainly from a 13% growth in employee headcount from 2023 to 2024 in engineering and other technical functions supporting our continued investment in our family of products and Reality Labs.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 92
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We also believe in the power of open source innovation and have released our Llama models, consisting of state-of-the-art foundation models that are available for researchers and developers to use and build upon.",
+                "char_start": 11852,
+                "char_end": 12064,
+                "context": {
+                  "before": "We make significant investments in technology both to improve our existing products and services and to develop new ones, as well as for our marketers and developers. We are also investing in protecting the security, privacy, and integrity of our platform by investing in both people and technology to strengthen our systems against abuse. Across all of these efforts, we are making significant investments in AI initiatives, including generative AI, to, among other things, recommend relevant content across our products through our AI-powered discovery engine, enhance our advertising tools and improve our ad delivery, targeting, and measurement capabilities, and to develop new products as well as new features for existing products.",
+                  "paragraph": "We also believe in the power of open source innovation and have released our Llama models, consisting of state-of-the-art foundation models that are available for researchers and developers to use and build upon. By making our Llama models openly available, we aim to accelerate AI research and development, improve our own products, and to foster collaboration and innovation within the broader tech community.",
+                  "after": "Sales and Operations",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 212
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "Our total RL investments were $19.88 billion in 2024 and include expenses relating to headcount and technology development across these efforts.",
+                "char_start": 3536,
+                "char_end": 3680,
+                "context": {
+                  "before": "We invest in our business based on our company priorities. In 2025, we intend to focus on several key investment areas: generative AI, our discovery engine, the metaverse and wearables, Threads, monetization of our products and services, platform integrity and community support, and infrastructure capacity.",
+                  "paragraph": "The majority of our investments are directed toward developing our family of apps. In 2024, 79% of our total costs and expenses were recognized in FoA and 21% were recognized in RL. Our FoA investments were $75.25 billion in 2024 and include expenses relating to headcount, data centers and technical infrastructure as part of our efforts to develop our apps and our advertising services. We are also making significant investments in our metaverse and wearables efforts. This includes developing virtual, mixed, and augmented reality devices, software for social platforms, neural interfaces, and other foundational technologies. Our total RL investments were $19.88 billion in 2024 and include expenses relating to headcount and technology development across these efforts. These are fundamentally new technologies that we expect will evolve as the next computing platform develops, and many products may only be fully realized in the next decade. Although it is inherently difficult to predict when and how the next computing platform will develop, we expect our RL segment to continue to operate at a loss for the foreseeable future, and our ability to support our efforts to build the next computing platform is dependent on generating sufficient profits from other areas of our business. We expect this will be a complex, evolving, and long-term initiative. We are investing now because we believe this is the next chapter of the internet and will unlock monetization opportunities for businesses, developers, and creators, including around advertising, hardware, and digital goods.",
+                  "after": "Family of Apps Products",
+                  "quote_start_in_paragraph": 631,
+                  "quote_end_in_paragraph": 775
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:23+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "financial_health",
+            "status": "scored",
+            "score": 10,
+            "summary": "Meta ended 2024 with $77.81 billion in cash and marketable securities and generated $91.33 billion in operating cash flow, easily funding $39.23 billion in capex alongside $29.75 billion in share repurchases and $5.07 billion in dividends. Management expects liquidity to comfortably cover needs for the foreseeable future.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "Cash, cash equivalents, and marketable securities were $77.81 billion as of December 31, 2024, an increase of $12.41 billion from December 31, 2023.",
+                "char_start": 52252,
+                "char_end": 52400,
+                "context": {
+                  "before": "Liquidity and Capital Resources",
+                  "paragraph": "Our principal sources of liquidity are our cash, cash equivalents, marketable securities, and cash generated from operations. Cash, cash equivalents, and marketable securities are comprised of cash on deposit with banks, time deposits, money market funds, U.S. government and agency securities, investment grade corporate debt securities, and marketable equity securities. As part of our cash management strategy, we concentrate cash deposits with large financial institutions and our investment holdings are in diversified highly rated securities. Cash, cash equivalents, and marketable securities were $77.81 billion as of December 31, 2024, an increase of $12.41 billion from December 31, 2023. The increase was due to $91.33 billion of cash generated from operations and $10.43 billion of net proceeds from the issuance of fixed-rate senior unsecured notes (the Notes) in August 2024. These increases were offset by $39.23 billion of capital expenditures, including principal payments on finance leases, our capital returns of $35.20 billion for repurchases of our Class A common stock and payments of dividends and dividend equivalents, and $13.77 billion of taxes paid related to net share settlement of employee restricted stock unit (RSU) awards.",
+                  "after": "The following table presents our cash flows (in millions):",
+                  "quote_start_in_paragraph": 549,
+                  "quote_end_in_paragraph": 697
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "The increase was due to $91.33 billion of cash generated from operations and $10.43 billion of net proceeds from the issuance of fixed-rate senior unsecured notes (the Notes) in August 2024.",
+                "char_start": 52401,
+                "char_end": 52591,
+                "context": {
+                  "before": "Liquidity and Capital Resources",
+                  "paragraph": "Our principal sources of liquidity are our cash, cash equivalents, marketable securities, and cash generated from operations. Cash, cash equivalents, and marketable securities are comprised of cash on deposit with banks, time deposits, money market funds, U.S. government and agency securities, investment grade corporate debt securities, and marketable equity securities. As part of our cash management strategy, we concentrate cash deposits with large financial institutions and our investment holdings are in diversified highly rated securities. Cash, cash equivalents, and marketable securities were $77.81 billion as of December 31, 2024, an increase of $12.41 billion from December 31, 2023. The increase was due to $91.33 billion of cash generated from operations and $10.43 billion of net proceeds from the issuance of fixed-rate senior unsecured notes (the Notes) in August 2024. These increases were offset by $39.23 billion of capital expenditures, including principal payments on finance leases, our capital returns of $35.20 billion for repurchases of our Class A common stock and payments of dividends and dividend equivalents, and $13.77 billion of taxes paid related to net share settlement of employee restricted stock unit (RSU) awards.",
+                  "after": "The following table presents our cash flows (in millions):",
+                  "quote_start_in_paragraph": 698,
+                  "quote_end_in_paragraph": 888
+                }
+              },
+              {
+                "section_id": "item_7",
+                "quote": "Share repurchases of our Class A common stock were $29.75 billion and total dividend and dividend equivalent payments were $5.07 billion for the year ended December 31, 2024.",
+                "char_start": 4938,
+                "char_end": 5112,
+                "context": {
+                  "before": "•Capital expenditures, including principal payments on finance leases, were $39.23 billion for the year ended December 31, 2024.",
+                  "paragraph": "•Share repurchases of our Class A common stock were $29.75 billion and total dividend and dividend equivalent payments were $5.07 billion for the year ended December 31, 2024.",
+                  "after": "•Cash, cash equivalents, and marketable securities were $77.81 billion as of December 31, 2024.",
+                  "quote_start_in_paragraph": 1,
+                  "quote_end_in_paragraph": 175
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:23+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "debt_refinancing_risk",
+            "status": "scored",
+            "score": 8,
+            "summary": "Long-term debt consists of $29.0 billion in fixed-rate senior unsecured notes with well-spaced maturities from 2027 through 2064 and no interest-rate P&L sensitivity. Though small relative to $77.81 billion in liquidity, the absolute debt size and M&A financing risks keep it at 8 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_7",
+                "quote": "As of December 31, 2024, we had outstanding long-term debt in the form of senior unsecured notes for an aggregate principal amount of $29.0 billion, which mature from 2027 through 2064.",
+                "char_start": 58584,
+                "char_end": 58769,
+                "context": {
+                  "before": "Long-term Debt",
+                  "paragraph": "As of December 31, 2024, we had outstanding long-term debt in the form of senior unsecured notes for an aggregate principal amount of $29.0 billion, which mature from 2027 through 2064. Short-term and long-term future interest payments obligations as of December 31, 2024 were $1.39 billion and $28.10 billion, respectively.",
+                  "after": "Capital Return Program",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 185
+                }
+              },
+              {
+                "section_id": "item_7a",
+                "quote": "Since our Notes bear interest at fixed rates and are carried at amortized cost, fluctuations in interest rates do not have any impact on our consolidated financial statements.",
+                "char_start": 2880,
+                "char_end": 3055,
+                "context": {
+                  "before": "Our cash, cash equivalents, and marketable debt securities consist of cash, time deposits, money market funds, U.S. government securities, U.S. government agency securities, and investment grade corporate debt securities. Our investment policy and strategy are focused on preservation of capital and supporting our liquidity requirements. Changes in U.S. interest rates affect the interest earned on our cash, cash equivalents, and marketable debt securities, and the market value of those securities. A hypothetical 100 basis point increase in market interest rates would have resulted in a decrease of $680 million and $355 million in the market value of our available-for-sale debt securities and cash equivalents as of December 31, 2024 and 2023, respectively. Any realized gains or losses resulting from such interest rate changes and from the current unrealized gains or losses would only occur if we sold the investments prior to maturity.",
+                  "paragraph": "As of December 31, 2024 and 2023, we also had aggregate principal amounts of fixed-rate senior notes (the Notes) outstanding of $29.0 billion and $18.50 billion, respectively. Since our Notes bear interest at fixed rates and are carried at amortized cost, fluctuations in interest rates do not have any impact on our consolidated financial statements. However, the fair value of the Notes will fluctuate with movements in market interest rates, increasing in periods of declining interest rates and declining in periods of increasing interest rates.",
+                  "after": "Equity Price Risk",
+                  "quote_start_in_paragraph": 176,
+                  "quote_end_in_paragraph": 351
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:23+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "geopolitical_exposure",
+            "status": "scored",
+            "score": 4,
+            "summary": "Meta discloses targeted geopolitical risks including meaningful China-based advertiser revenue via a few resellers exposed to U.S.-China trade and tariff tensions, Russian bans from the Ukraine war affecting European ads, and Asia-concentrated hardware suppliers. These specific exposures place it in the 3-4 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1a",
+                "quote": "we generate meaningful revenue from a small number of resellers serving advertisers based in China, and it is possible that the Chinese, United States, or other government could take action",
+                "char_start": 120526,
+                "char_end": 120715,
+                "context": {
+                  "before": "…r countries may seek to restrict user access to our products if they consider us to be in violation of their laws or a threat to public safety or for other reasons, and certain of our products have been restricted by governments in other countries from time to time. For example, in 2020, Hong Kong adopted a National Security Law that provides authorities with the ability to obtain information, remove and block access to content, and suspend user services, and if we are found to be in violation of this law then the use of our products may be restricted. Hong Kong has passed additional national security legislation in 2024. In addition, if we are required to or elect to make changes to our marketing and sales or other operations in Hong Kong as a result of the National Security Law or other legislation, our revenue and business in the region will be adversely affected. In addition, in connection with the war in Ukraine in the first quarter of 2022, access to Facebook and Instagram was restricted in Russia and the services were then prohibited by the Russian government, which has adversely affected, and will likely continue to adversely affect, our revenue and business in the region.",
+                  "paragraph": "It is also possible that government authorities could take action that impairs our ability to sell or deliver advertising, including in countries where access to our consumer-facing products may be blocked or restricted. For example, we generate meaningful revenue from a small number of resellers serving advertisers based in China, and it is possible that the Chinese, United States, or other government could take action that reduces or eliminates our China-based advertising revenue, whether as a result of the trade dispute with the United States, including any tariffs implemented by the United States or China, in response to content issues or information requests in Hong Kong or elsewhere, or for other reasons, or take other action against us, such as imposing taxes or other penalties, which could adversely affect our financial results.",
+                  "after": "Similarly, if we are found to be out of compliance with certain legal requirements for companies in Turkey, the Turkish government could take action to reduce or eliminate our Turkey-based advertising revenue or otherwise adversely impact access to our products. In the event that content shown on Facebook or our other products is subject to censorship, access to our products is restricted, in whole or in part, in one or more countries, we are required to or elect to make changes to our operations, or other restrictions are imposed on our products, or our competitors are able to successfully penetrate new geographic markets or capture a greater share of existing geographic markets that we cannot access or where we face other restrictions, our ability to retain or increase our user base, user engagement, or the level of advertising by marketers may be adversely affected, we may not be able to maintain or grow our revenue as anticipated, and our financial results could be adversely affected.",
+                  "quote_start_in_paragraph": 234,
+                  "quote_end_in_paragraph": 423
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "In addition, in connection with the war in Ukraine, access to Facebook and Instagram was restricted in Russia and these services were then prohibited by the Russian government",
+                "char_start": 5392,
+                "char_end": 5567,
+                "context": {
+                  "before": "If we fail to retain existing users or add new users, or if our users decrease their level of engagement with our products, our revenue, financial results, and business may be significantly harmed.",
+                  "paragraph": "The size of our active user base and our users' level of engagement across our products are critical to our success. Our financial performance has been and will continue to be significantly determined by our success in adding, retaining, and engaging active users of our products that deliver ad impressions, particularly for Facebook and Instagram. We have experienced, and expect to continue to experience, fluctuations and declines in the size of our active user base in one or more markets from time to time, particularly in markets where we have achieved higher penetration rates. User growth and engagement are also impacted by a number of other factors, including competitive products and services, such as TikTok, that have reduced some users' engagement with our products and services, as well as global and regional business, macroeconomic, and geopolitical conditions. For example, the COVID-19 pandemic led to increases and decreases in the size and engagement of our active user base from period to period at different points during the pandemic. In addition, in connection with the war in Ukraine, access to Facebook and Instagram was restricted in Russia and these services were then prohibited by the Russian government, which contributed to slight decreases in the size of our active user base following the onset of the war. Any future declines in the size of our active user base may adversely impact our ability to deliver ad impressions and, in turn, our financial performance.",
+                  "after": "If people do not perceive our products to be useful, reliable, and trustworthy, we may not be able to attract or retain users or otherwise maintain or increase the frequency and duration of their engagement. A number of other social networking companies that achieved early popularity have since seen their active user bases or levels of engagement decline, in some cases precipitously. There is no guarantee that we will not experience a similar erosion of our active user base or engagement levels. Our user engagement patterns have changed over time, and user engagement can be difficult to measure, particularly as we and our competitors introduce new and different products and services. Any number of factors can negatively affect user retention, growth, and engagement, including if:",
+                  "quote_start_in_paragraph": 1060,
+                  "quote_end_in_paragraph": 1235
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "for example, the war in Ukraine and service restrictions imposed by the Russian government have adversely affected our advertising business in Europe and other regions",
+                "char_start": 19955,
+                "char_end": 20122,
+                "context": {
+                  "before": "•changes in the composition of our marketer base or our inability to maintain or grow our marketer base; and",
+                  "paragraph": "•the impact of macroeconomic and geopolitical conditions, whether in the advertising industry in general, or among specific types of marketers or within particular geographies, which in turn can have broader effects in other regions (for example, the war in Ukraine and service restrictions imposed by the Russian government have adversely affected our advertising business in Europe and other regions, and advertiser spending also can be subject to adverse effects from conflicts in the Middle East or the implementation of tariffs by the United States, China, or other governments).",
+                  "after": "From time to time, certain of these factors have adversely affected our advertising revenue to varying degrees. The occurrence of any of these or other factors in the future, including our enforcement efforts, could result in a reduction in marketer spend or demand for our ads, which may reduce the prices we receive for our ads, could cause marketers to stop advertising with us altogether, or could otherwise negatively affect our revenue and financial results, and could be material.",
+                  "quote_start_in_paragraph": 234,
+                  "quote_end_in_paragraph": 401
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:23+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "human_capital",
+            "status": "scored",
+            "score": 7,
+            "summary": "Meta grew its global workforce 10% to 74,067 and details comprehensive programs including twice-yearly reviews, Life@ Meta benefits, learning platforms, and annual plus daily-sample employee surveys. Fierce competition for senior AI/engineering talent, stock-price sensitivity, and prior restructuring impacts keep it at 7 rather than 9-10.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_1",
+                "quote": "We had a global workforce of 74,067 employees as of December 31, 2024, and we have offices in more than 90 cities around the world.",
+                "char_start": 33057,
+                "char_end": 33188,
+                "context": {
+                  "before": "At Meta, everything we do is about helping people feel connected and closer, and we are proud of our unique company culture.",
+                  "paragraph": "We had a global workforce of 74,067 employees as of December 31, 2024, and we have offices in more than 90 cities around the world. We are committed to fostering an enriching environment for our workforce and we are focused on supporting our people in doing the best work of their careers. We offer competitive compensation and a wide range of benefits, including many learning and development resources.",
+                  "after": "From time to time, we implement organizational changes to pursue greater efficiency and realign our business and strategic priorities. For example, we have previously undertaken cost reduction efforts such as scaling back budgets, reducing company perks, shrinking our real estate footprint, and employee layoffs and restructurings. We make it a priority to treat outgoing employees with respect and provide a generous severance package. For U.S. employees, that includes severance payments, payment for all remaining paid time off, and restricted stock unit vesting through their last day on payroll, as well as certain continuing coverage of the cost of healthcare for employees and their families, career services with an external vendor, and immigration support. We offer similar support for outgoing employees outside of the United States while taking into account local employment laws.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 131
+                }
+              },
+              {
+                "section_id": "item_1",
+                "quote": "We aim to provide all of our employees with regular performance reviews twice a year as we believe it is an important part of how we support their growth and career development",
+                "char_start": 34464,
+                "char_end": 34640,
+                "context": {
+                  "before": "Employee Learning and Development",
+                  "paragraph": "We value our investment in growing and keeping a highly skilled workforce. We aim to provide all of our employees with regular performance reviews twice a year as we believe it is an important part of how we support their growth and career development while also recognizing and rewarding their impact at Meta. We also offer career development opportunities and work experience programs that extend beyond the physical and virtual classroom. To do this, we utilize various learning modalities, such as live virtual and in-person learning experiences, on-demand e-learning, self-service resources, learning communities, and coaching engagements.",
+                  "after": "The Pulse of Our Workforce",
+                  "quote_start_in_paragraph": 75,
+                  "quote_end_in_paragraph": 251
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "In particular, we expect to continue to face significant challenges in hiring specialized technical personnel, particularly senior engineering talent, whether as a result of competition with other companies or other factors.",
+                "char_start": 113320,
+                "char_end": 113544,
+                "context": {
+                  "before": "We currently depend on the continued services and performance of our key personnel, including Mark Zuckerberg. Mr. Zuckerberg and certain other members of management participate in various high-risk activities, such as combat sports, extreme sports, and recreational aviation, which carry the risk of serious injury and death. If Mr. Zuckerberg were to become unavailable for any reason, there could be a material adverse impact on our operations. The loss of other key personnel, including members of management as well as key engineering, product development, marketing, and sales personnel, could also disrupt our operations and have an adverse effect on our business.",
+                  "paragraph": "In addition, we cannot guarantee we will continue to attract and retain the personnel we need to maintain our competitive position. In particular, we expect to continue to face significant challenges in hiring specialized technical personnel, particularly senior engineering talent, whether as a result of competition with other companies or other factors. As we continue to mature, the incentives to attract, retain, and motivate employees provided by our equity awards or by future arrangements may not be as effective as in the past, and if we issue significant equity to attract additional employees or to retain our existing employees, we would incur substantial additional share-based compensation expense and the ownership of our existing stockholders would be further diluted. Our ability to attract, retain, and motivate employees may also be adversely affected by stock price volatility. In addition, restrictive immigration policies or legal or regulatory developments relating to immigration may negatively affect our efforts to attract and hire new personnel as well as retain our existing personnel. If we do not succeed in attracting, hiring, and integrating excellent personnel, or retaining and motivating existing personnel, we may be unable to grow effectively.",
+                  "after": "Our CEO has control over key decision making as a result of his control of a majority of the voting power of our outstanding capital stock.",
+                  "quote_start_in_paragraph": 132,
+                  "quote_end_in_paragraph": 356
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:23+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          },
+          {
+            "measure_id": "governance_controls",
+            "status": "scored",
+            "score": 6,
+            "summary": "Management concluded disclosure controls and ICFR under COSO 2013 were effective as of December 31, 2024, with an Ernst & Young LLP audit report and Code of Conduct disclosed. However, dual-class stock concentrating voting control with the CEO and controlled-company governance exemptions cap the score in the 5-6 band.",
+            "confidence": "high",
+            "evidence": [
+              {
+                "section_id": "item_9a",
+                "quote": "Based on the assessment, management has concluded that its internal control over financial reporting was effective as of December 31, 2024 to provide reasonable assurance regarding the reliability of financial reporting",
+                "char_start": 1614,
+                "char_end": 1833,
+                "context": {
+                  "before": "Management's Report on Internal Control over Financial Reporting",
+                  "paragraph": "Our management is responsible for establishing and maintaining adequate internal control over financial reporting (as defined in Rule 13a-15(f) under the Exchange Act). Management conducted an assessment of the effectiveness of our internal control over financial reporting based on the criteria set forth in Internal Control—Integrated Framework issued by the Committee of Sponsoring Organizations of the Treadway Commission (2013 framework). Based on the assessment, management has concluded that its internal control over financial reporting was effective as of December 31, 2024 to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements in accordance with U.S. GAAP. Our independent registered public accounting firm, Ernst & Young LLP, has issued an audit report with respect to our internal control over financial reporting, which appears in Part II, Item 8 of this Annual Report on Form 10-K.",
+                  "after": "Changes in Internal Control",
+                  "quote_start_in_paragraph": 444,
+                  "quote_end_in_paragraph": 663
+                }
+              },
+              {
+                "section_id": "item_9a",
+                "quote": "Our independent registered public accounting firm, Ernst & Young LLP, has issued an audit report with respect to our internal control over financial reporting",
+                "char_start": 1908,
+                "char_end": 2066,
+                "context": {
+                  "before": "Management's Report on Internal Control over Financial Reporting",
+                  "paragraph": "Our management is responsible for establishing and maintaining adequate internal control over financial reporting (as defined in Rule 13a-15(f) under the Exchange Act). Management conducted an assessment of the effectiveness of our internal control over financial reporting based on the criteria set forth in Internal Control—Integrated Framework issued by the Committee of Sponsoring Organizations of the Treadway Commission (2013 framework). Based on the assessment, management has concluded that its internal control over financial reporting was effective as of December 31, 2024 to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements in accordance with U.S. GAAP. Our independent registered public accounting firm, Ernst & Young LLP, has issued an audit report with respect to our internal control over financial reporting, which appears in Part II, Item 8 of this Annual Report on Form 10-K.",
+                  "after": "Changes in Internal Control",
+                  "quote_start_in_paragraph": 738,
+                  "quote_end_in_paragraph": 896
+                }
+              },
+              {
+                "section_id": "item_1a",
+                "quote": "The dual class structure of our common stock has the effect of concentrating voting control with our CEO and certain other holders of our Class B common stock",
+                "char_start": 182338,
+                "char_end": 182496,
+                "context": {
+                  "before": "In addition, the stock markets have experienced extreme price and volume fluctuations that have affected and continue to affect the market prices of equity securities of many technology companies. We are currently subject to securities litigation in connection with our platform and user data practices and the misuse of certain data by a developer that shared such data with third parties in violation of our terms and policies; the disclosure of our earnings results for the second quarter of 2018; a former employee's allegations and release of internal company documents beginning in September 2021; and the disclosure of our earnings results for the fourth quarter of 2021. We may experience more such litigation following future periods of volatility. Any securities litigation could subject us to substantial costs, divert resources and the attention of management from our business, and adversely affect our business.",
+                  "paragraph": "The dual class structure of our common stock has the effect of concentrating voting control with our CEO and certain other holders of our Class B common stock; this will limit or preclude your ability to influence corporate matters.",
+                  "after": "Our Class B common stock has ten votes per share and our Class A common stock has one vote per share. Holders of our Class B common stock, including our founder, Chairman, and CEO, together hold a majority of the combined voting power of our outstanding capital stock, and therefore are able to control the outcome of all matters submitted to our stockholders for approval so long as the shares of Class B common stock represent at least 9.1% of all outstanding shares of our Class A and Class B common stock. This concentrated control will limit or preclude your ability to influence corporate matters for the foreseeable future.",
+                  "quote_start_in_paragraph": 0,
+                  "quote_end_in_paragraph": 158
+                }
+              }
+            ],
+            "model": "gemini-4-neon",
+            "prompt_version": "v2.0",
+            "generated_at": "2026-12-10T06:47:23+00:00",
+            "runner": "antigravity_scheduled",
+            "context_mode": "passages",
+            "attempts": 1
+          }
+        ]
+      }
     },
     {
       "fiscal_year": 2023,

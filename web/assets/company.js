@@ -1,15 +1,18 @@
 // Company page: header, Export Markdown/CSV buttons, KPIs, charts, statements, AI measures, checks & filings.
 
 import {
-  bindTips, cellText, displayName, esc, fmtDate, fmtMoney, fmtPct, loadCard, loadIndex,
-  metricTip, renderShell, showError, statementLabel, tipAttr,
+  bindTips, cellText, displayName, esc, fmtDate, fmtMoney, fmtPct, loadCard, loadDiff,
+  loadIndex, loadInsiders, loadMarket, loadQuarterly, metricTip, renderShell, showError,
+  statementLabel, tipAttr,
 } from "./app.js";
 import {
-  bindUnscoredActions, compositeBanner, compositeSummary, latestScoredFiling,
+  aiDeltaPill, bindUnscoredActions, compositeBanner, compositeSummary, latestScoredFiling,
   loadAnalysis, loadMeasures, renderAnalysis, renderOverviewHighlights, sectionName,
   unscoredCardHtml,
 } from "./analysis.js";
+import { openChatDrawer } from "./chat.js";
 import { columnChart, legendHTML, lineChart } from "./charts.js";
+import { openSettingsModal } from "./settings.js";
 
 renderShell("home");
 
@@ -162,9 +165,10 @@ function header(card, latest) {
         <div class="co-meta">${meta.map((m) => `<span>${m}</span>`).join("")}</div>
       </div>
       <div class="co-actions">
+        <button class="btn primary" id="open-ask-company" type="button">Ask 10-K AI</button>
         <button class="btn" id="export-md" type="button">Export Markdown</button>
         <button class="btn" id="export-csv" type="button">Export CSV</button>
-        <a class="btn primary" href="${esc(tenk.document_url)}" target="_blank" rel="noopener">
+        <a class="btn" href="${esc(tenk.document_url)}" target="_blank" rel="noopener">
           FY${tenk.fiscal_year ?? ""} 10-K ${EXTERNAL}</a>
         <a class="btn" target="_blank" rel="noopener"
           href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${id.filings_cik}&type=10-K">
@@ -174,19 +178,22 @@ function header(card, latest) {
     ${notes.map((n) => `<div class="notice warn" style="margin-top:16px">${esc(n)}</div>`).join("")}`;
 }
 
-function kpis(latest, prev, comp, scoredFy) {
+function kpis(latest, prev, comp, priorComp, scoredFy, priorFy) {
   const li = latest.line_items, ra = latest.ratios;
   const tile = (label, value, d) => `<div class="card stat">
     <span class="stat-label">${label}</span><span class="stat-value">${value}</span>${d}</div>`;
   const fcfText = ra.free_cash_flow.status === "not_meaningful" ? "n/m" : fmtMoney(ra.free_cash_flow.value);
-  const aiVal = comp.avg != null ? `${comp.avg.toFixed(1)}<small style="font-size:15px;font-weight:500;color:var(--text-2)">/10</small>` : "—";
+  const deltaBadge = priorComp?.avg != null && comp.avg != null ? ` ${aiDeltaPill(comp.avg, priorComp.avg)}` : "";
+  const aiVal = comp.avg != null
+    ? `${comp.avg.toFixed(1)}<small style="font-size:15px;font-weight:500;color:var(--text-2)">/10</small>${deltaBadge}`
+    : "—";
   const aiSub = comp.avg != null
-    ? `<span class="delta up">${comp.scoredCount}/${comp.totalCount} scored · FY${scoredFy} →</span>`
+    ? `<span class="delta up">${comp.scoredCount}/${comp.totalCount} scored · FY${scoredFy}${priorFy ? ` vs FY${priorFy}` : ""} →</span>`
     : `<span class="delta na">Not scored yet · Click to view →</span>`;
   return `<div class="grid grid-5" style="margin-top:24px">
     <button class="card stat stat-btn" id="kpi-ai-score" type="button">
       <span class="stat-label">Composite AI score</span>
-      <span class="stat-value">${aiVal}</span>
+      <span class="stat-value" style="display:flex;align-items:baseline;gap:6px;flex-wrap:wrap">${aiVal}</span>
       ${aiSub}
     </button>
     ${tile("Revenue", fmtMoney(li.revenue.value), delta(val(latest, "revenue"), val(prev, "revenue")))}
@@ -198,6 +205,144 @@ function kpis(latest, prev, comp, scoredFy) {
   </div>
   <p class="small muted" style="margin-top:8px">FY${latest.fiscal_year} vs FY${prev ? prev.fiscal_year : "—"}.
     Margin changes are in percentage points.</p>`;
+}
+
+function marketStrip(mq) {
+  if (!mq) return "";
+  const chg = mq.change_pct != null ? fmtPct(mq.change_pct, { digits: 2, signed: true }) : "—";
+  const rng = (mq.week52_low != null && mq.week52_high != null)
+    ? `$${mq.week52_low.toFixed(0)}–$${mq.week52_high.toFixed(0)}` : "—";
+  const kvs = [
+    ["Share Price", mq.price != null ? `$${mq.price.toFixed(2)} (${chg})` : "—"],
+    ["Market Cap", fmtMoney(mq.market_cap)],
+    ["Glaza P/E", mq.glaza_pe != null ? `${mq.glaza_pe.toFixed(1)}×` : "—"],
+    ["EV / EBITDA", mq.ev_to_ebitda != null ? `${mq.ev_to_ebitda.toFixed(1)}×` : "—"],
+    ["FCF Yield", mq.glaza_fcf_yield != null ? fmtPct(mq.glaza_fcf_yield, { digits: 2 }) : "—"],
+    ["52W Range", rng],
+  ];
+  return `<div class="market-strip">${kvs.map(([k, v]) => `<div class="market-kv"><span>${k}</span><b>${esc(v)}</b></div>`).join("")}</div>`;
+}
+
+function renderPriceCard(mq) {
+  if (!mq?.history?.length) return "";
+  return `<section class="card chart-card" style="margin-top:16px">
+    <header><h3>1-Year Share Price</h3><p>Weekly closes (${esc(mq.currency || "USD")}, yfinance)</p></header>
+    <div class="chart" id="chart-price" style="min-height:220px"></div>
+  </section>`;
+}
+
+function renderDiffPanel(diff) {
+  if (!diff?.available) {
+    return `<div class="card card-pad"><p class="muted">${esc(diff?.reason || "Run glaza diff locally to compute YoY 10-K comparison.")}</p></div>`;
+  }
+  const renderSegs = (segs) => segs.map(([kind, txt]) => {
+    if (kind === "del") return `<del class="diff-del">${esc(txt)}</del>`;
+    if (kind === "ins") return `<ins class="diff-ins">${esc(txt)}</ins>`;
+    return esc(txt);
+  }).join(" ");
+
+  const renderSection = (sid, label) => {
+    const s = diff.sections?.[sid];
+    if (!s) return `<p class="muted">${label} not present in both filings.</p>`;
+    const c = s.counts;
+    return `<div style="display:grid;gap:14px">
+      <div class="grid grid-4">
+        <div class="card stat"><span class="stat-label">Section churn</span><span class="stat-value">${c.churn_pct}%</span><span class="small muted">FY${diff.previous_fiscal_year} → FY${diff.current_fiscal_year}</span></div>
+        <div class="card stat"><span class="stat-label">Added paragraphs</span><span class="stat-value" style="color:var(--good-text)">+${c.added}</span></div>
+        <div class="card stat"><span class="stat-label">Modified paragraphs</span><span class="stat-value" style="color:var(--accent-text)">${c.modified}</span></div>
+        <div class="card stat"><span class="stat-label">Removed paragraphs</span><span class="stat-value" style="color:var(--critical-text)">−${c.removed}</span></div>
+      </div>
+      ${s.added.length ? `<div class="card card-pad diff-col"><h3>Newly Added (${s.added.length}${c.added > s.added.length ? ` of ${c.added}` : ""})</h3>
+        ${s.added.map((x) => `<div class="diff-item added">${esc(x.text)}</div>`).join("")}</div>` : ""}
+      ${s.modified.length ? `<div class="card card-pad diff-col"><h3>Materially Modified (${s.modified.length})</h3>
+        ${s.modified.map((m) => `<div class="diff-item modified"><div class="small muted" style="margin-bottom:4px">Similarity ${Math.round(m.similarity * 100)}%</div>${renderSegs(m.segments)}</div>`).join("")}</div>` : ""}
+      ${s.removed.length ? `<div class="card card-pad diff-col"><h3>Removed / Retired (${s.removed.length}${c.removed > s.removed.length ? ` of ${c.removed}` : ""})</h3>
+        ${s.removed.map((x) => `<div class="diff-item removed">${esc(x.text)}</div>`).join("")}</div>` : ""}
+    </div>`;
+  };
+
+  return `<div class="toolbar">
+      <div class="seg" role="group" aria-label="Diff section">
+        <button type="button" data-diff-sec="item_1a" aria-pressed="true">Item 1A · Risk Factors</button>
+        <button type="button" data-diff-sec="item_7" aria-pressed="false">Item 7 · MD&amp;A</button>
+      </div>
+      <span class="small muted">FY${diff.previous_fiscal_year} vs FY${diff.current_fiscal_year} · Deterministic paragraph diff</span>
+    </div>
+    <div id="diff-sec-1a">${renderSection("item_1a", "Item 1A")}</div>
+    <div id="diff-sec-7" hidden>${renderSection("item_7", "Item 7")}</div>`;
+}
+
+function renderQuarterlyBlock(qData, labels) {
+  if (!qData?.quarters?.length) {
+    return `<div class="card card-pad"><p class="muted">No 10-Q quarterly data exported. Run <code>glaza quarterly</code> locally.</p></div>`;
+  }
+  const qs = qData.quarters;
+  const rows = [
+    ["revenue", "Revenue"], ["gross_profit", "Gross profit"], ["operating_income", "Operating income"],
+    ["net_income", "Net income"], ["eps_diluted", "EPS, diluted"], ["operating_cash_flow", "Operating cash flow"],
+    ["free_cash_flow", "Free cash flow"], ["gross_margin", "Gross margin"], ["operating_margin", "Operating margin"],
+    ["net_margin", "Net margin"], ["revenue_yoy_q", "Revenue YoY (Q vs Q-4)"], ["net_income_yoy_q", "Net income YoY (Q vs Q-4)"],
+  ];
+  const metric = (q, k) => q.line_items?.[k] || q.ratios?.[k];
+  const head = `<tr><th>Quarterly (10-Q)</th>${qs.map((q) =>
+    `<th class="r">${esc(q.label)}<br><span class="muted" style="font-weight:500">${esc(fmtDate(q.period_end))}</span></th>`).join("")}</tr>`;
+  const body = rows.map(([k, lbl]) => `<tr><td>${esc(labels[k] || lbl)}</td>${qs.map((q) => {
+    const m = metric(q, k);
+    return `<td class="r">${esc(cellText(m, k))}</td>`;
+  }).join("")}</tr>`).join("");
+  return `<div class="card chart-card" style="margin-bottom:16px">
+      <header><h3>Quarterly Revenue &amp; Net Income</h3><p>Standalone 10-Q quarters (old → new)</p></header>
+      <div class="chart" id="chart-quarterly" style="min-height:220px"></div>
+    </div>
+    <div class="card"><div class="table-wrap"><table class="data"><thead>${head}</thead><tbody>${body}</tbody></table></div></div>`;
+}
+
+function renderInsidersBlock(ins, ticker, apiStatus) {
+  if (!ins) {
+    return `<div class="card card-pad"><p class="muted">Run <code>glaza insiders</code> to export SEC Form 4 insider filings.</p></div>`;
+  }
+  const sigCls = ins.signal === "Net Buying" ? "buy" : ins.signal === "Net Selling" ? "sell" : "";
+  const actionHtml = apiStatus
+    ? `<div class="co-actions">
+        <button type="button" class="btn primary sm" id="fetch-insiders-btn">Fetch Form 4 XML details</button>
+        ${!apiStatus.sec_email_configured ? `<button type="button" class="btn sm" id="insiders-open-settings">Set SEC Contact Email</button>` : ""}
+        <span class="small muted" id="insiders-fetch-status"></span>
+      </div>`
+    : "";
+
+  const txTable = ins.transactions?.length
+    ? `<div class="card"><div class="table-wrap"><table class="data"><thead><tr>
+        <th>Date</th><th>Insider</th><th>Role</th><th>Code</th><th class="r">Shares</th><th class="r">Price</th><th class="r">Value</th><th>Filing</th>
+      </tr></thead><tbody>${ins.transactions.map((t) => {
+        const kind = t.code === "P" ? `<span class="badge buy">Buy (P)</span>`
+          : t.code === "S" ? `<span class="badge sell">Sale (S)</span>`
+          : `<span class="badge">${esc(t.code || "—")}</span>`;
+        return `<tr>
+          <td>${esc(fmtDate(t.transaction_date))}</td>
+          <td><b>${esc(t.insider)}</b></td>
+          <td class="small muted">${esc(t.role)}</td>
+          <td>${kind}</td>
+          <td class="r">${t.shares != null ? t.shares.toLocaleString("en-US") : "—"}</td>
+          <td class="r">${t.price != null ? `$${t.price.toFixed(2)}` : "—"}</td>
+          <td class="r">${fmtMoney(t.value_usd)}</td>
+          <td><a href="${esc(t.sec_url)}" target="_blank" rel="noopener" class="small">XML ${EXTERNAL}</a></td>
+        </tr>`;
+      }).join("")}</tbody></table></div></div>`
+    : `<div class="card card-pad" style="display:grid;gap:12px">
+        <p class="small muted">${ins.filings_checked || 0} recent Form 4 filings detected in EDGAR submissions for ${esc(ticker)}. Click <b>Fetch Form 4 XML details</b> locally (with SEC Contact Email set) to parse share prices and dollar buy/sell totals.</p>
+        ${ins.recent_filings?.length ? `<div class="filing-list">${ins.recent_filings.slice(0, 8).map((f) => `<a href="${esc(f.sec_url)}" target="_blank" rel="noopener"><span><b>Form 4</b> · Filed ${esc(fmtDate(f.filing_date))}</span><span class="small muted">${esc(f.accession)} ${EXTERNAL}</span></a>`).join("")}</div>` : ""}
+      </div>`;
+
+  return `<div style="display:grid;gap:16px">
+    <div class="grid grid-4">
+      <div class="card stat"><span class="stat-label">12M Insider Signal</span><span class="stat-value"><span class="badge ${sigCls}">${esc(ins.signal || "—")}</span></span><span class="small muted">${ins.xml_fetched || 0} XML filings parsed</span></div>
+      <div class="card stat"><span class="stat-label">Open-Market Buys</span><span class="stat-value" style="color:var(--good-text)">${fmtMoney(ins.open_market_buys_usd)}</span><span class="small muted">${ins.buy_count || 0} trade(s)</span></div>
+      <div class="card stat"><span class="stat-label">Open-Market Sells</span><span class="stat-value" style="color:var(--critical-text)">${fmtMoney(ins.open_market_sells_usd)}</span><span class="small muted">${ins.sell_count || 0} trade(s)</span></div>
+      <div class="card stat"><span class="stat-label">Net Open Market</span><span class="stat-value">${fmtMoney(ins.net_open_market_usd)}</span></div>
+    </div>
+    ${actionHtml}
+    ${txTable}
+  </div>`;
 }
 
 function chartCards(years) {
@@ -295,24 +440,34 @@ function filings(card) {
 async function main() {
   const app = document.getElementById("app");
   const ticker = (new URLSearchParams(location.search).get("t") || "AAPL").toUpperCase();
-  let index, card, analysis, measures, apiStatus;
+  let index, card, analysis, measures, apiStatus, marketData, qData, diffData, insData;
   try {
-    [index, card, analysis, measures, apiStatus] = await Promise.all([
+    [index, card, analysis, measures, apiStatus, marketData, qData, diffData, insData] = await Promise.all([
       loadIndex(),
       loadCard(ticker),
       loadAnalysis(ticker),
       loadMeasures(),
       fetch("/api/status", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+      loadMarket(),
+      loadQuarterly(ticker),
+      loadDiff(ticker),
+      loadInsiders(ticker),
     ]);
   } catch (err) {
     showError(app, err, { ticker });
     return;
   }
+  const mq = marketData?.companies?.[ticker] || null;
   const labels = Object.fromEntries(index.metrics.map((m) => [m.id, m.label]));
   const years = card.financials;
   const latest = years.at(-1), prev = years.at(-2);
-  const scoredFiling = latestScoredFiling(analysis);
+  const scoredFilings = (analysis?.filings || []).filter(
+    (f) => f.ai_analysis?.measures?.some((m) => m.status === "scored")
+  );
+  const scoredFiling = scoredFilings[0] || latestScoredFiling(analysis);
+  const priorScoredFiling = scoredFilings[1] || null;
   const comp = compositeSummary(measures, scoredFiling);
+  const priorComp = priorScoredFiling ? compositeSummary(measures, priorScoredFiling) : null;
   document.title = `${displayName(card.identity.name)} (${card.identity.ticker}) · Glaza`;
 
   const charts = chartCards(years);
@@ -323,14 +478,18 @@ async function main() {
     ? "Click any verified quote to open its surrounding 10-K context."
     : "Qualitative scoring runs locally or via scheduled queue — XBRL data is ready.";
   const aiCountLabel = comp.scoredItems.length ? `${comp.scoredCount}/${comp.totalCount}` : "0";
+  const diffChurn = diffData?.sections?.item_1a?.counts?.churn_pct;
 
   app.innerHTML = `
     ${header(card, latest)}
-    ${kpis(latest, prev, comp, scoredFiling?.fiscal_year ?? latest.fiscal_year)}
+    ${kpis(latest, prev, comp, priorComp, scoredFiling?.fiscal_year ?? latest.fiscal_year, priorScoredFiling?.fiscal_year)}
+    ${marketStrip(mq)}
     <nav class="tab-bar" role="tablist" aria-label="Company sections">
       <button type="button" class="tab-btn" role="tab" data-tab="overview" aria-selected="true">Overview</button>
       <button type="button" class="tab-btn" role="tab" data-tab="ai" aria-selected="false">AI Scores <span class="tab-count">${aiCountLabel}</span></button>
+      <button type="button" class="tab-btn" role="tab" data-tab="diff" aria-selected="false">Risk Diff (YoY)${diffChurn != null ? ` <span class="tab-count">${diffChurn}%</span>` : ""}</button>
       <button type="button" class="tab-btn" role="tab" data-tab="financials" aria-selected="false">Financials</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="insiders" aria-selected="false">Insiders (Form 4)</button>
       <button type="button" class="tab-btn" role="tab" data-tab="checks" aria-selected="false">Filings &amp; Checks</button>
     </nav>
 
@@ -340,18 +499,39 @@ async function main() {
       <div class="section-head" style="margin-top:24px"><h2>${years.length}-year trends</h2>
         <p>Computed from XBRL facts. Hover a chart for exact values.</p></div>
       ${charts.html}
+      ${renderPriceCard(mq)}
     </section>
 
     <section class="section" data-panel="ai" hidden style="margin-top:20px">
-      <div class="section-head"><h2>AI analysis of the 10-K text</h2>
-        <p>${aiSub}</p></div>
+      <div class="section-head">
+        <div><h2>AI analysis of the 10-K text</h2><p>${aiSub}</p></div>
+        ${apiStatus ? `<div class="co-actions"><button type="button" class="btn sm" id="backfill-ticker-btn">Backfill all ${years.length} years</button><span class="small muted" id="backfill-status"></span></div>` : ""}
+      </div>
       <div id="analysis"></div>
     </section>
 
+    <section class="section" data-panel="diff" hidden style="margin-top:20px">
+      <div class="section-head"><h2>Year-over-year 10-K diff</h2>
+        <p>What changed in Item 1A Risk Factors &amp; Item 7 MD&amp;A between filings.</p></div>
+      ${renderDiffPanel(diffData)}
+    </section>
+
     <section class="section" data-panel="financials" hidden style="margin-top:20px">
-      <div class="section-head"><h2>Financial statements</h2>
-        <p>Annual values from 10-K filings; restated figures use the newest filing.</p></div>
-      ${statements(years, labels)}
+      <div class="section-head">
+        <div><h2>Financial statements</h2><p>Annual 10-K statements and 8-quarter 10-Q trends.</p></div>
+        <div class="seg" role="group" aria-label="Statement frequency">
+          <button type="button" data-fin-mode="annual" aria-pressed="true">Annual (${years.length}Y 10-K)</button>
+          <button type="button" data-fin-mode="quarterly" aria-pressed="false">Quarterly (${qData?.quarters?.length || 0}Q 10-Q)</button>
+        </div>
+      </div>
+      <div id="fin-annual">${statements(years, labels)}</div>
+      <div id="fin-quarterly" hidden>${renderQuarterlyBlock(qData, labels)}</div>
+    </section>
+
+    <section class="section" data-panel="insiders" hidden style="margin-top:20px">
+      <div class="section-head"><h2>Insider activity (SEC Form 4)</h2>
+        <p>Trailing 12-month open-market purchases &amp; sales vs routine grants.</p></div>
+      <div id="insiders-wrap">${renderInsidersBlock(insData, card.identity.ticker, apiStatus)}</div>
     </section>
 
     <section class="section grid grid-2" data-panel="checks" hidden style="margin-top:20px">
@@ -359,12 +539,51 @@ async function main() {
       <div><div class="section-head"><h2>Source filings</h2></div>${filings(card)}</div>
     </section>`;
 
-  const TABS = new Set(["overview", "ai", "financials", "checks"]);
+  const TABS = new Set(["overview", "ai", "diff", "financials", "insiders", "checks"]);
+  let priceDrawn = false;
+  let qChartDrawn = false;
+  const drawPrice = () => {
+    if (priceDrawn || !mq?.history?.length) return;
+    priceDrawn = true;
+    const el = document.getElementById("chart-price");
+    if (el) {
+      lineChart(el, {
+        categories: mq.history.map((h) => h.date),
+        series: [{ name: ticker, color: "var(--series-1)", values: mq.history.map((h) => h.close) }],
+        format: (v) => `$${v.toFixed(2)}`,
+        axisFormat: (v) => `$${v.toFixed(0)}`,
+        zeroBase: false,
+        labelStep: Math.max(1, Math.floor(mq.history.length / 4)),
+        showDots: false,
+        height: 220,
+        ariaLabel: `${ticker} 1-year weekly share price`,
+      });
+    }
+  };
+  const drawQuarterlyChart = () => {
+    if (qChartDrawn || !qData?.quarters?.length) return;
+    qChartDrawn = true;
+    const el = document.getElementById("chart-quarterly");
+    if (!el) return;
+    const qs = [...qData.quarters].reverse();
+    columnChart(el, {
+      categories: qs.map((q) => q.label),
+      series: [
+        { name: "Revenue", color: "var(--series-1)", values: qs.map((q) => q.line_items?.revenue?.value ?? null) },
+        { name: "Net income", color: "var(--series-2)", values: qs.map((q) => q.line_items?.net_income?.value ?? null) },
+      ],
+      format: fmtMoney,
+      height: 220,
+      ariaLabel: `${ticker} quarterly revenue and net income`,
+    });
+  };
+
   const activateTab = (tab, updateHash = true) => {
     const next = TABS.has(tab) ? tab : "overview";
     app.querySelectorAll("[data-tab]").forEach((b) =>
       b.setAttribute("aria-selected", String(b.dataset.tab === next)));
     app.querySelectorAll("[data-panel]").forEach((p) => { p.hidden = p.dataset.panel !== next; });
+    if (next === "overview") drawPrice();
     if (updateHash) history.replaceState(null, "", `#${next}`);
   };
 
@@ -372,6 +591,7 @@ async function main() {
   activateTab(initialTab, false);
 
   drawCharts(charts);
+  if (initialTab === "overview") drawPrice();
   if (comp.scoredItems.length) {
     renderOverviewHighlights(
       document.getElementById("overview-highlights"),
@@ -392,6 +612,98 @@ async function main() {
   app.querySelectorAll("[data-tab]").forEach((b) =>
     b.addEventListener("click", () => activateTab(b.dataset.tab)));
   document.getElementById("kpi-ai-score")?.addEventListener("click", () => activateTab("ai"));
+  document.getElementById("open-ask-company")?.addEventListener("click", () => {
+    openChatDrawer({
+      title: `Ask ${card.identity.ticker} 10-Ks`,
+      tickers: [card.identity.ticker],
+      mode: "company",
+      suggestions: [
+        `What are the biggest risks in ${card.identity.ticker}'s latest 10-K?`,
+        `How does ${card.identity.ticker} describe strategic priorities and capital allocation?`,
+      ],
+    });
+  });
+
+  app.querySelectorAll("[data-diff-sec]").forEach((b) => b.addEventListener("click", () => {
+    const target = b.dataset.diffSec;
+    app.querySelectorAll("[data-diff-sec]").forEach((x) =>
+      x.setAttribute("aria-pressed", String(x.dataset.diffSec === target)));
+    document.getElementById("diff-sec-1a").hidden = target !== "item_1a";
+    document.getElementById("diff-sec-7").hidden = target !== "item_7";
+  }));
+
+  app.querySelectorAll("[data-fin-mode]").forEach((b) => b.addEventListener("click", () => {
+    const mode = b.dataset.finMode;
+    app.querySelectorAll("[data-fin-mode]").forEach((x) =>
+      x.setAttribute("aria-pressed", String(x.dataset.finMode === mode)));
+    document.getElementById("fin-annual").hidden = mode !== "annual";
+    document.getElementById("fin-quarterly").hidden = mode !== "quarterly";
+    if (mode === "quarterly") requestAnimationFrame(drawQuarterlyChart);
+  }));
+
+  document.getElementById("insiders-open-settings")?.addEventListener("click", () => openSettingsModal());
+  document.getElementById("fetch-insiders-btn")?.addEventListener("click", async () => {
+    const btn = document.getElementById("fetch-insiders-btn");
+    const st = document.getElementById("insiders-fetch-status");
+    btn.disabled = true;
+    st.textContent = "Fetching Form 4 XMLs from SEC EDGAR…";
+    try {
+      const r = await fetch("/api/insiders/refresh", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ tickers: [card.identity.ticker] }),
+      });
+      const task = await r.json();
+      if (!r.ok) throw new Error(task.error || `HTTP ${r.status}`);
+      for (let i = 0; i < 40; i++) {
+        await new Promise((x) => setTimeout(x, 1500));
+        const tr = await fetch(`/api/tasks/${encodeURIComponent(task.task_id)}`).then((x) => x.json());
+        if (tr.status === "done") {
+          const fresh = await loadInsiders(card.identity.ticker);
+          document.getElementById("insiders-wrap").innerHTML = renderInsidersBlock(fresh, card.identity.ticker, apiStatus);
+          return;
+        }
+        if (tr.status === "error") throw new Error(tr.error);
+      }
+    } catch (err) {
+      st.textContent = err.message;
+      btn.disabled = false;
+    }
+  });
+
+  document.getElementById("backfill-ticker-btn")?.addEventListener("click", async () => {
+    const btn = document.getElementById("backfill-ticker-btn");
+    const st = document.getElementById("backfill-status");
+    btn.disabled = true;
+    st.textContent = "Planning historical scoring jobs…";
+    try {
+      const r = await fetch("/api/score/backfill", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ tickers: [card.identity.ticker] }),
+      });
+      const task = await r.json();
+      if (!r.ok) throw new Error(task.error || `HTTP ${r.status}`);
+      for (let i = 0; i < 120; i++) {
+        await new Promise((x) => setTimeout(x, 2000));
+        const tr = await fetch(`/api/tasks/${encodeURIComponent(task.task_id)}`).then((x) => x.json());
+        if (tr.status === "done") {
+          const res = tr.result || {};
+          st.textContent = res.mode === "api"
+            ? `Scored ${res.scored_jobs} historical filing(s). Reloading…`
+            : `Queued ${res.jobs_created} filing(s) in Antigravity queue.`;
+          if (res.scored_jobs > 0) setTimeout(() => location.reload(), 1000);
+          btn.disabled = false;
+          return;
+        }
+        if (tr.status === "error") throw new Error(tr.error);
+        st.textContent = tr.progress || "Working…";
+      }
+    } catch (err) {
+      st.textContent = err.message;
+      btn.disabled = false;
+    }
+  });
 
   document.getElementById("export-md")?.addEventListener("click", () => {
     downloadBlob(`${card.identity.ticker}_glaza_dossier.md`,
