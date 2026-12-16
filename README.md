@@ -13,7 +13,8 @@ Glaza is an Antigravity-native SEC Form 10-K analysis platform built on one desi
 - **V2 Multi-Year Qualitative Scoring & YoY 10-K Risk Diffs:** Parses raw 10-K HTML into Item sections (`1`–`10`), scores 15 qualitative measures on a unified `0–10` scale (`10 = most favorable / lowest risk`) across multiple fiscal years with verbatim quote verification, and computes deterministic word-level YoY diffs across Item 1A Risk Factors and Item 7 MD&A.
 - **Market Valuation, Screener & Form 4 Insiders:** Enriches XBRL fundamentals with live `yfinance` prices, 1Y weekly history, market cap, P/E, EV/EBITDA, and Glaza FCF yield (`screener.html` + scatter plot), plus SEC EDGAR Form 4 open-market insider buy/sell tracking.
 - **Verified "Ask the 10-K" Research Chat:** Full-page `chat.html` plus slide-over Q&A drawers on Company and Compare views pairing XBRL metrics with character-verified 10-K citations.
-- **Zero-Cost Antigravity + Free-Tier Gemini & OpenAI Fallback:** Runs via Antigravity Skills (`$0`), Google AI Studio Free Tier (`GEMINI_API_KEY`, default `gemini-2.5-flash`), OpenAI (`OPENAI_API_KEY`, optional fallback), or local Ollama — managed via a local **Settings** modal saving keys strictly to git-ignored `.env` (`0600`) and `config.local.yaml` with a hard USD budget cap.
+- **Universal 10,348-Ticker SEC Search & 2-Stage On-Demand Loading:** Search every US SEC-listed company (`company_tickers.json`, 10,348 tickers) from the header bar, Home, or Compare. Opening any new ticker streams 5Y XBRL financials, 8Q 10-Qs, and live `yfinance` valuation in Stage 1 (~4s), then downloads the latest 2 10-Ks, computes YoY Risk Diffs, and auto-scores in background Stage 2 — persisting your local watchlist cleanly in git-ignored `config.local.yaml`.
+- **Zero-Cost Antigravity + Gemini Interactions (`gemini-4-hydrogen`) & OpenAI Fallback:** Runs via Antigravity Skills (`$0`), Gemini REST / Interactions API (`GEMINI_API_KEY`, supporting both `AIza…` and `AQ.…` keys), OpenAI (`OPENAI_API_KEY`, optional fallback), or local Ollama — managed via a local **Settings** modal saving keys strictly to git-ignored `.env` (`0600`) and `config.local.yaml` with a hard USD budget cap.
 
 ## Architecture
 
@@ -101,6 +102,7 @@ Glaza ships with native Antigravity workspace customizations in `.agents/skills/
 
 | Command | Purpose |
 | --- | --- |
+| `glaza directory-build` | Export full 10,348-ticker SEC EDGAR search directory (`sec_directory.json`) |
 | `glaza add <TICKER>` | Validate, cache, extract, parse, and queue any US 10-K filer |
 | `glaza remove <TICKER>` | Remove ticker from universe (keeps cached SEC files unless `--purge-cache`) |
 | `glaza cache` | Inspect cached submissions, XBRL JSON, 10-K HTMLs, and disk usage |

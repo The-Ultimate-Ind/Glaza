@@ -25,8 +25,14 @@
     </div>
     <div class="card card-pad">
       <div class="section-head" style="margin-bottom:10px">
-        <h3>Companies</h3><p id="pick-note">Select up to 4.</p>
+        <h3>Companies</h3>
+        <div class="co-actions">
+          <input id="compare-any-ticker" type="search" placeholder="Analyze / add any US ticker…" autocomplete="off"
+            style="height:30px;padding:0 10px;border:1px solid var(--border-strong);border-radius:8px;background:var(--surface);color:var(--text);font-size:12.5px;min-width:190px">
+          <p id="pick-note">Select up to 4.</p>
+        </div>
       </div>
+      <div id="compare-sec-hits" style="margin-bottom:8px" hidden></div>
       <div class="chips" id="picker" role="group" aria-label="Companies to compare"></div>
     </div>
     <section class="section">

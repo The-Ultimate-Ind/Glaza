@@ -86,7 +86,7 @@ export function createChatController(mountEl, opts = {}) {
 
   const updateScope = () => {
     const t = getTickers();
-    scopeNote.textContent = t?.length ? `Scoped to: ${t.join(", ")}` : "Scope: Top matching companies across all 25";
+    scopeNote.textContent = t?.length ? `Scoped to: ${t.join(", ")}` : "Scope: Top matching companies in Watchlist";
   };
   updateScope();
 
@@ -217,6 +217,7 @@ export function openChatDrawer({ title = "Ask the 10-K", tickers = [], mode = "c
     const close = () => { bd.hidden = true; };
     document.getElementById("chat-drawer-close")?.addEventListener("click", close);
     bd.addEventListener("click", (e) => { if (e.target === bd) close(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !bd.hidden) close(); });
   }
 }
 

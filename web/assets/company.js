@@ -2,8 +2,8 @@
 
 import {
   bindTips, cellText, displayName, esc, fmtDate, fmtMoney, fmtPct, loadCard, loadDiff,
-  loadIndex, loadInsiders, loadMarket, loadQuarterly, metricTip, renderShell, showError,
-  statementLabel, tipAttr,
+  loadIndex, loadInsiders, loadMarket, loadQuarterly, loadSecDirectory, metricTip,
+  renderShell, showError, statementLabel, tipAttr,
 } from "./app.js";
 import {
   aiDeltaPill, bindUnscoredActions, compositeBanner, compositeSummary, latestScoredFiling,
@@ -138,7 +138,7 @@ function buildCsvFinancials(card) {
   return rows.join("\n");
 }
 
-function header(card, latest) {
+function header(card, latest, apiStatus) {
   const id = card.identity;
   const flag = statementLabel(id.statement_type);
   const tenk = card.filings[0];
@@ -166,6 +166,7 @@ function header(card, latest) {
       </div>
       <div class="co-actions">
         <button class="btn primary" id="open-ask-company" type="button">Ask 10-K AI</button>
+        ${apiStatus ? `<button class="btn" id="watchlist-toggle" type="button" title="Click twice to remove from Watchlist">In Watchlist ✓</button>` : ""}
         <button class="btn" id="export-md" type="button">Export Markdown</button>
         <button class="btn" id="export-csv" type="button">Export CSV</button>
         <a class="btn" href="${esc(tenk.document_url)}" target="_blank" rel="noopener">
@@ -437,14 +438,116 @@ function filings(card) {
     </a>`).join("")}</div>`;
 }
 
+async function handleMissingCompany(app, ticker, err) {
+  if (!/\b404\b/.test(err?.message || "")) {
+    showError(app, err, { ticker });
+    return;
+  }
+  const [dirItems, apiStatus] = await Promise.all([
+    loadSecDirectory(),
+    fetch("/api/status", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+  ]);
+  const hit = dirItems.find((row) => row[0] === ticker);
+  const coName = hit ? displayName(hit[1]) : ticker;
+  const cik = hit ? hit[2] : null;
+  document.title = `${coName} (${ticker}) · Glaza`;
+
+  if (!apiStatus) {
+    app.innerHTML = `<div class="card card-pad" style="display:grid;gap:12px;max-width:620px;margin-top:20px">
+      <span class="eyebrow">SEC EDGAR Directory Match</span>
+      <h2>${esc(coName)} <span class="ticker">${esc(ticker)}</span></h2>
+      <p class="muted">${hit
+        ? `Listed in SEC EDGAR (CIK ${String(cik).padStart(10, "0")}) and ready for on-demand 10-K analysis. This static preview only bundles exported Watchlist companies.`
+        : `Not found in the bundled static snapshot.`}</p>
+      <p class="small muted">Run <code>.venv/bin/glaza serve</code> locally and open this same URL to automatically download, extract 5Y XBRL, 10-Q quarters, market multiples, YoY Risk Diff, and AI scores.</p>
+      <div class="co-actions">
+        <a class="btn primary sm" href="index.html">← Back to Watchlist</a>
+        ${cik ? `<a class="btn sm" target="_blank" rel="noopener" href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${cik}&type=10-K">SEC EDGAR filings ${EXTERNAL}</a>` : ""}
+      </div>
+    </div>`;
+    return;
+  }
+
+  const runOnDemand = async () => {
+    const statusLine = document.getElementById("ondemand-progress");
+    const errEl = document.getElementById("ondemand-error");
+    errEl.textContent = "";
+    statusLine.textContent = `Starting Stage 1 fast load for ${ticker}…`;
+    try {
+      const res = await fetch("/api/tickers/load", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ticker }),
+      });
+      const task = await res.json();
+      if (!res.ok) throw new Error(task.error || `HTTP ${res.status}`);
+      for (let i = 0; i < 90; i++) {
+        await new Promise((r) => setTimeout(r, 1200));
+        const t = await fetch(`/api/tasks/${encodeURIComponent(task.task_id)}`).then((r) => r.json());
+        if (t.status === "done") {
+          if (t.result?.stage2_task_id) {
+            try { sessionStorage.setItem(`glaza_stage2_${ticker}`, t.result.stage2_task_id); } catch {}
+          }
+          await main();
+          return;
+        }
+        if (t.status === "error") throw new Error(t.error);
+        statusLine.textContent = t.progress || `Fetching SEC XBRL & market data for ${ticker}…`;
+      }
+      throw new Error("Timed out waiting for Stage 1 load.");
+    } catch (loadErr) {
+      statusLine.textContent = "";
+      errEl.innerHTML = `${esc(loadErr.message)} ${cik ? `<a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${cik}" target="_blank" rel="noopener" style="margin-left:8px">Inspect on SEC.gov →</a>` : ""}`;
+    }
+  };
+
+  if (!apiStatus.sec_email_configured) {
+    app.innerHTML = `<div class="card card-pad" style="display:grid;gap:14px;max-width:600px;margin-top:20px">
+      <span class="eyebrow">On-Demand SEC Analysis</span>
+      <h2>Analyze ${esc(coName)} <span class="ticker">${esc(ticker)}</span></h2>
+      <p class="small muted">Enter your contact email once (required by SEC EDGAR User-Agent policy, saved strictly to git-ignored <code>config.local.yaml</code>) to download and analyze <b>${esc(ticker)}</b> on demand.</p>
+      <form id="ondemand-email-form" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+        <input type="email" id="ondemand-email" required placeholder="you@example.com"
+          style="padding:7px 11px;border:1px solid var(--border-strong);border-radius:8px;background:var(--surface);min-width:240px;color:var(--text)">
+        <button class="btn primary" type="submit">Save email &amp; Analyze ${esc(ticker)}</button>
+      </form>
+      <div class="small muted" id="ondemand-progress" aria-live="polite"></div>
+      <div class="form-error" id="ondemand-error"></div>
+      <div><a class="small" href="index.html">← Back to Watchlist</a></div>
+    </div>`;
+    document.getElementById("ondemand-email-form").addEventListener("submit", async (ev) => {
+      ev.preventDefault();
+      const email = document.getElementById("ondemand-email").value.trim();
+      const r = await fetch("/api/settings/sec-email", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email }),
+      });
+      if (r.ok) runOnDemand();
+    });
+    return;
+  }
+
+  app.innerHTML = `<div class="card card-pad" style="display:grid;gap:12px;max-width:600px;margin-top:20px">
+    <span class="eyebrow">On-Demand SEC Loader · Stage 1 of 2</span>
+    <h2>Loading ${esc(coName)} <span class="ticker">${esc(ticker)}</span></h2>
+    <p class="small muted">Extracting 5-year XBRL financials, 8-quarter 10-Q trends, and live market valuation (~4 seconds). Full 10-K text, YoY Risk Diff, and AI scoring will continue in the background.</p>
+    <div class="notice"><b id="ondemand-progress" aria-live="polite">Connecting to SEC EDGAR…</b></div>
+    <div class="form-error" id="ondemand-error"></div>
+    <div class="co-actions">
+      <a class="btn sm" href="index.html">← Back to Watchlist</a>
+    </div>
+  </div>`;
+  runOnDemand();
+}
+
 async function main() {
   const app = document.getElementById("app");
   const ticker = (new URLSearchParams(location.search).get("t") || "AAPL").toUpperCase();
   let index, card, analysis, measures, apiStatus, marketData, qData, diffData, insData;
   try {
-    [index, card, analysis, measures, apiStatus, marketData, qData, diffData, insData] = await Promise.all([
-      loadIndex(),
-      loadCard(ticker),
+    [index, card] = await Promise.all([loadIndex(), loadCard(ticker)]);
+    [analysis, measures, apiStatus, marketData, qData, diffData, insData] = await Promise.all([
       loadAnalysis(ticker),
       loadMeasures(),
       fetch("/api/status", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
@@ -454,7 +557,7 @@ async function main() {
       loadInsiders(ticker),
     ]);
   } catch (err) {
-    showError(app, err, { ticker });
+    await handleMissingCompany(app, ticker, err);
     return;
   }
   const mq = marketData?.companies?.[ticker] || null;
@@ -480,10 +583,14 @@ async function main() {
   const aiCountLabel = comp.scoredItems.length ? `${comp.scoredCount}/${comp.totalCount}` : "0";
   const diffChurn = diffData?.sections?.item_1a?.counts?.churn_pct;
 
+  let stage2Id = null;
+  try { stage2Id = sessionStorage.getItem(`glaza_stage2_${ticker}`); } catch {}
+
   app.innerHTML = `
-    ${header(card, latest)}
+    ${header(card, latest, apiStatus)}
     ${kpis(latest, prev, comp, priorComp, scoredFiling?.fiscal_year ?? latest.fiscal_year, priorScoredFiling?.fiscal_year)}
     ${marketStrip(mq)}
+    ${stage2Id ? `<div class="stage-banner" id="stage2-banner"><span><b>Stage 2 running:</b> <span id="stage2-progress">Downloading latest 2 10-Ks, computing YoY Risk Diff &amp; scoring…</span></span><span class="badge accent">Background</span></div>` : ""}
     <nav class="tab-bar" role="tablist" aria-label="Company sections">
       <button type="button" class="tab-btn" role="tab" data-tab="overview" aria-selected="true">Overview</button>
       <button type="button" class="tab-btn" role="tab" data-tab="ai" aria-selected="false">AI Scores <span class="tab-count">${aiCountLabel}</span></button>
@@ -713,6 +820,53 @@ async function main() {
     downloadBlob(`${card.identity.ticker}_financials.csv`,
       buildCsvFinancials(card), "text/csv;charset=utf-8");
   });
+
+  let removeArmed = false;
+  const watchBtn = document.getElementById("watchlist-toggle");
+  watchBtn?.addEventListener("click", async () => {
+    if (!removeArmed) {
+      removeArmed = true;
+      watchBtn.textContent = `Confirm remove ${ticker}?`;
+      setTimeout(() => {
+        if (removeArmed) { removeArmed = false; watchBtn.textContent = "In Watchlist ✓"; }
+      }, 3500);
+      return;
+    }
+    watchBtn.disabled = true;
+    watchBtn.textContent = "Removing…";
+    const r = await fetch("/api/tickers/remove", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ ticker }),
+    });
+    if (r.ok) location.href = "index.html";
+    else { watchBtn.disabled = false; watchBtn.textContent = "In Watchlist ✓"; }
+  });
+
+  if (stage2Id) {
+    const pEl = document.getElementById("stage2-progress");
+    (async () => {
+      for (let i = 0; i < 120; i++) {
+        await new Promise((r) => setTimeout(r, 2000));
+        try {
+          const tr = await fetch(`/api/tasks/${encodeURIComponent(stage2Id)}`).then((r) => r.json());
+          if (tr.status === "done") {
+            try { sessionStorage.removeItem(`glaza_stage2_${ticker}`); } catch {}
+            await main();
+            return;
+          }
+          if (tr.status === "error") {
+            try { sessionStorage.removeItem(`glaza_stage2_${ticker}`); } catch {}
+            if (pEl) pEl.textContent = `Stage 2 error: ${tr.error}`;
+            return;
+          }
+          if (pEl && tr.progress) pEl.textContent = tr.progress;
+        } catch {
+          return;
+        }
+      }
+    })();
+  }
 }
 
 main();

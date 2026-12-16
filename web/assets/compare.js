@@ -2,7 +2,8 @@
 
 import {
   bindTips, cellText, displayName, esc, fmtDate, fmtMoney, fmtPct, fmtValue,
-  loadCard, loadIndex, loadMarket, metricTip, renderShell, showError, tipAttr,
+  loadCard, loadIndex, loadMarket, loadSecDirectory, metricTip, renderShell,
+  searchSecItems, showError, tipAttr,
 } from "./app.js";
 import { aiDeltaPill, compositeSummary, loadAnalysis, loadMeasures, scoreChip } from "./analysis.js";
 import { openChatDrawer } from "./chat.js";
@@ -198,6 +199,29 @@ async function main() {
       ],
     });
   });
+
+  const cInput = document.getElementById("compare-any-ticker");
+  const cHits = document.getElementById("compare-sec-hits");
+  cInput?.addEventListener("input", async () => {
+    const q = cInput.value.trim();
+    if (!q) { cHits.hidden = true; cHits.innerHTML = ""; return; }
+    const items = await loadSecDirectory();
+    const hits = searchSecItems(items, q, known, 6);
+    cHits.hidden = false;
+    cHits.innerHTML = hits.length
+      ? `<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">
+          ${hits.map((h) => h.inWatch
+            ? `<button type="button" class="chip" data-pick-watch="${esc(h.ticker)}">${esc(h.ticker)} · Toggle compare</button>`
+            : `<a class="btn sm" href="company.html?t=${encodeURIComponent(h.ticker)}">${esc(h.ticker)} · Load from SEC →</a>`
+          ).join("")}</div>`
+      : `<span class="small muted">No SEC ticker match for “${esc(q)}”.</span>`;
+    cHits.querySelectorAll("[data-pick-watch]").forEach((b) => b.addEventListener("click", () => {
+      toggle(b.dataset.pickWatch);
+      cInput.value = "";
+      cHits.hidden = true;
+    }));
+  });
+
   renderPicker();
   await render();
 }

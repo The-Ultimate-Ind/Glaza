@@ -185,7 +185,50 @@ def save_universe_tickers(tickers: list[str], path: Path | None = None) -> list[
     tmp = path.with_suffix(".yaml.part")
     tmp.write_text(new_text, encoding="utf-8")
     tmp.replace(path)
+    local_path = path.with_name("config.local.yaml")
+    if local_path.exists():
+        ldata = yaml.safe_load(local_path.read_text(encoding="utf-8")) or {}
+        if isinstance(ldata, dict) and isinstance(ldata.get("universe"), dict):
+            ldata["universe"].pop("tickers", None)
+            if not ldata["universe"]:
+                ldata.pop("universe", None)
+            ltmp = local_path.with_suffix(".yaml.part")
+            ltmp.write_text(
+                yaml.safe_dump(ldata, sort_keys=False, allow_unicode=True),
+                encoding="utf-8",
+            )
+            ltmp.replace(local_path)
     load_config(path)
+    return cleaned
+
+
+def save_local_tickers(tickers: list[str], config_path: Path | None = None) -> list[str]:
+    """Persist local watchlist ``universe.tickers`` into git-ignored ``config.local.yaml``."""
+    base_path = config_path or (ROOT / "config.yaml")
+    local_path = base_path.with_name("config.local.yaml")
+    cleaned: list[str] = []
+    seen: set[str] = set()
+    for t in tickers:
+        u = str(t).strip().upper()
+        if u and u not in seen:
+            cleaned.append(u)
+            seen.add(u)
+    data = (
+        yaml.safe_load(local_path.read_text(encoding="utf-8")) or {}
+        if local_path.exists()
+        else {}
+    )
+    if not isinstance(data, dict):
+        data = {}
+    uni = data.setdefault("universe", {})
+    if not isinstance(uni, dict):
+        uni = {}
+        data["universe"] = uni
+    uni["tickers"] = cleaned
+    tmp = local_path.with_suffix(".yaml.part")
+    tmp.write_text(yaml.safe_dump(data, sort_keys=False, allow_unicode=True), encoding="utf-8")
+    tmp.replace(local_path)
+    load_config(base_path)
     return cleaned
 
 

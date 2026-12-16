@@ -27,6 +27,106 @@ EXPECTED_OUTPUT_TOKENS = 8000
 GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta"
 
 
+def _is_interactions_mode(api_key: str, model: str) -> bool:
+    return api_key.startswith("AQ.") or model.startswith("gemini-4")
+
+
+def _strip_json_fences(text: str) -> str:
+    s = text.strip()
+    if s.startswith("```"):
+        s = s.split("\n", 1)[1] if "\n" in s else s[3:]
+        if s.endswith("```"):
+            s = s[:-3]
+    return s.strip()
+
+
+def _extract_interactions_text_and_usage(data: dict[str, Any]) -> tuple[str, int, int]:
+    """Parse text and token counts from Gemini Interactions API (steps or outputs)."""
+    chunks: list[str] = []
+    for step in data.get("steps") or []:
+        if step.get("type") == "model_output":
+            for part in step.get("content") or []:
+                if isinstance(part, dict) and part.get("text"):
+                    chunks.append(str(part["text"]))
+    if not chunks:
+        for out in data.get("outputs") or []:
+            if isinstance(out, dict) and out.get("text"):
+                chunks.append(str(out["text"]))
+    usage = data.get("usage") or {}
+    in_tok = int(usage.get("total_input_tokens") or usage.get("input_tokens") or 0)
+    out_tok = int(usage.get("total_output_tokens") or usage.get("output_tokens") or 0)
+    return _strip_json_fences("".join(chunks)), in_tok, out_tok
+
+
+def _invoke_gemini(
+    system: str,
+    user: str,
+    raw_schema: dict[str, Any],
+    ai: AiSettings,
+    session: requests.Session,
+    key: str,
+    temperature: float = 0.0,
+    max_tokens: int | None = None,
+) -> tuple[dict[str, Any], int, int, str]:
+    """Invoke either classic Gemini generateContent or Interactions API (Verona / gemini-4)."""
+    schema = to_gemini_schema(raw_schema)
+    if _is_interactions_mode(key, ai.api_model):
+        url = f"{GEMINI_API_BASE}/interactions"
+        headers = {"Content-Type": "application/json", "x-goog-api-key": key}
+        models = [ai.api_model]
+        if ai.api_model == "gemini-4-hydrogen":
+            models.append("gemini-3.5-flash-lite")
+        last_exc: Exception | None = None
+        for idx, cand_model in enumerate(models):
+            payload = {
+                "model": cand_model,
+                "system_instruction": system,
+                "input": user,
+                "response_format": {
+                    "type": "text",
+                    "mime_type": "application/json",
+                    "schema": schema,
+                },
+            }
+            try:
+                retries = 1 if idx + 1 < len(models) else 3
+                data = _post_with_retry(session, url, payload, headers, retries=retries)
+                text, in_tok, out_tok = _extract_interactions_text_and_usage(data)
+                return json.loads(text), in_tok, out_tok, str(data.get("model") or cand_model)
+            except Exception as exc:
+                last_exc = exc
+                if idx + 1 < len(models):
+                    log.warning(
+                        "Interactions model %s failed (%s); falling back to %s",
+                        cand_model,
+                        exc,
+                        models[idx + 1],
+                    )
+                    continue
+                raise
+        raise RuntimeError(f"Interactions API failed: {last_exc}")
+
+    url = f"{GEMINI_API_BASE}/models/{ai.api_model}:generateContent?key={key}"
+    payload = {
+        "systemInstruction": {"parts": [{"text": system}]},
+        "contents": [{"role": "user", "parts": [{"text": user}]}],
+        "generationConfig": {
+            "temperature": temperature,
+            "maxOutputTokens": max_tokens or ai.api_max_tokens,
+            "responseMimeType": "application/json",
+            "responseSchema": schema,
+        },
+    }
+    data = _post_with_retry(session, url, payload, {"Content-Type": "application/json"})
+    cand = (data.get("candidates") or [{}])[0]
+    parts = (cand.get("content") or {}).get("parts") or []
+    text = _strip_json_fences("".join(p.get("text", "") for p in parts))
+    meta = data.get("usageMetadata") or {}
+    in_tok = int(meta.get("promptTokenCount") or 0)
+    out_tok = int(meta.get("candidatesTokenCount") or 0)
+    return json.loads(text), in_tok, out_tok, ai.api_model
+
+
 class BudgetError(RuntimeError):
     """The next call could pass the approved budget, so it is not made."""
 
@@ -194,15 +294,12 @@ def run_gemini_job(
     if not key:
         raise RuntimeError("GEMINI_API_KEY environment variable is required for gemini_api runner.")
     sess = session or requests.Session()
-    url = f"{GEMINI_API_BASE}/models/{ai.api_model}:generateContent?key={key}"
-    payload = build_gemini_payload(job, ai, paths)
-    data = _post_with_retry(sess, url, payload, {"Content-Type": "application/json"})
-    cand = (data.get("candidates") or [{}])[0]
-    parts = (cand.get("content") or {}).get("parts") or []
-    text = "".join(p.get("text", "") for p in parts)
-    meta = data.get("usageMetadata") or {}
-    in_tok = int(meta.get("promptTokenCount") or 0)
-    out_tok = int(meta.get("candidatesTokenCount") or 0)
+    system, user = split_prompt(
+        (paths.jobs / f"{job['job_id']}.prompt.md").read_text(encoding="utf-8")
+    )
+    parsed, in_tok, out_tok, model_used = _invoke_gemini(
+        system, user, response_schema(job["measure_ids"]), ai, sess, key, temperature=0.0
+    )
     free_tier = bool(ai.allow_free_tier_gemini and ai.max_api_usd <= 0)
     usd = 0.0 if free_tier else cost(in_tok, out_tok, ai, batch=False)
     record(
@@ -210,7 +307,7 @@ def run_gemini_job(
         {
             "job_id": job["job_id"],
             "runner": "gemini_api",
-            "model": ai.api_model,
+            "model": model_used,
             "usd": usd,
             "free_tier": free_tier,
             "batch": False,
@@ -221,8 +318,8 @@ def run_gemini_job(
     )
     return submit(
         job["job_id"],
-        json.loads(text),
-        ai.api_model,
+        parsed,
+        model_used,
         "gemini_api",
         ai,
         paths,
@@ -324,24 +421,16 @@ def _call_gemini_structured(
         est_usd = 0.0
     check_budget(est_usd, cfg.ai, paths, runner="gemini_api", base_url="")
     sess = session or requests.Session()
-    url = f"{GEMINI_API_BASE}/models/{cfg.ai.api_model}:generateContent?key={key}"
-    payload = {
-        "systemInstruction": {"parts": [{"text": system}]},
-        "contents": [{"role": "user", "parts": [{"text": user}]}],
-        "generationConfig": {
-            "temperature": 0.1,
-            "maxOutputTokens": min(cfg.ai.api_max_tokens, 8192),
-            "responseMimeType": "application/json",
-            "responseSchema": to_gemini_schema(schema),
-        },
-    }
-    data = _post_with_retry(sess, url, payload, {"Content-Type": "application/json"})
-    cand = (data.get("candidates") or [{}])[0]
-    parts = (cand.get("content") or {}).get("parts") or []
-    text = "".join(p.get("text", "") for p in parts)
-    meta = data.get("usageMetadata") or {}
-    in_tok = int(meta.get("promptTokenCount") or 0)
-    out_tok = int(meta.get("candidatesTokenCount") or 0)
+    parsed, in_tok, out_tok, model_used = _invoke_gemini(
+        system,
+        user,
+        schema,
+        cfg.ai,
+        sess,
+        key,
+        temperature=0.1,
+        max_tokens=min(cfg.ai.api_max_tokens, 8192),
+    )
     free_tier = bool(cfg.ai.allow_free_tier_gemini and cfg.ai.max_api_usd <= 0)
     usd = 0.0 if free_tier else cost(in_tok, out_tok, cfg.ai, batch=False)
     record(
@@ -349,7 +438,7 @@ def _call_gemini_structured(
         {
             "job_id": job_tag,
             "runner": "gemini_api",
-            "model": cfg.ai.api_model,
+            "model": model_used,
             "usd": usd,
             "free_tier": free_tier,
             "batch": False,
@@ -358,9 +447,9 @@ def _call_gemini_structured(
             "output_tokens": out_tok,
         },
     )
-    return json.loads(text), {
+    return parsed, {
         "provider": "gemini_api",
-        "model": cfg.ai.api_model,
+        "model": model_used,
         "input_tokens": in_tok,
         "output_tokens": out_tok,
         "usd": usd,

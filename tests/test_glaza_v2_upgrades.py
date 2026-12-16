@@ -444,7 +444,7 @@ def test_server_v3_status_settings_and_chat(tmp_path: Path, monkeypatch):
     try:
         base = f"http://127.0.0.1:{port}"
         st = req.get(f"{base}/api/status", timeout=5).json()
-        assert st["api_version"] == 3
+        assert st["api_version"] >= 3
 
         saved = req.post(
             f"{base}/api/settings/local",

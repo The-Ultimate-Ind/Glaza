@@ -12,7 +12,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from . import insiders, llm_runner, market, quarterly, risk_diff, screener_data
+from . import directory, insiders, llm_runner, market, quarterly, risk_diff, screener_data
 from .cache import (
     add_ticker,
     backfill_historical_scores,
@@ -447,6 +447,13 @@ def cmd_screener_build(_args) -> int:
     return 0
 
 
+def cmd_directory_build(args) -> int:
+    cfg = load_config()
+    res = directory.export_sec_directory(cfg, refresh=args.refresh)
+    print(f"SEC directory: {res['count']} US tickers saved to {res['path']}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     ap = argparse.ArgumentParser(
         prog="glaza",
@@ -559,6 +566,10 @@ def build_parser() -> argparse.ArgumentParser:
 
     p = sub.add_parser("screener-build", help="Rebuild unified web/data/screener.json")
     p.set_defaults(func=cmd_screener_build)
+
+    p = sub.add_parser("directory-build", help="Export full SEC company_tickers.json directory")
+    p.add_argument("--refresh", action="store_true")
+    p.set_defaults(func=cmd_directory_build)
 
     return ap
 

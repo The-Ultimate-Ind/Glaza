@@ -215,6 +215,62 @@ def export_all(
     return index
 
 
+def export_single_company(
+    ticker: str,
+    processed: Path,
+    web_data: Path,
+    schema_dir: Path,
+    concepts: dict[str, Concept],
+    data_as_of: date,
+) -> IndexEntry:
+    """Validate & export one company card and upsert its entry into ``index.json``."""
+    idx_path = web_data / "index.json"
+    if not idx_path.exists():
+        idx = export_all(processed, web_data, schema_dir, concepts, data_as_of)
+        return next(e for e in idx.companies if e.ticker == ticker)
+
+    companies = pd.read_parquet(processed / "companies.parquet")
+    filings = pd.read_parquet(processed / "filings.parquet")
+    fin = pd.read_parquet(processed / "financials.parquet")
+    checks = pd.read_csv(processed / "checks.csv")
+    now = datetime.now(timezone.utc).replace(microsecond=0)
+
+    ident_rows = companies[companies["ticker"] == ticker].to_dict("records")
+    if not ident_rows:
+        raise ValueError(f"{ticker} not found in companies.parquet")
+    card = build_card(
+        ticker,
+        ident_rows[0],
+        filings[filings["ticker"] == ticker],
+        fin[fin["ticker"] == ticker],
+        checks[checks["ticker"] == ticker],
+        now,
+    )
+    write_json(card, web_data / "companies" / f"{ticker}.json")
+    entry = index_entry(card)
+
+    idx_raw = json.loads(idx_path.read_text(encoding="utf-8"))
+    idx_raw["generated_at"] = now.isoformat()
+    idx_raw["data_as_of"] = data_as_of.isoformat()
+    existing = [c for c in idx_raw.get("companies", []) if c.get("ticker") != ticker]
+    existing.append(json.loads(entry.model_dump_json()))
+    idx_raw["companies"] = existing
+    idx_path.write_text(json.dumps(idx_raw, indent=2), encoding="utf-8")
+    return entry
+
+
+def remove_from_web_index(ticker: str, web_data: Path) -> None:
+    """Drop ``ticker`` from ``web/data/index.json`` if present."""
+    idx_path = web_data / "index.json"
+    if not idx_path.exists():
+        return
+    idx_raw = json.loads(idx_path.read_text(encoding="utf-8"))
+    idx_raw["companies"] = [
+        c for c in idx_raw.get("companies", []) if c.get("ticker") != ticker
+    ]
+    idx_path.write_text(json.dumps(idx_raw, indent=2), encoding="utf-8")
+
+
 def _clean_list(v):
     if hasattr(v, "tolist"):
         return [_clean(x) for x in v.tolist()]

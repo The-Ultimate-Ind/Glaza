@@ -25,6 +25,37 @@ export const loadQuarterly = (ticker) => getOptJSON(`quarterly/${encodeURICompon
 export const loadInsiders = (ticker) => getOptJSON(`insiders/${encodeURIComponent(ticker)}.json`);
 export const loadDiff = (ticker) => getOptJSON(`diffs/${encodeURIComponent(ticker)}.json`);
 
+let dirPromise = null;
+export function loadSecDirectory() {
+  if (!dirPromise) {
+    dirPromise = getOptJSON("sec_directory.json").then((d) => d?.items || []);
+  }
+  return dirPromise;
+}
+
+export function searchSecItems(items, query, watchlistSet = new Set(), limit = 10) {
+  const q = (query || "").trim();
+  if (!q || !items?.length) return [];
+  const qUp = q.toUpperCase();
+  const qLow = q.toLowerCase();
+  const hits = [];
+  for (let i = 0; i < items.length; i++) {
+    const [ticker, name, cik] = items[i];
+    const nLow = name.toLowerCase();
+    let rank = 9;
+    if (ticker === qUp) rank = 0;
+    else if (ticker.startsWith(qUp)) rank = 1;
+    else if (nLow.startsWith(qLow)) rank = 2;
+    else if (nLow.includes(` ${qLow}`)) rank = 3;
+    else if (ticker.includes(qUp) || nLow.includes(qLow)) rank = 4;
+    else continue;
+    const inWatch = watchlistSet.has(ticker);
+    hits.push({ rank, inWatch, i, ticker, name, cik });
+  }
+  hits.sort((a, b) => a.rank - b.rank || (b.inWatch - a.inWatch) || a.i - b.i);
+  return hits.slice(0, limit);
+}
+
 export function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, (c) =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -149,12 +180,70 @@ export function renderShell(active) {
       <nav class="nav" aria-label="Main">${nav.map(([href, label, id]) =>
         `<a href="${href}" ${id === active ? 'aria-current="page"' : ""}>${label}</a>`).join("")}
       </nav>
+      <div class="header-search">
+        <label class="visually-hidden" for="global-ticker-search">Search all US SEC tickers</label>
+        <input id="global-ticker-search" type="search" placeholder="Search 10,000+ SEC tickers…" autocomplete="off" aria-expanded="false" aria-controls="global-search-dd">
+        <div class="search-dd" id="global-search-dd" role="listbox" hidden></div>
+      </div>
       <div class="header-tools">
         <button class="icon-btn" id="settings-toggle" type="button" hidden title="Local API &amp; SEC settings" aria-label="API and SEC settings">${GEAR}</button>
         <button class="icon-btn" id="theme-toggle" type="button"></button>
       </div>
     </div>`;
   document.body.prepend(header);
+
+  const gInput = header.querySelector("#global-ticker-search");
+  const gDrop = header.querySelector("#global-search-dd");
+  let watchSet = new Set();
+  let activeIdx = -1;
+  let curHits = [];
+  loadIndex().then((idx) => { watchSet = new Set((idx?.companies || []).map((c) => c.ticker)); }).catch(() => {});
+
+  const renderDrop = async () => {
+    const q = gInput.value.trim();
+    if (!q) { gDrop.hidden = true; gInput.setAttribute("aria-expanded", "false"); curHits = []; return; }
+    const items = await loadSecDirectory();
+    curHits = searchSecItems(items, q, watchSet, 10);
+    activeIdx = 0;
+    if (!curHits.length) {
+      gDrop.innerHTML = `<div class="small muted" style="padding:10px 12px">No SEC ticker matches “${esc(q)}”.</div>`;
+    } else {
+      gDrop.innerHTML = curHits.map((h, i) => `<button type="button" class="search-dd-item" role="option"
+        data-t="${esc(h.ticker)}" aria-selected="${i === 0}">
+        <span class="search-dd-left"><span class="ticker">${esc(h.ticker)}</span>
+          <span class="search-dd-name">${esc(displayName(h.name))}</span></span>
+        <span class="badge ${h.inWatch ? "emerald" : ""}">${h.inWatch ? "Watchlist" : "Analyze →"}</span>
+      </button>`).join("");
+      gDrop.querySelectorAll("[data-t]").forEach((b) => b.addEventListener("mousedown", (e) => {
+        e.preventDefault();
+        location.href = `company.html?t=${encodeURIComponent(b.dataset.t)}`;
+      }));
+    }
+    gDrop.hidden = false;
+    gInput.setAttribute("aria-expanded", "true");
+  };
+  gInput?.addEventListener("input", renderDrop);
+  gInput?.addEventListener("focus", () => { if (gInput.value.trim()) renderDrop(); });
+  gInput?.addEventListener("blur", () => setTimeout(() => { gDrop.hidden = true; }, 140));
+  gInput?.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") { gDrop.hidden = true; gInput.blur(); return; }
+    if (!curHits.length) {
+      if (e.key === "Enter" && gInput.value.trim()) {
+        location.href = `company.html?t=${encodeURIComponent(gInput.value.trim().toUpperCase())}`;
+      }
+      return;
+    }
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault();
+      activeIdx = (activeIdx + (e.key === "ArrowDown" ? 1 : -1) + curHits.length) % curHits.length;
+      gDrop.querySelectorAll("[data-t]").forEach((b, i) =>
+        b.setAttribute("aria-selected", String(i === activeIdx)));
+    } else if (e.key === "Enter") {
+      e.preventDefault();
+      const pick = curHits[activeIdx] || curHits[0];
+      if (pick) location.href = `company.html?t=${encodeURIComponent(pick.ticker)}`;
+    }
+  });
 
   const settingsBtn = header.querySelector("#settings-toggle");
   settingsBtn?.addEventListener("click", () => openSettingsModal());

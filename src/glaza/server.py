@@ -11,12 +11,15 @@ import uuid
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Any
+from urllib.parse import parse_qs, urlsplit
 
-from . import chat, insiders, market, screener_data
+from . import chat, directory, insiders, market, screener_data
 from .cache import (
     add_ticker,
     backfill_historical_scores,
     cache_status,
+    load_ticker_stage1,
+    load_ticker_stage2,
     queue_ticker_for_scoring,
     remove_ticker,
 )
@@ -134,8 +137,24 @@ class Handler(SimpleHTTPRequestHandler):
             self.reply({"error": "forbidden"}, 403)
             return
         cfg, paths = load_config(), Paths()
+        parsed_url = urlsplit(self.path)
+        route_path = parsed_url.path
         try:
-            if self.path == "/api/status":
+            if route_path == "/api/search":
+                qs = parse_qs(parsed_url.query)
+                q = (qs.get("q") or [""])[0]
+                limit = max(1, min(30, int((qs.get("limit") or ["12"])[0])))
+                hits = directory.search_directory(
+                    q, cfg, loaded_tickers=set(cfg.universe.tickers), limit=limit
+                )
+                self.reply({"query": q, "results": hits})
+            elif route_path == "/api/status":
+                sec_dir_file = cfg.paths.web_data / "sec_directory.json"
+                sec_dir_count = (
+                    int(read_json(sec_dir_file).get("count", 0))
+                    if sec_dir_file.exists()
+                    else 0
+                )
                 scored_cos = 0
                 for t in cfg.universe.tickers:
                     p = OUTPUT / f"{t}.json"
@@ -150,7 +169,7 @@ class Handler(SimpleHTTPRequestHandler):
                         scored_cos += 1
                 self.reply(
                     {
-                        "api_version": 3,
+                        "api_version": 4,
                         "runner": cfg.llm.runner,
                         "scoring_model": cfg.ai.scoring_model or cfg.ai.api_model,
                         "jobs_waiting": len(list_jobs(paths)),
@@ -160,6 +179,7 @@ class Handler(SimpleHTTPRequestHandler):
                         "coverage": coverage(cfg.universe.tickers),
                         "companies_total": len(cfg.universe.tickers),
                         "companies_scored": scored_cos,
+                        "sec_directory_count": sec_dir_count,
                         "api_spent_usd": spent(paths),
                         "api_budget_usd": cfg.ai.max_api_usd,
                         "tickers": cfg.universe.tickers,
@@ -168,7 +188,7 @@ class Handler(SimpleHTTPRequestHandler):
                         **local_settings_summary(cfg),
                     }
                 )
-            elif self.path == "/api/cache":
+            elif route_path == "/api/cache":
                 self.reply(cache_status(cfg, paths))
             elif self.path == "/api/measures":
                 self.reply(
@@ -313,6 +333,29 @@ class Handler(SimpleHTTPRequestHandler):
                 task = spawn_background_task(
                     "updates", lambda: check_for_new_filings(cfg, client).__dict__
                 )
+                self.reply(task, 202)
+                return
+            if self.path == "/api/tickers/load":
+                ticker = str(body.get("ticker") or "").strip().upper()
+                if not ticker:
+                    raise LabError("Ticker is required.")
+                client = SecClient(
+                    cfg.paths.raw,
+                    cfg.sec.user_agent(),
+                    cfg.sec.max_requests_per_second,
+                    cfg.sec.timeout_seconds,
+                    cfg.sec.retries,
+                )
+
+                def run_progressive(progress):
+                    s1 = load_ticker_stage1(ticker, cfg, client, paths, progress=progress)
+                    s2_task = spawn_background_task(
+                        f"load2_{ticker}",
+                        lambda p2: load_ticker_stage2(ticker, cfg, client, paths, progress=p2),
+                    )
+                    return {**s1, "stage2_task_id": s2_task["task_id"]}
+
+                task = spawn_background_task(f"load_{ticker}", run_progressive)
                 self.reply(task, 202)
                 return
             if self.path == "/api/tickers/add":

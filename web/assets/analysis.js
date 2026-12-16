@@ -366,6 +366,7 @@ export function openQuoteDrawer(ticker, filing, measureName, measureResult, ev) 
     </div>
     <div id="full-section-container"></div>`;
 
+  backdrop.style.zIndex = "75";
   backdrop.hidden = false;
 
   const expandBtn = document.getElementById("expand-full-section");

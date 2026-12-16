@@ -1,8 +1,8 @@
 // Home page: headline stats, searchable/sortable table, and local-mode Add Ticker + Cache badge.
 
 import {
-  bindTips, displayName, esc, fmtDate, fmtMoney, fmtPct, loadIndex, renderShell, showError,
-  statementLabel, tipAttr,
+  bindTips, displayName, esc, fmtDate, fmtMoney, fmtPct, loadIndex, loadSecDirectory,
+  renderShell, searchSecItems, showError, statementLabel, tipAttr,
 } from "./app.js";
 import { aiDeltaPill, loadMeasures, loadSummary } from "./analysis.js";
 
@@ -114,7 +114,31 @@ function renderTable() {
   const wrap = document.getElementById("table");
   wrap.innerHTML = rows.length
     ? `<table class="data"><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>`
-    : `<div class="skeleton">No company matches “${esc(state.query)}”.</div>`;
+    : `<div class="skeleton">No Watchlist company matches “${esc(state.query)}”.</div>`;
+
+  if (q) {
+    loadSecDirectory().then((items) => {
+      const watchSet = new Set(index.companies.map((c) => c.ticker));
+      const extra = searchSecItems(items, q, watchSet, 8).filter((h) => !h.inWatch);
+      let extraBox = document.getElementById("sec-edgar-matches");
+      if (!extraBox) {
+        extraBox = document.createElement("div");
+        extraBox.id = "sec-edgar-matches";
+        extraBox.style.marginTop = "12px";
+        wrap.parentElement.after(extraBox);
+      }
+      extraBox.innerHTML = extra.length
+        ? `<div class="card card-pad" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+            <span class="small muted"><b>Also on SEC EDGAR</b> (click to load on demand):</span>
+            ${extra.map((h) => `<a class="btn sm" href="company.html?t=${encodeURIComponent(h.ticker)}">
+              <span class="ticker">${esc(h.ticker)}</span> ${esc(displayName(h.name))} →</a>`).join("")}
+          </div>`
+        : "";
+    });
+  } else {
+    const oldBox = document.getElementById("sec-edgar-matches");
+    if (oldBox) oldBox.innerHTML = "";
+  }
 
   wrap.querySelectorAll("[data-sort]").forEach((b) => b.addEventListener("click", () => {
     const id = b.dataset.sort;
