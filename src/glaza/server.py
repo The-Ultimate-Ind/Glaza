@@ -13,7 +13,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qs, urlsplit
 
-from . import chat, directory, insiders, market, screener_data
+from . import backtest, chat, directory, insiders, market, screener_data
 from .cache import (
     add_ticker,
     backfill_historical_scores,
@@ -151,9 +151,7 @@ class Handler(SimpleHTTPRequestHandler):
             elif route_path == "/api/status":
                 sec_dir_file = cfg.paths.web_data / "sec_directory.json"
                 sec_dir_count = (
-                    int(read_json(sec_dir_file).get("count", 0))
-                    if sec_dir_file.exists()
-                    else 0
+                    int(read_json(sec_dir_file).get("count", 0)) if sec_dir_file.exists() else 0
                 )
                 scored_cos = 0
                 for t in cfg.universe.tickers:
@@ -194,8 +192,7 @@ class Handler(SimpleHTTPRequestHandler):
                 self.reply(
                     {
                         "measures": [
-                            m.model_dump(mode="json")
-                            for m in load_measures(include_disabled=True)
+                            m.model_dump(mode="json") for m in load_measures(include_disabled=True)
                         ]
                     }
                 )
@@ -281,6 +278,37 @@ class Handler(SimpleHTTPRequestHandler):
                     paths=paths,
                     provider=str(body.get("provider") or "auto"),
                     history=body.get("history") or [],
+                )
+                self.reply(res)
+                return
+            if self.path == "/api/backtest/run":
+                suite = str(body.get("suite") or "2y")
+                if suite not in ("2y", "5y"):
+                    suite = "2y"
+                top_n = max(2, min(25, int(body.get("top_n") or 8)))
+                rebalance = str(body.get("rebalance") or "quarterly")
+                if rebalance not in ("quarterly", "monthly"):
+                    rebalance = "quarterly"
+                cost_bps = max(
+                    0.0,
+                    min(
+                        100.0,
+                        float(body.get("cost_bps") if body.get("cost_bps") is not None else 10.0),
+                    ),
+                )
+                raw_w = body.get("weights") if isinstance(body.get("weights"), dict) else {}
+                weights = {
+                    k: max(0.0, float(raw_w.get(k, d)))
+                    for k, d in (("ai", 0.5), ("quality", 0.3), ("growth", 0.0), ("value", 0.2))
+                }
+                res = backtest.run_custom_simulation(
+                    cfg,
+                    paths,
+                    suite=suite,
+                    top_n=top_n,
+                    rebalance=rebalance,
+                    cost_bps=cost_bps,
+                    weights=weights,
                 )
                 self.reply(res)
                 return

@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glaza · Point-in-Time Backtest</title>
+  <meta name="description" content="Zero-lookahead point-in-time backtesting engine for Glaza XBRL factors and 10-K AI qualitative scores.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='24' height='24' rx='6' fill='url(%23g)'/%3E%3Cpath d='M4 12s3-5 8-5 8 5 8 5-3 5-8 5-8-5-8-5z' fill='none' stroke='white' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='12' r='2.3' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <main class="container" id="backtest-root">
+    <div class="page-head">
+      <div class="head-row">
+        <div>
+          <span class="eyebrow">Point-in-Time Quantitative Engine</span>
+          <h1>Strategy Backtester &amp; Event Study</h1>
+          <p class="lead">Zero-lookahead walk-forward simulation anchored strictly to SEC <code>filing_date &lt; rebalance_date</code> across XBRL fundamentals and AI qualitative 10-K scores.</p>
+        </div>
+        <div class="head-actions">
+          <div class="seg" role="tablist" aria-label="Backtest suite">
+            <button type="button" role="tab" id="tab-2y" data-suite="suite_2y_ai" aria-selected="true">2-Year AI + Combined</button>
+            <button type="button" role="tab" id="tab-5y" data-suite="suite_5y" aria-selected="false">5-Year XBRL Factors</button>
+          </div>
+        </div>
+      </div>
+      <div id="bt-meta-line" class="small muted" style="margin-top:8px">Loading precomputed backtest…</div>
+    </div>
+
+    <section class="bt-kpis" id="bt-kpis" style="margin-bottom:18px"></section>
+
+    <section class="card card-pad" style="margin-bottom:18px" id="bt-sim-card">
+      <div class="section-head" style="margin-bottom:12px">
+        <div>
+          <h3>Custom Factor Blend Simulator</h3>
+          <p class="small muted" id="bt-sim-sub">Tune factor weights, portfolio concentration, rebalance cadence, and transaction costs.</p>
+        </div>
+        <div class="co-actions">
+          <button type="button" class="btn sm" id="bt-sim-reset" hidden>Reset to Precomputed</button>
+          <button type="button" class="btn primary sm" id="bt-sim-run">Run Live Backtest</button>
+        </div>
+      </div>
+      <div class="bt-sim-grid">
+        <div class="bt-sim-field">
+          <div class="bt-sim-field-head"><label for="w-ai">AI Score Weight</label><b id="val-ai">50%</b></div>
+          <input id="w-ai" type="range" min="0" max="100" step="5" value="50">
+        </div>
+        <div class="bt-sim-field">
+          <div class="bt-sim-field-head"><label for="w-quality">Quality (ROE / Margins)</label><b id="val-quality">30%</b></div>
+          <input id="w-quality" type="range" min="0" max="100" step="5" value="30">
+        </div>
+        <div class="bt-sim-field">
+          <div class="bt-sim-field-head"><label for="w-growth">Growth (Rev YoY)</label><b id="val-growth">0%</b></div>
+          <input id="w-growth" type="range" min="0" max="100" step="5" value="0">
+        </div>
+        <div class="bt-sim-field">
+          <div class="bt-sim-field-head"><label for="w-value">Value (FCF / Earn Yield)</label><b id="val-value">20%</b></div>
+          <input id="w-value" type="range" min="0" max="100" step="5" value="20">
+        </div>
+        <div class="bt-sim-field">
+          <label for="sim-top-n">Top N Holdings</label>
+          <input id="sim-top-n" type="number" min="2" max="25" step="1" value="8">
+        </div>
+        <div class="bt-sim-field">
+          <label for="sim-rebal">Rebalance</label>
+          <select id="sim-rebal">
+            <option value="quarterly" selected>Quarterly</option>
+            <option value="monthly">Monthly</option>
+          </select>
+        </div>
+        <div class="bt-sim-field">
+          <label for="sim-cost">Tx Cost (bps/side)</label>
+          <input id="sim-cost" type="number" min="0" max="100" step="5" value="10">
+        </div>
+      </div>
+    </section>
+
+    <section class="card card-pad" style="margin-bottom:18px">
+      <div class="section-head" style="margin-bottom:10px">
+        <div>
+          <h3 id="bt-curve-title">Growth of $10,000</h3>
+          <p class="small muted" id="bt-curve-sub"></p>
+        </div>
+      </div>
+      <div class="legend" id="bt-curve-legend" style="margin-bottom:8px"></div>
+      <div class="chart" id="bt-curve-chart" style="min-height:300px"></div>
+    </section>
+
+    <section class="card card-pad" style="margin-bottom:18px">
+      <div class="section-head" style="margin-bottom:10px">
+        <div>
+          <h3>Strategy Performance Summary</h3>
+          <p class="small muted">Annualized risk-adjusted returns (Sharpe / Sortino assume 4.0% risk-free rate) net of turnover slippage.</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table id="bt-metrics-table">
+          <thead>
+            <tr>
+              <th>Strategy</th>
+              <th class="num">Total Ret</th>
+              <th class="num">CAGR</th>
+              <th class="num">Ann. Vol</th>
+              <th class="num">Sharpe</th>
+              <th class="num">Sortino</th>
+              <th class="num">Max DD</th>
+              <th class="num">Alpha vs SPY</th>
+              <th class="num">Win Rate</th>
+              <th class="num">Turnover/yr</th>
+              <th class="num">$10k Ends</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div style="margin-top:16px">
+        <div class="small muted" style="font-weight:600;margin-bottom:8px">Latest Rebalance Target Holdings</div>
+        <div class="bt-holdings-wrap" id="bt-holdings"></div>
+      </div>
+    </section>
+
+    <section class="bt-split" style="margin-bottom:18px">
+      <div class="card card-pad">
+        <div class="section-head" style="margin-bottom:10px">
+          <div>
+            <h3>Post-Filing Event Study</h3>
+            <p class="small muted" id="bt-event-sub">Forward excess returns vs SPY starting first trading day after 10-K filing date.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="bt-tercile-table">
+            <thead>
+              <tr>
+                <th>AI Tercile</th>
+                <th class="num">N</th>
+                <th class="num">Avg Score</th>
+                <th class="num">30D Excess</th>
+                <th class="num">90D Excess</th>
+                <th class="num">180D Excess</th>
+                <th class="num">90D Beat SPY</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div id="bt-composite-ic-row" class="small muted" style="margin-top:12px"></div>
+      </div>
+
+      <div class="card card-pad">
+        <div class="section-head" style="margin-bottom:10px">
+          <div>
+            <h3>15-Measure Spearman Rank IC</h3>
+            <p class="small muted">Rank correlation between individual qualitative 10-K scores and forward SPY-excess returns.</p>
+          </div>
+          <div class="seg" role="tablist" aria-label="IC Horizon">
+            <button type="button" class="ic-h-btn" data-h="30d" aria-selected="false">30D</button>
+            <button type="button" class="ic-h-btn" data-h="90d" aria-selected="true">90D</button>
+            <button type="button" class="ic-h-btn" data-h="180d" aria-selected="false">180D</button>
+          </div>
+        </div>
+        <div class="chart" id="bt-ic-chart" style="min-height:360px"></div>
+      </div>
+    </section>
+
+    <section class="card card-pad" style="margin-bottom:18px">
+      <details id="bt-events-details">
+        <summary style="cursor:pointer;font-weight:600;font-size:15px">Individual Scored 10-K Event Log (<span id="bt-events-count">0</span> filings)</summary>
+        <div class="table-wrap" style="margin-top:12px;max-height:420px;overflow:auto">
+          <table id="bt-events-table">
+            <thead>
+              <tr>
+                <th>Ticker</th>
+                <th class="num">FY</th>
+                <th>Filed</th>
+                <th>Entry (T+1)</th>
+                <th class="num">AI Score</th>
+                <th>Tercile</th>
+                <th class="num">30D Excess</th>
+                <th class="num">90D Excess</th>
+                <th class="num">180D Excess</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+
+    <section class="bt-disclosure" style="margin-bottom:24px">
+      <strong style="color:var(--text)">Methodology &amp; Statistical Disclosures</strong>
+      <p style="margin:6px 0 0">
+        <b>Zero Lookahead:</b> On every rebalance date, strategies only read SEC 10-K filings with <code>filing_date &lt; rebalance_date</code> and harmonic split-adjusted shares aligned to yfinance closes. Event study returns enter at the close of the first trading day strictly after filing.
+        <b>Survivorship &amp; Selection Bias:</b> Results reflect the current Glaza universe (large-cap liquid US leaders) backtested historically, so absolute outperformance versus SPY largely reflects mega-cap universe composition — evaluate <em>Top vs Bottom factor spreads</em>, <em>Sharpe ratios</em>, and <em>Spearman ICs</em> for signal efficacy. Past simulated performance is for research only and does not guarantee future returns.
+      </p>
+    </section>
+  </main>
+
+  <script type="module" src="assets/backtest.js"></script>
+</body>
+</html>

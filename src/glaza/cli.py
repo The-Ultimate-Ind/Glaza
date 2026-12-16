@@ -12,7 +12,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from . import directory, insiders, llm_runner, market, quarterly, risk_diff, screener_data
+from . import backtest, directory, insiders, llm_runner, market, quarterly, risk_diff, screener_data
 from .cache import (
     add_ticker,
     backfill_historical_scores,
@@ -187,7 +187,19 @@ def cmd_parse(args) -> int:
     df = pd.DataFrame(rows)
     if not df.empty:
         keep = [
-            "ticker", "fy", "period", "1", "1a", "1c", "2", "3", "7", "7a", "9a", "10", "issues",
+            "ticker",
+            "fy",
+            "period",
+            "1",
+            "1a",
+            "1c",
+            "2",
+            "3",
+            "7",
+            "7a",
+            "9a",
+            "10",
+            "issues",
         ]
         cols = [c for c in keep if c in df]
         df = df[cols]
@@ -263,9 +275,7 @@ def cmd_score(args) -> int:
         if not jobs:
             print("NO JOBS WAITING")
     elif cmd == "show":
-        parts = prompt_parts(
-            (paths.jobs / f"{args.job_id}.prompt.md").read_text(encoding="utf-8")
-        )
+        parts = prompt_parts((paths.jobs / f"{args.job_id}.prompt.md").read_text(encoding="utf-8"))
         if not 1 <= args.part <= len(parts):
             print(f"part must be 1 to {len(parts)}")
             return 1
@@ -454,6 +464,46 @@ def cmd_directory_build(args) -> int:
     return 0
 
 
+def cmd_backtest(args) -> int:
+    cfg = load_config()
+    res = backtest.export_backtest(
+        cfg,
+        Paths(),
+        refresh=args.refresh,
+        top_n=args.top_n,
+        rebalance=args.rebalance,
+        cost_bps=args.cost_bps,
+    )
+    payload = res["payload"]
+    cfg_info = payload["config"]
+    print(
+        f"Backtest exported to {res['path']} "
+        f"({cfg_info['universe_tickers']} tickers, {cfg_info['total_filings']} filings)"
+    )
+    for suite_key in ("suite_2y_ai", "suite_5y"):
+        suite = payload[suite_key]
+        m = suite["meta"]
+        print(
+            f"\n[{suite['title']}] {m['start_date']} -> {m['end_date']} "
+            f"(n={m['n_tickers']} tickers, {m['n_filings']} filings)"
+        )
+        for st in suite["strategies"]:
+            mt = st["metrics"]
+            sp = mt["sharpe"]
+            print(
+                f"  - {st['label']}: Total={mt['total_return'] * 100:+.1f}% | "
+                f"CAGR={mt['cagr'] * 100:+.1f}% | Vol={mt['annualized_vol'] * 100:.1f}% | "
+                f"Sharpe={sp if sp is not None else '—'} | MaxDD={mt['max_drawdown'] * 100:.1f}%"
+            )
+    es = payload["event_study"]
+    ic = es["composite_ic"]
+    print(
+        f"\n[Event Study] {es['n_events']} scored filings | Composite IC: "
+        f"30D={ic['30d']['ic']} 90D={ic['90d']['ic']} 180D={ic['180d']['ic']}"
+    )
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     ap = argparse.ArgumentParser(
         prog="glaza",
@@ -570,6 +620,15 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("directory-build", help="Export full SEC company_tickers.json directory")
     p.add_argument("--refresh", action="store_true")
     p.set_defaults(func=cmd_directory_build)
+
+    p = sub.add_parser(
+        "backtest", help="Run zero-lookahead factor & AI backtest and export web/data/backtest.json"
+    )
+    p.add_argument("--refresh", action="store_true")
+    p.add_argument("--top-n", type=int, default=8)
+    p.add_argument("--rebalance", choices=["quarterly", "monthly"], default="quarterly")
+    p.add_argument("--cost-bps", type=float, default=10.0)
+    p.set_defaults(func=cmd_backtest)
 
     return ap
 

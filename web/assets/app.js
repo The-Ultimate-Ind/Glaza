@@ -20,6 +20,7 @@ export async function getOptJSON(path) {
 export const loadIndex = () => getJSON("index.json");
 export const loadCard = (ticker) => getJSON(`companies/${encodeURIComponent(ticker)}.json`);
 export const loadScreener = () => getOptJSON("screener.json");
+export const loadBacktest = () => getOptJSON("backtest.json");
 export const loadMarket = () => getOptJSON("market.json");
 export const loadQuarterly = (ticker) => getOptJSON(`quarterly/${encodeURIComponent(ticker)}.json`);
 export const loadInsiders = (ticker) => getOptJSON(`insiders/${encodeURIComponent(ticker)}.json`);
@@ -165,6 +166,7 @@ export function renderShell(active) {
     ["index.html", "Companies", "home"],
     ["screener.html", "Screener", "screener"],
     ["compare.html", "Compare", "compare"],
+    ["backtest.html", "Backtest", "backtest"],
     ["chat.html", "Research Chat", "chat"],
     ["measures.html", "Measures", "measures"],
     ["methodology.html", "Methodology", "methodology"],

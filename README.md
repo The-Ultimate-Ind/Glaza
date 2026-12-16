@@ -114,6 +114,7 @@ Glaza ships with native Antigravity workspace customizations in `.agents/skills/
 | `glaza diff` | Compute deterministic YoY Item 1A Risk Factors & Item 7 MD&A diffs |
 | `glaza insiders` | Parse SEC Form 4 insider buying/selling XML filings |
 | `glaza screener-build` | Build unified `web/data/screener.json` across all engines |
+| `glaza backtest` | Run point-in-time factor & AI 10-K backtests (`web/data/backtest.json`) |
 | `glaza update [--dry-run]` | Poll EDGAR for new 10-Ks and 10-K/A amendments |
 | `glaza report <TICKER>` | Export Markdown dossier (`--format md`) or CSV financials (`--format csv`) |
 | `glaza query "<SQL>"` | Run read-only SQL queries against `data/processed/analyst.duckdb` |

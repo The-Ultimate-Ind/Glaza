@@ -168,7 +168,8 @@ export function lineChart(el, opts) {
             stroke:var(--surface)" stroke-width="2"/>`;
         }
       });
-      lines += `<path d="${d}" fill="none" style="stroke:${s.color}" stroke-width="2"
+      const dash = s.dashed ? ' stroke-dasharray="5 4"' : "";
+      lines += `<path d="${d}" fill="none" style="stroke:${s.color}" stroke-width="2"${dash}
         stroke-linejoin="round" stroke-linecap="round"/>`;
       const last = s.values.at(-1);
       if (last != null) ends.push({ v: last, y: y(last), s });
@@ -186,7 +187,9 @@ export function lineChart(el, opts) {
       });
     }
     categories.forEach((cat, i) => {
-      if (i % labelStep !== 0 && i !== categories.length - 1) return;
+      const isLast = i === categories.length - 1;
+      const tooCloseToLast = !isLast && categories.length - 1 - i < Math.max(2, Math.floor(labelStep * 0.6));
+      if ((i % labelStep !== 0 || tooCloseToLast) && !isLast) return;
       labels += `<text x="${x(i)}" y="${H - 10}" text-anchor="middle" font-size="${FONT}"
         style="fill:var(--text-2)">${esc(cat)}</text>`;
     });
@@ -226,11 +229,11 @@ export function lineChart(el, opts) {
 }
 
 export function hbarChart(el, opts) {
-  const { items, format } = opts;
+  const { items, format, labelW = 64 } = opts;
   mount(el, (W) => {
     const vals = items.map((d) => d.value).filter((v) => v != null);
     const lo = Math.min(0, ...vals), hi = Math.max(0, ...vals, lo === 0 ? 1e-9 : 0);
-    const rowH = 30, top = 4, labelW = 64, valueW = 82;
+    const rowH = 30, top = 4, valueW = 82;
     const H = top * 2 + rowH * items.length;
     const x0 = labelW, x1 = W - valueW;
     const span = hi - lo || 1;
