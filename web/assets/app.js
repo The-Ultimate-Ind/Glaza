@@ -162,40 +162,92 @@ export function renderShell(active) {
   const saved = storedTheme();
   if (saved) document.documentElement.dataset.theme = saved;
 
-  const nav = [
+  const ICONS = {
+    home: `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.2" y="2.5" width="4.8" height="4.8" rx="1"/><rect x="9" y="2.5" width="4.8" height="4.8" rx="1"/><rect x="2.2" y="9" width="4.8" height="4.8" rx="1"/><rect x="9" y="9" width="4.8" height="4.8" rx="1"/></svg>`,
+    screener: `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2.5 4h11M4.5 8h7M6.5 12h3"/></svg>`,
+    compare: `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="5" height="10" rx="1.2"/><rect x="9" y="3" width="5" height="10" rx="1.2"/></svg>`,
+    backtest: `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.2 12.5V3.5M2.2 12.5h11.6M4.2 10l2.8-3 2.3 1.8 3.6-4.3"/></svg>`,
+    chat: `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 3.5a1.5 1.5 0 0 1 1.5-1.5h8a1.5 1.5 0 0 1 1.5 1.5v6A1.5 1.5 0 0 1 12 11H6l-3.5 3V3.5Z"/></svg>`,
+    measures: `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M5.5 4.2h8M5.5 8h8M5.5 11.8h8M2.5 4.2h.5M2.5 8h.5M2.5 11.8h.5"/></svg>`,
+    methodology: `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="5.8"/><path d="M8 7.3v3.5M8 4.9h.01"/></svg>`,
+  };
+  const SEARCH_SVG = `<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="7.2" cy="7.2" r="4.6"/><path d="M10.7 10.7 14 14"/></svg>`;
+  const COLLAPSE_SVG = `<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2.5" width="12" height="11" rx="2"/><path d="M6 2.5v11"/></svg>`;
+  const MENU_SVG = `<svg width="17" height="17" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2.5 4h11M2.5 8h11M2.5 12h11"/></svg>`;
+  const GEAR = `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="8" cy="8" r="2.2"/><path d="M8 1.5v1.4M8 13.1v1.4M1.5 8h1.4M13.1 8h1.4M3.4 3.4l1 1M11.6 11.6l1 1M12.6 3.4l-1 1M4.4 11.6l-1 1"/></svg>`;
+
+  const workspaceNav = [
     ["index.html", "Companies", "home"],
     ["screener.html", "Screener", "screener"],
     ["compare.html", "Compare", "compare"],
     ["backtest.html", "Backtest", "backtest"],
     ["chat.html", "Research Chat", "chat"],
+  ];
+  const refNav = [
     ["measures.html", "Measures", "measures"],
     ["methodology.html", "Methodology", "methodology"],
   ];
-  const GEAR = `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor"
-    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <circle cx="8" cy="8" r="2.2"/><path d="M8 1.5v1.4M8 13.1v1.4M1.5 8h1.4M13.1 8h1.4M3.4 3.4l1 1M11.6 11.6l1 1M12.6 3.4l-1 1M4.4 11.6l-1 1"/></svg>`;
-  const header = document.createElement("header");
-  header.className = "site-header";
-  header.innerHTML = `<div class="container">
-      <a class="brand" href="index.html" aria-label="Glaza home"><span class="brand-mark">${LOGO}</span>
-        <span class="brand-name">Glaza</span> <small>Eyes on every 10-K</small></a>
-      <nav class="nav" aria-label="Main">${nav.map(([href, label, id]) =>
-        `<a href="${href}" ${id === active ? 'aria-current="page"' : ""}>${label}</a>`).join("")}
-      </nav>
-      <div class="header-search">
-        <label class="visually-hidden" for="global-ticker-search">Search all US SEC tickers</label>
-        <input id="global-ticker-search" type="search" placeholder="Search 10,000+ SEC tickers…" autocomplete="off" aria-expanded="false" aria-controls="global-search-dd">
-        <div class="search-dd" id="global-search-dd" role="listbox" hidden></div>
-      </div>
-      <div class="header-tools">
-        <button class="icon-btn" id="settings-toggle" type="button" hidden title="Local API &amp; SEC settings" aria-label="API and SEC settings">${GEAR}</button>
-        <button class="icon-btn" id="theme-toggle" type="button"></button>
-      </div>
-    </div>`;
-  document.body.prepend(header);
 
-  const gInput = header.querySelector("#global-ticker-search");
-  const gDrop = header.querySelector("#global-search-dd");
+  const renderLinks = (items) => items.map(([href, label, id]) =>
+    `<a href="${href}" title="${esc(label)}" ${id === active ? 'aria-current="page"' : ""}>${ICONS[id] || ""}<span class="sb-label">${esc(label)}</span></a>`
+  ).join("");
+
+  document.body.classList.add("has-sidebar");
+  let isCollapsed = false;
+  try { isCollapsed = localStorage.getItem("glaza_sidebar_collapsed") === "1"; } catch { /* ignore */ }
+  if (isCollapsed) document.body.classList.add("sidebar-collapsed");
+
+  const mobileBar = document.createElement("header");
+  mobileBar.className = "mobile-bar";
+  mobileBar.innerHTML = `<button class="icon-btn" id="mobile-menu-btn" type="button" aria-label="Open navigation">${MENU_SVG}</button>
+    <a class="brand" href="index.html" aria-label="Glaza home"><span class="brand-mark">${LOGO}</span><span class="brand-name">Glaza</span></a>`;
+
+  const backdrop = document.createElement("div");
+  backdrop.className = "sidebar-backdrop";
+  backdrop.id = "sidebar-backdrop";
+  backdrop.hidden = true;
+
+  const sidebar = document.createElement("aside");
+  sidebar.className = "sidebar";
+  sidebar.id = "app-sidebar";
+  sidebar.setAttribute("aria-label", "Primary navigation");
+  sidebar.innerHTML = `
+    <div class="sb-top">
+      <a class="brand" href="index.html" aria-label="Glaza home">
+        <span class="brand-mark">${LOGO}</span>
+        <span class="brand-name">Glaza</span>
+      </a>
+      <button class="icon-btn sb-collapse-btn" id="sidebar-collapse" type="button" title="Toggle sidebar" aria-label="Toggle sidebar">${COLLAPSE_SVG}</button>
+    </div>
+    <div class="sb-search">
+      <button class="sb-search-ico" id="sb-search-btn" type="button" aria-label="Focus ticker search" title="Search 10,000+ tickers">${SEARCH_SVG}</button>
+      <label class="visually-hidden" for="global-ticker-search">Search all US SEC tickers</label>
+      <input id="global-ticker-search" type="search" placeholder="Search tickers…" autocomplete="off" aria-expanded="false" aria-controls="global-search-dd">
+      <div class="search-dd" id="global-search-dd" role="listbox" hidden></div>
+    </div>
+    <nav class="sb-nav" aria-label="Main">
+      <div class="sb-section-label">Workspace</div>
+      ${renderLinks(workspaceNav)}
+      <div class="sb-section-label" style="margin-top:12px">Reference</div>
+      ${renderLinks(refNav)}
+    </nav>
+    <div class="sb-footer">
+      <button class="sb-util-btn" id="settings-toggle" type="button" hidden title="Local API &amp; SEC settings">
+        ${GEAR}<span class="sb-label">API &amp; SEC Settings</span>
+      </button>
+      <button class="sb-util-btn" id="theme-toggle" type="button">
+        <span class="sb-theme-ico"></span><span class="sb-label sb-theme-label">Theme</span>
+      </button>
+    </div>`;
+
+  document.body.prepend(sidebar);
+  document.body.prepend(backdrop);
+  document.body.prepend(mobileBar);
+
+  const gInput = sidebar.querySelector("#global-ticker-search");
+  const gDrop = sidebar.querySelector("#global-search-dd");
   let watchSet = new Set();
   let activeIdx = -1;
   let curHits = [];
@@ -247,16 +299,39 @@ export function renderShell(active) {
     }
   });
 
-  const settingsBtn = header.querySelector("#settings-toggle");
+  sidebar.querySelector("#sidebar-collapse")?.addEventListener("click", () => {
+    const next = document.body.classList.toggle("sidebar-collapsed");
+    try { localStorage.setItem("glaza_sidebar_collapsed", next ? "1" : "0"); } catch { /* ignore */ }
+  });
+  sidebar.querySelector("#sb-search-btn")?.addEventListener("click", () => {
+    if (document.body.classList.contains("sidebar-collapsed")) {
+      document.body.classList.remove("sidebar-collapsed");
+      try { localStorage.setItem("glaza_sidebar_collapsed", "0"); } catch { /* ignore */ }
+    }
+    gInput?.focus();
+  });
+
+  const setMobileOpen = (open) => {
+    sidebar.classList.toggle("open", open);
+    backdrop.hidden = !open;
+  };
+  mobileBar.querySelector("#mobile-menu-btn")?.addEventListener("click", () => setMobileOpen(true));
+  backdrop.addEventListener("click", () => setMobileOpen(false));
+  sidebar.querySelectorAll(".sb-nav a").forEach((a) => a.addEventListener("click", () => setMobileOpen(false)));
+
+  const settingsBtn = sidebar.querySelector("#settings-toggle");
   settingsBtn?.addEventListener("click", () => openSettingsModal());
   fetch("/api/status", { cache: "no-cache" }).then((r) => {
     if (r.ok && settingsBtn) settingsBtn.hidden = false;
   }).catch(() => {});
 
-  const btn = header.querySelector("#theme-toggle");
+  const btn = sidebar.querySelector("#theme-toggle");
+  const icoEl = btn.querySelector(".sb-theme-ico");
+  const lblEl = btn.querySelector(".sb-theme-label");
   const paint = () => {
     const dark = currentTheme() === "dark";
-    btn.innerHTML = dark ? SUN : MOON;
+    icoEl.innerHTML = dark ? SUN : MOON;
+    lblEl.textContent = dark ? "Light mode" : "Dark mode";
     btn.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
   };
   btn.addEventListener("click", () => {
@@ -268,8 +343,8 @@ export function renderShell(active) {
   const footer = document.createElement("footer");
   footer.className = "site-footer";
   footer.innerHTML = `<div class="container">
-      <span>Glaza · Data from SEC EDGAR (XBRL companyfacts &amp; submissions). Numbers by rules; AI scores verified verbatim against 10-K text.</span>
-      <span>Open-source research platform · Not investment advice.</span>
+      <span>Glaza · Deterministic SEC EDGAR XBRL + verified 10-K analysis.</span>
+      <span>Research platform · Not investment advice.</span>
     </div>`;
   document.body.append(footer);
 }

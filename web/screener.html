@@ -25,37 +25,44 @@
     </div>
 
     <div class="card card-pad" style="margin-bottom:18px">
-      <div class="preset-bar">
-        <button type="button" class="preset-pill" data-preset="quality_value" aria-pressed="false">Quality + Reasonable P/E</button>
-        <button type="button" class="preset-pill" data-preset="improving_ai" aria-pressed="false">Strong AI Score (6+)</button>
-        <button type="button" class="preset-pill" data-preset="high_fcf" aria-pressed="false">High Margin &amp; FCF</button>
-        <button type="button" class="preset-pill" data-preset="high_growth" aria-pressed="false">High Growth (15%+ CAGR)</button>
-        <button type="button" class="preset-pill" id="screener-reset">Reset</button>
+      <div class="screener-toolbar">
+        <div class="preset-bar">
+          <button type="button" class="preset-pill" data-preset="quality_value" aria-pressed="false">Quality + Reasonable P/E</button>
+          <button type="button" class="preset-pill" data-preset="improving_ai" aria-pressed="false">Strong AI Score (6+)</button>
+          <button type="button" class="preset-pill" data-preset="high_fcf" aria-pressed="false">High Margin &amp; FCF</button>
+          <button type="button" class="preset-pill" data-preset="high_growth" aria-pressed="false">High Growth (15%+ CAGR)</button>
+        </div>
+        <div class="co-actions">
+          <button type="button" class="btn sm" id="screener-reset">Reset</button>
+          <button type="button" class="btn sm" id="screener-filter-toggle" aria-expanded="false" aria-controls="screener-filter-drawer">Filters ▾</button>
+        </div>
       </div>
-      <div class="screener-filters">
-        <label>Sector
-          <select id="flt-sector"><option value="all">All sectors</option></select>
-        </label>
-        <label>Min AI Score (/10)
-          <input id="flt-min-ai" type="number" step="0.5" min="0" max="10" placeholder="e.g. 6.5">
-        </label>
-        <label>Max Glaza P/E
-          <input id="flt-max-pe" type="number" step="1" min="0" placeholder="e.g. 40">
-        </label>
-        <label>Min 5Y Rev CAGR (%)
-          <input id="flt-min-cagr" type="number" step="1" placeholder="e.g. 5">
-        </label>
-        <label>Min Net Margin (%)
-          <input id="flt-min-margin" type="number" step="1" placeholder="e.g. 10">
-        </label>
-        <label>Insider Activity
-          <select id="flt-insider">
-            <option value="all">Any</option>
-            <option value="Net Buying">Net Buying</option>
-            <option value="Net Selling">Net Selling</option>
-            <option value="Neutral / Grants Only">Neutral / Grants Only</option>
-          </select>
-        </label>
+      <div class="screener-drawer" id="screener-filter-drawer" hidden>
+        <div class="screener-filters">
+          <label>Sector
+            <select id="flt-sector"><option value="all">All sectors</option></select>
+          </label>
+          <label>Min AI Score (/10)
+            <input id="flt-min-ai" type="number" step="0.5" min="0" max="10" placeholder="e.g. 6.5">
+          </label>
+          <label>Max Glaza P/E
+            <input id="flt-max-pe" type="number" step="1" min="0" placeholder="e.g. 40">
+          </label>
+          <label>Min 5Y Rev CAGR (%)
+            <input id="flt-min-cagr" type="number" step="1" placeholder="e.g. 5">
+          </label>
+          <label>Min Net Margin (%)
+            <input id="flt-min-margin" type="number" step="1" placeholder="e.g. 10">
+          </label>
+          <label>Insider Activity
+            <select id="flt-insider">
+              <option value="all">Any</option>
+              <option value="Net Buying">Net Buying</option>
+              <option value="Net Selling">Net Selling</option>
+              <option value="Neutral / Grants Only">Neutral / Grants Only</option>
+            </select>
+          </label>
+        </div>
       </div>
     </div>
 

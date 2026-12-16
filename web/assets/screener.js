@@ -201,6 +201,31 @@ async function main() {
     ySel.add(new Option(v.label, k, false, k === state.yAxis));
   });
 
+  const fltBtn = document.getElementById("screener-filter-toggle");
+  const fltDrawer = document.getElementById("screener-filter-drawer");
+  const countActiveFilters = () => [
+    state.sector !== "all",
+    state.minAi !== "",
+    state.maxPe !== "",
+    state.minCagr !== "",
+    state.minMargin !== "",
+    state.insider !== "all",
+  ].filter(Boolean).length;
+
+  const updateFilterBtn = () => {
+    if (!fltBtn || !fltDrawer) return;
+    const n = countActiveFilters();
+    const arrow = fltDrawer.hidden ? "▾" : "▴";
+    fltBtn.textContent = n ? `Filters (${n}) ${arrow}` : `Filters ${arrow}`;
+  };
+
+  fltBtn?.addEventListener("click", () => {
+    const open = fltDrawer.hidden;
+    fltDrawer.hidden = !open;
+    fltBtn.setAttribute("aria-expanded", String(open));
+    updateFilterBtn();
+  });
+
   const syncInputs = () => {
     document.getElementById("flt-sector").value = state.sector;
     document.getElementById("flt-min-ai").value = state.minAi;
@@ -210,6 +235,7 @@ async function main() {
     document.getElementById("flt-insider").value = state.insider;
     document.querySelectorAll("[data-preset]").forEach((b) =>
       b.setAttribute("aria-pressed", String(b.dataset.preset === state.preset)));
+    updateFilterBtn();
   };
 
   document.getElementById("flt-sector").addEventListener("change", (e) => { state.sector = e.target.value; state.preset = ""; syncInputs(); render(); });

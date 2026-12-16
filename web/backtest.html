@@ -13,9 +13,9 @@
     <div class="page-head">
       <div class="head-row">
         <div>
-          <span class="eyebrow">Point-in-Time Quantitative Engine</span>
-          <h1>Strategy Backtester &amp; Event Study</h1>
-          <p class="lead">Zero-lookahead walk-forward simulation anchored strictly to SEC <code>filing_date &lt; rebalance_date</code> across XBRL fundamentals and AI qualitative 10-K scores.</p>
+          <span class="eyebrow">Point-in-Time Backtester</span>
+          <h1>Strategy Backtester</h1>
+          <p class="lead">Zero-lookahead walk-forward simulation anchored strictly to SEC <code>filing_date &lt; rebalance_date</code>.</p>
         </div>
         <div class="head-actions">
           <div class="seg" role="tablist" aria-label="Backtest suite">
@@ -24,56 +24,10 @@
           </div>
         </div>
       </div>
-      <div id="bt-meta-line" class="small muted" style="margin-top:8px">Loading precomputed backtest…</div>
+      <div id="bt-meta-line" class="small muted">Loading precomputed backtest…</div>
     </div>
 
     <section class="bt-kpis" id="bt-kpis" style="margin-bottom:18px"></section>
-
-    <section class="card card-pad" style="margin-bottom:18px" id="bt-sim-card">
-      <div class="section-head" style="margin-bottom:12px">
-        <div>
-          <h3>Custom Factor Blend Simulator</h3>
-          <p class="small muted" id="bt-sim-sub">Tune factor weights, portfolio concentration, rebalance cadence, and transaction costs.</p>
-        </div>
-        <div class="co-actions">
-          <button type="button" class="btn sm" id="bt-sim-reset" hidden>Reset to Precomputed</button>
-          <button type="button" class="btn primary sm" id="bt-sim-run">Run Live Backtest</button>
-        </div>
-      </div>
-      <div class="bt-sim-grid">
-        <div class="bt-sim-field">
-          <div class="bt-sim-field-head"><label for="w-ai">AI Score Weight</label><b id="val-ai">50%</b></div>
-          <input id="w-ai" type="range" min="0" max="100" step="5" value="50">
-        </div>
-        <div class="bt-sim-field">
-          <div class="bt-sim-field-head"><label for="w-quality">Quality (ROE / Margins)</label><b id="val-quality">30%</b></div>
-          <input id="w-quality" type="range" min="0" max="100" step="5" value="30">
-        </div>
-        <div class="bt-sim-field">
-          <div class="bt-sim-field-head"><label for="w-growth">Growth (Rev YoY)</label><b id="val-growth">0%</b></div>
-          <input id="w-growth" type="range" min="0" max="100" step="5" value="0">
-        </div>
-        <div class="bt-sim-field">
-          <div class="bt-sim-field-head"><label for="w-value">Value (FCF / Earn Yield)</label><b id="val-value">20%</b></div>
-          <input id="w-value" type="range" min="0" max="100" step="5" value="20">
-        </div>
-        <div class="bt-sim-field">
-          <label for="sim-top-n">Top N Holdings</label>
-          <input id="sim-top-n" type="number" min="2" max="25" step="1" value="8">
-        </div>
-        <div class="bt-sim-field">
-          <label for="sim-rebal">Rebalance</label>
-          <select id="sim-rebal">
-            <option value="quarterly" selected>Quarterly</option>
-            <option value="monthly">Monthly</option>
-          </select>
-        </div>
-        <div class="bt-sim-field">
-          <label for="sim-cost">Tx Cost (bps/side)</label>
-          <input id="sim-cost" type="number" min="0" max="100" step="5" value="10">
-        </div>
-      </div>
-    </section>
 
     <section class="card card-pad" style="margin-bottom:18px">
       <div class="section-head" style="margin-bottom:10px">
@@ -81,7 +35,54 @@
           <h3 id="bt-curve-title">Growth of $10,000</h3>
           <p class="small muted" id="bt-curve-sub"></p>
         </div>
+        <div class="co-actions">
+          <button type="button" class="btn sm" id="bt-sim-reset" hidden>Reset preset</button>
+          <button type="button" class="btn sm" id="bt-sim-toggle" aria-expanded="false" aria-controls="bt-sim-drawer">Customize strategy ▾</button>
+        </div>
       </div>
+
+      <div class="bt-drawer" id="bt-sim-drawer" hidden>
+        <div class="small muted" id="bt-sim-sub">Tune factor weights, portfolio concentration, rebalance cadence, and transaction costs.</div>
+        <div class="bt-weights-row">
+          <div class="bt-sim-field">
+            <div class="bt-sim-field-head"><label for="w-ai">AI Score Weight</label><b id="val-ai">50%</b></div>
+            <input id="w-ai" type="range" min="0" max="100" step="5" value="50">
+          </div>
+          <div class="bt-sim-field">
+            <div class="bt-sim-field-head"><label for="w-quality">Quality (ROE / Margins)</label><b id="val-quality">30%</b></div>
+            <input id="w-quality" type="range" min="0" max="100" step="5" value="30">
+          </div>
+          <div class="bt-sim-field">
+            <div class="bt-sim-field-head"><label for="w-growth">Growth (Rev YoY)</label><b id="val-growth">0%</b></div>
+            <input id="w-growth" type="range" min="0" max="100" step="5" value="0">
+          </div>
+          <div class="bt-sim-field">
+            <div class="bt-sim-field-head"><label for="w-value">Value (FCF / Earn Yield)</label><b id="val-value">20%</b></div>
+            <input id="w-value" type="range" min="0" max="100" step="5" value="20">
+          </div>
+        </div>
+        <div class="bt-params-row">
+          <div class="bt-params-inputs">
+            <div class="bt-sim-field">
+              <label for="sim-top-n">Top N</label>
+              <input id="sim-top-n" type="number" min="2" max="25" step="1" value="8">
+            </div>
+            <div class="bt-sim-field">
+              <label for="sim-rebal">Rebalance</label>
+              <select id="sim-rebal">
+                <option value="quarterly" selected>Quarterly</option>
+                <option value="monthly">Monthly</option>
+              </select>
+            </div>
+            <div class="bt-sim-field">
+              <label for="sim-cost">Tx Cost (bps/side)</label>
+              <input id="sim-cost" type="number" min="0" max="100" step="5" value="10">
+            </div>
+          </div>
+          <button type="button" class="btn primary sm" id="bt-sim-run">Run Live Backtest</button>
+        </div>
+      </div>
+
       <div class="legend" id="bt-curve-legend" style="margin-bottom:8px"></div>
       <div class="chart" id="bt-curve-chart" style="min-height:300px"></div>
     </section>
@@ -89,9 +90,10 @@
     <section class="card card-pad" style="margin-bottom:18px">
       <div class="section-head" style="margin-bottom:10px">
         <div>
-          <h3>Strategy Performance Summary</h3>
-          <p class="small muted">Annualized risk-adjusted returns (Sharpe / Sortino assume 4.0% risk-free rate) net of turnover slippage.</p>
+          <h3>Strategy Performance</h3>
+          <p class="small muted">Risk-adjusted returns (Sharpe / Sortino assume 4.0% risk-free rate) net of slippage.</p>
         </div>
+        <button type="button" class="btn sm" id="bt-cols-toggle" aria-expanded="false">More metrics</button>
       </div>
       <div class="table-wrap">
         <table id="bt-metrics-table">
@@ -102,21 +104,21 @@
               <th class="num">CAGR</th>
               <th class="num">Ann. Vol</th>
               <th class="num">Sharpe</th>
-              <th class="num">Sortino</th>
+              <th class="num bt-extra-col">Sortino</th>
               <th class="num">Max DD</th>
               <th class="num">Alpha vs SPY</th>
-              <th class="num">Win Rate</th>
-              <th class="num">Turnover/yr</th>
+              <th class="num bt-extra-col">Win Rate</th>
+              <th class="num bt-extra-col">Turnover/yr</th>
               <th class="num">$10k Ends</th>
             </tr>
           </thead>
           <tbody></tbody>
         </table>
       </div>
-      <div style="margin-top:16px">
-        <div class="small muted" style="font-weight:600;margin-bottom:8px">Latest Rebalance Target Holdings</div>
+      <details class="bt-details" style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border)">
+        <summary>Latest Rebalance Holdings</summary>
         <div class="bt-holdings-wrap" id="bt-holdings"></div>
-      </div>
+      </details>
     </section>
 
     <section class="bt-split" style="margin-bottom:18px">
@@ -124,7 +126,7 @@
         <div class="section-head" style="margin-bottom:10px">
           <div>
             <h3>Post-Filing Event Study</h3>
-            <p class="small muted" id="bt-event-sub">Forward excess returns vs SPY starting first trading day after 10-K filing date.</p>
+            <p class="small muted" id="bt-event-sub">Forward excess returns vs SPY from first trading day after 10-K filing.</p>
           </div>
         </div>
         <div class="table-wrap">
@@ -150,7 +152,7 @@
         <div class="section-head" style="margin-bottom:10px">
           <div>
             <h3>15-Measure Spearman Rank IC</h3>
-            <p class="small muted">Rank correlation between individual qualitative 10-K scores and forward SPY-excess returns.</p>
+            <p class="small muted">Correlation between individual qualitative scores and SPY-excess returns.</p>
           </div>
           <div class="seg" role="tablist" aria-label="IC Horizon">
             <button type="button" class="ic-h-btn" data-h="30d" aria-selected="false">30D</button>
@@ -163,8 +165,8 @@
     </section>
 
     <section class="card card-pad" style="margin-bottom:18px">
-      <details id="bt-events-details">
-        <summary style="cursor:pointer;font-weight:600;font-size:15px">Individual Scored 10-K Event Log (<span id="bt-events-count">0</span> filings)</summary>
+      <details class="bt-details" id="bt-events-details">
+        <summary>Individual Scored 10-K Event Log (<span id="bt-events-count">0</span> filings)</summary>
         <div class="table-wrap" style="margin-top:12px;max-height:420px;overflow:auto">
           <table id="bt-events-table">
             <thead>
@@ -186,12 +188,14 @@
       </details>
     </section>
 
-    <section class="bt-disclosure" style="margin-bottom:24px">
-      <strong style="color:var(--text)">Methodology &amp; Statistical Disclosures</strong>
-      <p style="margin:6px 0 0">
-        <b>Zero Lookahead:</b> On every rebalance date, strategies only read SEC 10-K filings with <code>filing_date &lt; rebalance_date</code> and harmonic split-adjusted shares aligned to yfinance closes. Event study returns enter at the close of the first trading day strictly after filing.
-        <b>Survivorship &amp; Selection Bias:</b> Results reflect the current Glaza universe (large-cap liquid US leaders) backtested historically, so absolute outperformance versus SPY largely reflects mega-cap universe composition — evaluate <em>Top vs Bottom factor spreads</em>, <em>Sharpe ratios</em>, and <em>Spearman ICs</em> for signal efficacy. Past simulated performance is for research only and does not guarantee future returns.
-      </p>
+    <section class="card card-pad" style="margin-bottom:24px">
+      <details class="bt-details">
+        <summary>Methodology &amp; Statistical Disclosures</summary>
+        <div class="bt-disclosure">
+          <b>Zero Lookahead:</b> On every rebalance date, strategies only read SEC 10-K filings with <code>filing_date &lt; rebalance_date</code> and split-harmonized shares aligned to yfinance closes. Event study returns enter at the close of the first trading day strictly after filing.
+          <b>Survivorship &amp; Selection Bias:</b> Results reflect the current Glaza universe backtested historically, so absolute outperformance versus SPY largely reflects large-cap universe composition — evaluate <em>Top vs Bottom factor spreads</em>, <em>Sharpe ratios</em>, and <em>Spearman ICs</em> for signal efficacy. Past simulated performance is for research only and does not guarantee future returns.
+        </div>
+      </details>
     </section>
   </main>
 

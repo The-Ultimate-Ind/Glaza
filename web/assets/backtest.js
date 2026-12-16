@@ -144,11 +144,11 @@ function renderMetricsTable(suite) {
       <td class="num ${signedClass(m.cagr)}">${pct(m.cagr)}</td>
       <td class="num">${(m.annualized_vol * 100).toFixed(1)}%</td>
       <td class="num">${m.sharpe ?? "—"}</td>
-      <td class="num">${m.sortino ?? "—"}</td>
+      <td class="num bt-extra-col">${m.sortino ?? "—"}</td>
       <td class="num bt-neg">${pct(m.max_drawdown)}</td>
       <td class="num ${isSpy ? "" : signedClass(m.alpha_vs_spy)}">${alphaCell}</td>
-      <td class="num">${winCell}</td>
-      <td class="num">${(m.annual_turnover * 100).toFixed(0)}%</td>
+      <td class="num bt-extra-col">${winCell}</td>
+      <td class="num bt-extra-col">${(m.annual_turnover * 100).toFixed(0)}%</td>
       <td class="num"><strong>${money(st.ending_value)}</strong></td>
     </tr>`;
   }).join("");
@@ -362,6 +362,23 @@ function bindEvents() {
       btn.disabled = !state.localApi;
       btn.textContent = prev;
     }
+  });
+
+  const simToggle = document.getElementById("bt-sim-toggle");
+  const simDrawer = document.getElementById("bt-sim-drawer");
+  simToggle?.addEventListener("click", () => {
+    const open = simDrawer.hidden;
+    simDrawer.hidden = !open;
+    simToggle.setAttribute("aria-expanded", String(open));
+    simToggle.textContent = open ? "Customize strategy ▴" : "Customize strategy ▾";
+  });
+
+  const colsToggle = document.getElementById("bt-cols-toggle");
+  const metricsTbl = document.getElementById("bt-metrics-table");
+  colsToggle?.addEventListener("click", () => {
+    const show = metricsTbl.classList.toggle("show-all-cols");
+    colsToggle.setAttribute("aria-expanded", String(show));
+    colsToggle.textContent = show ? "Fewer metrics" : "More metrics";
   });
 
   document.getElementById("bt-sim-reset").addEventListener("click", () => {
