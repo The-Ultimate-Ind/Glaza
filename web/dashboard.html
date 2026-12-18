@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glaza · Dashboard</title>
+  <meta name="description" content="Personal Glaza watchlist dashboard for tracked US SEC 10-K companies.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='24' height='24' rx='6' fill='url(%23g)'/%3E%3Cpath d='M4 12s3-5 8-5 8 5 8 5-3 5-8 5-8-5-8-5z' fill='none' stroke='white' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='12' r='2.3' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <main class="container">
+    <div class="page-head">
+      <div class="head-row">
+        <div>
+          <span class="eyebrow">Personal Workspace</span>
+          <h1>Your Watchlist</h1>
+          <p class="lead">Tracked companies, XBRL fundamentals, AI scores, and SEC EDGAR updates.</p>
+        </div>
+        <div class="head-actions" id="local-actions" hidden>
+          <button class="btn" id="open-check-updates" type="button">Check EDGAR updates</button>
+          <button class="btn primary" id="open-add-ticker" type="button">+ Add ticker</button>
+        </div>
+      </div>
+      <div class="notice" id="home-update-banner" hidden aria-live="polite"></div>
+    </div>
+
+    <section class="section" style="margin-top:0">
+      <div class="toolbar">
+        <label class="visually-hidden" for="search">Filter watchlist or search SEC EDGAR</label>
+        <input id="search" class="search" type="search" placeholder="Filter watchlist or search SEC EDGAR…"
+          autocomplete="off">
+        <select id="sector-filter" class="dash-select" aria-label="Filter by sector">
+          <option value="all">All sectors</option>
+        </select>
+        <div class="seg" role="group" aria-label="AI scoring filter" id="type-filter">
+          <button type="button" data-type="all" aria-pressed="true">All</button>
+          <button type="button" data-type="scored" aria-pressed="false">AI Scored</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="table-wrap" id="table"><div class="skeleton">Loading watchlist…</div></div>
+      </div>
+      <p class="small muted" style="margin-top:10px">
+        <b>n/m</b> = not meaningful for this company type · <b>—</b> = not reported in XBRL · Click any company row for the full 10-K dossier.
+      </p>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="ticker-modal" hidden>
+    <div class="modal card card-pad" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <h2 id="modal-title">Add US 10-K ticker</h2>
+        <button class="icon-btn" id="close-add-ticker" type="button" aria-label="Close">✕</button>
+      </div>
+      <p class="small muted">Fetches SEC submissions &amp; XBRL, extracts financials, caches 10-Ks,
+        and queues AI scoring. Previously cached filings are reused instantly.</p>
+      <form id="add-ticker-form" class="form" style="margin-top:14px">
+        <label>Ticker symbol
+          <input id="ticker-input" name="ticker" required maxlength="10" placeholder="e.g. NFLX"
+            autocomplete="off">
+        </label>
+        <div id="sec-email-wrap">
+          <label>SEC Contact Email <span class="small muted">(required by SEC EDGAR User-Agent policy; saved locally)</span>
+            <input id="sec-email-input" name="contact_email" type="email" placeholder="you@example.com"
+              autocomplete="email">
+          </label>
+        </div>
+        <div id="sec-email-saved" class="small muted" hidden>
+          SEC Contact Email: <b id="sec-email-display"></b>
+          <button type="button" class="sort-btn" id="edit-sec-email" style="margin-left:8px;color:var(--accent-text)">Change</button>
+        </div>
+        <div class="co-actions">
+          <button class="btn primary" id="submit-add-ticker" type="submit">Add &amp; cache</button>
+          <button class="btn" id="cancel-add-ticker" type="button">Cancel</button>
+        </div>
+        <div id="add-ticker-status" class="small" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="assets/dashboard.js"></script>
+</body>
+</html>

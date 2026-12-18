@@ -157,7 +157,7 @@ function header(card, latest, apiStatus) {
       `current ratio, are shown as n/m (not meaningful) instead of being forced.`);
   }
   return `
-    <p class="small" style="margin-bottom:14px"><a href="index.html">← All companies</a></p>
+    <p class="small" style="margin-bottom:14px"><a href="dashboard.html">← Back to Dashboard</a></p>
     <div class="co-head">
       <div class="co-title">
         <h1>${esc(displayName(id.name))} <span class="ticker">${esc(id.ticker)}</span>
@@ -461,7 +461,7 @@ async function handleMissingCompany(app, ticker, err) {
         : `Not found in the bundled static snapshot.`}</p>
       <p class="small muted">Run <code>.venv/bin/glaza serve</code> locally and open this same URL to automatically download, extract 5Y XBRL, 10-Q quarters, market multiples, YoY Risk Diff, and AI scores.</p>
       <div class="co-actions">
-        <a class="btn primary sm" href="index.html">← Back to Watchlist</a>
+        <a class="btn primary sm" href="dashboard.html">← Back to Dashboard</a>
         ${cik ? `<a class="btn sm" target="_blank" rel="noopener" href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${cik}&type=10-K">SEC EDGAR filings ${EXTERNAL}</a>` : ""}
       </div>
     </div>`;
@@ -513,7 +513,7 @@ async function handleMissingCompany(app, ticker, err) {
       </form>
       <div class="small muted" id="ondemand-progress" aria-live="polite"></div>
       <div class="form-error" id="ondemand-error"></div>
-      <div><a class="small" href="index.html">← Back to Watchlist</a></div>
+      <div><a class="small" href="dashboard.html">← Back to Dashboard</a></div>
     </div>`;
     document.getElementById("ondemand-email-form").addEventListener("submit", async (ev) => {
       ev.preventDefault();
@@ -535,7 +535,7 @@ async function handleMissingCompany(app, ticker, err) {
     <div class="notice"><b id="ondemand-progress" aria-live="polite">Connecting to SEC EDGAR…</b></div>
     <div class="form-error" id="ondemand-error"></div>
     <div class="co-actions">
-      <a class="btn sm" href="index.html">← Back to Watchlist</a>
+      <a class="btn sm" href="dashboard.html">← Back to Dashboard</a>
     </div>
   </div>`;
   runOnDemand();
@@ -839,7 +839,7 @@ async function main() {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ ticker }),
     });
-    if (r.ok) location.href = "index.html";
+    if (r.ok) location.href = "dashboard.html";
     else { watchBtn.disabled = false; watchBtn.textContent = "In Watchlist ✓"; }
   });
 

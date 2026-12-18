@@ -163,7 +163,8 @@ export function renderShell(active) {
   if (saved) document.documentElement.dataset.theme = saved;
 
   const ICONS = {
-    home: `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.2" y="2.5" width="4.8" height="4.8" rx="1"/><rect x="9" y="2.5" width="4.8" height="4.8" rx="1"/><rect x="2.2" y="9" width="4.8" height="4.8" rx="1"/><rect x="9" y="9" width="4.8" height="4.8" rx="1"/></svg>`,
+    home: `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.2" cy="7.2" r="4.6"/><path d="M10.7 10.7 14 14"/></svg>`,
+    dashboard: `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.2" y="2.5" width="4.8" height="4.8" rx="1"/><rect x="9" y="2.5" width="4.8" height="4.8" rx="1"/><rect x="2.2" y="9" width="4.8" height="4.8" rx="1"/><rect x="9" y="9" width="4.8" height="4.8" rx="1"/></svg>`,
     screener: `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2.5 4h11M4.5 8h7M6.5 12h3"/></svg>`,
     compare: `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="5" height="10" rx="1.2"/><rect x="9" y="3" width="5" height="10" rx="1.2"/></svg>`,
     backtest: `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.2 12.5V3.5M2.2 12.5h11.6M4.2 10l2.8-3 2.3 1.8 3.6-4.3"/></svg>`,
@@ -179,7 +180,8 @@ export function renderShell(active) {
     <circle cx="8" cy="8" r="2.2"/><path d="M8 1.5v1.4M8 13.1v1.4M1.5 8h1.4M13.1 8h1.4M3.4 3.4l1 1M11.6 11.6l1 1M12.6 3.4l-1 1M4.4 11.6l-1 1"/></svg>`;
 
   const workspaceNav = [
-    ["index.html", "Companies", "home"],
+    ["index.html", "Search", "home"],
+    ["dashboard.html", "Dashboard", "dashboard"],
     ["screener.html", "Screener", "screener"],
     ["compare.html", "Compare", "compare"],
     ["backtest.html", "Backtest", "backtest"],
@@ -441,11 +443,11 @@ export function showError(container, err, { ticker } = {}) {
   if (ticker && is404) {
     container.innerHTML = `<div class="card card-pad" style="display:grid;gap:10px;max-width:560px">
       <h2>Ticker <code>${esc(ticker.toUpperCase())}</code> is not in Glaza yet</h2>
-      <p class="muted">It isn’t part of the current exported universe. You can return to the company directory or add it via the <b>+ Add ticker</b> button on the home page when running locally.</p>
-      <div><a class="btn primary sm" href="index.html">← Back to all companies</a></div>
+      <p class="muted">It isn’t part of your current exported watchlist yet. Return to Search or Dashboard to add it locally.</p>
+      <div class="co-actions"><a class="btn primary sm" href="index.html">← Back to Search</a><a class="btn sm" href="dashboard.html">Dashboard</a></div>
     </div>`;
     return;
   }
   container.innerHTML = `<div class="card error">Could not load the data: ${esc(err.message)}.
-    <div style="margin-top:8px"><a class="btn sm" href="index.html">← Back to all companies</a></div></div>`;
+    <div style="margin-top:8px"><a class="btn sm" href="index.html">← Back to Search</a></div></div>`;
 }

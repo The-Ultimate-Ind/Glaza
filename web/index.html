@@ -3,89 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Glaza · Companies</title>
-  <meta name="description" content="Glaza — Eyes on every SEC 10-K filing: deterministic XBRL financials and quote-verified AI analysis.">
+  <title>Glaza · US 10-K Company Search</title>
+  <meta name="description" content="Instant search across US public companies with SEC EDGAR 10-K financials and quote-verified AI analysis.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='24' height='24' rx='6' fill='url(%23g)'/%3E%3Cpath d='M4 12s3-5 8-5 8 5 8 5-3 5-8 5-8-5-8-5z' fill='none' stroke='white' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='12' r='2.3' fill='white'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
   <main class="container">
-    <div class="page-head">
-      <div class="head-row">
-        <div>
-          <span class="eyebrow">Eyes on every SEC 10-K filing</span>
-          <h1>Company intelligence from 10-K filings</h1>
-          <p class="lead">Deterministic XBRL financials and quote-verified AI analysis from SEC 10-K filings.</p>
-        </div>
-        <div class="head-actions" id="local-actions" hidden>
-          <span class="badge cache-badge" id="cache-badge"></span>
-          <button class="btn" id="open-check-updates" type="button">Check EDGAR updates</button>
-          <button class="btn primary" id="open-add-ticker" type="button">+ Add ticker</button>
-        </div>
+    <section class="hero-search-section">
+      <div class="hero-eyebrow-pill">
+        <span class="brand-mark" style="width:22px;height:22px;border-radius:6px">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="12" cy="12" r="2.8" fill="currentColor"/>
+          </svg>
+        </span>
+        <span>Glaza Research Terminal</span>
       </div>
-      <div class="notice" id="home-update-banner" hidden aria-live="polite"></div>
-    </div>
+      <h1>Search any US public company</h1>
+      <p class="lead">Instant SEC 10-K financials, ratios, and quote-verified AI analysis across US filers.</p>
 
-    <div class="grid grid-4" id="stats"></div>
-
-    <section class="section">
-      <div class="section-head">
-        <h2>Companies</h2>
-        <p id="table-note">Latest fiscal year for each company. Click a row for the full profile.</p>
-      </div>
-      <div class="toolbar">
-        <label class="visually-hidden" for="search">Search companies</label>
-        <input id="search" class="search" type="search" placeholder="Search by name, ticker or sector"
-          autocomplete="off">
-        <div class="seg" role="group" aria-label="Company filter" id="type-filter">
-          <button type="button" data-type="all" aria-pressed="true">All</button>
-          <button type="button" data-type="scored" aria-pressed="false">Scored only</button>
-          <button type="button" data-type="standard" aria-pressed="false">Standard</button>
-          <button type="button" data-type="flagged" aria-pressed="false">Banks &amp; insurers</button>
+      <div class="hero-search-wrap">
+        <div class="hero-search-box">
+          <svg class="hero-search-ico" width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <circle cx="7.2" cy="7.2" r="4.6"/><path d="M10.7 10.7 14 14"/>
+          </svg>
+          <label class="visually-hidden" for="hero-ticker-search">Search ticker or company name</label>
+          <input id="hero-ticker-search" type="search" placeholder="Search ticker or company (e.g. AAPL, NVDA, NFLX, JPM)…"
+            autocomplete="off" aria-expanded="false" aria-controls="hero-search-dd">
+          <kbd class="hero-kbd" title="Press / to search">/</kbd>
         </div>
+        <div class="search-dd hero-search-dd" id="hero-search-dd" role="listbox" hidden></div>
       </div>
-      <div class="card">
-        <div class="table-wrap" id="table"><div class="skeleton">Loading companies…</div></div>
+
+      <div class="hero-quick-pills" id="hero-quick-pills"></div>
+    </section>
+
+    <section class="pulse-grid" aria-label="Market highlights">
+      <div class="card card-pad">
+        <div class="section-head" style="margin-bottom:10px">
+          <div>
+            <h3>Highest AI Scores</h3>
+            <p class="small muted">Top qualitative 10-K composite scores in your watchlist.</p>
+          </div>
+          <a class="small" href="screener.html">Screener →</a>
+        </div>
+        <div class="pulse-list" id="pulse-top-ai"><div class="skeleton">Loading AI highlights…</div></div>
       </div>
-      <p class="small muted" style="margin-top:10px">
-        <b>n/m</b> = not meaningful for this company type · <b>—</b> = not reported in XBRL ·
-        Fiscal years end in different months (Apple in September, Microsoft in June), so
-        compare years with care. AI measures are labelled and kept apart from the numbers.
-      </p>
+
+      <div class="card card-pad">
+        <div class="section-head" style="margin-bottom:10px">
+          <div>
+            <h3>Latest 10-K Filings</h3>
+            <p class="small muted">Most recent fiscal year reports synced from SEC EDGAR.</p>
+          </div>
+          <a class="small" href="dashboard.html">Dashboard →</a>
+        </div>
+        <div class="pulse-list" id="pulse-recent"><div class="skeleton">Loading recent filings…</div></div>
+      </div>
     </section>
   </main>
-
-  <div class="modal-backdrop" id="ticker-modal" hidden>
-    <div class="modal card card-pad" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <div class="modal-head">
-        <h2 id="modal-title">Add US 10-K ticker</h2>
-        <button class="icon-btn" id="close-add-ticker" type="button" aria-label="Close">✕</button>
-      </div>
-      <p class="small muted">Fetches SEC submissions &amp; XBRL, extracts financials, caches 10-Ks,
-        and queues AI scoring. Previously cached filings are reused instantly.</p>
-      <form id="add-ticker-form" class="form" style="margin-top:14px">
-        <label>Ticker symbol
-          <input id="ticker-input" name="ticker" required maxlength="10" placeholder="e.g. NFLX"
-            autocomplete="off">
-        </label>
-        <div id="sec-email-wrap">
-          <label>SEC Contact Email <span class="small muted">(required by SEC EDGAR User-Agent policy; saved locally)</span>
-            <input id="sec-email-input" name="contact_email" type="email" placeholder="you@example.com"
-              autocomplete="email">
-          </label>
-        </div>
-        <div id="sec-email-saved" class="small muted" hidden>
-          SEC Contact Email: <b id="sec-email-display"></b>
-          <button type="button" class="sort-btn" id="edit-sec-email" style="margin-left:8px;color:var(--accent-text)">Change</button>
-        </div>
-        <div class="co-actions">
-          <button class="btn primary" id="submit-add-ticker" type="submit">Add &amp; cache</button>
-          <button class="btn" id="cancel-add-ticker" type="button">Cancel</button>
-        </div>
-        <div id="add-ticker-status" class="small" aria-live="polite"></div>
-      </form>
-    </div>
-  </div>
 
   <script type="module" src="assets/home.js"></script>
 </body>
