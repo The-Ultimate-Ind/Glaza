@@ -2,8 +2,8 @@
 
 **Eyes on every SEC 10-K filing.**
 
-[![CI](https://github.com/keshavfulal/glaza/actions/workflows/ci.yml/badge.svg)](https://github.com/keshavfulal/glaza/actions/workflows/ci.yml)
-[![Pages](https://github.com/keshavfulal/glaza/actions/workflows/pages.yml/badge.svg)](https://github.com/keshavfulal/glaza/actions/workflows/pages.yml)
+[![CI](https://github.com/The-Ultimate-Ind/Glaza/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Ultimate-Ind/Glaza/actions/workflows/ci.yml)
+[![Pages](https://github.com/The-Ultimate-Ind/Glaza/actions/workflows/pages.yml/badge.svg)](https://github.com/The-Ultimate-Ind/Glaza/actions/workflows/pages.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Glaza is an Antigravity-native SEC Form 10-K analysis platform built on one design rule:
