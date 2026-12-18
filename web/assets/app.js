@@ -236,7 +236,7 @@ export function renderShell(active) {
       ${renderLinks(refNav)}
     </nav>
     <div class="sb-footer">
-      <button class="sb-util-btn" id="settings-toggle" type="button" hidden title="Local API &amp; SEC settings">
+      <button class="sb-util-btn" id="settings-toggle" type="button" title="API &amp; SEC settings">
         ${GEAR}<span class="sb-label">API &amp; SEC Settings</span>
       </button>
       <button class="sb-util-btn" id="theme-toggle" type="button">
@@ -323,9 +323,6 @@ export function renderShell(active) {
 
   const settingsBtn = sidebar.querySelector("#settings-toggle");
   settingsBtn?.addEventListener("click", () => openSettingsModal());
-  fetch("/api/status", { cache: "no-cache" }).then((r) => {
-    if (r.ok && settingsBtn) settingsBtn.hidden = false;
-  }).catch(() => {});
 
   const btn = sidebar.querySelector("#theme-toggle");
   const icoEl = btn.querySelector(".sb-theme-ico");

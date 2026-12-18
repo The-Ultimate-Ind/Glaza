@@ -12,8 +12,8 @@ Glaza is an Antigravity-native SEC Form 10-K analysis platform built on one desi
 - **V1 Quantitative & 10-Q Quarterly Engine:** Fetches SEC EDGAR `submissions` & `companyfacts` XBRL APIs, extracts 5 annual years + 8 standalone 10-Q quarters (resolving restatements and YTD cash flow differencing), computes 24 concepts + ratios, flags banks/insurers (`not_meaningful`), and exports Parquet, DuckDB (`analyst.duckdb`), and Schema-validated JSON cards.
 - **V2 Multi-Year Qualitative Scoring & YoY 10-K Risk Diffs:** Parses raw 10-K HTML into Item sections (`1`–`10`), scores 15 qualitative measures on a unified `0–10` scale (`10 = most favorable / lowest risk`) across multiple fiscal years with verbatim quote verification, and computes deterministic word-level YoY diffs across Item 1A Risk Factors and Item 7 MD&A.
 - **Market Valuation, Screener & Form 4 Insiders:** Enriches XBRL fundamentals with live `yfinance` prices, 1Y weekly history, market cap, P/E, EV/EBITDA, and Glaza FCF yield (`screener.html` + scatter plot), plus SEC EDGAR Form 4 open-market insider buy/sell tracking.
-- **Verified "Ask the 10-K" Research Chat:** Full-page `chat.html` plus slide-over Q&A drawers on Company and Compare views pairing XBRL metrics with character-verified 10-K citations.
-- **Universal 10,348-Ticker SEC Search & 2-Stage On-Demand Loading:** Search every US SEC-listed company (`company_tickers.json`, 10,348 tickers) from the header bar, Home, or Compare. Opening any new ticker streams 5Y XBRL financials, 8Q 10-Qs, and live `yfinance` valuation in Stage 1 (~4s), then downloads the latest 2 10-Ks, computes YoY Risk Diffs, and auto-scores in background Stage 2 — persisting your local watchlist cleanly in git-ignored `config.local.yaml`.
+- **Point-in-Time Backtesting Engine & Event Study (`backtest.html`):** Zero-lookahead walk-forward simulation (`filing_date < rebalance_date`) across XBRL factors and AI scores, post-filing 30D/90D/180D event studies, 15-measure Spearman Rank IC, and interactive custom factor blend tuning.
+- **TradingView-Style Universal Search & Personal Dashboard (`index.html`, `dashboard.html`):** Instant search across 10,348 US SEC filers paired with a dedicated watchlist dashboard, 2-stage on-demand loader, and full-page / drawer verified `"Ask the 10-K"` Research Chat (`chat.html`).
 - **Zero-Cost Antigravity + Gemini Interactions (`gemini-4-hydrogen`) & OpenAI Fallback:** Runs via Antigravity Skills (`$0`), Gemini REST / Interactions API (`GEMINI_API_KEY`, supporting both `AIza…` and `AQ.…` keys), OpenAI (`OPENAI_API_KEY`, optional fallback), or local Ollama — managed via a local **Settings** modal saving keys strictly to git-ignored `.env` (`0600`) and `config.local.yaml` with a hard USD budget cap.
 
 ## Architecture
@@ -47,13 +47,13 @@ pip install -e ".[dev]"
 # uv sync
 ```
 
-SEC requires a contact email in every EDGAR request's `User-Agent`:
+SEC requires a contact email in every EDGAR request's `User-Agent`, and AI features support Bring-Your-Own-Key (BYOK):
 
 ```bash
-export SEC_CONTACT_EMAIL="you@example.com"
+cp .env.example .env   # then add your own GEMINI_API_KEY / OPENAI_API_KEY / SEC_CONTACT_EMAIL
 ```
 
-(Or put it in git-ignored `config.local.yaml` under `sec.contact_email`.)
+Or click **API & SEC Settings** at the bottom of Glaza's left sidebar to configure keys interactively (saved to git-ignored `.env` locally, or browser `localStorage` on GitHub Pages).
 
 ### Run the Pipeline & Open the Dashboard
 
